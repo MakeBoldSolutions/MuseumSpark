@@ -81,23 +81,14 @@ Python script to generate consolidated museum index file.
 
 **Features:**
 - Combines all state JSON files into single index
-- Calculates priority scores using MuseumSpark formula
+- Copies priority scores from the state files and sets `is_scored`
 - Recalculates nearby_museum_count by city
 - Generates timestamped output
 
 **Usage:**
 ```bash
-# Basic index generation (preserves existing scores)
-python build-index.py
-
-# Calculate/recalculate priority scores
-python build-index.py --calculate-scores
-
-# Update nearby museum counts
-python build-index.py --update-nearby-counts
-
-# Both operations
-python build-index.py --calculate-scores --update-nearby-counts
+# Priority scores come from the state files: run phases/phase3_priority.py first
+python builders/build-index.py
 ```
 
 **Output:**
@@ -162,7 +153,7 @@ sudo apt-get install -y powershell
    ```
 5. Rebuild the index:
    ```bash
-   python scripts/build-index.py --calculate-scores --update-nearby-counts
+   python scripts/builders/build-index.py
    ```
 6. Commit your changes
 
@@ -177,7 +168,7 @@ sudo apt-get install -y powershell
    ```
 5. Rebuild the index:
    ```bash
-   python scripts/build-index.py --calculate-scores --update-nearby-counts
+   python scripts/builders/build-index.py
    ```
 
 ### Bulk Validation

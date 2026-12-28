@@ -7,17 +7,16 @@ This script:
 2. Combines them into a single array
 3. Validates MRD-aligned fields (time_needed enum, art-only scoring)
 4. Calculates nearby_museum_count for each museum (always recomputed)
-5. Optionally calculates priority scores using the MuseumSpark algorithm
+5. Sets is_scored; priority scores are copied from the state files, where
+   scripts/phases/phase3_priority.py (MRD v3.1.T) is the only place that calculates them
 6. Writes the result to data/index/all-museums.json
 
 Usage:
-    python build-index.py                    # Build index (recomputes nearby_museum_count)
-    python build-index.py --calculate-scores # Build index and calculate priority scores
+    python build-index.py
 """
 
 import json
 import sys
-import argparse
 from pathlib import Path
 from datetime import datetime, timezone
 from collections import defaultdict
@@ -69,50 +68,6 @@ TIME_NEEDED_SYNONYMS = {
     "4+ hours": "Most of the Day",
     "all day": "All Day",
 }
-
-def calculate_priority_score(museum):
-    """
-    Calculate priority score using the MRD v1.0 formula (Section 5).
-
-    MRD Formula:
-    Primary Art Strength = max(impressionist_strength, modern_contemporary_strength)
-    Dual-Strength Bonus = (impressionist_strength ≥ 4 AND modern_contemporary_strength ≥ 4) ? 2 : 0
-    
-    Priority Score = 
-      (6 – Primary Art Strength) × 3
-      + (6 – Historical Context Score) × 2
-      + Reputation Penalty (0-3)
-      + Collection Penalty (0-3)
-      – Dual Strength Bonus
-
-    Lower scores = higher priority
-    """
-    # Get strength values (MRD 1-5 scale)
-    impressionist = museum.get('impressionist_strength')
-    modern = museum.get('modern_contemporary_strength')
-    historical = museum.get('historical_context_score')
-    reputation = museum.get('reputation')  # Already numeric 0-3
-    collection = museum.get('collection_tier')  # Already numeric 0-3
-
-    # Require all inputs for scoring
-    if None in [impressionist, modern, historical, reputation, collection]:
-        return None
-
-    # MRD Formula
-    primary_art_strength = max(impressionist, modern)
-    
-    dual_bonus = 2 if (impressionist >= 4 and modern >= 4) else 0
-    
-    score = (
-        (6 - primary_art_strength) * 3
-        + (6 - historical) * 2
-        + reputation  # 0-3 numeric penalty
-        + collection  # 0-3 numeric penalty
-        - dual_bonus
-    )
-
-    return round(score, 2)
-
 
 def derive_primary_art(museum):
     """
@@ -273,6 +228,12 @@ def calculate_nearby_counts(museums):
     # Subtract 1 from each count (exclude the museum itself)
     return {key: max(0, count - 1) for key, count in city_counts.items()}
 
+def mark_scored(museums):
+    """Set is_scored from each museum's priority score. Returns the number of scored museums."""
+    for museum in museums:
+        museum['is_scored'] = museum.get('priority_score') is not None
+    return sum(museum['is_scored'] for museum in museums)
+
 def load_state_files(states_dir):
     """Load all state JSON files and extract museums."""
     all_museums = []
@@ -306,11 +267,6 @@ def load_state_files(states_dir):
     return all_museums
 
 def main():
-    parser = argparse.ArgumentParser(description='Build MuseumSpark consolidated index')
-    parser.add_argument('--calculate-scores', action='store_true',
-                        help='Calculate priority scores for all museums')
-    args = parser.parse_args()
-
     # Determine script location and project root
     script_dir = Path(__file__).parent
     project_root = script_dir.parent.parent
@@ -366,35 +322,7 @@ def main():
     
     print(f"[OK] Computed city_tier and primary_art for all museums")
 
-    # Calculate priority scores if requested
-    if args.calculate_scores:
-        print("\nCalculating priority scores...")
-
-        calculated = 0
-        skipped = 0
-
-        for museum in museums:
-            # Determine if this is an art museum eligible for scoring
-            primary_domain = museum.get('primary_domain', '')
-            
-            is_art_museum = primary_domain == 'Art'
-
-            if is_art_museum:
-                score = calculate_priority_score(museum)
-                museum['priority_score'] = score
-                museum['is_scored'] = (score is not None)
-                
-                if score is not None:
-                    calculated += 1
-                    if museum.get('scoring_version') is None:
-                        museum['scoring_version'] = 'v1.0'
-            else:
-                museum['is_scored'] = False
-                skipped += 1
-
-        print(f"[OK] Calculated priority scores for {calculated} museums")
-        if skipped > 0:
-            print(f"  (Skipped {skipped} non-art museums)")
+    print(f"[OK] {mark_scored(museums)} museums have a priority score")
 
     # Build index file
     index_data = {
