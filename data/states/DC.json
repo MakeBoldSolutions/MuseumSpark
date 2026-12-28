@@ -1,7 +1,7 @@
 {
   "state": "District of Columbia",
   "state_code": "DC",
-  "last_updated": "2026-01-16T20:07:00.511679+00:00Z",
+  "last_updated": "2026-12-28T20:30:00Z",
   "museums": [
     {
       "museum_id": "usa-dc-unknown-american-university-museum",
@@ -884,7 +884,7 @@
       "alternate_names": null,
       "website": "https://npg.si.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "8th St NW & G St NW, Washington, DC 20001, USA",
       "address_line2": null,
       "postal_code": "20001",
@@ -901,8 +901,8 @@
       "tickets_url": "https://www.eventbrite.com/e/a-day-of-community-tickets-1977387635648",
       "reservation_required": null,
       "accessibility_url": "https://npg.si.edu/access",
-      "reputation": 0,
-      "collection_tier": 1,
+      "reputation": null,
+      "collection_tier": null,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -910,15 +910,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": 1,
-      "modern_contemporary_strength": 3,
-      "primary_art": "Modern/Contemporary",
-      "historical_context_score": 4,
-      "priority_score": 8,
-      "scoring_version": "v3.1.T",
-      "scored_by": "assistant",
-      "score_notes": "The evidence describes the London National Portrait Gallery as a major national institution focused on portraits of historically important British people, not an Impressionism-focused collection, so Impressionist strength is scored negligible. Portrait collections typically span from historical to modern figures, supporting a moderate modern/contemporary score, and the mission implies strong historical framing and interpretive context. As a long-established national gallery in London near Trafal",
-      "score_last_verified": "2026-03-14",
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": "Not scored yet. An earlier score was removed because it described the National Portrait Gallery in London.",
+      "score_last_verified": null,
       "data_sources": [
         "walker_reciprocal",
         "official_website",
@@ -947,11 +947,11 @@
       "content_generated_at": "2026-01-25T01:36:16Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "overall_quality_score": 14,
-      "collection_based_strength": 1,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
-      "outcome_tier": "High Priority",
+      "overall_quality_score": null,
+      "collection_based_strength": null,
+      "collection_based_pas": null,
+      "effective_pas": null,
+      "outcome_tier": null,
       "website_google": "https://npg.si.edu/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -1041,7 +1041,7 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 13321,
-      "primary_art_focus": "Modern/Contemporary"
+      "primary_art_focus": null
     },
     {
       "museum_id": "usa-dc-unknown-phillips-collection",
@@ -1944,5 +1944,5 @@
       "google_reviews_count": 2291
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:30:00Z"
 }

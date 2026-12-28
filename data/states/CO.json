@@ -1,7 +1,7 @@
 {
   "state": "Colorado",
   "state_code": "CO",
-  "last_updated": "2026-01-16T23:24:18Z",
+  "last_updated": "2026-12-28T20:30:00Z",
   "museums": [
     {
       "museum_id": "usa-co-unknown-aspen-art-museum",
@@ -1749,7 +1749,7 @@
       "alternate_names": null,
       "website": "http://www.mcadenver.org",
       "status": "active",
-      "last_updated": "2026-01-17",
+      "last_updated": "2026-12-28",
       "street_address": "1485 Delgany St, Denver, CO 80202, USA",
       "address_line2": null,
       "postal_code": "80202",
@@ -1766,8 +1766,8 @@
       "tickets_url": "https://20555p.blackbaudhosting.com/20555p/tickets?tab=3&txobjid=1386990e-6200-4f13-bfed-b7522ee78611",
       "reservation_required": null,
       "accessibility_url": "https://mcadenver.org/support",
-      "reputation": 2,
-      "collection_tier": 1,
+      "reputation": null,
+      "collection_tier": null,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -1775,15 +1775,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": 2,
-      "modern_contemporary_strength": 3,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
       "primary_art": "Modern/Contemporary",
-      "historical_context_score": 4,
-      "priority_score": 12,
+      "historical_context_score": null,
+      "priority_score": 14,
       "scoring_version": "v3.1.T",
-      "scored_by": "assistant",
-      "score_notes": "The provided Wikipedia summary describes the Denver Art Museum as an encyclopedic institution with 70,000+ works across centuries, supporting a strong overall collection tier and generally good historical framing. It highlights strengths in American Indian and Western American art rather than Impressionism, so Impressionist holdings are inferred as minor. Modern/contemporary strength is not explicitly evidenced beyond the museum being large and diverse, so it is scored as moderate.",
-      "score_last_verified": "2026-03-14",
+      "scored_by": null,
+      "score_notes": "Calculated from the museum planner spreadsheet. An earlier score was removed because it described the Denver Art Museum.",
+      "score_last_verified": null,
       "data_sources": [
         "walker_reciprocal",
         "wikidata",
@@ -1913,7 +1913,7 @@
       "open_now": true,
       "google_rating": 4.3,
       "google_reviews_count": 2048,
-      "primary_art_focus": "Modern/Contemporary"
+      "primary_art_focus": null
     },
     {
       "museum_id": "usa-co-golden-foothills-art-center",
@@ -2209,7 +2209,7 @@
       "alternate_names": null,
       "website": "https://www.historicgeorgetown.org",
       "status": "seasonal",
-      "last_updated": "2026-01-17",
+      "last_updated": "2026-12-28",
       "street_address": "409 Sixth St, Georgetown, CO 80444, USA",
       "address_line2": null,
       "postal_code": "80444",
@@ -2256,18 +2256,16 @@
       "notes": "CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "is_scoreable": false,
-      "content_summary": "Experience the charm and history of the Molly Brown House Museum, where you'll explore the remarkable life of Margaret Brown, an influential figure from the Titanic era. Engage with interactive exhibits and enchanting events that bring this historic home to life, making it a must-visit destination in Georgetown.",
-      "content_description": "**The Molly Brown House Museum** offers a captivating glimpse into the life of a woman who defied the norms of her time. Known as 'the Unsinkable Molly Brown,' Margaret Brown became a symbol of resilience and philanthropy after surviving the Titanic disaster. Visitors can explore her beautifully restored Victorian mansion, which reflects both her personal style and the historical context of the late 19th century. The architecture features intricate woodwork, elegant stained glass, and sumptuous decor that transports you back to a pivotal era in American history. Witness firsthand how a dynamic woman transformed social expectations of her gender and contributed to the community, especially in the realms of suffrage and education. From touring the lavish parlor to descending into the basement where the family’s laundry was processed, each room tells a story of determination and charm.  In addition to guided tours, the museum hosts themed events and temporary exhibitions showcasing local artists and historical narratives that resonate with contemporary issues. You will also find a curated museum store stocked with unique goods inspired by Margaret's legacy, promoting local artisans and products. This blend of history and community involvement makes for an enriching visit that celebrates both the past and present. A trip to **the Molly Brown House Museum** is not just a step into history; it's an invitation to reflect on the enduring strength of the human spirit.",
+      "content_summary": "Historic Georgetown, Inc. preserves the Victorian heritage of Georgetown, Colorado. Visitors can tour the Hamill House and see the Alpine Hose Fire Museum.",
+      "content_description": "**Historic Georgetown, Inc.** is a nonprofit organization that preserves the historic buildings, landscapes and stories of Georgetown, Colorado. Guided tours of the **Hamill House** and its other properties tell the story of Colorado’s silver boom.\n\nHamill House tours may need a reservation, and the **Alpine Hose Fire Museum** is open only for part of the year. Check the website or call before you visit.",
       "content_highlights": [
-        "Explore the beautifully restored Victorian mansion of the Unsinkable Molly Brown",
-        "Engage in interactive exhibits that showcase Margaret Brown's impact on society",
-        "Attend thematic events and workshops that connect history with contemporary issues",
-        "Shop at the museum store featuring handcrafted items from local artisans",
-        "Discover the architectural elegance of the late 19th century with intricate woodwork and stained glass"
+        "Guided tours of the Hamill House",
+        "The Alpine Hose Fire Museum",
+        "Stories of Colorado’s silver boom"
       ],
-      "content_generated_at": "2026-01-25T01:30:54Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "phone": "(303) 569-2311",
       "website_google": "http://hoteldeparismuseum.org/",
       "business_status": "OPERATIONAL",
@@ -2604,5 +2602,5 @@
       "google_reviews_count": 126
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:30:00Z"
 }

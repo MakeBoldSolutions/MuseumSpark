@@ -2142,6 +2142,24 @@
    }
   },
   {
+   "museum_id": "usa-ca-design-architecture-museum-art",
+   "latitude": 34.411949,
+   "longitude": -119.84917,
+   "position_source": "osm",
+   "street_address": "552 University Road",
+   "street_address_source": "imls",
+   "postal_code": "93106",
+   "postal_code_source": "osm",
+   "phone": "+1-805-893-2951",
+   "phone_source": "osm",
+   "opening_hours": "Mo-Tu off; We-Su 12:00-17:00",
+   "opening_hours_source": "osm",
+   "source_records": {
+    "osm": "way/221404492",
+    "imls": "8409502792"
+   }
+  },
+  {
    "museum_id": "usa-ca-encinitas-lux-art-institute",
    "latitude": 33.02851,
    "longitude": -117.25564,

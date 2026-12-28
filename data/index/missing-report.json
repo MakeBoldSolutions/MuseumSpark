@@ -1,13 +1,13 @@
 {
   "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
   "total_museums": 1263,
-  "full": 58,
-  "placeholder": 1205,
-  "full_pct": 4.59,
+  "full": 53,
+  "placeholder": 1210,
+  "full_pct": 4.2,
   "missing_overall": {
     "status": 1048,
-    "collection_tier": 926,
-    "reputation": 871,
+    "collection_tier": 943,
+    "reputation": 888,
     "confidence": 871,
     "primary_domain": 442,
     "notes": 262,
@@ -64,9 +64,9 @@
       "confidence": 1
     },
     "CALIFORNIA": {
-      "collection_tier": 133,
+      "collection_tier": 138,
+      "reputation": 132,
       "confidence": 128,
-      "reputation": 127,
       "primary_domain": 66,
       "status": 1
     },
@@ -80,8 +80,8 @@
       "primary_domain": 16
     },
     "COLORADO": {
-      "reputation": 9,
-      "collection_tier": 9,
+      "reputation": 10,
+      "collection_tier": 10,
       "confidence": 9,
       "primary_domain": 6
     },
@@ -95,8 +95,8 @@
     },
     "DELAWARE": {
       "status": 8,
-      "reputation": 5,
-      "collection_tier": 5,
+      "reputation": 6,
+      "collection_tier": 6,
       "confidence": 5,
       "primary_domain": 2,
       "street_address": 1,
@@ -105,8 +105,8 @@
     },
     "DISTRICT OF COLUMBIA": {
       "status": 14,
-      "reputation": 10,
-      "collection_tier": 10,
+      "reputation": 11,
+      "collection_tier": 11,
       "confidence": 10,
       "primary_domain": 7
     },
@@ -155,8 +155,8 @@
     },
     "INDIANA": {
       "status": 17,
-      "collection_tier": 10,
-      "reputation": 9,
+      "collection_tier": 11,
+      "reputation": 10,
       "confidence": 9,
       "primary_domain": 5,
       "notes": 5
@@ -171,8 +171,8 @@
     },
     "KANSAS": {
       "status": 6,
-      "collection_tier": 2,
-      "reputation": 1,
+      "collection_tier": 3,
+      "reputation": 2,
       "confidence": 1
     },
     "KENTUCKY": {
@@ -226,16 +226,16 @@
     },
     "MICHIGAN": {
       "status": 38,
-      "collection_tier": 25,
-      "reputation": 21,
+      "collection_tier": 26,
+      "reputation": 22,
       "confidence": 21,
       "primary_domain": 10,
       "notes": 3
     },
     "MINNESOTA": {
       "status": 11,
-      "collection_tier": 7,
-      "reputation": 6,
+      "collection_tier": 8,
+      "reputation": 7,
       "confidence": 6,
       "primary_domain": 1,
       "notes": 1
@@ -250,8 +250,8 @@
     },
     "MISSOURI": {
       "status": 16,
-      "collection_tier": 12,
-      "reputation": 11,
+      "collection_tier": 13,
+      "reputation": 12,
       "confidence": 11,
       "primary_domain": 6,
       "notes": 5
@@ -327,8 +327,8 @@
     },
     "OHIO": {
       "status": 39,
-      "collection_tier": 27,
-      "reputation": 23,
+      "collection_tier": 28,
+      "reputation": 24,
       "confidence": 23,
       "primary_domain": 8,
       "notes": 6
@@ -399,8 +399,8 @@
     },
     "TEXAS": {
       "status": 60,
-      "collection_tier": 40,
-      "reputation": 38,
+      "collection_tier": 43,
+      "reputation": 41,
       "confidence": 38,
       "primary_domain": 20,
       "notes": 10
