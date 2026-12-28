@@ -2489,8 +2489,10 @@
       "country": "USA",
       "state_province": "Wisconsin",
       "city": "Neenah",
-      "museum_name": "Bergstrom-Mahler Museum",
-      "alternate_names": null,
+      "museum_name": "Bergstrom-Mahler Museum of Glass",
+      "alternate_names": [
+        "Bergstrom-Mahler Museum"
+      ],
       "website": "https://bmmglass.com/",
       "status": null,
       "last_updated": "2026-12-28",

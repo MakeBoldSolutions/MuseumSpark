@@ -15592,11 +15592,14 @@
       "country": "USA",
       "state_province": "California",
       "city": "Berkeley",
-      "museum_name": "University of California at Berkeley Art Museum",
-      "alternate_names": null,
+      "museum_name": "Berkeley Art Museum and Pacific Film Archive",
+      "alternate_names": [
+        "University of California at Berkeley Art Museum",
+        "BAMPFA"
+      ],
       "website": "http://www.bampfa.berkeley.edu/",
       "status": "active",
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "2155 Center St, Berkeley, CA 94720, USA",
       "address_line2": null,
       "postal_code": "94720",

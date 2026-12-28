@@ -1021,11 +1021,13 @@
       "country": "USA",
       "state_province": "New Jersey",
       "city": "Newark",
-      "museum_name": "Newark Museum",
-      "alternate_names": null,
+      "museum_name": "The Newark Museum of Art",
+      "alternate_names": [
+        "Newark Museum"
+      ],
       "website": "http://www.newarkmuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "49 Washington St, Newark, NJ 07102, USA",
       "address_line2": null,
       "postal_code": "07102",

@@ -266,23 +266,23 @@ def match_museum(museum: dict, planner_data: dict[str, PlannerMetadata]) -> Opti
     Returns:
         PlannerMetadata if match found, None otherwise
     """
-    museum_name = museum.get("museum_name", "")
-    if not museum_name:
-        return None
-    
-    normalized_name = normalize_name_for_matching(museum_name)
-    
-    # Direct match
-    if normalized_name in planner_data:
-        return planner_data[normalized_name]
-    
-    # Try partial match (for cases where spreadsheet has slightly different name)
+    # The spreadsheet can still have a former name
+    names = [museum.get("museum_name"), *(museum.get("alternate_names") or [])]
+    normalized_names = [normalize_name_for_matching(name) for name in names if name]
+
+    for normalized_name in normalized_names:
+        if normalized_name in planner_data:
+            return planner_data[normalized_name]
+
+    # Try partial match (for cases where spreadsheet has slightly different name). Not for former names:
+    # one like "University Art Museum" is part of many others.
+    normalized_name = normalize_name_for_matching(museum.get("museum_name") or "")
     for planner_name, metadata in planner_data.items():
         # If either name is a substring of the other (and both > 10 chars to avoid false positives)
         if len(normalized_name) > 10 and len(planner_name) > 10:
             if planner_name in normalized_name or normalized_name in planner_name:
                 return metadata
-    
+
     return None
 
 

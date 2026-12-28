@@ -6190,11 +6190,13 @@
       "country": "USA",
       "state_province": "New York",
       "city": "Buffalo",
-      "museum_name": "Albright-Knox Art Gallery",
-      "alternate_names": null,
+      "museum_name": "Buffalo AKG Art Museum",
+      "alternate_names": [
+        "Albright-Knox Art Gallery"
+      ],
       "website": "http://www.albrightknox.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1285 Elmwood Ave, Buffalo, NY 14222, USA",
       "address_line2": null,
       "postal_code": "14222",

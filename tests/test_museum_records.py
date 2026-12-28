@@ -44,3 +44,9 @@ def test_roster_rows_with_a_former_name_do_not_add_the_museum_again():
 def test_websites_are_the_museums_own():
     """The Walker roster page has some links that its own address was put in front of."""
     assert [m["museum_id"] for m in MUSEUMS if "walkerart.org/" in m["website"].rstrip("/") and "walker-art-center" not in m["museum_id"]] == []
+
+
+def test_a_renamed_museum_keeps_its_former_name():
+    """Search, the Walker roster and the planner spreadsheet can all still have it."""
+    buffalo = next(m for m in MUSEUMS if m["museum_id"] == "usa-ny-buffalo-albright-knox-art-gallery")
+    assert buffalo["museum_name"] == "Buffalo AKG Art Museum" and "Albright-Knox Art Gallery" in buffalo["alternate_names"]

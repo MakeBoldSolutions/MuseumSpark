@@ -3537,7 +3537,7 @@
       "country": "Canada",
       "state_province": "Canada",
       "city": "Toronto",
-      "museum_name": "Aga Kahn, Toronto",
+      "museum_name": "Aga Khan Museum",
       "alternate_names": null,
       "website": "https://agakhanmuseum.org/",
       "status": "unknown",
@@ -5889,8 +5889,10 @@
       "country": "Canada",
       "state_province": "Canada",
       "city": "Montréal",
-      "museum_name": "McCord Museum of Canadian History, Montreal",
-      "alternate_names": null,
+      "museum_name": "McCord Stewart Museum",
+      "alternate_names": [
+        "McCord Museum of Canadian History, Montreal"
+      ],
       "website": "https://www.musee-mccord-stewart.ca/en/",
       "status": "unknown",
       "last_updated": "2026-12-28",

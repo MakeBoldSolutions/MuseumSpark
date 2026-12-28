@@ -2095,11 +2095,13 @@
       "country": "USA",
       "state_province": "Louisiana",
       "city": "Baton Rouge",
-      "museum_name": "Museum of Art, Shaw Center for the Arts, Louisiana State University",
-      "alternate_names": null,
-      "website": "http://www.shawcenter.org/",
+      "museum_name": "LSU Museum of Art",
+      "alternate_names": [
+        "Museum of Art, Shaw Center for the Arts, Louisiana State University"
+      ],
+      "website": "https://www.lsumoa.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "100 Lafayette St, Baton Rouge, LA 70801, USA",
       "address_line2": null,
       "postal_code": "70801",

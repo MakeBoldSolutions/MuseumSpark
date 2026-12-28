@@ -5065,8 +5065,10 @@
       "country": "USA",
       "state_province": "Michigan",
       "city": "Jackson",
-      "museum_name": "Ella Sharp Museum of Art History",
-      "alternate_names": null,
+      "museum_name": "Ella Sharp Museum",
+      "alternate_names": [
+        "Ella Sharp Museum of Art History"
+      ],
       "website": "https://ellasharpmuseum.org/",
       "status": null,
       "last_updated": "2026-12-28",

@@ -966,11 +966,13 @@
       "country": "USA",
       "state_province": "Maryland",
       "city": "Baltimore",
-      "museum_name": "Maryland Historical Society",
-      "alternate_names": null,
+      "museum_name": "Maryland Center for History and Culture",
+      "alternate_names": [
+        "Maryland Historical Society"
+      ],
       "website": "http://www.mdhs.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "610 Park Ave, Baltimore, MD 21201, USA",
       "address_line2": null,
       "postal_code": "21201",
@@ -1637,8 +1639,10 @@
       "country": "USA",
       "state_province": "Maryland",
       "city": "Annapolis",
-      "museum_name": "Elizabeth Myers Mitchell Gallery, St. John’s College",
-      "alternate_names": null,
+      "museum_name": "Mitchell Art Museum",
+      "alternate_names": [
+        "Elizabeth Myers Mitchell Gallery, St. John’s College"
+      ],
       "website": "https://www.sjc.edu/mitchell",
       "status": null,
       "last_updated": "2026-12-28",

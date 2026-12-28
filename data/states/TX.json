@@ -7065,11 +7065,13 @@
       "country": "USA",
       "state_province": "Texas",
       "city": "Fort Worth",
-      "museum_name": "Amon Carter Museum",
-      "alternate_names": null,
+      "museum_name": "Amon Carter Museum of American Art",
+      "alternate_names": [
+        "Amon Carter Museum"
+      ],
       "website": "http://www.cartermuseum.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "3501 Camp Bowie Blvd, Fort Worth, TX 76107, USA",
       "address_line2": null,
       "postal_code": "76107",

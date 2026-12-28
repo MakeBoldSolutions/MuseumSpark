@@ -345,11 +345,13 @@
       "country": "USA",
       "state_province": "Arkansas",
       "city": "Bentonville",
-      "museum_name": "Crystal Bridges Museum of Contemporary American Art",
-      "alternate_names": null,
+      "museum_name": "Crystal Bridges Museum of American Art",
+      "alternate_names": [
+        "Crystal Bridges Museum of Contemporary American Art"
+      ],
       "website": "http://crystalbridges.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "600 Museum Way, Bentonville, AR 72712, USA",
       "address_line2": null,
       "postal_code": "72712",

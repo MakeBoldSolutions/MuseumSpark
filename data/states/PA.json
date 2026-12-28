@@ -5396,11 +5396,13 @@
       "country": "USA",
       "state_province": "Pennsylvania",
       "city": "Chadds Ford",
-      "museum_name": "Brandywine River Museum",
-      "alternate_names": null,
+      "museum_name": "Brandywine Museum of Art",
+      "alternate_names": [
+        "Brandywine River Museum"
+      ],
       "website": "http://www.brandywinemuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1 Hoffmans Mill Rd, Chadds Ford, PA 19317, USA",
       "address_line2": null,
       "postal_code": "19317",

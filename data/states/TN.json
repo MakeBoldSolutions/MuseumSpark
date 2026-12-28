@@ -1378,11 +1378,13 @@
       "country": "USA",
       "state_province": "Tennessee",
       "city": "Nashville",
-      "museum_name": "Frist Center for the Visual Arts",
-      "alternate_names": null,
-      "website": "http://www.fristcenter.org/",
+      "museum_name": "Frist Art Museum",
+      "alternate_names": [
+        "Frist Center for the Visual Arts"
+      ],
+      "website": "https://fristartmuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "919 Broadway, Nashville, TN 37203, USA",
       "address_line2": null,
       "postal_code": "37203",

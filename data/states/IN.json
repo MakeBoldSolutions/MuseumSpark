@@ -2252,8 +2252,10 @@
       "country": "USA",
       "state_province": "Indiana",
       "city": "Notre Dame",
-      "museum_name": "Snite Museum of Art",
-      "alternate_names": null,
+      "museum_name": "Raclin Murphy Museum of Art",
+      "alternate_names": [
+        "Snite Museum of Art"
+      ],
       "website": "https://raclinmurphymuseum.nd.edu/",
       "status": null,
       "last_updated": "2026-12-28",

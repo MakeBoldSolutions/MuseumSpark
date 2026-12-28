@@ -6536,8 +6536,10 @@
       "country": "USA",
       "state_province": "Florida",
       "city": "Tavares",
-      "museum_name": "Lake Eustis Museum of Art",
-      "alternate_names": null,
+      "museum_name": "Lake County Museum of Art",
+      "alternate_names": [
+        "Lake Eustis Museum of Art"
+      ],
       "website": "https://lakeartmuseum.com/",
       "status": null,
       "last_updated": "2026-12-28",
@@ -8945,8 +8947,10 @@
       "country": "USA",
       "state_province": "Florida",
       "city": "Miami",
-      "museum_name": "History Miami",
-      "alternate_names": null,
+      "museum_name": "Museum of Miami",
+      "alternate_names": [
+        "History Miami"
+      ],
       "website": "https://museumofmiami.org/",
       "status": null,
       "last_updated": "2026-12-28",
@@ -12597,11 +12601,13 @@
       "country": "USA",
       "state_province": "Florida",
       "city": "Winter Park",
-      "museum_name": "Cornell Fine Arts Museum",
-      "alternate_names": null,
+      "museum_name": "Rollins Museum of Art",
+      "alternate_names": [
+        "Cornell Fine Arts Museum"
+      ],
       "website": "http://www.rollins.edu/cfam/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1000 Holt Ave Box 2765, Winter Park, FL 32789, USA",
       "address_line2": null,
       "postal_code": "32789",

@@ -2047,8 +2047,10 @@
       "country": "USA",
       "state_province": "Iowa",
       "city": "Iowa City",
-      "museum_name": "University of Iowa Museum of Art",
-      "alternate_names": null,
+      "museum_name": "Stanley Museum of Art",
+      "alternate_names": [
+        "University of Iowa Museum of Art"
+      ],
       "website": "https://stanleymuseum.uiowa.edu/",
       "status": null,
       "last_updated": "2026-12-28",
