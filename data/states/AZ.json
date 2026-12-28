@@ -1,7 +1,7 @@
 {
   "state": "Arizona",
   "state_code": "AZ",
-  "last_updated": "2026-01-16T20:07:00.465613+00:00Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-az-unknown-flagstaff-arts-council",
@@ -1061,20 +1061,22 @@
       "museum_id": "usa-az-tuscon-museum-of-contemporary-art",
       "country": "USA",
       "state_province": "Arizona",
-      "city": "Scottsdale",
+      "city": "Tucson",
       "museum_name": "Museum of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Contemporary Art Tucson",
+        "MOCA Tucson"
+      ],
       "website": "https://moca-tucson.org/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "7374 E 2nd St, Scottsdale, AZ 85251, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "265 S Church Ave, Tucson, AZ 85701, USA",
       "address_line2": null,
-      "postal_code": "85251",
-      "latitude": 33.4915997,
-      "longitude": -111.9231797,
-      "place_id": "ChIJay-ZzcALK4cREF0Y6Dzwiiw",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "85701",
+      "latitude": 32.21839,
+      "longitude": -110.97221,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "primary_domain": "Art",
       "topics": null,
@@ -1106,7 +1108,6 @@
         "official_website",
         "https://moca-tucson.org",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -1118,18 +1119,16 @@
       "city_tier": 3,
       "phone": "5206245019",
       "is_scoreable": true,
-      "content_summary": "In Scottsdale, the Museum of Contemporary Art offers an immersive, gallery-by-gallery look at American Indian art—both historic and firmly of the present moment. Spread across 12 galleries, it’s a rewarding stop for art lovers who want more than a quick overview: you can move from ancestral forms and materials to contemporary Indigenous voices and experimental approaches. Pair your visit with time in the museum shop—known for high-quality, art-forward objects—and a pause at the café for an easy, culture-filled afternoon.",
-      "content_description": "**Museum of Contemporary Art (Scottsdale)** invites art-minded travelers into a focused, gallery-rich encounter with **American Indian art** across **12 galleries**, tracing a compelling arc from historic works to contemporary practice. Expect to see how artists sustain tradition while pushing form—whether through innovative uses of clay, fiber, metal, or new media—and how Indigenous aesthetics and storytelling continue to evolve. For visitors, the pleasure is in the contrasts: refined craftsmanship beside conceptual approaches; materials rooted in place alongside works that speak to global contemporary concerns.\n\nThe museum experience is designed for close looking and lingering. Moving through multiple galleries encourages you to notice shifts in scale, technique, and intent—an ideal rhythm for anyone who likes to read the wall texts, compare motifs, and follow themes across rooms. While specific signature works may rotate, the strength here is the breadth of perspectives within American Indian art, presented in a way that makes contemporary creativity feel both grounded and urgent.\n\nBeyond the exhibitions, the **museum shop** is positioned as a destination in its own right—excellent for finding thoughtfully made items that reflect the region’s artistic heritage without feeling generic. The on-site **café** makes it easy to turn your visit into a longer, unhurried outing: see the galleries, browse for books and design objects, then decompress and discuss what you’ve just seen.",
+      "content_summary": "MOCA Tucson is a contemporary art museum in Tucson, founded by artists in 1997. Its changing exhibitions and programs connect artists and ideas from the Sonoran Desert with contemporary art from around the world.",
+      "content_description": "**MOCA Tucson** is a contemporary art museum in Tucson, Arizona. Artists established it in 1997, and it serves as a meeting point for artists and ideas that are specific to the Sonoran Desert region and relevant around the world.\n\nThe museum presents contemporary art through exhibitions, public programs and education. Exhibitions change, so check the museum's website for what is on view and for opening days before you visit.",
       "content_highlights": [
-        "Twelve galleries dedicated to American Indian art spanning historic and contemporary work",
-        "A contemporary lens on Indigenous creativity, materials, and living traditions",
-        "A world-class museum shop with art-focused objects and books—ideal for collectors and gifts",
-        "On-site café for an unrushed, gallery-to-table museum day",
-        "Local, approachable museum scale—easy to see in a single visit while still offering depth"
+        "Changing exhibitions of contemporary art",
+        "Founded by artists in 1997",
+        "A focus on the Sonoran Desert region and its artists"
       ],
-      "content_generated_at": "2026-01-25T00:57:21Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "overall_quality_score": 13,
       "planner_priority_score": 14,
       "planner_outcome_tier": "High Priority",
@@ -1150,5 +1149,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

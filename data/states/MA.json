@@ -1,7 +1,7 @@
 {
   "state": "Massachusetts",
   "state_code": "MA",
-  "last_updated": "2026-01-16T20:07:00.608335+00:00Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-ma-unknown-arlington-historical-society-museum-jason-russell-house",
@@ -1416,79 +1416,6 @@
         "Knowledgeable staff who bring history to life through guided tours"
       ],
       "content_generated_at": "2026-01-25T02:14:22Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai"
-    },
-    {
-      "museum_id": "usa-ma-unknown-falmouth-museums-on-the-green",
-      "country": "USA",
-      "state_province": "Massachusetts",
-      "city": "Falmouth",
-      "museum_name": "Falmouth Museums on the Green",
-      "alternate_names": null,
-      "website": "https://museumsonthegreen.org/",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "55 Palmer Ave, Falmouth, MA 02540, USA",
-      "address_line2": null,
-      "postal_code": "02540",
-      "latitude": 41.5552162,
-      "longitude": -70.6190452,
-      "place_id": "ChIJe_LFzn3X5IkREQDby8pIc6w",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Specialty",
-      "primary_domain": null,
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": null,
-      "tickets_url": null,
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
-      "time_needed": "Half day",
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 2,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "google_places_api"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:56:20Z",
-      "notes": null,
-      "city_tier": 3,
-      "phone": "(508) 548-4857",
-      "website_google": "http://museumsonthegreen.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 55,
-      "is_scoreable": false,
-      "content_summary": "Falmouth Museums on the Green offers a unique glimpse into Cape Cod's rich history and culture, all set in beautifully preserved historic buildings. It's a hidden gem perfect for travelers keen to explore local heritage and experience hands-on activities and engaging exhibits.",
-      "content_description": "**Falmouth Museums on the Green** invites visitors to explore the vibrant history of Cape Cod through its diverse exhibits and stunning historic architecture. Nestled in the heart of Falmouth, this museum features a cluster of beautifully restored buildings that date back to the 18th and 19th centuries, each telling a unique story about the town's maritime heritage and local traditions. As you wander through the charming grounds, you'll encounter a picturesque setting that captures the essence of New England's coastal life. The museum serves as a cultural hub where history comes to life, making it an essential stop for history buffs and curious travelers alike. \n\nThe museum's collections showcase artifacts ranging from tools used by early settlers to items from the whaling industry, providing insight into the everyday lives of Falmouth's residents throughout the ages. Engaging exhibits and interactive experiences enhance the visit, allowing guests to not only observe but also participate in the rich tapestry of local lore. Whether you're browsing through period artifacts or taking part in one of the museum's seasonal events, like a traditional harvest festival or craft workshops, there’s something to captivate every visitor. **Falmouth Museums on the Green** offers an inviting atmosphere where learning about history is not just informative but genuinely enjoyable, immersing you in the heart of Cape Cod's legacy.",
-      "content_highlights": [
-        "Historic 18th and 19th-century buildings showcasing local architecture",
-        "Engaging interactive exhibits that bring history to life",
-        "Annual events celebrating Falmouth's cultural heritage",
-        "A detailed maritime collection reflecting Cape Cod's seafaring history",
-        "Educational programs for families and children emphasizing hands-on learning"
-      ],
-      "content_generated_at": "2026-01-25T02:14:28Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai"
     },
@@ -6382,10 +6309,12 @@
       "state_province": "Massachusetts",
       "city": "Falmouth",
       "museum_name": "Museums on the Green",
-      "alternate_names": null,
+      "alternate_names": [
+        "Falmouth Museums on the Green"
+      ],
       "website": "http://museumsonthegreen.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "55 Palmer Ave, Falmouth, MA 02540, USA",
       "address_line2": null,
       "postal_code": "02540",
@@ -8066,5 +7995,5 @@
       "google_reviews_count": 179
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

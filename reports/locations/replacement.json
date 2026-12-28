@@ -27,25 +27,6 @@
    }
   },
   {
-   "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-   "latitude": 61.216051,
-   "longitude": -149.88454,
-   "position_source": "osm",
-   "street_address": "625 C Street",
-   "street_address_source": "osm",
-   "postal_code": "99501",
-   "postal_code_source": "osm",
-   "phone": "+1-907-929-9200",
-   "phone_source": "imls",
-   "opening_hours": "May-Sep 10:00-18:00; Oct-Apr Tu-Sa 10:00-18:00; Oct-Apr Su 12:00-18:00",
-   "opening_hours_source": "osm",
-   "opening_hours_checked": "2024-08-30",
-   "source_records": {
-    "osm": "way/285248750",
-    "imls": "8400200125"
-   }
-  },
-  {
    "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
    "latitude": 61.598536,
    "longitude": -149.112971,
@@ -477,6 +458,23 @@
    }
   },
   {
+   "museum_id": "usa-az-tuscon-museum-of-contemporary-art",
+   "latitude": 32.218027,
+   "longitude": -110.971849,
+   "position_source": "osm",
+   "street_address": "265 South Church Avenue",
+   "street_address_source": "osm",
+   "postal_code": "85701",
+   "postal_code_source": "osm",
+   "phone": "+1-520-624-5019",
+   "phone_source": "osm",
+   "opening_hours": "Th-Sa 11:00-18:00; Su 11:00-16:00; Jul-Sep off",
+   "opening_hours_source": "osm",
+   "source_records": {
+    "osm": "way/34815604"
+   }
+  },
+  {
    "museum_id": "usa-ca-los-angeles-lacma",
    "latitude": 34.063694,
    "longitude": -118.358832,
@@ -877,15 +875,6 @@
    "opening_hours_source": "osm",
    "source_records": {
     "osm": "node/9982332940"
-   }
-  },
-  {
-   "museum_id": "usa-ca-unknown-dana-point-ocean-institute",
-   "latitude": 33.4611,
-   "longitude": -117.7066,
-   "position_source": "wikidata",
-   "source_records": {
-    "wikidata": "Q3348664"
    }
   },
   {
@@ -2281,6 +2270,19 @@
    "opening_hours_source": "osm",
    "source_records": {
     "osm": "node/470897671"
+   }
+  },
+  {
+   "museum_id": "usa-ca-los-angeles-institute-of-contemporary-art",
+   "latitude": 34.035111,
+   "longitude": -118.235654,
+   "position_source": "osm",
+   "street_address": "1717 East 7th Street",
+   "street_address_source": "osm",
+   "postal_code": "90021",
+   "postal_code_source": "osm",
+   "source_records": {
+    "osm": "way/206922639"
    }
   },
   {
@@ -4277,23 +4279,6 @@
    }
   },
   {
-   "museum_id": "usa-fl-florida-museum-of-art-deland",
-   "latitude": 29.02827,
-   "longitude": -81.303757,
-   "position_source": "osm",
-   "street_address": "100 North Woodland Boulevard",
-   "street_address_source": "osm",
-   "postal_code": "32720",
-   "postal_code_source": "osm",
-   "phone": "+1-386-734-4371",
-   "phone_source": "osm",
-   "opening_hours": "Tu-Sa 10:00-16:00; Su 01:00-16:00",
-   "opening_hours_source": "osm",
-   "source_records": {
-    "osm": "way/631385599"
-   }
-  },
-  {
    "museum_id": "usa-fl-fort-myers-edison-and-ford-winter-estates",
    "latitude": 26.634199,
    "longitude": -81.879723,
@@ -4394,17 +4379,19 @@
   },
   {
    "museum_id": "usa-fl-jacksonville-museum-of-contemporary-art",
-   "latitude": 25.88882,
-   "longitude": -80.18327,
-   "position_source": "imls",
-   "street_address": "770 NE 125th St",
-   "street_address_source": "imls",
-   "postal_code": "33161",
-   "postal_code_source": "imls",
-   "phone": "+1-305-893-6211",
-   "phone_source": "imls",
+   "latitude": 30.32928,
+   "longitude": -81.658391,
+   "position_source": "osm",
+   "street_address": "333 Laura Street North",
+   "street_address_source": "osm",
+   "postal_code": "32202",
+   "postal_code_source": "osm",
+   "phone": "+1-904-366-6911",
+   "phone_source": "osm",
+   "opening_hours": "Tu,We 11:00-17:00; Mo off; Th 11:00-21:00; Fr,Sa 11:00-17:00; Su 12:00-17:00",
+   "opening_hours_source": "osm",
    "source_records": {
-    "imls": "8401200765"
+    "osm": "way/326826328"
    }
   },
   {
@@ -6782,15 +6769,6 @@
    "phone_source": "imls",
    "source_records": {
     "imls": "8402500284"
-   }
-  },
-  {
-   "museum_id": "usa-ma-unknown-falmouth-museums-on-the-green",
-   "latitude": 41.555257,
-   "longitude": -70.619205,
-   "position_source": "osm",
-   "source_records": {
-    "osm": "way/977919340"
    }
   },
   {
@@ -9976,6 +9954,15 @@
    }
   },
   {
+   "museum_id": "usa-ny-unknown-adirondack-experience",
+   "latitude": 43.869539,
+   "longitude": -74.433143,
+   "position_source": "osm",
+   "source_records": {
+    "osm": "node/568952280"
+   }
+  },
+  {
    "museum_id": "usa-ny-unknown-albany-institute-of-history-art",
    "latitude": 42.655841,
    "longitude": -73.760294,
@@ -10517,15 +10504,6 @@
    "position_source": "osm",
    "source_records": {
     "osm": "node/9117147170"
-   }
-  },
-  {
-   "museum_id": "usa-ny-blue-mountain-adirondack-museum",
-   "latitude": 43.8689,
-   "longitude": -74.4325,
-   "position_source": "wikidata",
-   "source_records": {
-    "wikidata": "Q12052743"
    }
   },
   {
@@ -11576,6 +11554,15 @@
     "osm": "way/255957034",
     "wikidata": "Q5002627",
     "imls": "8403900207"
+   }
+  },
+  {
+   "museum_id": "usa-ok-unknown-108-contemporary",
+   "latitude": 36.158753,
+   "longitude": -95.991925,
+   "position_source": "osm",
+   "source_records": {
+    "osm": "node/14394482501"
    }
   },
   {

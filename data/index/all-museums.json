@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:11:46Z",
-  "total_museums": 1269,
+  "generated_at": "2026-12-28T18:30:46Z",
+  "total_museums": 1263,
   "museums": [
     {
       "museum_id": "usa-ak-anchorage-anchorage-museum",
@@ -13,7 +13,7 @@
       ],
       "website": "https://www.anchoragemuseum.org",
       "status": "active",
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "625 C St, Anchorage, AK 99501, USA",
       "address_line2": null,
       "postal_code": "99501",
@@ -37,7 +37,7 @@
       "reputation": 2,
       "collection_tier": 2,
       "estimated_visit_minutes": 180,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "best_season": "Year-round",
       "neighborhood": "Downtown",
       "city_region": null,
@@ -106,94 +106,6 @@
       "modern_contemporary_strength": 2,
       "historical_context_score": 4,
       "is_scored": true
-    },
-    {
-      "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-      "country": "USA",
-      "state_province": "Alaska",
-      "city": "Anchorage",
-      "museum_name": "Anchorage Museum at Rasmuson Center",
-      "alternate_names": null,
-      "website": "http://www.anchoragemuseum.org",
-      "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "625 C St, Anchorage, AK 99501, USA",
-      "address_line2": null,
-      "postal_code": "99501",
-      "latitude": 61.2162281,
-      "longitude": -149.8855791,
-      "place_id": "ChIJjUPnbCmWyFYRr_lSUBrKRVc",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Specialty",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "http://www.anchoragemuseum.org/visit/",
-      "tickets_url": "http://www.anchoragemuseum.org/visit/hours-tickets/",
-      "reservation_required": null,
-      "accessibility_url": "http://www.anchoragemuseum.org/visit/access/",
-      "reputation": null,
-      "collection_tier": null,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 1,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "official_website",
-        "http://www.anchoragemuseum.org",
-        "openstreetmap",
-        "google_places_api",
-        "official_website/visit",
-        "museum_planner_spreadsheet"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; Official site: fetched homepage; Official site: extracted full address from page text; Wikidata: no search results; Nominatim: matched 1 result; Official site: fetched homepage; Official site: no applicable fields to fill; Wikidata: no search results; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; Google Places: extracted operating hours; Google Places: 4.6/5 rating with 1099 reviews",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:49:16Z",
-      "notes": "The Anchorage Museum shares the art, history, culture, and stories of Alaska and the North through exhibitions and public programs focused on people, place, planet and potential.",
-      "city_tier": 3,
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 6:00 PM\nWednesday: 10:00 AM – 6:00 PM\nThursday: 10:00 AM – 6:00 PM\nFriday: 10:00 AM – 6:00 PM\nSaturday: 10:00 AM – 6:00 PM\nSunday: 12:00 – 6:00 PM",
-      "is_scoreable": false,
-      "content_summary": "The Anchorage Museum at Rasmuson Center is a vibrant exploration of Alaska's rich artistic and cultural heritage. With captivating exhibitions that delve into the stories of its indigenous peoples and the diverse ecosystems of the North, this museum is a must-visit for anyone looking to truly understand the spirit of Alaska. Its stunning architecture and interactive displays invite visitors to embark on an unforgettable journey through the Last Frontier.",
-      "content_description": "**Anchorage Museum at Rasmuson Center** serves as a gateway to the vast history, culture, and stories that define Alaska and the North. Here, visitors are greeted by an impressive range of exhibitions that focus on the roles of people, place, planet, and potential. The museum's architecture itself—a striking modern structure—blends seamlessly with its natural surroundings, embodying the spirit of the region. From the moment you step inside, you are invited to engage with interactive exhibits that bring to life the art and traditions of Alaska Native communities, alongside contemporary artwork that reflects the unique perspectives of modern Alaskan artists.  \n\nOne of the museum's standout features is the **Alaska Gallery**, which houses an extraordinary collection of artifacts, photographs, and art that highlight the state's indigenous cultures. Another highlight is the **Heritage Center**, a dedicated space that offers a deeper understanding of Alaska's natural history, showcasing its stunning landscapes through dioramas, geological displays, and regional specimens. Each visit promises a dynamic experience enriched by educational programs and community events that make the museum a hub for locals and travelers alike. Discover the stories and experiences that connect you to the land and its peoples—**Anchorage Museum** is the ultimate destination for those eager to explore the heart of Alaska.",
-      "content_highlights": [
-        "Dynamic exhibitions on Alaska Native art and culture",
-        "Interactive displays that engage visitors of all ages",
-        "Striking modern architecture that reflects the natural environment",
-        "The Heritage Center showcasing Alaska's natural history",
-        "Educational programs and community events throughout the year"
-      ],
-      "content_generated_at": "2026-01-25T00:51:26Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "planner_priority_score": 8,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 4,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 2,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "National",
-      "planner_collection_level": "Strong",
-      "planner_notes": "Flagship multidisciplinary institution for Alaska with a strong emphasis on Alaska Native cultures, contemporary Alaskan art, and northern issues. Combines permanent collections with rotating exhibitions and educational interpretation. Functions as both a cultural anchor for Anchorage and a statewide reference institution.",
-      "planner_data_updated_at": "2026-01-24T21:25:52Z",
-      "primary_domain": null,
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": null,
-      "is_scored": false
     },
     {
       "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
@@ -2630,7 +2542,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -2900,7 +2812,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -2992,7 +2904,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -3259,7 +3171,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -3585,20 +3497,22 @@
       "museum_id": "usa-az-tuscon-museum-of-contemporary-art",
       "country": "USA",
       "state_province": "Arizona",
-      "city": "Scottsdale",
+      "city": "Tucson",
       "museum_name": "Museum of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Contemporary Art Tucson",
+        "MOCA Tucson"
+      ],
       "website": "https://moca-tucson.org/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "7374 E 2nd St, Scottsdale, AZ 85251, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "265 S Church Ave, Tucson, AZ 85701, USA",
       "address_line2": null,
-      "postal_code": "85251",
-      "latitude": 33.4915997,
-      "longitude": -111.9231797,
-      "place_id": "ChIJay-ZzcALK4cREF0Y6Dzwiiw",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "85701",
+      "latitude": 32.21839,
+      "longitude": -110.97221,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "topics": null,
       "audience_focus": null,
@@ -3625,7 +3539,6 @@
         "official_website",
         "https://moca-tucson.org",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -3637,18 +3550,16 @@
       "city_tier": 3,
       "phone": "5206245019",
       "is_scoreable": true,
-      "content_summary": "In Scottsdale, the Museum of Contemporary Art offers an immersive, gallery-by-gallery look at American Indian art—both historic and firmly of the present moment. Spread across 12 galleries, it’s a rewarding stop for art lovers who want more than a quick overview: you can move from ancestral forms and materials to contemporary Indigenous voices and experimental approaches. Pair your visit with time in the museum shop—known for high-quality, art-forward objects—and a pause at the café for an easy, culture-filled afternoon.",
-      "content_description": "**Museum of Contemporary Art (Scottsdale)** invites art-minded travelers into a focused, gallery-rich encounter with **American Indian art** across **12 galleries**, tracing a compelling arc from historic works to contemporary practice. Expect to see how artists sustain tradition while pushing form—whether through innovative uses of clay, fiber, metal, or new media—and how Indigenous aesthetics and storytelling continue to evolve. For visitors, the pleasure is in the contrasts: refined craftsmanship beside conceptual approaches; materials rooted in place alongside works that speak to global contemporary concerns.\n\nThe museum experience is designed for close looking and lingering. Moving through multiple galleries encourages you to notice shifts in scale, technique, and intent—an ideal rhythm for anyone who likes to read the wall texts, compare motifs, and follow themes across rooms. While specific signature works may rotate, the strength here is the breadth of perspectives within American Indian art, presented in a way that makes contemporary creativity feel both grounded and urgent.\n\nBeyond the exhibitions, the **museum shop** is positioned as a destination in its own right—excellent for finding thoughtfully made items that reflect the region’s artistic heritage without feeling generic. The on-site **café** makes it easy to turn your visit into a longer, unhurried outing: see the galleries, browse for books and design objects, then decompress and discuss what you’ve just seen.",
+      "content_summary": "MOCA Tucson is a contemporary art museum in Tucson, founded by artists in 1997. Its changing exhibitions and programs connect artists and ideas from the Sonoran Desert with contemporary art from around the world.",
+      "content_description": "**MOCA Tucson** is a contemporary art museum in Tucson, Arizona. Artists established it in 1997, and it serves as a meeting point for artists and ideas that are specific to the Sonoran Desert region and relevant around the world.\n\nThe museum presents contemporary art through exhibitions, public programs and education. Exhibitions change, so check the museum's website for what is on view and for opening days before you visit.",
       "content_highlights": [
-        "Twelve galleries dedicated to American Indian art spanning historic and contemporary work",
-        "A contemporary lens on Indigenous creativity, materials, and living traditions",
-        "A world-class museum shop with art-focused objects and books—ideal for collectors and gifts",
-        "On-site café for an unrushed, gallery-to-table museum day",
-        "Local, approachable museum scale—easy to see in a single visit while still offering depth"
+        "Changing exhibitions of contemporary art",
+        "Founded by artists in 1997",
+        "A focus on the Sonoran Desert region and its artists"
       ],
-      "content_generated_at": "2026-01-25T00:57:21Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "overall_quality_score": 13,
       "planner_priority_score": 14,
       "planner_outcome_tier": "High Priority",
@@ -3710,7 +3621,7 @@
       "reputation": 0,
       "collection_tier": 0,
       "estimated_visit_minutes": 300,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "best_season": "Year-round",
       "neighborhood": "Miracle Mile",
       "city_region": "Greater Los Angeles",
@@ -3885,7 +3796,7 @@
       "reputation": 0,
       "collection_tier": 0,
       "estimated_visit_minutes": 300,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "best_season": "Year-round",
       "neighborhood": "Brentwood",
       "city_region": "Greater Los Angeles",
@@ -4872,7 +4783,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -6805,7 +6716,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 4,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -6989,7 +6900,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -7613,7 +7524,7 @@
       "collection_tier": 3,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -7737,121 +7648,6 @@
       "modern_contemporary_strength": 1,
       "historical_context_score": 3,
       "is_scored": true
-    },
-    {
-      "museum_id": "usa-ca-unknown-dana-point-ocean-institute",
-      "country": "USA",
-      "state_province": "California",
-      "city": "Dana Point",
-      "museum_name": "Dana Point Ocean Institute",
-      "alternate_names": null,
-      "website": "http://www.ocean-institute.org/",
-      "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "24200 Dana Point Harbor Dr, Dana Point, CA 92629, USA",
-      "address_line2": null,
-      "postal_code": "92629",
-      "latitude": 33.46100140000001,
-      "longitude": -117.7067256,
-      "place_id": "ChIJpQZYIFnw3IARapKON26MMwE",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Historic Preservation",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://oceaninstitute.org/plan-your-visit/",
-      "tickets_url": "https://tickets.oceaninstitute.org/mainstore?vid=0",
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 1,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "official_website",
-        "http://www.ocean-institute.org",
-        "museums_csv",
-        "google_places_api",
-        "museum_planner_spreadsheet"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Wikidata: no search results; Nominatim: no results; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8400601243; CSV: financial data available (income: 34531, revenue: 31776)",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:49:57Z",
-      "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
-      "city_tier": 2,
-      "phone": "(949) 496-2274",
-      "open_hour_notes": "Laurena G. Chambers Gift Shop Hours Today: Open 7:00am - 4:30pm",
-      "is_scoreable": false,
-      "content_summary": "The Dana Point Ocean Institute offers a captivating glimpse into the ocean's rich history and diverse ecosystems, making it a must-visit destination for nature lovers and families alike. With interactive exhibits and a commitment to ocean preservation, this unique museum invites visitors of all ages to explore and appreciate the beauty of marine life.",
-      "content_description": "**Dana Point Ocean Institute** stands as a beacon of marine education and preservation in Southern California. Located in scenic Dana Point, this institute is more than just a museum; it's a hub for learning and exploration that invites visitors to connect with the ocean and its inhabitants. Featuring an array of engaging exhibits, the Ocean Institute aims to foster a deep appreciation for marine ecosystems, showcasing the delicate balance of ocean life through hands-on experiences and interactive learning opportunities. From tide pools to shipwrecks, the institute brings the ocean's mysteries to the surface. Throughout the museum, you'll discover *educational displays* that highlight local marine species, conservation efforts, and historical artifacts related to the region's maritime heritage. Visitors can enjoy guided tours and participate in special programs that deepen their understanding of oceanography and ecology, making every trip both enlightening and enjoyable. Additionally, the unique architecture of the Ocean Institute, reminiscent of a coastal village, enhances the overall experience, providing a beautiful backdrop for exploration and learning. This inviting space encourages guests to engage with knowledgeable staff and fellow nature enthusiasts alike. Families will find plenty of engaging activities, including marine-themed workshops and interactive presentations that make learning fun for all ages. The **Dana Point Ocean Institute** is not just a museum; it's a vital educational resource that inspires visitors to respect and conserve our oceans, making it a must-see destination during your stay in Dana Point.",
-      "content_highlights": [
-        "Dynamic exhibits on local marine ecosystems",
-        "Hands-on educational activities for all ages",
-        "Guided tours by knowledgeable staff",
-        "Programs focused on ocean preservation and conservation",
-        "Historical artifacts related to maritime heritage"
-      ],
-      "content_generated_at": "2026-01-25T01:03:59Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
-      "website_google": "http://www.ocean-institute.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 3:00 PM",
-          "Sunday: 10:00 AM – 3:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 394,
-      "primary_domain": null,
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": null,
-      "is_scored": false
     },
     {
       "museum_id": "usa-ca-unknown-davis-arts-center",
@@ -9397,7 +9193,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -11089,7 +10885,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -12767,10 +12563,12 @@
       "state_province": "California",
       "city": "Dana Point",
       "museum_name": "Ocean Institute",
-      "alternate_names": null,
+      "alternate_names": [
+        "Dana Point Ocean Institute"
+      ],
       "website": "https://www.ocean-institute.org/",
       "status": "active",
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "24200 Dana Point Harbor Dr, Dana Point, CA 92629, USA",
       "address_line2": null,
       "postal_code": "92629",
@@ -12790,7 +12588,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -16723,7 +16521,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 4,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -16859,7 +16657,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 4,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -17004,7 +16802,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 4,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23361,7 +23159,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23512,7 +23310,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23657,7 +23455,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23788,20 +23586,22 @@
       "museum_id": "usa-ca-los-angeles-institute-of-contemporary-art",
       "country": "USA",
       "state_province": "California",
-      "city": "San Jose",
+      "city": "Los Angeles",
       "museum_name": "Institute of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Institute of Contemporary Art, Los Angeles",
+        "ICA LA"
+      ],
       "website": "https://www.theicala.org/en",
       "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "560 S 1st St, San Jose, CA 95113, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1717 E 7th St, Los Angeles, CA 90021, USA",
       "address_line2": null,
-      "postal_code": "95113",
-      "latitude": 37.327841,
-      "longitude": -121.883921,
-      "place_id": "ChIJ3U_ft7bMj4ARDcNsTlh79zo",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "90021",
+      "latitude": 34.035179,
+      "longitude": -118.235587,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "topics": null,
       "audience_focus": null,
@@ -23813,7 +23613,7 @@
       "collection_tier": 3,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 4,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23829,7 +23629,6 @@
         "official_website",
         "https://www.theicala.org/en",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -23839,8 +23638,7 @@
       "updated_at": "2026-03-14T20:12:07Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
-      "phone": "(408) 283-8155",
-      "open_hour_notes": "Monday: Closed\nTuesday: Closed\nWednesday: 11:00 AM – 6:00 PM\nThursday: 11:00 AM – 6:00 PM\nFriday: 11:00 AM – 6:00 PM\nSaturday: 11:00 AM – 6:00 PM\nSunday: 11:00 AM – 6:00 PM",
+      "phone": "2139280833",
       "is_scoreable": true,
       "content_summary": "The Institute of Contemporary Art in Los Angeles is a smart, high-energy stop for anyone who wants to see what artists are thinking about right now. Known more for bold exhibitions than for a permanent collection, it excels at spotlighting emerging voices alongside established names, often with a distinctly West Coast edge. Expect immersive installations, timely thematic shows, and gallery experiences designed for close looking—perfect for travelers who like their museum visits fresh, challenging, and conversation-starting.",
       "content_description": "**The Institute of Contemporary Art, Los Angeles (ICA LA)** is best approached as a living laboratory for the present tense of art: a museum whose reputation is built on **exhibitions and curatorial risk-taking** rather than on a permanent collection. That flexibility lets ICA LA stay agile—championing new work, amplifying underrepresented voices, and tackling urgent cultural questions through painting, sculpture, film, performance, and installation. For art lovers, it’s a place to track the shifting currents of *contemporary art* up close, often encountering artists at pivotal moments in their careers.\n\nArchitecturally and experientially, ICA LA aims for **clarity and focus**: clean, adaptable galleries that make space for ambitious scale, strong sightlines, and the kind of quiet concentration contemporary work often demands. Depending on the program, you might move from an intimate room of drawings to a large-format video environment or a physically immersive installation—an itinerary that rewards repeat visits because the museum’s identity is tied to change.\n\nFor travelers planning a museum day in Los Angeles, ICA LA works beautifully as a **curatorial counterpoint** to collection-heavy institutions. Go in expecting a carefully edited encounter with the now—sometimes playful, sometimes politically sharp, often experimental—and leave with new artists to follow, new ideas to debate, and a sharper sense of what’s happening in the city’s art ecosystem today.",
@@ -23862,65 +23660,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://icasanjose.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 96,
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -23957,7 +23696,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -24038,7 +23777,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -24181,7 +23920,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -24344,7 +24083,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 13,
+      "nearby_museum_count": 14,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -40377,7 +40116,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -41963,7 +41702,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -44748,161 +44487,6 @@
       "is_scored": false
     },
     {
-      "museum_id": "usa-fl-deland-museum-of-florida-art",
-      "country": "USA",
-      "state_province": "Florida",
-      "city": "Orlando",
-      "museum_name": "Museum of Florida Art",
-      "alternate_names": null,
-      "website": "http://www.museumoffloridaart.org/",
-      "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "2416 N Mills Ave, Orlando, FL 32803, USA",
-      "address_line2": null,
-      "postal_code": "32803",
-      "latitude": 28.5727501,
-      "longitude": -81.3651199,
-      "place_id": "ChIJ7aIAgJd654gRjUN8WsPaaI4",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Art Museum",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://moartdeland.org/visit/",
-      "tickets_url": "https://www.facebook.com/MoArtDeLand",
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": 3,
-      "collection_tier": 2,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 3,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": "phase2_v3_mrd2026",
-      "scored_by": "assistant",
-      "score_notes": "The evidence provides no description of the Museum of Florida Art’s permanent collection, so strengths in Impressionism, Modern/Contemporary, and historical contextualization cannot be determined. Based on being a city-tier 3 institution in DeLand with limited surrounding museum density, it is most plausibly a local museum with a moderate (not flagship) collection scope.",
-      "score_last_verified": "2026-03-14",
-      "data_sources": [
-        "walker_reciprocal",
-        "openstreetmap",
-        "official_website",
-        "http://www.museumoffloridaart.org",
-        "museums_csv",
-        "llm_scoring",
-        "google_places_api"
-      ],
-      "confidence": 2,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Deland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:10:58Z",
-      "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
-      "city_tier": 3,
-      "is_scoreable": true,
-      "content_summary": "In the heart of DeLand, the Museum of Florida Art offers an intimate, art-lover-friendly window onto the state’s creative spirit. Expect a thoughtfully scaled visit where you can linger—close to the work, away from crowds—through rotating exhibitions that spotlight Florida artists and regional themes. Housed in a historic downtown setting, it’s an ideal stop for travelers who prefer discovering local voices, contemporary perspectives, and community-rooted culture over blockbuster lines.",
-      "content_description": "**Museum of Florida Art** in DeLand is a rewarding detour for travelers who enjoy museums at a human scale—where you can spend real time with individual works and return often to see what’s new. With a **modest but carefully presented** scope, the museum’s strength lies in its focus on **Florida-connected art** and an exhibition program that regularly refreshes the galleries. Rather than a single “icon” object, the appeal is the sense of discovery: you’ll encounter changing shows that can range from painting and photography to mixed media, with themes that reflect the state’s landscapes, histories, and contemporary cultural conversations.\n\nSet in DeLand’s walkable downtown, the experience blends art with place. The museum’s **historic setting and small-gallery rhythm** encourage slow looking—an especially satisfying pace for anyone interested in how *regional identity* and *contemporary practice* intersect. Expect a visit that feels personal: approachable staff, opportunities to connect with local artists and community programming, and the pleasure of stepping from gallery light into the cafés, bookstores, and architecture of an old Florida town.\n\nFor art enthusiasts building a Florida itinerary, this museum works best as a **complement** to larger institutions: a stop where emerging and mid-career voices take center stage, and where you can appreciate the craft of curating with limited space—tight selections, clear sightlines, and exhibitions that reward attention.",
-      "content_highlights": [
-        "Rotating exhibitions emphasizing Florida artists and regional themes—ideal for repeat visits",
-        "Intimate gallery scale that encourages close looking and unrushed viewing",
-        "Historic downtown DeLand location—easy to pair with cafés, shops, and a walkable artsy afternoon",
-        "Mix of media on view (often painting, photography, and mixed-media contemporary work)",
-        "Community-rooted programs and events that connect visitors with local creative life"
-      ],
-      "content_generated_at": "2026-01-25T01:45:11Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "collection_based_strength": 2,
-      "phone": "(407) 896-4231",
-      "website_google": "https://omart.org/?utm_source=gbp&utm_medium=visit-website&utm_campaign=gbp",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2533,
-      "primary_domain": "Art",
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": 2,
-      "is_scored": false
-    },
-    {
       "museum_id": "usa-fl-eustis-lake-eustis-museum-of-art",
       "country": "USA",
       "state_province": "Florida",
@@ -45196,10 +44780,12 @@
       "state_province": "Florida",
       "city": "DeLand",
       "museum_name": "Museum of Art – DeLand",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Florida Art"
+      ],
       "website": "https://moartdeland.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "100 N Woodland Blvd, DeLand, FL 32720, USA",
       "address_line2": null,
       "postal_code": "32720",
@@ -46255,7 +45841,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -46382,20 +45968,22 @@
       "museum_id": "usa-fl-jacksonville-museum-of-contemporary-art",
       "country": "USA",
       "state_province": "Florida",
-      "city": "North Miami",
+      "city": "Jacksonville",
       "museum_name": "Museum of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Contemporary Art Jacksonville",
+        "MOCA Jacksonville"
+      ],
       "website": "http://mocajacksonville.unf.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "770 NE 125th St, North Miami, FL 33161, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "333 N Laura St, Jacksonville, FL 32202, USA",
       "address_line2": null,
-      "postal_code": "33161",
-      "latitude": 25.8900078,
-      "longitude": -80.1829918,
-      "place_id": "ChIJh-FG6QOy2YgR7rTiNiAFokg",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "32202",
+      "latitude": 30.32899,
+      "longitude": -81.65787,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "topics": null,
       "audience_focus": null,
@@ -46407,7 +45995,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -46425,8 +46013,7 @@
         "http://mocajacksonville.unf.edu",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
-        "google_places_api"
+        "museum_planner_spreadsheet"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q3329582; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Jacksonville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
@@ -46434,7 +46021,7 @@
       "updated_at": "2026-03-14T20:12:07Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
-      "phone": "(305) 893-6211",
+      "phone": "9046201214",
       "is_scoreable": true,
       "content_summary": "Jacksonville’s Museum of Contemporary Art (MOCA) is a smart, high-energy stop for art lovers who want a quick pulse-check on what contemporary art looks like in Northeast Florida right now. With rotating exhibitions that spotlight emerging and mid-career voices, it rewards repeat visits and curious eyes. Expect an approachable scale, lively downtown context, and galleries designed for close looking—ideal for travelers who like contemporary work without the marathon footprint of a mega-museum.",
       "content_description": "**Museum of Contemporary Art Jacksonville (MOCA)** offers a focused way to experience contemporary art while you’re in the city center—less about encyclopedic breadth and more about the immediacy of what’s being made, shown, and debated now. As a regional institution with a modest collection, MOCA’s strength is its **changing exhibition program**, which often brings together local and regional perspectives with broader currents in contemporary practice—think *installation*, *conceptual approaches*, and works that emphasize material experimentation, social themes, and fresh takes on painting and photography.\n\nSet in downtown Jacksonville, the museum’s **modern gallery environment** is built for looking: clean sightlines, flexible spaces, and a scale that encourages you to slow down rather than rush. For visitors, that means you can give time to individual works—studying surfaces, reading wall texts, and tracing how a show is constructed—without the fatigue that comes with larger institutions.\n\nPlan to treat MOCA as a **repeatable, seasonally different** museum: what you see depends on the current exhibitions, so check the schedule before you go. It’s especially rewarding for travelers who enjoy the *contemporary* museum experience—new commissions, rotating themes, and the sense of encountering artists in-progress—paired with the pleasure of stepping back out into Jacksonville’s downtown streetscape afterward.",
@@ -46468,75 +46055,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://mocanomi.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 7:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 629,
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -48297,7 +47815,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -48553,7 +48071,7 @@
       "collection_tier": 3,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -48713,7 +48231,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -71903,80 +71421,6 @@
       "is_scored": false
     },
     {
-      "museum_id": "usa-ma-unknown-falmouth-museums-on-the-green",
-      "country": "USA",
-      "state_province": "Massachusetts",
-      "city": "Falmouth",
-      "museum_name": "Falmouth Museums on the Green",
-      "alternate_names": null,
-      "website": "https://museumsonthegreen.org/",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "55 Palmer Ave, Falmouth, MA 02540, USA",
-      "address_line2": null,
-      "postal_code": "02540",
-      "latitude": 41.5552162,
-      "longitude": -70.6190452,
-      "place_id": "ChIJe_LFzn3X5IkREQDby8pIc6w",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Specialty",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": null,
-      "tickets_url": null,
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 2,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "google_places_api"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:56:20Z",
-      "notes": null,
-      "city_tier": 3,
-      "phone": "(508) 548-4857",
-      "website_google": "http://museumsonthegreen.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 55,
-      "is_scoreable": false,
-      "content_summary": "Falmouth Museums on the Green offers a unique glimpse into Cape Cod's rich history and culture, all set in beautifully preserved historic buildings. It's a hidden gem perfect for travelers keen to explore local heritage and experience hands-on activities and engaging exhibits.",
-      "content_description": "**Falmouth Museums on the Green** invites visitors to explore the vibrant history of Cape Cod through its diverse exhibits and stunning historic architecture. Nestled in the heart of Falmouth, this museum features a cluster of beautifully restored buildings that date back to the 18th and 19th centuries, each telling a unique story about the town's maritime heritage and local traditions. As you wander through the charming grounds, you'll encounter a picturesque setting that captures the essence of New England's coastal life. The museum serves as a cultural hub where history comes to life, making it an essential stop for history buffs and curious travelers alike. \n\nThe museum's collections showcase artifacts ranging from tools used by early settlers to items from the whaling industry, providing insight into the everyday lives of Falmouth's residents throughout the ages. Engaging exhibits and interactive experiences enhance the visit, allowing guests to not only observe but also participate in the rich tapestry of local lore. Whether you're browsing through period artifacts or taking part in one of the museum's seasonal events, like a traditional harvest festival or craft workshops, there’s something to captivate every visitor. **Falmouth Museums on the Green** offers an inviting atmosphere where learning about history is not just informative but genuinely enjoyable, immersing you in the heart of Cape Cod's legacy.",
-      "content_highlights": [
-        "Historic 18th and 19th-century buildings showcasing local architecture",
-        "Engaging interactive exhibits that bring history to life",
-        "Annual events celebrating Falmouth's cultural heritage",
-        "A detailed maritime collection reflecting Cape Cod's seafaring history",
-        "Educational programs for families and children emphasizing hands-on learning"
-      ],
-      "content_generated_at": "2026-01-25T02:14:28Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "primary_domain": null,
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": null,
-      "is_scored": false
-    },
-    {
       "museum_id": "usa-ma-unknown-fitchburg-art-museum",
       "country": "USA",
       "state_province": "Massachusetts",
@@ -76849,7 +76293,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -76902,10 +76346,12 @@
       "state_province": "Massachusetts",
       "city": "Falmouth",
       "museum_name": "Museums on the Green",
-      "alternate_names": null,
+      "alternate_names": [
+        "Falmouth Museums on the Green"
+      ],
       "website": "http://museumsonthegreen.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "55 Palmer Ave, Falmouth, MA 02540, USA",
       "address_line2": null,
       "postal_code": "02540",
@@ -76925,7 +76371,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -95167,10 +94613,12 @@
       "state_province": "North Carolina",
       "city": "Winston-Salem",
       "museum_name": "Lam Museum of Anthropology",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Anthropology, Wake Forest University"
+      ],
       "website": "https://lammuseum.wfu.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "Wake Forest University, Palmer Residence Hall, 1315 Carroll Weathers Dr, Winston-Salem, NC 27109, USA",
       "address_line2": null,
       "postal_code": "27109",
@@ -95190,7 +94638,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -97315,147 +96763,6 @@
       "is_scored": false
     },
     {
-      "museum_id": "usa-nc-winston-salem-museum-of-anthropology-wake-forest-university",
-      "country": "USA",
-      "state_province": "North Carolina",
-      "city": "Winston-Salem",
-      "museum_name": "Museum of Anthropology, Wake Forest University",
-      "alternate_names": null,
-      "website": "http://moa.wfu.edu/",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "Wake Forest University, Palmer Residence Hall, 1315 Carroll Weathers Dr, Winston-Salem, NC 27109, USA",
-      "address_line2": null,
-      "postal_code": "27109",
-      "latitude": 36.1354606,
-      "longitude": -80.27269969999999,
-      "place_id": "ChIJ0YoZAvmtU4gR5VZMc139uuk",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Specialty",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://admissions.wfu.edu",
-      "tickets_url": "https://admissions.wfu.edu",
-      "reservation_required": null,
-      "accessibility_url": "https://lammuseum.catalogaccess.com/",
-      "reputation": null,
-      "collection_tier": null,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 2,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "official_website",
-        "http://moa.wfu.edu",
-        "google_places_api"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Winston-Salem; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:58:45Z",
-      "notes": null,
-      "city_tier": 2,
-      "is_scoreable": false,
-      "content_summary": "The **Museum of Anthropology** at Wake Forest University is North Carolina's sole museum dedicated to global cultures, offering visitors a unique glimpse into diverse traditions and artifacts. With engaging exhibitions and a commitment to educational outreach, it’s an essential stop for anyone intrigued by the rich tapestry of human life.",
-      "content_description": "**The Museum of Anthropology** is a captivating destination for anyone eager to explore the intricate world of global cultures. Nestled within the scenic campus of Wake Forest University in Winston-Salem, this museum stands apart as North Carolina's only venue dedicated solely to the interpretation of humanity's rich cultural heritage. Its collection encompasses artifacts and materials from across the world, allowing visitors to embark on a journey through civilizations both ancient and modern. The museum's focus on educational programming further enriches the visitor experience, making it a hub for learning and community engagement.  \n\nThe architecture of the museum itself complements its mission, featuring inviting **exhibition spaces** designed to foster interaction and exploration. Detailed informational displays accompany the collection, offering context and stories behind each artifact. Visitors can expect to see everything from ceremonial masks and textiles to tools and artwork that represent diverse cultures. The museum also hosts rotating exhibitions, ensuring that there is always something new to discover. After exploring the exhibits, guests are encouraged to take part in hands-on activities that highlight the traditions and artistry of various cultures, deepening their appreciation through engagement. With its unique focus and interactive approach, the **Museum of Anthropology** promises an enlightening experience that lingers long after the visit.",
-      "content_highlights": [
-        "Exclusive focus on global cultures in North Carolina",
-        "Diverse collection of artifacts from various civilizations",
-        "Engaging educational programs and workshops for all ages",
-        "Rotating exhibitions showcasing different cultural themes",
-        "Interactive hands-on activities to deepen cultural understanding"
-      ],
-      "content_generated_at": "2026-01-25T02:43:14Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "phone": "(336) 758-5282",
-      "website_google": "http://lammuseum.wfu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 81,
-      "primary_domain": null,
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": null,
-      "is_scored": false
-    },
-    {
       "museum_id": "usa-nc-winston-salem-reynolda-house-museum-of-american-art",
       "country": "USA",
       "state_province": "North Carolina",
@@ -97484,7 +96791,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 1,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -107609,10 +106916,12 @@
       "state_province": "New York",
       "city": "Indian Lake",
       "museum_name": "Adirondack Experience",
-      "alternate_names": null,
+      "alternate_names": [
+        "Adirondack Museum"
+      ],
       "website": "https://www.theadkx.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "9097 NY-30, Blue Mountain Lake, NY 12812, USA",
       "address_line2": null,
       "postal_code": "12812",
@@ -107632,7 +106941,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -113826,84 +113135,6 @@
       "google_rating": 4.6,
       "google_reviews_count": 67,
       "primary_domain": "History",
-      "time_needed": "Half day",
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "historical_context_score": null,
-      "is_scored": false
-    },
-    {
-      "museum_id": "usa-ny-blue-mountain-adirondack-museum",
-      "country": "USA",
-      "state_province": "New York",
-      "city": "Indian Lake",
-      "museum_name": "Adirondack Museum",
-      "alternate_names": null,
-      "website": "http://www.adkmuseum.org/",
-      "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "9097 NY-30, Blue Mountain Lake, NY 12812, USA",
-      "address_line2": null,
-      "postal_code": "12812",
-      "latitude": 43.8694666,
-      "longitude": -74.4321156,
-      "place_id": "ChIJXTBX6Wpj34kRLYUmrVGCGUk",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Historic Preservation",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": null,
-      "tickets_url": null,
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 1,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "primary_art": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "openstreetmap",
-        "official_website",
-        "http://www.adkmuseum.org",
-        "museums_csv",
-        "google_places_api"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Blue Mountain; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: no applicable fields to fill",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:00:28Z",
-      "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
-      "city_tier": 3,
-      "phone": "(518) 352-7311",
-      "is_scoreable": false,
-      "content_summary": "Discover the rich cultural and historical narrative of the Adirondack region at the **Adirondack Museum**. Nestled in the breathtaking landscape of Blue Mountain, this museum immerses visitors in the stories of the area's past, showcasing preservation practices that keep local heritage alive. It's a destination that promises education, inspiration, and a connection to nature's beauty.",
-      "content_description": "**Adirondack Museum**, located in the stunning backdrop of Blue Mountain, is a treasure trove of the Adirondack region’s history and heritage. This unique museum focuses on *historic preservation*, emphasizing the stories of the people and communities that shaped the area. Visitors can explore *exhibits* dedicated to logging, tourism, and the arts, often revealing the intricate relationship between humanity and nature, and how the environment has influenced local lifestyles for centuries. The diverse collections include antique boats, fascinating folk art, and artifacts that have withstood the test of time, all curated to tell compelling stories through an engaging visitor experience.  \n\nThe museum's layout invites exploration. Guests wander through beautifully designed galleries set amidst the picturesque landscape, with many exhibits positioned to offer stunning views of the surrounding mountains. The architecture of the museum mirrors the *classic Adirondack style*, featuring natural materials that blend seamlessly into the environment. Guided tours and informative signage enrich the visitor experience, ensuring that everyone leaves with a deeper appreciation for the region’s history. Don't miss the chance to participate in interactive workshops or themed events throughout the year, allowing you to not only learn but also immerse yourself in the vibrant culture of the Adirondack community.",
-      "content_highlights": [
-        "Extensive collection of antique boats showcasing local craftsmanship",
-        "Interactive exhibits focusing on logging and tourism history",
-        "Folk art and traditional crafts representative of regional culture",
-        "Stunning views of Blue Mountain from various exhibit spaces",
-        "Themed events and workshops that offer immersive learning experiences"
-      ],
-      "content_generated_at": "2026-01-25T03:01:13Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.theadkx.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 1284,
-      "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
@@ -124855,20 +124086,19 @@
       "museum_id": "usa-ok-unknown-108-contemporary",
       "country": "USA",
       "state_province": "Oklahoma",
-      "city": "Oklahoma City",
+      "city": "Tulsa",
       "museum_name": "108|Contemporary",
       "alternate_names": null,
       "website": "https://108contemporary.org/",
       "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "11 NW 11th St, Oklahoma City, OK 73103, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "108 E Reconciliation Way, Tulsa, OK 74103, USA",
       "address_line2": null,
-      "postal_code": "73103",
-      "latitude": 35.4805847,
-      "longitude": -97.5132462,
-      "place_id": "ChIJkdZajFgQsocRNdaOvS6ih8k",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "74103",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "topics": null,
       "audience_focus": null,
@@ -124891,8 +124121,7 @@
       "score_notes": null,
       "score_last_verified": null,
       "data_sources": [
-        "walker_reciprocal",
-        "google_places_api"
+        "walker_reciprocal"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: no results; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; Wikidata: no search results; Nominatim: no results; Google Places: extracted street address; Google Places: extracted postal code; Google Places: extracted operating hours; Google Places: 4.4/5 rating with 39 reviews",
@@ -124900,90 +124129,10 @@
       "updated_at": "2026-03-14T20:01:28Z",
       "notes": "Phone: (918) 895-6302\nGoogle Rating: 4.4/5 (39 reviews)\n♿ Wheelchair accessible entrance available",
       "city_tier": 3,
-      "open_hour_notes": "Monday: Closed\nTuesday: 12:00 – 5:00 PM\nWednesday: 12:00 – 5:00 PM\nThursday: 12:00 – 5:00 PM\nFriday: 12:00 – 5:00 PM\nSaturday: 12:00 – 5:00 PM\nSunday: Closed",
-      "phone": "(405) 951-0000",
-      "website_google": "http://www.oklahomacontemporary.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 6:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 553,
+      "phone": "9188956302",
       "is_scoreable": false,
-      "content_summary": "108|Contemporary is a captivating gem in Oklahoma City that celebrates the ever-evolving landscape of contemporary art. With dynamic exhibitions featuring emerging artists and innovative crafts, this museum provides a fresh perspective on modern creativity making it a must-visit for art enthusiasts and casual visitors alike.",
-      "content_description": "**108|Contemporary** stands out as a vibrant hub for cutting-edge art and craft in the heart of Oklahoma City. This museum uniquely focuses on contemporary artistic expressions, showcasing work from both established and emerging artists who challenge traditional boundaries. Visitors are invited to experience thought-provoking installations and dynamic exhibitions that provoke dialogue and inspire creativity. The museum's commitment to the art of today ensures that each visit offers something new and exciting, with exhibitions changing regularly throughout the year. Expect to see works that reflect the complexity of modern life, addressing themes like identity, technology, and social issues through the lens of contemporary craft and art forms. Additionally, the upcoming exhibition, *The State of Craft 2025*, promises to immerse guests in innovative artworks that redefine craftsmanship, running from December 5, 2025, to January 24, 2026. Visitors should also mark their calendars for *Alicia Kelly: Roughly Right* and *Shawn Smith: Entangled Ecologies*—these exhibitions, taking place in early 2026, will further elevate the museum's programming and showcase the talents of artists who are reshaping the craft landscape. In addition to the stunning art, guests can enjoy carefully curated public events, workshops, and discussions aimed at fostering a deeper understanding of contemporary artistic practices. Each corner of 108|Contemporary invites exploration and appreciation, making it not just a museum but a vital part of Oklahoma City's cultural ecosystem.",
+      "content_summary": "108|Contemporary is a captivating gem in Tulsa that celebrates the ever-evolving landscape of contemporary art. With dynamic exhibitions featuring emerging artists and innovative crafts, this museum provides a fresh perspective on modern creativity making it a must-visit for art enthusiasts and casual visitors alike.",
+      "content_description": "**108|Contemporary** stands out as a vibrant hub for cutting-edge art and craft in the heart of Tulsa. This museum uniquely focuses on contemporary artistic expressions, showcasing work from both established and emerging artists who challenge traditional boundaries. Visitors are invited to experience thought-provoking installations and dynamic exhibitions that provoke dialogue and inspire creativity. The museum's commitment to the art of today ensures that each visit offers something new and exciting, with exhibitions changing regularly throughout the year. Expect to see works that reflect the complexity of modern life, addressing themes like identity, technology, and social issues through the lens of contemporary craft and art forms. Additionally, the upcoming exhibition, *The State of Craft 2025*, promises to immerse guests in innovative artworks that redefine craftsmanship, running from December 5, 2025, to January 24, 2026. Visitors should also mark their calendars for *Alicia Kelly: Roughly Right* and *Shawn Smith: Entangled Ecologies*—these exhibitions, taking place in early 2026, will further elevate the museum's programming and showcase the talents of artists who are reshaping the craft landscape. In addition to the stunning art, guests can enjoy carefully curated public events, workshops, and discussions aimed at fostering a deeper understanding of contemporary artistic practices. Each corner of 108|Contemporary invites exploration and appreciation, making it not just a museum but a vital part of Tulsa's cultural ecosystem.",
       "content_highlights": [],
       "content_generated_at": "2026-01-25T03:15:15Z",
       "content_model": "gpt-4o-mini",
@@ -125101,7 +124250,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -125262,7 +124411,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -125405,7 +124554,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 2,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -125995,7 +125144,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -127139,7 +126288,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -127216,7 +126365,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 2,
+      "nearby_museum_count": 3,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,

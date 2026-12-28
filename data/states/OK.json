@@ -1,26 +1,25 @@
 {
   "state": "Oklahoma",
   "state_code": "OK",
-  "last_updated": "2026-01-17T18:13:46Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-ok-unknown-108-contemporary",
       "country": "USA",
       "state_province": "Oklahoma",
-      "city": "Oklahoma City",
+      "city": "Tulsa",
       "museum_name": "108|Contemporary",
       "alternate_names": null,
       "website": "https://108contemporary.org/",
       "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "11 NW 11th St, Oklahoma City, OK 73103, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "108 E Reconciliation Way, Tulsa, OK 74103, USA",
       "address_line2": null,
-      "postal_code": "73103",
-      "latitude": 35.4805847,
-      "longitude": -97.5132462,
-      "place_id": "ChIJkdZajFgQsocRNdaOvS6ih8k",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "74103",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "primary_domain": "Art",
       "topics": null,
@@ -48,8 +47,7 @@
       "score_notes": null,
       "score_last_verified": null,
       "data_sources": [
-        "walker_reciprocal",
-        "google_places_api"
+        "walker_reciprocal"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: no results; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; Wikidata: no search results; Nominatim: no results; Google Places: extracted street address; Google Places: extracted postal code; Google Places: extracted operating hours; Google Places: 4.4/5 rating with 39 reviews",
@@ -57,90 +55,10 @@
       "updated_at": "2026-03-14T20:01:28Z",
       "notes": "Phone: (918) 895-6302\nGoogle Rating: 4.4/5 (39 reviews)\n♿ Wheelchair accessible entrance available",
       "city_tier": 3,
-      "open_hour_notes": "Monday: Closed\nTuesday: 12:00 – 5:00 PM\nWednesday: 12:00 – 5:00 PM\nThursday: 12:00 – 5:00 PM\nFriday: 12:00 – 5:00 PM\nSaturday: 12:00 – 5:00 PM\nSunday: Closed",
-      "phone": "(405) 951-0000",
-      "website_google": "http://www.oklahomacontemporary.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 6:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 553,
+      "phone": "9188956302",
       "is_scoreable": false,
-      "content_summary": "108|Contemporary is a captivating gem in Oklahoma City that celebrates the ever-evolving landscape of contemporary art. With dynamic exhibitions featuring emerging artists and innovative crafts, this museum provides a fresh perspective on modern creativity making it a must-visit for art enthusiasts and casual visitors alike.",
-      "content_description": "**108|Contemporary** stands out as a vibrant hub for cutting-edge art and craft in the heart of Oklahoma City. This museum uniquely focuses on contemporary artistic expressions, showcasing work from both established and emerging artists who challenge traditional boundaries. Visitors are invited to experience thought-provoking installations and dynamic exhibitions that provoke dialogue and inspire creativity. The museum's commitment to the art of today ensures that each visit offers something new and exciting, with exhibitions changing regularly throughout the year. Expect to see works that reflect the complexity of modern life, addressing themes like identity, technology, and social issues through the lens of contemporary craft and art forms. Additionally, the upcoming exhibition, *The State of Craft 2025*, promises to immerse guests in innovative artworks that redefine craftsmanship, running from December 5, 2025, to January 24, 2026. Visitors should also mark their calendars for *Alicia Kelly: Roughly Right* and *Shawn Smith: Entangled Ecologies*—these exhibitions, taking place in early 2026, will further elevate the museum's programming and showcase the talents of artists who are reshaping the craft landscape. In addition to the stunning art, guests can enjoy carefully curated public events, workshops, and discussions aimed at fostering a deeper understanding of contemporary artistic practices. Each corner of 108|Contemporary invites exploration and appreciation, making it not just a museum but a vital part of Oklahoma City's cultural ecosystem.",
+      "content_summary": "108|Contemporary is a captivating gem in Tulsa that celebrates the ever-evolving landscape of contemporary art. With dynamic exhibitions featuring emerging artists and innovative crafts, this museum provides a fresh perspective on modern creativity making it a must-visit for art enthusiasts and casual visitors alike.",
+      "content_description": "**108|Contemporary** stands out as a vibrant hub for cutting-edge art and craft in the heart of Tulsa. This museum uniquely focuses on contemporary artistic expressions, showcasing work from both established and emerging artists who challenge traditional boundaries. Visitors are invited to experience thought-provoking installations and dynamic exhibitions that provoke dialogue and inspire creativity. The museum's commitment to the art of today ensures that each visit offers something new and exciting, with exhibitions changing regularly throughout the year. Expect to see works that reflect the complexity of modern life, addressing themes like identity, technology, and social issues through the lens of contemporary craft and art forms. Additionally, the upcoming exhibition, *The State of Craft 2025*, promises to immerse guests in innovative artworks that redefine craftsmanship, running from December 5, 2025, to January 24, 2026. Visitors should also mark their calendars for *Alicia Kelly: Roughly Right* and *Shawn Smith: Entangled Ecologies*—these exhibitions, taking place in early 2026, will further elevate the museum's programming and showcase the talents of artists who are reshaping the craft landscape. In addition to the stunning art, guests can enjoy carefully curated public events, workshops, and discussions aimed at fostering a deeper understanding of contemporary artistic practices. Each corner of 108|Contemporary invites exploration and appreciation, making it not just a museum but a vital part of Tulsa's cultural ecosystem.",
       "content_highlights": [],
       "content_generated_at": "2026-01-25T03:15:15Z",
       "content_model": "gpt-4o-mini",
@@ -2473,5 +2391,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

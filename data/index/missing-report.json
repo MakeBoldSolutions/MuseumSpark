@@ -1,16 +1,16 @@
 {
-  "generated_from": "C:/GitHub/MakeBoldSolutions/MuseumSpark/data/index/all-museums.json",
-  "total_museums": 1269,
+  "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
+  "total_museums": 1263,
   "full": 58,
-  "placeholder": 1211,
-  "full_pct": 4.57,
+  "placeholder": 1205,
+  "full_pct": 4.59,
   "missing_overall": {
-    "status": 1053,
-    "collection_tier": 931,
-    "reputation": 876,
-    "confidence": 876,
-    "primary_domain": 447,
-    "notes": 264,
+    "status": 1049,
+    "collection_tier": 926,
+    "reputation": 871,
+    "confidence": 871,
+    "primary_domain": 442,
+    "notes": 262,
     "museum_type": 51,
     "street_address": 3,
     "postal_code": 3
@@ -23,10 +23,9 @@
       "primary_domain": 4
     },
     "ALASKA": {
-      "reputation": 5,
-      "collection_tier": 5,
-      "confidence": 5,
-      "primary_domain": 1
+      "reputation": 4,
+      "collection_tier": 4,
+      "confidence": 4
     },
     "ARIZONA": {
       "status": 13,
@@ -64,10 +63,10 @@
       "confidence": 1
     },
     "CALIFORNIA": {
-      "collection_tier": 134,
-      "confidence": 129,
-      "reputation": 128,
-      "primary_domain": 67,
+      "collection_tier": 133,
+      "confidence": 128,
+      "reputation": 127,
+      "primary_domain": 66,
       "status": 1
     },
     "CANADA": {
@@ -120,7 +119,7 @@
       "confidence": 1
     },
     "FLORIDA": {
-      "status": 88,
+      "status": 87,
       "collection_tier": 63,
       "confidence": 58,
       "reputation": 57,
@@ -208,12 +207,12 @@
       "notes": 5
     },
     "MASSACHUSETTS": {
-      "status": 63,
-      "collection_tier": 44,
-      "reputation": 43,
-      "confidence": 43,
-      "primary_domain": 30,
-      "notes": 17
+      "status": 62,
+      "collection_tier": 43,
+      "reputation": 42,
+      "confidence": 42,
+      "primary_domain": 29,
+      "notes": 16
     },
     "MEXICO": {
       "museum_type": 1,
@@ -306,20 +305,20 @@
       "postal_code": 1
     },
     "NEW YORK": {
-      "status": 91,
-      "collection_tier": 69,
-      "reputation": 67,
-      "confidence": 67,
-      "primary_domain": 48,
+      "status": 90,
+      "collection_tier": 68,
+      "reputation": 66,
+      "confidence": 66,
+      "primary_domain": 47,
       "notes": 19
     },
     "NORTH CAROLINA": {
-      "status": 25,
-      "collection_tier": 14,
-      "reputation": 13,
-      "confidence": 13,
-      "primary_domain": 9,
-      "notes": 7
+      "status": 24,
+      "collection_tier": 13,
+      "reputation": 12,
+      "confidence": 12,
+      "primary_domain": 8,
+      "notes": 6
     },
     "NORTH DAKOTA": {
       "status": 1
@@ -460,12 +459,163 @@
     }
   },
   "examples_by_field": {
-    "primary_domain": [
+    "reputation": [
       {
-        "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-        "museum_name": "Anchorage Museum at Rasmuson Center",
+        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
+        "museum_name": "Palmer Museum of History and Art",
         "state_province": "ALASKA"
       },
+      {
+        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
+        "museum_name": "Sheldon Museum and Cultural Center",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
+        "museum_name": "The Kodiak History Museum",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
+        "museum_name": "Valdez Museum & Historical Archive",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
+        "museum_name": "Alabama Contemporary Art Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
+        "museum_name": "Birmingham Civil Rights Institute",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
+        "museum_name": "Huntsville Museum of Art",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
+        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
+        "museum_name": "Jule Collins Smith Museum at Auburn University",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
+        "museum_name": "Vulcan Park and Museum",
+        "state_province": "ALABAMA"
+      }
+    ],
+    "collection_tier": [
+      {
+        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
+        "museum_name": "Palmer Museum of History and Art",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
+        "museum_name": "Sheldon Museum and Cultural Center",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
+        "museum_name": "The Kodiak History Museum",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
+        "museum_name": "Valdez Museum & Historical Archive",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
+        "museum_name": "Alabama Contemporary Art Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
+        "museum_name": "Birmingham Civil Rights Institute",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
+        "museum_name": "Huntsville Museum of Art",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
+        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
+        "museum_name": "Jule Collins Smith Museum at Auburn University",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
+        "museum_name": "Vulcan Park and Museum",
+        "state_province": "ALABAMA"
+      }
+    ],
+    "confidence": [
+      {
+        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
+        "museum_name": "Palmer Museum of History and Art",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
+        "museum_name": "Sheldon Museum and Cultural Center",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
+        "museum_name": "The Kodiak History Museum",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
+        "museum_name": "Valdez Museum & Historical Archive",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
+        "museum_name": "Alabama Contemporary Art Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
+        "museum_name": "Birmingham Civil Rights Institute",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
+        "museum_name": "Huntsville Museum of Art",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
+        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
+        "museum_name": "Jule Collins Smith Museum at Auburn University",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
+        "museum_name": "Vulcan Park and Museum",
+        "state_province": "ALABAMA"
+      }
+    ],
+    "primary_domain": [
       {
         "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
         "museum_name": "Birmingham Civil Rights Institute",
@@ -510,162 +660,11 @@
         "museum_id": "usa-az-phoenix-heard-museum",
         "museum_name": "Heard Museum",
         "state_province": "ARIZONA"
-      }
-    ],
-    "reputation": [
-      {
-        "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-        "museum_name": "Anchorage Museum at Rasmuson Center",
-        "state_province": "ALASKA"
       },
       {
-        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
-        "museum_name": "Palmer Museum of History and Art",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
-        "museum_name": "Sheldon Museum and Cultural Center",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
-        "museum_name": "The Kodiak History Museum",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
-        "museum_name": "Valdez Museum & Historical Archive",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
-        "museum_name": "Alabama Contemporary Art Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
-        "museum_name": "Birmingham Civil Rights Institute",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
-        "museum_name": "Huntsville Museum of Art",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
-        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
-      }
-    ],
-    "collection_tier": [
-      {
-        "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-        "museum_name": "Anchorage Museum at Rasmuson Center",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
-        "museum_name": "Palmer Museum of History and Art",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
-        "museum_name": "Sheldon Museum and Cultural Center",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
-        "museum_name": "The Kodiak History Museum",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
-        "museum_name": "Valdez Museum & Historical Archive",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
-        "museum_name": "Alabama Contemporary Art Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
-        "museum_name": "Birmingham Civil Rights Institute",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
-        "museum_name": "Huntsville Museum of Art",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
-        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
-      }
-    ],
-    "confidence": [
-      {
-        "museum_id": "usa-ak-unknown-anchorage-museum-at-rasmuson-center",
-        "museum_name": "Anchorage Museum at Rasmuson Center",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-palmer-museum-of-history-and-art",
-        "museum_name": "Palmer Museum of History and Art",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-sheldon-museum-and-cultural-center",
-        "museum_name": "Sheldon Museum and Cultural Center",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-the-kodiak-history-museum",
-        "museum_name": "The Kodiak History Museum",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-ak-unknown-valdez-museum-historical-archive",
-        "museum_name": "Valdez Museum & Historical Archive",
-        "state_province": "ALASKA"
-      },
-      {
-        "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
-        "museum_name": "Alabama Contemporary Art Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
-        "museum_name": "Birmingham Civil Rights Institute",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-huntsville-museum-of-art",
-        "museum_name": "Huntsville Museum of Art",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
-        "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
+        "museum_id": "usa-ca-unknown-aerospace-museum-of-california",
+        "museum_name": "Aerospace Museum of California",
+        "state_province": "CALIFORNIA"
       }
     ],
     "status": [

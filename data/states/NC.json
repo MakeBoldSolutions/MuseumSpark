@@ -1,7 +1,7 @@
 {
   "state": "North Carolina",
   "state_code": "NC",
-  "last_updated": "2026-01-17T23:05:40Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-nc-unknown-asheville-art-museum",
@@ -816,10 +816,12 @@
       "state_province": "North Carolina",
       "city": "Winston-Salem",
       "museum_name": "Lam Museum of Anthropology",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Anthropology, Wake Forest University"
+      ],
       "website": "https://lammuseum.wfu.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "Wake Forest University, Palmer Residence Hall, 1315 Carroll Weathers Dr, Winston-Salem, NC 27109, USA",
       "address_line2": null,
       "postal_code": "27109",
@@ -2948,146 +2950,6 @@
       "google_reviews_count": 708
     },
     {
-      "museum_id": "usa-nc-winston-salem-museum-of-anthropology-wake-forest-university",
-      "country": "USA",
-      "state_province": "North Carolina",
-      "city": "Winston-Salem",
-      "museum_name": "Museum of Anthropology, Wake Forest University",
-      "alternate_names": null,
-      "website": "http://moa.wfu.edu/",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "Wake Forest University, Palmer Residence Hall, 1315 Carroll Weathers Dr, Winston-Salem, NC 27109, USA",
-      "address_line2": null,
-      "postal_code": "27109",
-      "latitude": 36.1354606,
-      "longitude": -80.27269969999999,
-      "place_id": "ChIJ0YoZAvmtU4gR5VZMc139uuk",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Specialty",
-      "primary_domain": null,
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://admissions.wfu.edu",
-      "tickets_url": "https://admissions.wfu.edu",
-      "reservation_required": null,
-      "accessibility_url": "https://lammuseum.catalogaccess.com/",
-      "reputation": null,
-      "collection_tier": null,
-      "time_needed": "Half day",
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 1,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "official_website",
-        "http://moa.wfu.edu",
-        "google_places_api"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Winston-Salem; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:58:45Z",
-      "notes": null,
-      "city_tier": 2,
-      "is_scoreable": false,
-      "content_summary": "The **Museum of Anthropology** at Wake Forest University is North Carolina's sole museum dedicated to global cultures, offering visitors a unique glimpse into diverse traditions and artifacts. With engaging exhibitions and a commitment to educational outreach, it’s an essential stop for anyone intrigued by the rich tapestry of human life.",
-      "content_description": "**The Museum of Anthropology** is a captivating destination for anyone eager to explore the intricate world of global cultures. Nestled within the scenic campus of Wake Forest University in Winston-Salem, this museum stands apart as North Carolina's only venue dedicated solely to the interpretation of humanity's rich cultural heritage. Its collection encompasses artifacts and materials from across the world, allowing visitors to embark on a journey through civilizations both ancient and modern. The museum's focus on educational programming further enriches the visitor experience, making it a hub for learning and community engagement.  \n\nThe architecture of the museum itself complements its mission, featuring inviting **exhibition spaces** designed to foster interaction and exploration. Detailed informational displays accompany the collection, offering context and stories behind each artifact. Visitors can expect to see everything from ceremonial masks and textiles to tools and artwork that represent diverse cultures. The museum also hosts rotating exhibitions, ensuring that there is always something new to discover. After exploring the exhibits, guests are encouraged to take part in hands-on activities that highlight the traditions and artistry of various cultures, deepening their appreciation through engagement. With its unique focus and interactive approach, the **Museum of Anthropology** promises an enlightening experience that lingers long after the visit.",
-      "content_highlights": [
-        "Exclusive focus on global cultures in North Carolina",
-        "Diverse collection of artifacts from various civilizations",
-        "Engaging educational programs and workshops for all ages",
-        "Rotating exhibitions showcasing different cultural themes",
-        "Interactive hands-on activities to deepen cultural understanding"
-      ],
-      "content_generated_at": "2026-01-25T02:43:14Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "phone": "(336) 758-5282",
-      "website_google": "http://lammuseum.wfu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 81
-    },
-    {
       "museum_id": "usa-nc-winston-salem-reynolda-house-museum-of-american-art",
       "country": "USA",
       "state_province": "North Carolina",
@@ -3247,5 +3109,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

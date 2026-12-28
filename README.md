@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
 ![Phase](https://img.shields.io/badge/Phase-1_Data_Enrichment-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Dataset](https://img.shields.io/badge/Museums-1,269_Tracked-purple)
+![Dataset](https://img.shields.io/badge/Museums-1,263_Tracked-purple)
 ![Data Quality](https://img.shields.io/badge/Enriched-0.08%25-orange)
 
 **Live Site**: [https://museum.makeboldspark.com/](https://museum.makeboldspark.com/)
@@ -36,7 +36,7 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 ## ✨ Current Features
 
 ### 🔍 Comprehensive Museum Browser
-- **1,269 museums** from the Walker Art Reciprocal Program
+- **1,263 museums** from the Walker Art Reciprocal Program
 - Browse by state/province, search by name, filter by attributes
 - Detailed museum pages with contact info, hours, and enrichment data
 
@@ -69,7 +69,7 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 
 ### ✅ Phase 0–1: Data Foundation (Current Phase — 80% Complete)
 **Status**: Active development  
-**Progress**: 1 of 1,269 museums fully enriched (0.08%)
+**Progress**: 1 of 1,263 museums fully enriched (0.08%)
 
 **Completed**:
 - ✅ React + Vite static site with browse/search/filter functionality
@@ -287,7 +287,7 @@ MuseumSpark/
 ## 📊 Dataset Overview
 
 ### Current Status (as of January 18, 2026)
-- **Total Museums**: 1,269
+- **Total Museums**: 1,263
 - **Fully Enriched**: 1 (0.08%)
 - **Placeholder Records**: 1,268 (99.92%)
 

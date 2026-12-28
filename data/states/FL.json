@@ -1,7 +1,7 @@
 {
   "state": "Florida",
   "state_code": "FL",
-  "last_updated": "2026-01-17T23:05:38Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-fl-unknown-anna-maria-island-historical-museum",
@@ -6532,160 +6532,6 @@
       "google_reviews_count": 1473
     },
     {
-      "museum_id": "usa-fl-deland-museum-of-florida-art",
-      "country": "USA",
-      "state_province": "Florida",
-      "city": "Orlando",
-      "museum_name": "Museum of Florida Art",
-      "alternate_names": null,
-      "website": "http://www.museumoffloridaart.org/",
-      "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "2416 N Mills Ave, Orlando, FL 32803, USA",
-      "address_line2": null,
-      "postal_code": "32803",
-      "latitude": 28.5727501,
-      "longitude": -81.3651199,
-      "place_id": "ChIJ7aIAgJd654gRjUN8WsPaaI4",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Art Museum",
-      "primary_domain": "Art",
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://moartdeland.org/visit/",
-      "tickets_url": "https://www.facebook.com/MoArtDeLand",
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": 3,
-      "collection_tier": 2,
-      "time_needed": "Half day",
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 1,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": 2,
-      "priority_score": null,
-      "scoring_version": "phase2_v3_mrd2026",
-      "scored_by": "assistant",
-      "score_notes": "The evidence provides no description of the Museum of Florida Art’s permanent collection, so strengths in Impressionism, Modern/Contemporary, and historical contextualization cannot be determined. Based on being a city-tier 3 institution in DeLand with limited surrounding museum density, it is most plausibly a local museum with a moderate (not flagship) collection scope.",
-      "score_last_verified": "2026-03-14",
-      "data_sources": [
-        "walker_reciprocal",
-        "openstreetmap",
-        "official_website",
-        "http://www.museumoffloridaart.org",
-        "museums_csv",
-        "llm_scoring",
-        "google_places_api"
-      ],
-      "confidence": 2,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Deland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:10:58Z",
-      "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
-      "city_tier": 3,
-      "is_scoreable": true,
-      "content_summary": "In the heart of DeLand, the Museum of Florida Art offers an intimate, art-lover-friendly window onto the state’s creative spirit. Expect a thoughtfully scaled visit where you can linger—close to the work, away from crowds—through rotating exhibitions that spotlight Florida artists and regional themes. Housed in a historic downtown setting, it’s an ideal stop for travelers who prefer discovering local voices, contemporary perspectives, and community-rooted culture over blockbuster lines.",
-      "content_description": "**Museum of Florida Art** in DeLand is a rewarding detour for travelers who enjoy museums at a human scale—where you can spend real time with individual works and return often to see what’s new. With a **modest but carefully presented** scope, the museum’s strength lies in its focus on **Florida-connected art** and an exhibition program that regularly refreshes the galleries. Rather than a single “icon” object, the appeal is the sense of discovery: you’ll encounter changing shows that can range from painting and photography to mixed media, with themes that reflect the state’s landscapes, histories, and contemporary cultural conversations.\n\nSet in DeLand’s walkable downtown, the experience blends art with place. The museum’s **historic setting and small-gallery rhythm** encourage slow looking—an especially satisfying pace for anyone interested in how *regional identity* and *contemporary practice* intersect. Expect a visit that feels personal: approachable staff, opportunities to connect with local artists and community programming, and the pleasure of stepping from gallery light into the cafés, bookstores, and architecture of an old Florida town.\n\nFor art enthusiasts building a Florida itinerary, this museum works best as a **complement** to larger institutions: a stop where emerging and mid-career voices take center stage, and where you can appreciate the craft of curating with limited space—tight selections, clear sightlines, and exhibitions that reward attention.",
-      "content_highlights": [
-        "Rotating exhibitions emphasizing Florida artists and regional themes—ideal for repeat visits",
-        "Intimate gallery scale that encourages close looking and unrushed viewing",
-        "Historic downtown DeLand location—easy to pair with cafés, shops, and a walkable artsy afternoon",
-        "Mix of media on view (often painting, photography, and mixed-media contemporary work)",
-        "Community-rooted programs and events that connect visitors with local creative life"
-      ],
-      "content_generated_at": "2026-01-25T01:45:11Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "collection_based_strength": 2,
-      "phone": "(407) 896-4231",
-      "website_google": "https://omart.org/?utm_source=gbp&utm_medium=visit-website&utm_campaign=gbp",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2533
-    },
-    {
       "museum_id": "usa-fl-eustis-lake-eustis-museum-of-art",
       "country": "USA",
       "state_province": "Florida",
@@ -6977,10 +6823,12 @@
       "state_province": "Florida",
       "city": "DeLand",
       "museum_name": "Museum of Art – DeLand",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Florida Art"
+      ],
       "website": "https://moartdeland.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "100 N Woodland Blvd, DeLand, FL 32720, USA",
       "address_line2": null,
       "postal_code": "32720",
@@ -8155,20 +8003,22 @@
       "museum_id": "usa-fl-jacksonville-museum-of-contemporary-art",
       "country": "USA",
       "state_province": "Florida",
-      "city": "North Miami",
+      "city": "Jacksonville",
       "museum_name": "Museum of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Museum of Contemporary Art Jacksonville",
+        "MOCA Jacksonville"
+      ],
       "website": "http://mocajacksonville.unf.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "770 NE 125th St, North Miami, FL 33161, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "333 N Laura St, Jacksonville, FL 32202, USA",
       "address_line2": null,
-      "postal_code": "33161",
-      "latitude": 25.8900078,
-      "longitude": -80.1829918,
-      "place_id": "ChIJh-FG6QOy2YgR7rTiNiAFokg",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "32202",
+      "latitude": 30.32899,
+      "longitude": -81.65787,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "primary_domain": "Art",
       "topics": null,
@@ -8203,8 +8053,7 @@
         "http://mocajacksonville.unf.edu",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
-        "google_places_api"
+        "museum_planner_spreadsheet"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q3329582; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Jacksonville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
@@ -8212,7 +8061,7 @@
       "updated_at": "2026-03-14T20:12:07Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
-      "phone": "(305) 893-6211",
+      "phone": "9046201214",
       "is_scoreable": true,
       "content_summary": "Jacksonville’s Museum of Contemporary Art (MOCA) is a smart, high-energy stop for art lovers who want a quick pulse-check on what contemporary art looks like in Northeast Florida right now. With rotating exhibitions that spotlight emerging and mid-career voices, it rewards repeat visits and curious eyes. Expect an approachable scale, lively downtown context, and galleries designed for close looking—ideal for travelers who like contemporary work without the marathon footprint of a mega-museum.",
       "content_description": "**Museum of Contemporary Art Jacksonville (MOCA)** offers a focused way to experience contemporary art while you’re in the city center—less about encyclopedic breadth and more about the immediacy of what’s being made, shown, and debated now. As a regional institution with a modest collection, MOCA’s strength is its **changing exhibition program**, which often brings together local and regional perspectives with broader currents in contemporary practice—think *installation*, *conceptual approaches*, and works that emphasize material experimentation, social themes, and fresh takes on painting and photography.\n\nSet in downtown Jacksonville, the museum’s **modern gallery environment** is built for looking: clean sightlines, flexible spaces, and a scale that encourages you to slow down rather than rush. For visitors, that means you can give time to individual works—studying surfaces, reading wall texts, and tracing how a show is constructed—without the fatigue that comes with larger institutions.\n\nPlan to treat MOCA as a **repeatable, seasonally different** museum: what you see depends on the current exhibitions, so check the schedule before you go. It’s especially rewarding for travelers who enjoy the *contemporary* museum experience—new commissions, rotating themes, and the sense of encountering artists in-progress—paired with the pleasure of stepping back out into Jacksonville’s downtown streetscape afterward.",
@@ -8245,76 +8094,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://mocanomi.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 7:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 629
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-fl-jacksonville-beach-beaches-museum-historical-park",
@@ -12973,5 +12753,5 @@
       "google_reviews_count": 500
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

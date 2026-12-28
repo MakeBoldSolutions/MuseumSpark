@@ -1,7 +1,7 @@
 {
   "state": "California",
   "state_code": "CA",
-  "last_updated": "2026-01-17T23:05:37Z",
+  "last_updated": "2026-12-28T18:45:00Z",
   "museums": [
     {
       "museum_id": "usa-ca-los-angeles-lacma",
@@ -4037,120 +4037,6 @@
       "google_rating": 4.5,
       "google_reviews_count": 261,
       "primary_art_focus": "Impressionist"
-    },
-    {
-      "museum_id": "usa-ca-unknown-dana-point-ocean-institute",
-      "country": "USA",
-      "state_province": "California",
-      "city": "Dana Point",
-      "museum_name": "Dana Point Ocean Institute",
-      "alternate_names": null,
-      "website": "http://www.ocean-institute.org/",
-      "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "24200 Dana Point Harbor Dr, Dana Point, CA 92629, USA",
-      "address_line2": null,
-      "postal_code": "92629",
-      "latitude": 33.46100140000001,
-      "longitude": -117.7067256,
-      "place_id": "ChIJpQZYIFnw3IARapKON26MMwE",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
-      "museum_type": "Historic Preservation",
-      "primary_domain": null,
-      "topics": null,
-      "audience_focus": null,
-      "open_hours_url": "https://oceaninstitute.org/plan-your-visit/",
-      "tickets_url": "https://tickets.oceaninstitute.org/mainstore?vid=0",
-      "reservation_required": null,
-      "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
-      "time_needed": "Half day",
-      "estimated_visit_minutes": null,
-      "best_season": null,
-      "nearby_museum_count": 0,
-      "visit_priority_notes": null,
-      "parking_notes": null,
-      "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": null,
-      "score_last_verified": null,
-      "data_sources": [
-        "walker_reciprocal",
-        "official_website",
-        "http://www.ocean-institute.org",
-        "museums_csv",
-        "google_places_api",
-        "museum_planner_spreadsheet"
-      ],
-      "confidence": null,
-      "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Wikidata: no search results; Nominatim: no results; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8400601243; CSV: financial data available (income: 34531, revenue: 31776)",
-      "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:49:57Z",
-      "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
-      "city_tier": 2,
-      "phone": "(949) 496-2274",
-      "open_hour_notes": "Laurena G. Chambers Gift Shop Hours Today: Open 7:00am - 4:30pm",
-      "is_scoreable": false,
-      "content_summary": "The Dana Point Ocean Institute offers a captivating glimpse into the ocean's rich history and diverse ecosystems, making it a must-visit destination for nature lovers and families alike. With interactive exhibits and a commitment to ocean preservation, this unique museum invites visitors of all ages to explore and appreciate the beauty of marine life.",
-      "content_description": "**Dana Point Ocean Institute** stands as a beacon of marine education and preservation in Southern California. Located in scenic Dana Point, this institute is more than just a museum; it's a hub for learning and exploration that invites visitors to connect with the ocean and its inhabitants. Featuring an array of engaging exhibits, the Ocean Institute aims to foster a deep appreciation for marine ecosystems, showcasing the delicate balance of ocean life through hands-on experiences and interactive learning opportunities. From tide pools to shipwrecks, the institute brings the ocean's mysteries to the surface. Throughout the museum, you'll discover *educational displays* that highlight local marine species, conservation efforts, and historical artifacts related to the region's maritime heritage. Visitors can enjoy guided tours and participate in special programs that deepen their understanding of oceanography and ecology, making every trip both enlightening and enjoyable. Additionally, the unique architecture of the Ocean Institute, reminiscent of a coastal village, enhances the overall experience, providing a beautiful backdrop for exploration and learning. This inviting space encourages guests to engage with knowledgeable staff and fellow nature enthusiasts alike. Families will find plenty of engaging activities, including marine-themed workshops and interactive presentations that make learning fun for all ages. The **Dana Point Ocean Institute** is not just a museum; it's a vital educational resource that inspires visitors to respect and conserve our oceans, making it a must-see destination during your stay in Dana Point.",
-      "content_highlights": [
-        "Dynamic exhibits on local marine ecosystems",
-        "Hands-on educational activities for all ages",
-        "Guided tours by knowledgeable staff",
-        "Programs focused on ocean preservation and conservation",
-        "Historical artifacts related to maritime heritage"
-      ],
-      "content_generated_at": "2026-01-25T01:03:59Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
-      "website_google": "http://www.ocean-institute.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 3:00 PM",
-          "Sunday: 10:00 AM – 3:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 394
     },
     {
       "museum_id": "usa-ca-unknown-davis-arts-center",
@@ -9032,10 +8918,12 @@
       "state_province": "California",
       "city": "Dana Point",
       "museum_name": "Ocean Institute",
-      "alternate_names": null,
+      "alternate_names": [
+        "Dana Point Ocean Institute"
+      ],
       "website": "https://www.ocean-institute.org/",
       "status": "active",
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "24200 Dana Point Harbor Dr, Dana Point, CA 92629, USA",
       "address_line2": null,
       "postal_code": "92629",
@@ -19976,20 +19864,22 @@
       "museum_id": "usa-ca-los-angeles-institute-of-contemporary-art",
       "country": "USA",
       "state_province": "California",
-      "city": "San Jose",
+      "city": "Los Angeles",
       "museum_name": "Institute of Contemporary Art",
-      "alternate_names": null,
+      "alternate_names": [
+        "Institute of Contemporary Art, Los Angeles",
+        "ICA LA"
+      ],
       "website": "https://www.theicala.org/en",
       "status": "active",
-      "last_updated": "2026-01-16",
-      "street_address": "560 S 1st St, San Jose, CA 95113, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1717 E 7th St, Los Angeles, CA 90021, USA",
       "address_line2": null,
-      "postal_code": "95113",
-      "latitude": 37.327841,
-      "longitude": -121.883921,
-      "place_id": "ChIJ3U_ft7bMj4ARDcNsTlh79zo",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "90021",
+      "latitude": 34.035179,
+      "longitude": -118.235587,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "primary_domain": "Art",
       "topics": null,
@@ -20022,7 +19912,6 @@
         "official_website",
         "https://www.theicala.org/en",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -20032,8 +19921,7 @@
       "updated_at": "2026-03-14T20:12:07Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
-      "phone": "(408) 283-8155",
-      "open_hour_notes": "Monday: Closed\nTuesday: Closed\nWednesday: 11:00 AM – 6:00 PM\nThursday: 11:00 AM – 6:00 PM\nFriday: 11:00 AM – 6:00 PM\nSaturday: 11:00 AM – 6:00 PM\nSunday: 11:00 AM – 6:00 PM",
+      "phone": "2139280833",
       "is_scoreable": true,
       "content_summary": "The Institute of Contemporary Art in Los Angeles is a smart, high-energy stop for anyone who wants to see what artists are thinking about right now. Known more for bold exhibitions than for a permanent collection, it excels at spotlighting emerging voices alongside established names, often with a distinctly West Coast edge. Expect immersive installations, timely thematic shows, and gallery experiences designed for close looking—perfect for travelers who like their museum visits fresh, challenging, and conversation-starting.",
       "content_description": "**The Institute of Contemporary Art, Los Angeles (ICA LA)** is best approached as a living laboratory for the present tense of art: a museum whose reputation is built on **exhibitions and curatorial risk-taking** rather than on a permanent collection. That flexibility lets ICA LA stay agile—championing new work, amplifying underrepresented voices, and tackling urgent cultural questions through painting, sculpture, film, performance, and installation. For art lovers, it’s a place to track the shifting currents of *contemporary art* up close, often encountering artists at pivotal moments in their careers.\n\nArchitecturally and experientially, ICA LA aims for **clarity and focus**: clean, adaptable galleries that make space for ambitious scale, strong sightlines, and the kind of quiet concentration contemporary work often demands. Depending on the program, you might move from an intimate room of drawings to a large-format video environment or a physically immersive installation—an itinerary that rewards repeat visits because the museum’s identity is tied to change.\n\nFor travelers planning a museum day in Los Angeles, ICA LA works beautifully as a **curatorial counterpoint** to collection-heavy institutions. Go in expecting a carefully edited encounter with the now—sometimes playful, sometimes politically sharp, often experimental—and leave with new artists to follow, new ideas to debate, and a sharper sense of what’s happening in the city’s art ecosystem today.",
@@ -20054,66 +19942,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://icasanjose.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 96
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-ca-los-angeles-japanese-american-national-museum",
@@ -25219,5 +25048,5 @@
       "google_reviews_count": 157
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T18:45:00Z"
 }

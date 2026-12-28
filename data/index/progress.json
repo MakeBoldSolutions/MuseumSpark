@@ -1,10 +1,10 @@
 {
   "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
-  "generated_at": "2026-12-28T16:11:47+00:00",
-  "total_museums": 1269,
+  "generated_at": "2026-12-28T18:30:47+00:00",
+  "total_museums": 1263,
   "full": 33,
-  "placeholder": 1236,
-  "full_pct": 2.6,
+  "placeholder": 1230,
+  "full_pct": 2.61,
   "by_state": {
     "ALABAMA": {
       "total": 12,
@@ -12,9 +12,9 @@
       "placeholder": 9
     },
     "ALASKA": {
-      "total": 6,
+      "total": 5,
       "full": 1,
-      "placeholder": 5
+      "placeholder": 4
     },
     "ARIZONA": {
       "total": 13,
@@ -37,9 +37,9 @@
       "placeholder": 1
     },
     "CALIFORNIA": {
-      "total": 179,
+      "total": 178,
       "full": 26,
-      "placeholder": 153
+      "placeholder": 152
     },
     "CANADA": {
       "total": 45,
@@ -72,9 +72,9 @@
       "placeholder": 1
     },
     "FLORIDA": {
-      "total": 88,
+      "total": 87,
       "full": 0,
-      "placeholder": 88
+      "placeholder": 87
     },
     "GEORGIA": {
       "total": 28,
@@ -132,9 +132,9 @@
       "placeholder": 17
     },
     "MASSACHUSETTS": {
-      "total": 63,
+      "total": 62,
       "full": 0,
-      "placeholder": 63
+      "placeholder": 62
     },
     "MEXICO": {
       "total": 1,
@@ -192,14 +192,14 @@
       "placeholder": 30
     },
     "NEW YORK": {
-      "total": 91,
+      "total": 90,
       "full": 0,
-      "placeholder": 91
+      "placeholder": 90
     },
     "NORTH CAROLINA": {
-      "total": 25,
+      "total": 24,
       "full": 0,
-      "placeholder": 25
+      "placeholder": 24
     },
     "NORTH DAKOTA": {
       "total": 1,

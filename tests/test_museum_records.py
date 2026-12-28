@@ -1,0 +1,32 @@
+"""Checks on the museum records themselves."""
+from __future__ import annotations
+
+import importlib.util
+import json
+import sys
+from collections import defaultdict
+
+from helpers import PROJECT_ROOT, STATES_DIR
+
+MUSEUMS = [m for path in sorted(STATES_DIR.glob("*.json")) for m in json.loads(path.read_text(encoding="utf-8"))["museums"]]
+
+
+def test_no_two_museums_are_the_same_place():
+    """Either one museum is listed twice, or one of them has another museum's address."""
+    places = defaultdict(list)
+    for museum in MUSEUMS:
+        if museum.get("place_id"):
+            places[museum["place_id"]].append(museum["museum_id"])
+    assert [ids for ids in places.values() if len(ids) > 1] == []
+
+
+def test_roster_rows_with_a_former_name_do_not_add_the_museum_again():
+    path = PROJECT_ROOT / "scripts" / "pipeline" / "ingest-walker-reciprocal.py"
+    spec = importlib.util.spec_from_file_location("ingest_walker", path)
+    ingest = importlib.util.module_from_spec(spec)
+    sys.modules["ingest_walker"] = ingest  # its dataclass looks itself up
+    spec.loader.exec_module(ingest)
+
+    row = ingest.RosterRow(state="New York", name="Adirondack Museum", city="Blue Mountain", url="http://www.adkmuseum.org/")
+    found = [m["museum_id"] for m in MUSEUMS if ingest.museum_matches(m, row, "New York")]
+    assert found == ["usa-ny-unknown-adirondack-experience"]

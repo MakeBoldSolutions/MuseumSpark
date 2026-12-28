@@ -224,6 +224,10 @@ def museum_matches(existing: dict[str, Any], row: RosterRow, state_name: str) ->
     if (existing.get("state_province") or "").casefold() != state_name.casefold():
         return False
 
+    # The roster lists some museums twice, under a former name and sometimes another city.
+    if row.name.casefold() in {name.casefold() for name in existing.get("alternate_names") or []}:
+        return True
+
     if (existing.get("museum_name") or "").casefold() != row.name.casefold():
         return False
 
