@@ -43,7 +43,7 @@ MuseumSpark enriches each seed row into a complete museum record using:
 ### Dataset Scope
 
 - **Geography**: United States (Phase 1), Canada/Bermuda/Mexico (Phase 2)
-- **Source**: User-curated list from Walker Art Reciprocal Program
+- **Source**: User-curated list from Walker Art Reciprocal Program, plus the museums in `data/index/added-museums.csv`, which are not on that list but own many paintings
 - **Inclusion Policy** (MRD Section 2B):
   - **All museums** are included in the dataset backbone
   - **Only relevant art museums** (fine art, encyclopedic, university) are scored for prioritization

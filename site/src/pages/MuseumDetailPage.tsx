@@ -490,8 +490,8 @@ export default function MuseumDetailPage() {
             </div>
 
             <div className="mt-6 space-y-4 border-t border-line pt-4">
-              <Field label="Hours" value="View Opening Hours" href={museum.open_hours_url} />
-              <Field label="Accessibility" value="View Accessibility Info" href={museum.accessibility_url} />
+              <Field label="Hours" value={museum.open_hours_url ? "View Opening Hours" : null} href={museum.open_hours_url} />
+              <Field label="Accessibility" value={museum.accessibility_url ? "View Accessibility Info" : null} href={museum.accessibility_url} />
               <Field 
                 label="Reservations" 
                 value={museum.reservation_required === true ? 'Required' : museum.reservation_required === false ? 'Not Required' : null} 

@@ -20,7 +20,7 @@ export default function RoadmapPage() {
           <strong>Focus:</strong> Establishing a comprehensive baseline using public data sources.
         </p>
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
-          <li><strong>Foundation:</strong> Walker Art Reciprocal Program seed list.</li>
+          <li><strong>Foundation:</strong> Walker Art Reciprocal Program seed list, plus major art museums outside it.</li>
           <li><strong>Automated Enrichment:</strong> Using scripts to gather data from Wikidata, Wikipedia, and IMLS.</li>
           <li><strong>Structural Classification:</strong> Identifying "City Tiers" (Major Hub vs. Small Town) and inferring initial tiers for Reputation and Collections.</li>
           <li><strong>Web Interface:</strong> A static React browser to visualize the dataset as it grows.</li>

@@ -618,7 +618,7 @@ export default function DataModelPage() {
         <div className="grid md:grid-cols-2 gap-4">
           <DataSource
             name="Walker Reciprocal Program"
-            description="Seed list of 1,269+ museums with basic info (name, city, website)"
+            description="Seed list of 1,263 museums with basic info (name, city, website)"
             fields="museum_name, city, state, website"
           />
           <DataSource

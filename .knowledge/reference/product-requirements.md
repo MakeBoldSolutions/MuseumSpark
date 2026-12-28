@@ -30,7 +30,7 @@ SECTION 2: DATASET SCOPE
 
 A. Master Museum List
 
-* Source: User-curated list (Walker Art Reciprocal Program)
+* Source: User-curated list (Walker Art Reciprocal Program), plus `data/index/added-museums.csv`
 * Geography: United States (Phase 1), Canada/Bermuda/Mexico (Phase 2)
 * Type: Art museums prioritized, but all listed institutions included
 

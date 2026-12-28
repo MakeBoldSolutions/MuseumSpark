@@ -46,7 +46,7 @@ export default function HomePage() {
           />
           <FeatureCard 
             title="Data Enriched" 
-            description="Built on the Walker Art Reciprocal Program and enriched with open data from Wikidata and IMLS for comprehensive, verified details."
+            description="Built on the Walker Art Reciprocal Program list, plus major art museums outside it, and enriched with open data from Wikidata and IMLS for comprehensive, verified details."
             icon="📊"
           />
         </div>

@@ -16,6 +16,9 @@ are in [enrichment-pipeline.md](../.knowledge/operations/enrichment-pipeline.md)
 
 `pipeline/ingest-walker-reciprocal.py` adds the Walker roster to the state files.
 
+`pipeline/add-museums.py` adds the museums in `data/index/added-museums.csv`, which are not on the roster. To add
+another museum, add a row and run it again. It never changes a museum that is already there.
+
 `sources/` holds the product owner's spreadsheets. Phase 1.9 reads them; see
 [planner-metadata-sync.md](../.knowledge/operations/planner-metadata-sync.md).
 

@@ -1,7 +1,7 @@
 {
   "state": "Massachusetts",
   "state_code": "MA",
-  "last_updated": "2026-12-28T22:30:00Z",
+  "last_updated": "2026-12-28T21:37:27Z",
   "museums": [
     {
       "museum_id": "usa-ma-unknown-arlington-historical-society-museum-jason-russell-house",
@@ -7905,7 +7905,62 @@
       "open_now": false,
       "google_rating": 4.6,
       "google_reviews_count": 179
+    },
+    {
+      "museum_id": "usa-ma-waltham-rose-art-museum",
+      "country": "USA",
+      "state_province": "Massachusetts",
+      "city": "Waltham",
+      "museum_name": "Rose Art Museum",
+      "alternate_names": null,
+      "website": "https://www.brandeis.edu/rose/",
+      "status": "unknown",
+      "last_updated": "2026-12-28",
+      "street_address": "415 South St",
+      "address_line2": null,
+      "postal_code": "02453",
+      "latitude": 42.3656,
+      "longitude": -71.2626,
+      "place_id": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
+      "museum_type": "Art Museum",
+      "primary_domain": "Art",
+      "topics": null,
+      "audience_focus": null,
+      "open_hours_url": null,
+      "open_hour_notes": null,
+      "tickets_url": null,
+      "reservation_required": null,
+      "accessibility_url": null,
+      "reputation": null,
+      "collection_tier": null,
+      "time_needed": null,
+      "estimated_visit_minutes": null,
+      "best_season": null,
+      "nearby_museum_count": null,
+      "visit_priority_notes": null,
+      "parking_notes": null,
+      "public_transit_notes": null,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": null,
+      "score_last_verified": null,
+      "data_sources": [
+        "https://www.wikidata.org/wiki/Q7367636",
+        "wikidata"
+      ],
+      "confidence": null,
+      "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "notes": null
     }
   ],
-  "updated_at": "2026-12-28T20:33:23Z"
+  "updated_at": "2026-12-28T21:37:27Z"
 }

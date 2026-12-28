@@ -1,7 +1,7 @@
 {
   "state": "Minnesota",
   "state_code": "MN",
-  "last_updated": "2026-12-28T22:30:00Z",
+  "last_updated": "2026-12-28T21:37:27Z",
   "museums": [
     {
       "museum_id": "usa-mn-unknown-american-swedish-institute",
@@ -1635,7 +1635,62 @@
       "open_now": true,
       "google_rating": 4.3,
       "google_reviews_count": 307
+    },
+    {
+      "museum_id": "usa-mn-winona-minnesota-marine-art-museum",
+      "country": "USA",
+      "state_province": "Minnesota",
+      "city": "Winona",
+      "museum_name": "Minnesota Marine Art Museum",
+      "alternate_names": null,
+      "website": "https://www.mmam.org/",
+      "status": "unknown",
+      "last_updated": "2026-12-28",
+      "street_address": "800 Riverview Dr",
+      "address_line2": null,
+      "postal_code": "55987",
+      "latitude": 44.05757,
+      "longitude": -91.64504,
+      "place_id": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
+      "museum_type": "Art Museum",
+      "primary_domain": "Art",
+      "topics": null,
+      "audience_focus": null,
+      "open_hours_url": null,
+      "open_hour_notes": null,
+      "tickets_url": null,
+      "reservation_required": null,
+      "accessibility_url": null,
+      "reputation": null,
+      "collection_tier": null,
+      "time_needed": null,
+      "estimated_visit_minutes": null,
+      "best_season": null,
+      "nearby_museum_count": null,
+      "visit_priority_notes": null,
+      "parking_notes": null,
+      "public_transit_notes": null,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": null,
+      "score_last_verified": null,
+      "data_sources": [
+        "https://www.wikidata.org/wiki/Q6868358",
+        "us_census"
+      ],
+      "confidence": null,
+      "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "notes": null
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T21:37:27Z"
 }

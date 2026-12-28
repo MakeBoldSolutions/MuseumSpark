@@ -384,7 +384,7 @@ export default function ScoringMethodologyPage() {
           </li>
           <li className="flex items-start gap-2">
             <span className="text-warning font-bold">•</span>
-            <span><strong>Walker Reciprocal Scope:</strong> Dataset covers Walker Art Reciprocal Program members only. Not a comprehensive museum directory.</span>
+            <span><strong>Scope:</strong> The dataset covers the Walker Art Reciprocal Program list, plus 39 museums with notable painting collections that are not on it. Not a comprehensive museum directory.</span>
           </li>
           <li className="flex items-start gap-2">
             <span className="text-warning font-bold">•</span>

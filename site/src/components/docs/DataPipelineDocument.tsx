@@ -63,7 +63,7 @@ export default function DataPipelinePage() {
           phase="Ingestion"
           subtitle="Walker Art Center Reciprocal Program Roster"
           status="seed"
-          description="The foundation of our dataset: 1,269+ museums from the Walker Art Reciprocal Program membership list."
+          description="The foundation of our dataset: 1,263 museums from the Walker Art Reciprocal Program membership list. Another 39 with notable painting collections come from data/index/added-museums.csv."
         >
           <SubSection title="Input Source">
             <p className="text-sm text-ink mb-3">

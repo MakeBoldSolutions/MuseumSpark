@@ -1,7 +1,7 @@
 {
   "state": "Hawaii",
   "state_code": "HI",
-  "last_updated": "2026-01-16T20:07:00.547992+00:00Z",
+  "last_updated": "2026-12-28T21:37:27Z",
   "museums": [
     {
       "museum_id": "usa-hi-unknown-donkey-mill-art-center",
@@ -429,7 +429,64 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 173
+    },
+    {
+      "museum_id": "usa-hi-honolulu-honolulu-museum-of-art",
+      "country": "USA",
+      "state_province": "Hawaii",
+      "city": "Honolulu",
+      "museum_name": "Honolulu Museum of Art",
+      "alternate_names": [
+        "Honolulu Academy of Arts"
+      ],
+      "website": "https://honolulumuseum.org/",
+      "status": "unknown",
+      "last_updated": "2026-12-28",
+      "street_address": "900 S Beretania St",
+      "address_line2": null,
+      "postal_code": "96814",
+      "latitude": 21.303898,
+      "longitude": -157.848708,
+      "place_id": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
+      "museum_type": "Art Museum",
+      "primary_domain": "Art",
+      "topics": null,
+      "audience_focus": null,
+      "open_hours_url": null,
+      "open_hour_notes": null,
+      "tickets_url": null,
+      "reservation_required": null,
+      "accessibility_url": null,
+      "reputation": null,
+      "collection_tier": null,
+      "time_needed": null,
+      "estimated_visit_minutes": null,
+      "best_season": null,
+      "nearby_museum_count": null,
+      "visit_priority_notes": null,
+      "parking_notes": null,
+      "public_transit_notes": null,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": null,
+      "score_last_verified": null,
+      "data_sources": [
+        "https://www.wikidata.org/wiki/Q128316",
+        "wikidata"
+      ],
+      "confidence": null,
+      "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "notes": null
     }
   ],
-  "updated_at": "2026-03-14T19:54:46Z"
+  "updated_at": "2026-12-28T21:37:27Z"
 }
