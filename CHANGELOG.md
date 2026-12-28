@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Security
+
+- Museum descriptions are shown as text. HTML in them can no longer run on the page.
+- The site no longer loads the family bar script from `makeboldspark.com`. The footer link stays.
+
 ### Fixed
 
 - Museums with a stored `reputation` of 3 are scored as Local, not Supra-Local. 81 museums are rescored. The schema now limits `reputation` to 0-3.

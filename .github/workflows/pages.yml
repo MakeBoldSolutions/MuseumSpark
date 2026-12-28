@@ -38,6 +38,10 @@ jobs:
         working-directory: site
         run: npm ci
 
+      - name: Run tests
+        working-directory: site
+        run: npm test
+
       - name: Build site for production
         working-directory: site
         run: npm run build

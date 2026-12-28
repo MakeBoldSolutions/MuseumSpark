@@ -24,6 +24,8 @@ export default tseslint.config(
         { allowConstantExport: true },
       ],
       'react-hooks/set-state-in-effect': 'warn',
+      // Museum text comes from language models and other websites. Use components/MuseumText.
+      'no-restricted-syntax': ['error', { selector: "JSXAttribute[name.name='dangerouslySetInnerHTML']", message: 'Show text with MuseumText, never as HTML.' }],
     },
   },
 );

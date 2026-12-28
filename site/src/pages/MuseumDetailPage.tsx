@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import MuseumText from '../components/MuseumText'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
 import type { Museum } from '../lib/types'
@@ -273,15 +274,9 @@ export default function MuseumDetailPage() {
           {/* LLM-Generated Full Description */}
           {museum.content_description && (
             <Section title="Visitor Experience">
-              <div 
-                className="prose prose-slate max-w-none leading-relaxed"
-                dangerouslySetInnerHTML={{ 
-                  __html: museum.content_description
-                    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-                    .replace(/\*([^*]+)\*/g, '<em>$1</em>')
-                    .split('\n\n').map(p => `<p>${p}</p>`).join('')
-                }}
-              />
+              <div className="prose prose-slate max-w-none leading-relaxed">
+                <MuseumText text={museum.content_description} />
+              </div>
             </Section>
           )}
 
