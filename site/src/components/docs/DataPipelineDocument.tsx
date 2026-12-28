@@ -497,7 +497,7 @@ export default function DataPipelinePage() {
             "Summary length 50-100 words",
             "Description length 200-300 words",
             "5-8 highlight points provided",
-            "No hallucinated facts (verified against Phase 1.5 Wikipedia cache)",
+            "Facts supported by the Wikipedia text from Phase 1.5",
           ]} />
         </PipelineStage>
 
@@ -674,8 +674,8 @@ Priority Score =
           <div className="flex gap-3">
             <span className="text-2xl flex-shrink-0">🎯</span>
             <div>
-              <h3 className="font-bold text-ink mb-1">No Hallucinations</h3>
-              <p>LLM only sees verified facts from authoritative sources. Can't invent data because it doesn't do research—only judgment.</p>
+              <h3 className="font-bold text-ink mb-1">Evidence First</h3>
+              <p>The model is given source texts and asked for judgment, not research. It can still make mistakes, so who owns which paintings comes only from Wikidata and museum catalogues, never from a model.</p>
             </div>
           </div>
           <div className="flex gap-3">

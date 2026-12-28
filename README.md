@@ -59,7 +59,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 
 | Phase | Focus | Status |
 |---|---|---|
-| 1 | Public data for every museum, and the static site | In progress |
+| 1 | Public data for every museum, a weekly refresh, and the static site with search by artist and distance | In progress |
 | 2 | Scoring art museums with language models | First pass done; 250 museums have a priority score |
 | 3 | Data audit and review of the scores | Planned |
 | 4 | Accounts, favorites and trip planning, with ApiSpark as the back end | Accounts and favorites built, not open yet |

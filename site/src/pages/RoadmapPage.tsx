@@ -10,7 +10,7 @@ export default function RoadmapPage() {
       <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Project Roadmap</h1>
         <p className="mt-3 text-xl text-on-footer">
-          The evolution of MuseumSpark: From open data aggregation to a full-featured AI travel agent
+          What MuseumSpark can do today, and what comes next
         </p>
       </div>
 
@@ -23,22 +23,23 @@ export default function RoadmapPage() {
           <li><strong>Foundation:</strong> Walker Art Reciprocal Program seed list, plus major art museums outside it.</li>
           <li><strong>Automated Enrichment:</strong> Using scripts to gather data from Wikidata, Wikipedia, and IMLS.</li>
           <li><strong>Structural Classification:</strong> Identifying "City Tiers" (Major Hub vs. Small Town) and inferring initial tiers for Reputation and Collections.</li>
-          <li><strong>Web Interface:</strong> A static React browser to visualize the dataset as it grows.</li>
-          <li className="font-semibold text-brand">Status: In Process (Open Data Enrichment)</li>
+          <li><strong>Art Facts:</strong> Which museum owns paintings by which artist, from Wikidata, checked again every week. <Link to="/search" className="text-brand hover:underline">Find art near you</Link> uses them.</li>
+          <li><strong>Web Interface:</strong> Browse all museums, or search by artist and distance.</li>
+          <li className="font-semibold text-brand">Status: In progress. Most museum records are still missing some details.</li>
         </ul>
       </Section>
 
       {/* Phase 2 */}
-      <Section status="completed" title="Phase 2: AI & LLM Enrichment (MRD v3)">
+      <Section status="current" title="Phase 2: AI & LLM Enrichment (MRD v3)">
         <p className="mb-4 text-ink">
           <strong>Focus:</strong> Deepening the dataset with qualitative insights using advanced AI models.
         </p>
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
-          <li><strong>Comprehensive Scoring:</strong> 354 art museums scored across 6 dimensions using Claude 3.5 Sonnet and GPT-4o-mini.</li>
+          <li><strong>Comprehensive Scoring:</strong> Language models score art museums, and a fixed formula turns the scores into a priority. About 250 museums have one so far.</li>
           <li><strong>MRD v3 Rubrics:</strong> 0-5 scales for Impressionist, Modern/Contemporary, Historical Context, ECA, and Collection-Based Strength.</li>
           <li><strong>Must-See Candidates:</strong> Automatic flagging of museums with field-defining historical importance (Historical Context = 5).</li>
-          <li><strong>Evidence-Based:</strong> All scores derived from curated Wikipedia articles and official website content—no hallucinations.</li>
-          <li className="font-semibold text-success">Status: Completed (January 2026)</li>
+          <li><strong>Evidence:</strong> The models are given Wikipedia articles and museum websites. They can still make mistakes, and people have not checked every score or description.</li>
+          <li className="font-semibold text-brand">Status: First pass done in January 2026. More than 140 art museums still need a score.</li>
         </ul>
       </Section>
 
@@ -50,21 +51,21 @@ export default function RoadmapPage() {
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
           <li><strong>Full Dataset Audit:</strong> Algorithmic and manual checks for consistency and completeness.</li>
           <li><strong>Stakeholder Feedback:</strong> Reviewing the "Priority Scores" and categorization with art experts and primary users.</li>
-          <li><strong>Direction Check:</strong> Validating the roadmap and feature set before backend development.</li>
         </ul>
       </Section>
 
       {/* Phase 4 */}
-      <Section status="planned" title="Phase 4: Full Interactive Platform">
+      <Section status="current" title="Phase 4: Accounts and Trip Planning">
          <p className="mb-4 text-ink">
-          <strong>Focus:</strong> A dynamic, personalized, and mobile-friendly application.
+          <strong>Focus:</strong> Saving museums and planning visits.
         </p>
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
           <li><strong>Backend API:</strong> The shared Make Bold Spark API stores accounts and what members save. Browsing works without it.</li>
-          <li><strong>User Integration:</strong> Accounts for saving favorites, "Visited" lists, and custom notes.</li>
-          <li><strong>Trip Planning Agent:</strong> Interactive AI agents to help plan trips, optimizing for routing and museum priorities.</li>
-          <li><strong>Crowdsourced Enrichment:</strong> allowing users to contribute visit notes and background data to further enrich the dataset.</li>
-          <li><strong>Mobile Optimized:</strong> A rich responsive design ensuring a great experience on phones and tablets.</li>
+          <li><strong>Accounts and Favorites:</strong> Built and tested, not open yet.</li>
+          <li><strong>Visited Museums and Trips:</strong> Planned next: mark museums as visited and collect them in trips.</li>
+          <li><strong>Trip Planning:</strong> Later: museums along a route and day plans.</li>
+          <li><strong>Search by Meaning:</strong> Later: questions such as "a quiet house with gardens".</li>
+          <li><strong>Visitor Contributions:</strong> An idea for later: visit notes and corrections from members.</li>
         </ul>
       </Section>
 
