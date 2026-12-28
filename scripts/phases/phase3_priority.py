@@ -249,6 +249,11 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     return None, None
 
 
+def first_set(museum: dict, *keys: str) -> Optional[int]:
+    """Return the first value that is set. A strength of 0 is a real score, not a missing one."""
+    return next((museum[k] for k in keys if museum.get(k) is not None), None)
+
+
 def compute_priority_score(museum: dict) -> ScoreBreakdown:
     """Compute priority score using MRD v3.1.T formula.
 
@@ -270,11 +275,11 @@ def compute_priority_score(museum: dict) -> ScoreBreakdown:
     breakdown = ScoreBreakdown(museum_id=museum_id)
 
     # Gather art strength inputs
-    breakdown.impressionist_strength = museum.get("impressionist_strength") or museum.get("planner_impressionist_strength")
-    breakdown.modern_contemporary_strength = museum.get("modern_contemporary_strength") or museum.get("planner_modern_contemporary_strength")
-    breakdown.hat_strength = museum.get("hat_strength") or museum.get("planner_traditional_strength")
-    breakdown.historical_context_score = museum.get("historical_context_score") or museum.get("planner_historical_context")
-    breakdown.eca_score = museum.get("eca_score") or museum.get("planner_exhibition_advantage")
+    breakdown.impressionist_strength = first_set(museum, "impressionist_strength", "planner_impressionist_strength")
+    breakdown.modern_contemporary_strength = first_set(museum, "modern_contemporary_strength", "planner_modern_contemporary_strength")
+    breakdown.hat_strength = first_set(museum, "hat_strength", "planner_traditional_strength")
+    breakdown.historical_context_score = first_set(museum, "historical_context_score", "planner_historical_context")
+    breakdown.eca_score = first_set(museum, "eca_score", "planner_exhibition_advantage")
 
     imp = breakdown.impressionist_strength
     mod = breakdown.modern_contemporary_strength

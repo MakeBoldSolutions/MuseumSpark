@@ -1,7 +1,7 @@
 {
   "state": "Nebraska",
   "state_code": "NE",
-  "last_updated": "2026-01-16T20:07:00.687245+00:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ne-unknown-kregel-windmill-factory-museum",
@@ -153,7 +153,7 @@
       "alternate_names": null,
       "website": "http://www.norfolkartscenter.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "305 N 5th St, Norfolk, NE 68701, USA",
       "address_line2": null,
       "postal_code": "68701",
@@ -201,18 +201,16 @@
       "notes": null,
       "city_tier": 3,
       "is_scoreable": false,
-      "content_summary": "The Norfolk Arts Center is a must-visit destination for art lovers and those interested in the unique intersection of rural life and artistic expression. As the nation’s only exclusively agrarian art museum, it showcases exceptional exhibitions that celebrate the beauty and complexities of farming and rural culture.",
-      "content_description": "**Norfolk Arts Center** stands out as a treasure trove dedicated entirely to agrarian art, making it a distinctive landmark in the art world. Here, visitors are invited to explore an array of *artistic expressions* that reflect both historical and contemporary themes related to rural life and farming. The museum's exhibitions are thoughtfully curated, often highlighting the intricate relationship between art and the agrarian lifestyle. Each piece serves not only as a work of art but as a narrative that tells the stories of the land and the people who work it. Artists from various backgrounds contribute their unique perspectives, ensuring that every visit brings a fresh experience to viewers.  <br><br>  In addition to its engaging exhibitions, **Norfolk Arts Center** hosts a variety of educational events, including artist talks, panel discussions, and workshops. These programs foster a deeper understanding of the *cultural significance* of agrarian art and encourage interaction between visitors and artists. The museum’s architecture complements its mission, providing a welcoming space that invites reflection and dialogue. Whether you're an art aficionado or simply curious about the stories behind rural landscapes, a visit to this unique museum promises an enriching experience.  <br><br>  Furthermore, the center's commitment to preserving and promoting the heritage of rural culture adds an invaluable dimension to its offerings. It’s not just about viewing art; it’s about understanding the *context* that shapes it, making your visit to the **Norfolk Arts Center** an inspiring journey into the heart of agrarian life.",
+      "content_summary": "The Norfolk Arts Center brings visual arts, performances and classes to northeast Nebraska.",
+      "content_description": "The **Norfolk Arts Center** was founded in 1978. It has two gallery spaces with exhibits in all media, from historic to contemporary, and hosts stage shows, workshops and classes for young people and adults.",
       "content_highlights": [
-        "The nation's only exclusively agrarian art museum",
-        "Rotating exhibitions that highlight both heritage and current themes in rural life",
-        "Educational programs including artist talks, workshops, and panel discussions",
-        "A rich collection that illustrates the beauty and challenges of farming",
-        "A welcoming architectural space that encourages visitor interaction"
+        "Exhibits in all media",
+        "Stage shows and family events",
+        "Classes and workshops for all ages"
       ],
-      "content_generated_at": "2026-01-25T02:43:57Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "phone": "(402) 371-7199",
       "website_google": "https://norfolkartscenter.org/",
       "business_status": "OPERATIONAL",
@@ -1046,5 +1044,5 @@
       "google_reviews_count": 2853
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

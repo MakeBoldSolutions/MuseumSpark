@@ -125,27 +125,16 @@ def is_art_museum(museum: dict[str, Any]) -> bool:
 
 
 def load_museum_cache(museum_id: str, state_code: str, cache_type: str) -> Optional[dict]:
-    """Load cached data for a museum."""
-    # Find museum cache directory
-    state_dir = STATES_DIR.parent / "states" / state_code
-    if not state_dir.exists():
+    """Load this museum's own cached data, or None. Never falls back to another museum's cache."""
+    if not museum_id:
         return None
-    
-    # Find museum directory (hash-based)
-    museum_hash = museum_id.replace("usa-", "").replace(f"-{state_code.lower()}-", "-").replace("-", "_")
-    
-    for museum_dir in state_dir.iterdir():
-        if not museum_dir.is_dir() or museum_dir.name.startswith("_"):
-            continue
-        
-        cache_file = museum_dir / "cache" / f"{cache_type}.json"
-        if cache_file.exists():
-            try:
-                return load_json(cache_file)
-            except Exception:
-                continue
-    
-    return None
+    cache_file = STATES_DIR / state_code / museum_id / "cache" / f"{cache_type}.json"
+    if not cache_file.exists():
+        return None
+    try:
+        return load_json(cache_file)
+    except (OSError, ValueError):
+        return None
 
 
 def build_context(museum: dict[str, Any], state_code: str) -> str:

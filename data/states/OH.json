@@ -1,7 +1,7 @@
 {
   "state": "Ohio",
   "state_code": "OH",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-oh-unknown-akron-art-museum",
@@ -3483,7 +3483,7 @@
       "alternate_names": null,
       "website": "http://www.wrhs.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "10825 East Blvd, Cleveland, OH 44106, USA",
       "address_line2": null,
       "postal_code": "44106",
@@ -3532,7 +3532,7 @@
       "phone": "(216) 721-5722",
       "is_scoreable": false,
       "content_summary": "The Western Reserve Historical Society is a treasure trove of Cleveland's rich history and cultural heritage, offering visitors an immersive experience that includes unique exhibits and collections. With its engaging programs and historical artifacts, it’s a must-visit for anyone interested in the stories that shaped this vibrant region.",
-      "content_description": "**Western Reserve Historical Society** stands as a cornerstone of Cleveland's identity, providing insight into the region's storied past. Visitors are invited to explore diverse collections that encompass everything from local history to notable artworks, making it a significant *historic preservation* center. The museum's commitment to uncovering and sharing Cleveland's history gives guests a unique opportunity to connect with the fabric of the community through various exhibits and programs crafted for all ages.  With its engaging storytelling approach, the museum transforms artifacts into narratives that resonate with visitors, allowing them to walk the streets of history.  *  *  *    *   *  *  *  *   *  *  *  *  * **Architecturally**, the museum offers a remarkable backdrop, harmonizing modern design with historical elements that speak to the evolution of the region. Guests can explore the various exhibits, including preserved homes and historical buildings that transport them to different eras. The unique blend of educational resources and cultural programming makes every visit an enlightening experience.  *  *  *    *   *  *  *  *   *  *  *  *  *  *  *  Among the highlights are rotating exhibits that feature significant artifacts reflecting the area's growth, including memorabilia from Cleveland's industrial age and cultural milestones. The museum also hosts interactive workshops and special events, bringing the history alive through community involvement. Whether you're a history buff or merely curious, **Western Reserve Historical Society** promises an enriching visit that will leave you with a deeper appreciation for Cleveland’s heritage.",
+      "content_description": "**Western Reserve Historical Society** stands as a cornerstone of Cleveland's identity, providing insight into the region's storied past. Visitors are invited to explore diverse collections that encompass everything from local history to notable artworks, making it a significant *historic preservation* center. The museum's commitment to uncovering and sharing Cleveland's history gives guests a unique opportunity to connect with the fabric of the community through various exhibits and programs crafted for all ages.  With its engaging storytelling approach, the museum transforms artifacts into narratives that resonate with visitors, allowing them to walk the streets of history.\n\nArchitecturally, the museum offers a remarkable backdrop, harmonizing modern design with historical elements that speak to the evolution of the region. Guests can explore the various exhibits, including preserved homes and historical buildings that transport them to different eras. The unique blend of educational resources and cultural programming makes every visit an enlightening experience.\n\nAmong the highlights are rotating exhibits that feature significant artifacts reflecting the area's growth, including memorabilia from Cleveland's industrial age and cultural milestones. The museum also hosts interactive workshops and special events, bringing the history alive through community involvement. Whether you're a history buff or merely curious, **Western Reserve Historical Society** promises an enriching visit that will leave you with a deeper appreciation for Cleveland’s heritage.",
       "content_highlights": [
         "Extensive collections covering local history and cultural heritage",
         "Preserved historic homes and buildings representing different eras",
@@ -5002,7 +5002,7 @@
       "alternate_names": null,
       "website": "http://www.miamioh.edu/artmuseum",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "801 S Patterson Ave, Oxford, OH 45056, USA",
       "address_line2": null,
       "postal_code": "45056",
@@ -5054,18 +5054,16 @@
       "city_tier": 3,
       "phone": "(513) 529-2232",
       "is_scoreable": true,
-      "content_summary": "On Miami University’s leafy Oxford campus, the Miami University Art Museum (Kennedy Museum of Art) is a rewarding stop for art lovers who enjoy close looking and thoughtful curation. Expect an intimate museum experience with rotating exhibitions that connect global art ideas to regional stories, plus a strong educational mission that makes gallery visits feel lively and accessible. It’s especially appealing if you like campus museums: easy to navigate, intellectually focused, and ideal for pairing with a stroll through a classic Midwestern college town.",
-      "content_description": "Set within Miami University in Oxford, Ohio, the **Miami University Art Museum (Kennedy Museum of Art)** functions as a true campus cultural hub—part teaching museum, part community gallery, and part quiet retreat for looking closely. Rather than overwhelming you with endless rooms, it offers a concentrated visit where exhibitions are designed to spark curiosity and conversation, often pairing historical context with contemporary relevance.\n\nFor art travelers, the museum’s greatest pleasure is its **rotation-driven program**: you’re likely to encounter a carefully framed mix of media—painting, prints, photography, ceramics, and design—presented with interpretive clarity. With a **strong regional focus**, the museum is a smart place to see how local and Midwestern narratives intersect with broader currents of *modernism*, *contemporary practice*, and craft traditions. The curatorial approach is competent and visitor-friendly, with labels and programming that help both newcomers and seasoned enthusiasts make deeper connections.\n\nArchitecturally, campus museums like this reward a slower pace: expect an environment built for study and sustained viewing—good lighting, manageable sightlines, and a welcoming scale. The visitor experience is ideal for travelers who prefer **quality over quantity**: arrive for an hour, leave with a handful of discoveries, and continue your day through Oxford’s walkable streets, cafes, and collegiate greens—making the museum an easy, enriching anchor for a weekend itinerary.",
+      "content_summary": "The Richard and Carole Cocks Art Museum at Miami University in Oxford, Ohio has more than 17,500 artworks. It is closed for renovation until fall 2027.",
+      "content_description": "The museum, formerly the Miami University Art Museum, was completed in 1978 and has five galleries. It stands in a three-acre sculpture park.\n\nIt is closed for renovation and expects to reopen in fall 2027, so check its website before you plan a visit.",
       "content_highlights": [
-        "Campus-based art museum experience—focused, approachable galleries ideal for close looking",
-        "Rotating exhibitions that keep repeat visits fresh and emphasize interpretation and context",
-        "Strong regional collecting and storytelling, connecting Midwestern art histories to wider themes",
-        "Education-forward programming that creates an engaged, conversation-friendly gallery atmosphere",
-        "A calm, study-oriented architectural setting—manageable scale, good viewing conditions, easy navigation"
+        "A collection of more than 17,500 artworks",
+        "A three-acre sculpture park",
+        "Five galleries of changing exhibitions"
       ],
-      "content_generated_at": "2026-01-25T03:14:49Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 2,
       "collection_based_strength": 3,
@@ -5377,5 +5375,5 @@
       "google_reviews_count": 432
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

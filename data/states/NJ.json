@@ -1,7 +1,7 @@
 {
   "state": "New Jersey",
   "state_code": "NJ",
-  "last_updated": "2026-01-16T20:07:00.705467+00:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-nj-unknown-battleship-new-jersey-museum-memorial",
@@ -736,7 +736,7 @@
       "alternate_names": null,
       "website": "http://www.statemuseum.nj.gov/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "205 W State St, Trenton, NJ 08608, USA",
       "address_line2": null,
       "postal_code": "08608",
@@ -866,7 +866,7 @@
       "google_reviews_count": 998,
       "is_scoreable": false,
       "content_summary": "The **New Jersey State Museum** offers a rich tapestry of history, art, and natural science that reflects the Garden State's diverse heritage. With striking exhibitions that invite visitors to discover the stories woven into New Jersey's past, this museum stands as a testament to the state's unique cultural identity. From ancient artifacts to contemporary art, every corner encourages exploration and discovery.",
-      "content_description": "**New Jersey State Museum** is an extraordinary destination in Trenton, where visitors can immerse themselves in the vibrant history and rich cultural narratives of the state. The museum’s architecture itself is a nod to the grandeur of its historical collections, creating a perfect backdrop for the treasures housed within. From *prehistoric fossils* to *artistic treasures*, the museum showcases the dynamic interplay of New Jersey's natural and cultural heritage, making it a must-visit for anyone intrigued by history or the arts. This general museum is dedicated to both educating and inspiring, with rotating exhibitions that often spotlight local artists and themes, encouraging a deep connection to the community.                        * In addition to its extensive art collection, which features both historic and contemporary works, the museum also boasts an impressively curated array of artifacts from New Jersey's indigenous peoples to the present day. Each display invites a journey through time, allowing visitors to trace the development of art and culture in the region. The interactive exhibits provide an engaging experience, with opportunities for hands-on learning and participation that cater to all ages. * Ultimately, a visit to the **New Jersey State Museum** is not just about observation; it's about connection — between people, past and present, and their ever-evolving stories.*  * Every visit promises something new, with ongoing educational programs and events that continue to enrich the community's understanding of its own heritage.",
+      "content_description": "**New Jersey State Museum** is an extraordinary destination in Trenton, where visitors can immerse themselves in the vibrant history and rich cultural narratives of the state. The museum’s architecture itself is a nod to the grandeur of its historical collections, creating a perfect backdrop for the treasures housed within. From *prehistoric fossils* to *artistic treasures*, the museum showcases the dynamic interplay of New Jersey's natural and cultural heritage, making it a must-visit for anyone intrigued by history or the arts. This general museum is dedicated to both educating and inspiring, with rotating exhibitions that often spotlight local artists and themes, encouraging a deep connection to the community.\n\nIn addition to its extensive art collection, which features both historic and contemporary works, the museum also boasts an impressively curated array of artifacts from New Jersey's indigenous peoples to the present day. Each display invites a journey through time, allowing visitors to trace the development of art and culture in the region. The interactive exhibits provide an engaging experience, with opportunities for hands-on learning and participation that cater to all ages. * Ultimately, a visit to the **New Jersey State Museum** is not just about observation; it's about connection — between people, past and present, and their ever-evolving stories.*  * Every visit promises something new, with ongoing educational programs and events that continue to enrich the community's understanding of its own heritage.",
       "content_highlights": [
         "Extensive collection of New Jersey's natural history artifacts",
         "Interactive exhibits that engage visitors of all ages",
@@ -2871,5 +2871,5 @@
       "google_reviews_count": 34
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

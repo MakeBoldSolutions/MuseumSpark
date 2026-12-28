@@ -1,7 +1,7 @@
 {
   "state": "Massachusetts",
   "state_code": "MA",
-  "last_updated": "2026-12-28T19:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ma-unknown-arlington-historical-society-museum-jason-russell-house",
@@ -198,7 +198,7 @@
       "alternate_names": null,
       "website": "http://www.beverlyhistory.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "117 Cabot St, Beverly, MA 01915, USA",
       "address_line2": null,
       "postal_code": "01915",
@@ -308,7 +308,7 @@
       "google_reviews_count": 10,
       "is_scoreable": false,
       "content_summary": "The **Beverly Historical Society** invites visitors to journey through time, showcasing the rich heritage of Beverly. With its unique commitment to historic preservation, this museum offers a fascinating glimpse into local history through captivating exhibits and engaging community events. Don’t miss the chance to discover Beverly's storied past and architectural treasures.",
-      "content_description": "**Beverly Historical Society** stands as a beacon of local heritage, dedicated to preserving the annals of Beverly's fascinating history. Nestled in a historic building itself, the Society invites visitors to explore a treasure trove of artifacts and stories that reveal the evolution of this charming community. It houses exhibits that delve into significant moments in Beverly's past, from *colonial times* through to the present day, emphasizing its role in *American history* and *cultural development* in New England. Visitors will find interactive displays and thoughtfully curated collections that provide a hands-on experience with history, making it accessible and engaging for all ages.     **   **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  *  *  *  *  **  **  *  *  *    *  *  *  *  **  **  *  *  *  **  **  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *   *  **  **  *  *  *  **  **  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  *  **  **  *  *  *  **  **  *  *  *  **  *  *  *  *  **  *  *  *  *  *  **  *  *  *  **  **  *  *  *    *     ***  **  **  *   *  **  **  *  *  *  **  **  *  *  *  **  **  *  *  *  **  **  *  *  *  **  **  *  *  **  *  *  *  *  **  *  *  *  *  **  *  *  *  *  **  * Classes  到 Classes  到 Classes  到 Classes  到 Classes  到 Classes  到 Classes  到 Classes  到 Classes  到 Classes **   **  *  *  **  *  *  *  *  *  **  **   *  ***  *** ****  ***  ***   **  **  *   **  ** 　** ** **  *  * *  * *  * * * *  *  *  * *  *  *  *  *  *  *  * *  * *  *  *  *  *  ** * * ** 　 ** 　 **  ==・====  ഇത്  ==**  ** *   *^-* *== *==   ราย ** ** *  ***** *** *前一個   ** ** *======== * = ^===*****== * Baseline  ===  * ** *  ** ** * * * =Ruby= **=====**==== =============== ========== ** ** **  **   ** *  *  **  =温  ==**  ** * * Decimal  圓 ** ** **  ==  =============  ** ** ** **** 　 すれ違う** ====== ** = ===== *日  ===  *  *  ===  *  ** * 萬 **====== ** ==  効  ＝＝ * *  === **  === * *  * **  == .** 　** =  === *  === ***** **  =  *  *  *  ** ====== **==** ＝＝ ** * ेटो  ***=====   * *  ==/** ** ==**  *==* * *  *======= =*  =* =======      *** =======  * *  =   == = = *===========  ====$ ***  ==* **  = * *  ***  **  ** ** *======= ======== ====== * === Optimization **  = ***  *  * * ** ====== ==== ====  * .==.*  ** * ***  *****  ===  * = *  ===* ** = * * * ** =  ** =  ** *  † (*  *  *  * ==  == *= * Calabozos *====== =(={[ *====== * ******** ) **** * **  =($",
+      "content_description": "**Beverly Historical Society** stands as a beacon of local heritage, dedicated to preserving the annals of Beverly's fascinating history. Nestled in a historic building itself, the Society invites visitors to explore a treasure trove of artifacts and stories that reveal the evolution of this charming community. It houses exhibits that delve into significant moments in Beverly's past, from *colonial times* through to the present day, emphasizing its role in *American history* and *cultural development* in New England. Visitors will find interactive displays and thoughtfully curated collections that provide a hands-on experience with history, making it accessible and engaging for all ages.",
       "content_highlights": [],
       "content_generated_at": "2026-01-25T02:12:56Z",
       "content_model": "gpt-4o-mini",
@@ -7907,5 +7907,5 @@
       "google_reviews_count": 179
     }
   ],
-  "updated_at": "2026-12-28T19:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

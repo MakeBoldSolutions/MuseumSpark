@@ -1,7 +1,7 @@
 {
   "state": "South Carolina",
   "state_code": "SC",
-  "last_updated": "2026-01-16T20:07:00.778338+00:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-sc-unknown-columbia-museum-of-art",
@@ -164,7 +164,7 @@
       "alternate_names": null,
       "website": "http://chmuseums.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "4621 Mt Gallant Rd, Rock Hill, SC 29732, USA",
       "address_line2": null,
       "postal_code": "29732",
@@ -214,18 +214,14 @@
       "city_tier": 3,
       "phone": "(803) 329-2121",
       "is_scoreable": false,
-      "content_summary": "The **Culture & Heritage Museums** in York County offer a captivating glimpse into the region's rich history across 14 beautiful acres of gardens. Visitors can explore a unique living collection and engage with informative wayside signs that illustrate the stories behind various historical sites. It's a perfect blend of nature and history, making it a must-visit destination for culture enthusiasts.",
-      "content_description": "**Culture & Heritage Museums** invites you to step into the heart of York County’s storied past. Spanning 14 scenic acres, this history museum features a stunning collection of gardens, where visitors can meander through meticulously maintained paths and discover the natural splendor of the region. The gardens are not only a feast for the eyes but also serve as living history sites, each with wayside signs that share the fascinating stories of the land and its heritage. This immersive experience allows guests to connect with the environment while gaining insights into the preservation efforts that keep these stories alive.  \n\nInside the museum, you'll find an intriguing array of cultural exhibits that highlight the diverse history and traditions that have shaped York County. From artifacts that reflect early settlement life to displays showcasing the impact of industry and agriculture, every corner offers a unique narrative waiting to be uncovered. The architecture itself is a testament to the era it represents, featuring *colonial influences*, *Victorian touches*, and *modern adaptations* serving as backdrops to the rich collections. Whether you’re wandering through the lush gardens or exploring the diverse exhibits within the museum's walls, your visit promises an enriching journey through time—one that fosters a deep appreciation for both the cultural heritage and natural beauty of this remarkable region.",
+      "content_summary": "Culture & Heritage Museums is a group of museums and historic sites in York County, South Carolina.",
+      "content_description": "**Culture & Heritage Museums**, based in Rock Hill, presents the history and culture of York County. Check its website to see which sites are open and what is on view.",
       "content_highlights": [
-        "14 acres of beautifully maintained gardens open to the public",
-        "Informative wayside signs detailing historical significance",
-        "Living collection that showcases local heritage efforts",
-        "Diverse exhibits covering early settlement to industrial history",
-        "Stunning architecture reflecting various historical styles"
+        "History and culture of York County, South Carolina"
       ],
-      "content_generated_at": "2026-01-25T03:29:42Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "http://chmuseums.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -315,7 +311,7 @@
       "alternate_names": null,
       "website": "http://www.fortmillhistorymuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "107 Clebourne St, Fort Mill, SC 29715, USA",
       "address_line2": null,
       "postal_code": "29715",
@@ -366,12 +362,10 @@
       "phone": "(803) 802-3646",
       "is_scoreable": false,
       "content_summary": "Discover the rich tapestry of Fort Mill's history at the **Fort Mill History Museum**. Dive into interactive exhibits and immersive displays that bring the past to life, making it a must-visit for history buffs and curious travelers alike.",
-      "content_description": "**Fort Mill History Museum** serves as a captivating gateway into the historical narrative of Fort Mill, South Carolina. Nestled amid picturesque surroundings, this museum takes visitors on a journey through the town’s storied past, from its rich textile roots to the pivotal role it played in the local Civil War developments. With a focus on preserving and sharing the town's heritage, the museum offers a collection of exhibits that engage all ages, ensuring that history doesn't just educate but inspires as well. Visitors are invited to explore artifacts, photographs, and documents that bring to life the stories of the people who shaped this vibrant community.  \n\nThe architectural charm of **Fort Mill History Museum** itself tells a story. Housed in a historic building that reflects the locality’s character, the museum intricately blends historical preservation with innovative exhibit design. With enlightening wayside signs throughout its 14 acres, the museum grounds encourage outdoor exploration, allowing guests to soak in the scenic beauty while learning about significant events and the preservation efforts undertaken by Historic Columbia. As you wander through and partake in interactive displays, a sense of community pride and connection to the past unfurls, making each visit not only educational but emotionally resonant.",
+      "content_description": "**Fort Mill History Museum** serves as a captivating gateway into the historical narrative of Fort Mill, South Carolina. Nestled amid picturesque surroundings, this museum takes visitors on a journey through the town’s storied past, from its rich textile roots to the pivotal role it played in the local Civil War developments. With a focus on preserving and sharing the town's heritage, the museum offers a collection of exhibits that engage all ages, ensuring that history doesn't just educate but inspires as well. Visitors are invited to explore artifacts, photographs, and documents that bring to life the stories of the people who shaped this vibrant community. \n\nThe architectural charm of **Fort Mill History Museum** itself tells a story. Housed in a historic building that reflects the locality’s character, the museum intricately blends historical preservation with innovative exhibit design. As you wander through and partake in interactive displays, a sense of community pride and connection to the past unfurls, making each visit not only educational but emotionally resonant.",
       "content_highlights": [
         "Interactive exhibits showcasing Fort Mill's textile industry",
         "Preserved artifacts from the local Civil War history",
-        "Engaging wayside signs throughout the museum grounds",
-        "Beautifully landscaped gardens open to the public",
         "Family-friendly activities that make history accessible"
       ],
       "content_generated_at": "2026-01-25T03:29:47Z",
@@ -587,7 +581,7 @@
       "alternate_names": null,
       "website": "https://schistory.org/museum/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "100 Meeting St, Charleston, SC 29401, USA",
       "address_line2": null,
       "postal_code": "29401",
@@ -635,18 +629,16 @@
       "city_tier": 3,
       "phone": "(843) 723-3225",
       "is_scoreable": false,
-      "content_summary": "The South Carolina Historical Society Museum in Charleston is a captivating destination for history lovers. With its stunning collections and tranquil gardens, it offers a vivid glimpse into South Carolina's rich heritage and preservation efforts, making it a must-visit for anyone exploring the state's past.",
-      "content_description": "**The South Carolina Historical Society Museum** serves as a beacon of historical preservation in the charming city of Charleston. Nestled within 14 acres of beautifully maintained gardens, this museum invites visitors to embark on a journey through time, uncovering the storied past of America's Palmetto State. The grounds are adorned with wayside signs that illuminate key historical moments and the ongoing efforts to safeguard South Carolina's cultural legacy. This gentle blend of nature and history creates an experience that is both educational and serene.  \n\nThe museum's collection is captivating, featuring artifacts that span centuries of South Carolina's history. From colonial documents to modern memorabilia, each piece tells a story of the people and events that shaped the state. The architecture of the museum itself reflects the style of the eras it showcases, providing a visual feast that enhances the narrative of the exhibitions. Visitors can delve into various exhibits and appreciate the craftsmanship of the artifacts alongside the lush backdrop of gardens that change with the seasons. Exploring this unique space is not just about viewing history; it’s about feeling connected to it through its preservation efforts and the natural beauty surrounding you.",
+      "content_summary": "The South Carolina Historical Society Museum in Charleston shares stories from the state’s oldest and largest private historical archive.",
+      "content_description": "The **South Carolina Historical Society** was founded in 1855 to preserve the state’s history. It holds books, letters, journals, maps, drawings and photographs about South Carolina, and its museum shares this history with the public.",
       "content_highlights": [
-        "Stunning 14 acres of gardens open to the public",
-        "Informative wayside signs detailing preservation efforts",
-        "Vast collection of historical artifacts spanning centuries",
-        "Architectural beauty reflecting South Carolina's history",
-        "Serene environment for relaxed exploration and learning"
+        "Stories from South Carolina’s history",
+        "A society founded in 1855",
+        "Letters, maps, drawings and photographs"
       ],
-      "content_generated_at": "2026-01-25T03:30:01Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "http://www.schistory.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -726,7 +718,7 @@
       "alternate_names": null,
       "website": "http://www.scmuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "301 Gervais St, Columbia, SC 29201, USA",
       "address_line2": null,
       "postal_code": "29201",
@@ -777,12 +769,11 @@
       "phone": "(803) 898-4921",
       "is_scoreable": false,
       "content_summary": "The **South Carolina State Museum** is a cultural treasure trove located in Columbia, offering a captivating exploration of the state's history, art, and science. With its diverse collections and engaging exhibits, this museum provides a unique opportunity for visitors to discover the rich heritage and natural wonders of South Carolina all under one roof.",
-      "content_description": "**South Carolina State Museum** stands as a beacon of heritage and learning, nestled in the heart of Columbia. Spanning **four floors** and featuring **art, history, natural history**, and **science exhibits**, this museum is the largest in the state, making it a must-visit destination for anyone looking to immerse themselves in the diverse narratives that shape South Carolina. From *Native American artifacts* to **historic artifacts** of the American Revolution, each exhibit offers a glimpse into the rich past of the Palmetto State. The museum's dedication to preserving and interpreting these stories makes it an important educational institution for residents and travelers alike.  Additionally, the stunning **restoration of the historic Columbia Mill** adds to the museum's charm and visual appeal.  Visitors can marvel at this architectural gem as they explore the collections within.  Beyond the exhibits, the museum also hosts special programs, workshops, and events that invite community engagement and enrich the visitor experience.  Whether you're interested in the region's *ecological diversity* or the vibrant *artistic movements* that have flourished here, there's something for everyone at the **South Carolina State Museum**.  Don't forget to take advantage of the beautifully landscaped **gardens spanning 14 acres**, offering serene spots for reflection and a chance to appreciate the natural beauty surrounding the museum.  A visit here is not just about viewing exhibits; it's an invitation to connect with the essence of South Carolina and its spirited past.  Experience history, immerse yourself in art, and find inspiration in the stories waiting to be discovered.  ",
+      "content_description": "**South Carolina State Museum** stands as a beacon of heritage and learning, nestled in the heart of Columbia. Spanning **four floors** and featuring **art, history, natural history**, and **science exhibits**, this museum is the largest in the state, making it a must-visit destination for anyone looking to immerse themselves in the diverse narratives that shape South Carolina. From *Native American artifacts* to **historic artifacts** of the American Revolution, each exhibit offers a glimpse into the rich past of the Palmetto State. The museum's dedication to preserving and interpreting these stories makes it an important educational institution for residents and travelers alike. Additionally, the stunning **restoration of the historic Columbia Mill** adds to the museum's charm and visual appeal. Visitors can marvel at this architectural gem as they explore the collections within. Beyond the exhibits, the museum also hosts special programs, workshops, and events that invite community engagement and enrich the visitor experience. Whether you're interested in the region's *ecological diversity* or the vibrant *artistic movements* that have flourished here, there's something for everyone at the **South Carolina State Museum**. A visit here is not just about viewing exhibits; it's an invitation to connect with the essence of South Carolina and its spirited past. Experience history, immerse yourself in art, and find inspiration in the stories waiting to be discovered.",
       "content_highlights": [
         "Largest collection of historical artifacts in South Carolina",
         "Engaging science and natural history exhibits",
         "Restored historic Columbia Mill showcased within the museum",
-        "14 acres of beautifully landscaped gardens",
         "Dynamic programs and community events throughout the year"
       ],
       "content_generated_at": "2026-01-25T03:30:10Z",
@@ -877,7 +868,7 @@
       "alternate_names": null,
       "website": "https://sumtergallery.com/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "200 Hasel St, Sumter, SC 29150, USA",
       "address_line2": null,
       "postal_code": "29150",
@@ -928,7 +919,7 @@
       "phone": "(803) 775-0543",
       "is_scoreable": false,
       "content_summary": "The **Sumter County Gallery of Art** is a hidden gem for history enthusiasts and art lovers alike. Nestled in Sumter, South Carolina, this museum presents a unique blend of local heritage and artistic expression, encouraging visitors to explore a thoughtfully curated collection that connects the past with the present.",
-      "content_description": "**Sumter County Gallery of Art** invites visitors to embark on a captivating journey through time, showcasing the rich historical narrative of Sumter and its surrounding area. The gallery is not just a museum; it’s a bridge connecting the stories of diverse eras through stunning *artistic* installations and compelling exhibits. From regional artwork to historical artifacts, each piece has been thoughtfully selected to reflect the vibrant cultural tapestry of the region. The museum offers a space where visitors can discover the impact of local artists and historical figures on the broader canvas of South Carolina's art scene. Throughout the gallery, guests will find opportunities to engage with both contemporary and historical contexts, making each visit unique and enlightening.  Often rotating exhibitions ensure there’s always something new to discover, while wayside signs and informative placards deepen the learning experience.  The ambiance is inviting; taking a leisurely stroll through the exhibits offers a chance for reflection and inspiration, ideal for art aficionados and casual visitors alike.  Moreover, the gallery often hosts events such as workshops, talks, and community gatherings, fostering a friendly atmosphere where creativity flourishes.  Whether you are an art lover seeking fresh inspiration or a history buff hungry for local stories, the **Sumter County Gallery of Art** promises a rewarding experience that highlights the beauty of cultural heritage.  For an enriching afternoon, uncover the treasures of this charming locale and enjoy a moment of connection with the artistry that embodies Sumter’s soul.",
+      "content_description": "**Sumter County Gallery of Art** invites visitors to embark on a captivating journey through time, showcasing the rich historical narrative of Sumter and its surrounding area. The gallery is not just a museum; it’s a bridge connecting the stories of diverse eras through stunning *artistic* installations and compelling exhibits. From regional artwork to historical artifacts, each piece has been thoughtfully selected to reflect the vibrant cultural tapestry of the region. The museum offers a space where visitors can discover the impact of local artists and historical figures on the broader canvas of South Carolina's art scene. Throughout the gallery, guests will find opportunities to engage with both contemporary and historical contexts, making each visit unique and enlightening. The ambiance is inviting; taking a leisurely stroll through the exhibits offers a chance for reflection and inspiration, ideal for art aficionados and casual visitors alike. Moreover, the gallery often hosts events such as workshops, talks, and community gatherings, fostering a friendly atmosphere where creativity flourishes. Whether you are an art lover seeking fresh inspiration or a history buff hungry for local stories, the **Sumter County Gallery of Art** promises a rewarding experience that highlights the beauty of cultural heritage. For an enriching afternoon, uncover the treasures of this charming locale and enjoy a moment of connection with the artistry that embodies Sumter’s soul.",
       "content_highlights": [
         "Diverse collection of local artwork reflecting regional history",
         "Engaging rotating exhibitions featuring contemporary artists",
@@ -1018,7 +1009,7 @@
       "alternate_names": null,
       "website": "http://www.sumtercountymuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "122 N Washington St Suite A, Sumter, SC 29150, USA",
       "address_line2": null,
       "postal_code": "29150",
@@ -1069,7 +1060,7 @@
       "phone": "(803) 775-0908",
       "is_scoreable": false,
       "content_summary": "The Sumter County Museum offers an immersive experience into the rich history and culture of Sumter, South Carolina. With engaging exhibits, beautiful gardens, and hands-on activities, this museum is a treasure trove for history enthusiasts and families alike, making it a must-visit on your next trip.",
-      "content_description": "**Sumter County Museum** serves as a vibrant gateway into the heart of South Carolina's history. Nestled in a picturesque landscape, it stands out as a center of learning, exploration, and cultural heritage. Visitors will find themselves captivated by the museum's curated exhibits that highlight crucial aspects of local history, including the region's role in the Civil War, its agricultural roots, and the colorful narratives of its diverse inhabitants. The museum's layout encourages exploration, making it as much a journey through time as it is a collection of artifacts.  \n\nThe *architecture* of the museum itself is a blend of historical charm and modern design, providing a backdrop that complements the story it tells. With interactive exhibits, living history demonstrations, and special events, visitors will not only observe but also engage with the past. The museum's outdoor gardens—spanning 14 acres—add to the enchanting experience, allowing guests to stroll through lush paths and discover wayside signs that unravel the history of the land and its preservation efforts. Furthermore, the inclusion of community events fosters a sense of connection to Sumter, making each visit unique. Don't miss the chance to uncover the hidden gems of **Sumter County Museum**!  \n",
+      "content_description": "**Sumter County Museum** serves as a vibrant gateway into the heart of South Carolina's history. Nestled in a picturesque landscape, it stands out as a center of learning, exploration, and cultural heritage. Visitors will find themselves captivated by the museum's curated exhibits that highlight crucial aspects of local history, including the region's role in the Civil War, its agricultural roots, and the colorful narratives of its diverse inhabitants. The museum's layout encourages exploration, making it as much a journey through time as it is a collection of artifacts. \n\nThe *architecture* of the museum itself is a blend of historical charm and modern design, providing a backdrop that complements the story it tells. With interactive exhibits, living history demonstrations, and special events, visitors will not only observe but also engage with the past. Furthermore, the inclusion of community events fosters a sense of connection to Sumter, making each visit unique. Don't miss the chance to uncover the hidden gems of **Sumter County Museum**!",
       "content_highlights": [
         "Engaging exhibits on local Civil War history",
         "Interactive experiences for families and children",
@@ -1139,7 +1130,7 @@
       "alternate_names": null,
       "website": "http://www.gibbesmuseum.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "135 Meeting St, Charleston, SC 29401, USA",
       "address_line2": null,
       "postal_code": "29401",
@@ -1187,18 +1178,16 @@
       "notes": null,
       "city_tier": 2,
       "is_scoreable": false,
-      "content_summary": "The Gibbs Museum of Art is a treasure nestled in the heart of Charleston, showcasing unparalleled collections of American art. With a focus on both historic and contemporary pieces, visitors can immerse themselves in the vibrant artistic narrative of the region. Unique exhibits, combined with the serene gardens, make this museum a must-visit for anyone exploring Charleston.",
-      "content_description": "**The Gibbs Museum of Art** represents a confluence of artistic expression and historical preservation, set amidst the charming backdrop of Charleston. Founded on the principles of cultivation and appreciation of American art, this museum houses a diverse collection that spans multiple centuries. Visitors will encounter stunning works that reflect the artistic evolution and cultural richness of the South, from traditional portraiture to innovative modern pieces that challenge perceptions and inspire dialogue. The curated collections include masterworks by renowned artists, American folk art, and pieces that highlight local Charleston narratives, making it a vital part of South Carolina's artistic heritage.  \n\nThe museum itself is an architectural gem that complements its collections beautifully. The historic building is surrounded by 14 acres of gardens, where winding paths lead you to breathtaking landscapes and tranquil spots for reflection. Visitors are encouraged to explore the outdoor installations and wayside signs that offer insights into both the art and the historical significance of this beautiful setting. Spend an afternoon leisurely wandering through galleries and gardens, immersing yourself in the stories behind the art and the environment that fostered such creativity. The **Gibbs Museum of Art** not only showcases art but invites individuals to engage with the history and natural beauty that Charleston offers.",
+      "content_summary": "The Gibbes Museum of Art in Charleston has more than 10,000 works, mainly American art with links to Charleston and the South.",
+      "content_description": "The **Gibbes Museum of Art** grew out of the Carolina Art Association, established in 1858. Its Beaux Arts building on Meeting Street, in the Charleston Historic District, opened in 1905 thanks to a gift from James Shoolbred Gibbes.",
       "content_highlights": [
-        "Diverse collections showcasing American art from various periods",
-        "Beautifully landscaped 14-acre garden for relaxation and exploration",
-        "Unique outdoor installations enhancing the visitor experience",
-        "Opportunities to learn about the history of the region through art",
-        "Engaging educational programs and exhibitions for all ages"
+        "More than 10,000 works of fine art",
+        "American art linked to Charleston and the South",
+        "A Beaux Arts building in the historic district"
       ],
-      "content_generated_at": "2026-01-25T03:30:33Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "phone": "(843) 722-2706",
       "website_google": "http://www.gibbesmuseum.org/",
       "business_status": "OPERATIONAL",
@@ -1970,5 +1959,5 @@
       "google_reviews_count": 640
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

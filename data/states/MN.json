@@ -1,7 +1,7 @@
 {
   "state": "Minnesota",
   "state_code": "MN",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-mn-unknown-american-swedish-institute",
@@ -1062,8 +1062,8 @@
       "tickets_url": "https://www.facebook.com/TheMuseumofRussianArt",
       "reservation_required": null,
       "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
+      "reputation": 2,
+      "collection_tier": 1,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -1071,15 +1071,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": "Not scored yet. An earlier score was removed because it described the Modern Art Museum of Yerevan.",
-      "score_last_verified": null,
+      "impressionist_strength": 0,
+      "modern_contemporary_strength": 3,
+      "primary_art": "Modern/Contemporary",
+      "historical_context_score": 3,
+      "priority_score": 11,
+      "scoring_version": "v3.1.T",
+      "scored_by": "assistant",
+      "score_notes": "About 13,000 items, from Soviet-era painting, posters and nonconformist art to folk art, lacquer and porcelain, with regular exhibitions on Russian history and culture.",
+      "score_last_verified": "2026-12-28",
       "data_sources": [
         "walker_reciprocal",
         "official_website",
@@ -1088,7 +1088,7 @@
         "llm_scoring",
         "google_places_api"
       ],
-      "confidence": 2,
+      "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Yerevan' from open data; MRD: computed city_tier=2 for Yerevan; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:12:07Z",
@@ -1096,23 +1096,22 @@
       "city_tier": 2,
       "phone": "(612) 821-9045",
       "is_scoreable": true,
-      "content_summary": "For art lovers in Yerevan, The Museum of Russian Art offers an intimate way to encounter the visual language of Russia—from academic traditions and realist storytelling to the moodier, more experimental currents of the 20th century. As a regional, modest-scale museum, it rewards close looking rather than crowds and spectacle: expect approachable galleries, a calm pace, and the pleasure of discovering lesser-known works and artists. It’s an appealing stop for travelers who want a focused, culturally resonant museum visit.",
-      "content_description": "**The Museum of Russian Art** in Yerevan is best approached as a concentrated encounter with Russian painting and graphic art—an opportunity to trace how artists shaped identity, history, and daily life through portraiture, landscape, and narrative scenes. In a city where museum-going often pairs naturally with café culture and strolling, its **human-scale galleries** encourage slow viewing: you can move from room to room without fatigue, returning to works that reward a second look in brushwork, tonal nuance, and composition.\n\nBecause public details can be limited and the collection is described as **modest**, the museum’s strength is the *curatorial focus* more than blockbuster scope. Visitors typically come away with a clearer sense of how Russian art balanced *academic training* and *realist observation*, and how later periods experimented with mood, form, and the printed image. For enthusiasts, the pleasure is in contrasts—between polished studio technique and more spontaneous handling, between public-facing themes and intimate studies.\n\nArchitecturally, expect a functional, gallery-forward setting where lighting and wall space matter more than monumentality. Practically, this is a museum you can pair with other Yerevan cultural stops, making it ideal for travelers building a day around Armenian and regional art histories. If you enjoy quieter museums—where the experience is about proximity to objects rather than spectacle—this visit feels refreshingly direct.",
+      "content_summary": "The Museum of Russian Art (TMORA) in Minneapolis collects and shows Russian art and culture, from folk craft to Soviet-era painting.",
+      "content_description": "**The Museum of Russian Art** opened to the public in 2002 and has been in its present home, a remodeled church in south Minneapolis, since 2005. It began with seven paintings given by its founders, Raymond and Susan Johnson.\n\nThe collection has grown to about 13,000 items, including paintings, Soviet posters, nonconformist art, porcelain figurines, lacquer boxes, samovars and nesting dolls. The museum also holds concerts, lectures and other events.",
       "content_highlights": [
-        "A focused, approachable introduction to Russian art traditions—ideal for close looking and comparison across styles",
-        "Human-scale galleries that support a calm, unrushed visit (easy to absorb in under 1–2 hours)",
-        "Works that emphasize portrait, landscape, and narrative scenes—strong for understanding realist storytelling",
-        "A regional museum atmosphere with fewer crowds, letting art lovers spend time with individual pieces",
-        "A convenient cultural stop to combine with broader Yerevan museum-hopping and city walking"
+        "Russian and Soviet-era painting",
+        "Soviet posters and nonconformist art",
+        "Lacquer boxes, porcelain, samovars and nesting dolls",
+        "A remodeled church building in south Minneapolis"
       ],
-      "content_generated_at": "2026-01-25T02:33:29Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "overall_quality_score": null,
-      "collection_based_strength": null,
-      "collection_based_pas": null,
-      "effective_pas": null,
-      "outcome_tier": null,
+      "collection_based_strength": 3,
+      "collection_based_pas": 3,
+      "effective_pas": 3,
+      "outcome_tier": "Regionally Important",
       "website_google": "https://tmora.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -1202,7 +1201,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 1064,
-      "primary_art_focus": null
+      "primary_art_focus": null,
+      "hat_strength": 3,
+      "eca_score": 3,
+      "reputation_level": "Regional",
+      "collection_level": "Strong"
     },
     {
       "museum_id": "usa-mn-unknown-tweed-museum-of-art",
@@ -1634,5 +1637,5 @@
       "google_reviews_count": 307
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

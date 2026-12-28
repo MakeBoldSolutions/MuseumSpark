@@ -1,7 +1,7 @@
 {
   "state": "New York",
   "state_code": "NY",
-  "last_updated": "2026-12-28T18:45:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ny-unknown-adirondack-experience",
@@ -2378,7 +2378,7 @@
       "alternate_names": null,
       "website": "http://guildhall.org/home.ihtml",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "158 Main St, East Hampton, NY 11937, USA",
       "address_line2": null,
       "postal_code": "11937",
@@ -2427,7 +2427,7 @@
       "city_tier": 3,
       "is_scoreable": false,
       "content_summary": "The **Guild Hall of East Hampton** is a must-visit for art lovers and cultural enthusiasts. With its rich history, diverse art collections, and commitment to showcasing the vibrancy of the East Hampton community, this museum offers a unique glimpse into the region's artistic heritage. Dive into a world of creativity and inspiration in a stunning setting that reflects the spirit of its surroundings.",
-      "content_description": "**Guild Hall of East Hampton** is not just a museum; it is a vibrant hub for culture, art, and community engagement nestled in the picturesque town of East Hampton. Established in 1931, this institution has become a cornerstone of artistic expression and cultural dialogue. Its **architecture**, a blend of classic New England style and contemporary elements, serves as a stunning backdrop for both the permanent collections and seasonal exhibitions that celebrate both established and emerging artists. Visitors are immediately captured by the warm ambiance and welcoming atmosphere that encourages exploration and curiosity.      *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * *  *  *  *  *  *  *  *  *  *  *  *  * *  *  * *  *  * * *　 *  *  *  *  * *  *  *  * * * *  *  * * * *  * * * *  * * *　 *  *  * * * *  * * * *  *  * *　  * * * *  *  *　　* * * * *   * * * * * *　  *  This museum houses an impressive collection that features works by iconic figures such as **Jackson Pollock** and **Childe Hassam**, reflecting the rich artistic legacy of the region and its influence on American art movements. Special exhibitions bring contemporary perspectives to the forefront, making each visit a fresh experience. The **Guild Hall's** commitment to education is also commendable, offering workshops, lectures, and community events designed to engage visitors of all ages and backgrounds.  * * * * * * * * * * * * * * * * * * *  Therefore, a visit to this remarkable museum not only allows for an appreciation of the arts but also fosters a deeper connection to the evolving tapestry of creativity that defines East Hampton. Whether you're an aficionado of fine arts or a casual visitor seeking inspiration, the **Guild Hall of East Hampton** promises an enriching experience that stays with you long after you've left its walls.",
+      "content_description": "**Guild Hall of East Hampton** is not just a museum; it is a vibrant hub for culture, art, and community engagement nestled in the picturesque town of East Hampton. Established in 1931, this institution has become a cornerstone of artistic expression and cultural dialogue. Its **architecture**, a blend of classic New England style and contemporary elements, serves as a stunning backdrop for both the permanent collections and seasonal exhibitions that celebrate both established and emerging artists. Visitors are immediately captured by the warm ambiance and welcoming atmosphere that encourages exploration and curiosity.\n\nThis museum houses an impressive collection that features works by iconic figures such as **Jackson Pollock** and **Childe Hassam**, reflecting the rich artistic legacy of the region and its influence on American art movements. Special exhibitions bring contemporary perspectives to the forefront, making each visit a fresh experience. The **Guild Hall's** commitment to education is also commendable, offering workshops, lectures, and community events designed to engage visitors of all ages and backgrounds.\n\nTherefore, a visit to this remarkable museum not only allows for an appreciation of the arts but also fosters a deeper connection to the evolving tapestry of creativity that defines East Hampton. Whether you're an aficionado of fine arts or a casual visitor seeking inspiration, the **Guild Hall of East Hampton** promises an enriching experience that stays with you long after you've left its walls.",
       "content_highlights": [
         "Permanent collection featuring works by Jackson Pollock",
         "Diverse rotating exhibitions showcasing contemporary artists",
@@ -6910,7 +6910,7 @@
       "alternate_names": null,
       "website": "http://www.hydecollection.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "161 Warren St, Glens Falls, NY 12801, USA",
       "address_line2": null,
       "postal_code": "12801",
@@ -6960,8 +6960,8 @@
       "city_tier": 3,
       "phone": "(518) 792-1761",
       "is_scoreable": false,
-      "content_summary": "The **Hyde Collection** in Glens Falls, New York, offers a captivating blend of fine art and historic home atmosphere, showcasing an impressive variety of artworks across centuries. Visitors can explore the intimate gallery rooms and experience an eclectic collection that includes masterpieces from European Masters to American artists, all within a beautifully preserved 19th-century mansion. This unique setting makes the **Hyde Collection** a must-visit destination for art lovers and history enthusiasts alike.",
-      "content_description": "**The Hyde Collection** is not just another art museum; it is a celebration of art and history intricately woven into the fabric of a stunningly preserved 19th-century mansion. Founded by the collector and philanthropist, Charlotte Hyde, it has evolved into a rich repository of over 4,000 works, featuring *European Masters*, *American Impressionists*, and contemporary pieces. Each room feels like a different chapter in art history, allowing visitors to discover the artistic lineage from the *Renaissance* to modernity. The tranquil surroundings invite a deeper appreciation of the art displayed while offering a snapshot of life during the 20th century, where the blend of personal collection and public exhibit allows for an intimate viewing experience.  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **",
+      "content_summary": "The **Hyde Collection** in Glens Falls, New York, offers a captivating blend of fine art and historic home atmosphere, showcasing an impressive variety of artworks across centuries. Visitors can explore the intimate gallery rooms and experience an eclectic collection that includes masterpieces from European Masters to American artists, all within a carefully preserved early 20th-century house. This unique setting makes the **Hyde Collection** a must-visit destination for art lovers and history enthusiasts alike.",
+      "content_description": "**The Hyde Collection** is not just another art museum; it is a celebration of art and history intricately woven into the fabric of a carefully preserved early 20th-century house. Founded by the collectors Louis and Charlotte Hyde, it has evolved into a rich repository of over 4,000 works, featuring *European Masters*, *American Impressionists*, and contemporary pieces. Each room feels like a different chapter in art history, allowing visitors to discover the artistic lineage from the *Renaissance* to modernity. The tranquil surroundings invite a deeper appreciation of the art displayed while offering a snapshot of life during the 20th century, where the blend of personal collection and public exhibit allows for an intimate viewing experience.",
       "content_highlights": [],
       "content_generated_at": "2026-01-25T03:02:21Z",
       "content_model": "gpt-4o-mini",
@@ -8242,7 +8242,7 @@
       "alternate_names": null,
       "website": "http://www.elmuseo.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1230 5th Ave, New York, NY 10029, USA",
       "address_line2": null,
       "postal_code": "10029",
@@ -8351,12 +8351,10 @@
       "google_reviews_count": 924,
       "is_scoreable": false,
       "content_summary": "El Museo del Barrio stands out as a vibrant cultural hub dedicated to Puerto Rican and Latin American art, showcasing a rich tapestry of history through a diverse collection. Visitors can immerse themselves in the celebration of Latino heritage, making it a must-visit for art lovers and cultural explorers in New York City.",
-      "content_description": "**El Museo del Barrio** is a unique destination in the heart of New York City, specifically dedicated to the art and culture of Puerto Rico and Latin America. Since its founding in 1969, the museum has played an instrumental role in preserving and promoting Latino art, ensuring that the voices and stories of these communities resonate through time. The museum features a collection that spans centuries, including *traditional folk art*, contemporary pieces, and engaging exhibitions that connect the past with the present. Visitors can expect thought-provoking works by emerging and established Latin American artists, reflecting the vibrant narrative of a rich cultural heritage.                                **  ​  ​  **   **   **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  ***  ***  ***  ***  ***  ***  ***  **  **  **  **  **  **   ** 　 ***  ***  ** ***  ***  ***  *** ** ** ** ** *** *** *** *** *** *** *** *** *** *** *** *** ***  * * * * * * * * * * * ** * * * * * * * * * * * * * * * * * * * What makes a visit to **El Museo del Barrio** particularly enriching is its emphasis on community engagement and educational programs. From *workshops* to *lectures*, the museum creates opportunities for visitors to delve deeper into the history and significance of the exhibits they view, fostering a sense of connection and understanding. The atmosphere is lively, characterized by the enthusiasm of both visitors and staff who are passionate about sharing their cultural heritage.   **  **  **  ** * * * * * * ** **  **  ** * * * * * * * * * * * ** * * * * * * * * * * * * * * * * * * * * The museum's architecture, housed in a transformed 1970s school building, complements its mission beautifully, featuring vibrant murals and inviting outdoor spaces that draw the community in. This unique blend of art, history, and local engagement makes **El Museo del Barrio** not just a museum, but a vibrant celebration of Latin culture that resonates deeply within the tapestry of New York City.   **   **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  * * * * * *  * * * * * *",
+      "content_description": "**El Museo del Barrio** is a unique destination in the heart of New York City, specifically dedicated to the art and culture of Puerto Rico and Latin America. Since its founding in 1969, the museum has played an instrumental role in preserving and promoting Latino art, ensuring that the voices and stories of these communities resonate through time. The museum features a collection that spans centuries, including *traditional folk art*, contemporary pieces, and engaging exhibitions that connect the past with the present. Visitors can expect thought-provoking works by emerging and established Latin American artists, reflecting the vibrant narrative of a rich cultural heritage.\n\nWhat makes a visit to **El Museo del Barrio** particularly enriching is its emphasis on community engagement and educational programs. From *workshops* to *lectures*, the museum creates opportunities for visitors to delve deeper into the history and significance of the exhibits they view, fostering a sense of connection and understanding. The atmosphere is lively, characterized by the enthusiasm of both visitors and staff who are passionate about sharing their cultural heritage.\n\nThe museum stands on Fifth Avenue, near the northern end of Museum Mile. This unique blend of art, history, and local engagement makes **El Museo del Barrio** not just a museum, but a vibrant celebration of Latin culture that resonates deeply within the tapestry of New York City.",
       "content_highlights": [
         "Diverse collection of Puerto Rican and Latin American art",
         "Engaging community programs and workshops",
-        "Unique architecture of a 1970s transformed school",
-        "Vibrant murals reflecting Latino cultural themes",
         "Dynamic exhibitions featuring contemporary Latin artists"
       ],
       "content_generated_at": "2026-01-25T03:04:23Z",
@@ -9717,7 +9715,7 @@
       "alternate_names": null,
       "website": "http://www.studiomuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "144 W 125th St, New York, NY 10027, USA",
       "address_line2": null,
       "postal_code": "10027",
@@ -9838,7 +9836,7 @@
       "google_reviews_count": 338,
       "is_scoreable": false,
       "content_summary": "The Studio Museum in Harlem stands as a vibrant beacon of African American culture, showcasing the impactful contributions of artists of African descent. Its commitment to contemporary art and education makes it a must-visit destination for anyone interested in the dynamic intersections of art and social dialogue.",
-      "content_description": "**The Studio Museum in Harlem** is not just a museum; it’s a cultural hub that celebrates the rich tapestry of African American artistic expression. Established in 1968, the museum focuses on contemporary works by artists of African descent, often highlighting critical dialogues surrounding identity, community, and culture. The intimate setting encourages connection and contemplation, allowing visitors to immerse themselves in the art and ideas presented by emerging voices and established figures alike. Here, the boundaries between artist and audience blur, creating a dynamic exchange that resonates long after your visit. This commitment to showcasing the narratives and talents often overlooked in mainstream art makes visiting the museum an essential experience for anyone exploring the cultural landscape of New York City. Besides, it sets itself apart by offering a platform for art that delves into social justice, identity, and heritage, making it not just a museum, but a vital part of the community's voice.                                                              \n\nIn addition to its impressive rotating exhibitions, **The Studio Museum in Harlem** features a range of educational programs and artist residencies that foster a deeper understanding of the artistic process. Through workshops, lectures, and community events, visitors have the unique opportunity to engage with art on multiple levels. The stunning architecture of the building, often enhanced by installations and collaborative artwork, creates a welcoming backdrop for both exploration and discussion. With its dedication to nurturing creativity and fostering a greater appreciation for African American art, a visit here promises both inspiration and insight into the vibrant cultural heritage that Harlem represents.",
+      "content_description": "**The Studio Museum in Harlem** is not just a museum; it’s a cultural hub that celebrates the rich tapestry of African American artistic expression. Established in 1968, the museum focuses on contemporary works by artists of African descent, often highlighting critical dialogues surrounding identity, community, and culture. The intimate setting encourages connection and contemplation, allowing visitors to immerse themselves in the art and ideas presented by emerging voices and established figures alike. Here, the boundaries between artist and audience blur, creating a dynamic exchange that resonates long after your visit. This commitment to showcasing the narratives and talents often overlooked in mainstream art makes visiting the museum an essential experience for anyone exploring the cultural landscape of New York City. Besides, it sets itself apart by offering a platform for art that delves into social justice, identity, and heritage, making it not just a museum, but a vital part of the community's voice.\n\nIn addition to its impressive rotating exhibitions, **The Studio Museum in Harlem** features a range of educational programs and artist residencies that foster a deeper understanding of the artistic process. Through workshops, lectures, and community events, visitors have the unique opportunity to engage with art on multiple levels. The stunning architecture of the building, often enhanced by installations and collaborative artwork, creates a welcoming backdrop for both exploration and discussion. With its dedication to nurturing creativity and fostering a greater appreciation for African American art, a visit here promises both inspiration and insight into the vibrant cultural heritage that Harlem represents.",
       "content_highlights": [
         "Focus on contemporary art by African American artists",
         "Rich array of educational programs and artist residencies",
@@ -11674,5 +11672,5 @@
       "google_reviews_count": 750
     }
   ],
-  "updated_at": "2026-12-28T18:45:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

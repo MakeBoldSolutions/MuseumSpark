@@ -1,7 +1,7 @@
 {
   "state": "Georgia",
   "state_code": "GA",
-  "last_updated": "2026-01-17T23:05:38Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ga-unknown-albany-museum-of-art",
@@ -2545,7 +2545,7 @@
       "alternate_names": null,
       "website": "http://www.carlos.emory.edu/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "571 South Kilgo Cir NE 3rd floor, Atlanta, GA 30322, USA",
       "address_line2": null,
       "postal_code": "30322",
@@ -2594,7 +2594,7 @@
       "city_tier": 1,
       "is_scoreable": false,
       "content_summary": "The Michael C. Carlos Museum at Emory University in Atlanta is a treasure trove of art and antiquities. Home to an expansive collection spanning ancient artifacts to classical masterpieces, it offers visitors a unique journey through humanity's rich cultural heritage. The museum's architectural elegance and engaging exhibitions make it a must-visit destination for art enthusiasts and casual travelers alike.",
-      "content_description": "**Michael C. Carlos Museum** stands as one of the premier cultural institutions in the Southeast, with a remarkable collection that embodies the artistic legacy of ancient civilizations. Nestled within the vibrant campus of Emory University, this museum holds an impressive array of artifacts, including Egyptian mummies, Greek pottery, and Roman sculptures that transport visitors back in time. The museum's commitment to education and community engagement promotes a deeper understanding of the art and cultures that have shaped human history. Participating in the museum's dynamic programming, including lectures and hands-on workshops, further enriches the visitor experience.  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **",
+      "content_description": "**Michael C. Carlos Museum** stands as one of the premier cultural institutions in the Southeast, with a remarkable collection that embodies the artistic legacy of ancient civilizations. Nestled within the vibrant campus of Emory University, this museum holds an impressive array of artifacts, including Egyptian mummies, Greek pottery, and Roman sculptures that transport visitors back in time. The museum's commitment to education and community engagement promotes a deeper understanding of the art and cultures that have shaped human history. Participating in the museum's dynamic programming, including lectures and hands-on workshops, further enriches the visitor experience.",
       "content_highlights": [
         "Extensive collection of ancient Egyptian artifacts",
         "Unique Roman and Greek sculpture galleries",
@@ -4060,5 +4060,5 @@
       "google_reviews_count": 481
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

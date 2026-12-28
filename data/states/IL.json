@@ -1,7 +1,7 @@
 {
   "state": "Illinois",
   "state_code": "IL",
-  "last_updated": "2026-01-17T18:58:09Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-il-unknown-american-writers-museum",
@@ -3942,7 +3942,7 @@
       "alternate_names": null,
       "website": "http://www.luc.edu/cuneo",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1350 Milwaukee Ave, Vernon Hills, IL 60061, USA",
       "address_line2": null,
       "postal_code": "60061",
@@ -3993,23 +3993,21 @@
       "city_tier": 3,
       "phone": "(847) 362-3042",
       "is_scoreable": false,
-      "content_summary": "Discover the tranquil beauty of the **Cuneo Mansion and Gardens** in Vernon Hills, where stunning botanical landscapes meet the grandeur of early 20th-century architecture. This hidden gem offers visitors a peaceful retreat filled with exquisite gardens, historical charm, and cultural insights, making it a must-visit destination for nature lovers and history enthusiasts alike.",
-      "content_description": "**Cuneo Mansion and Gardens** is a captivating escape that seamlessly blends nature and history. Nestled on 100 acres of beautifully landscaped grounds, this extraordinary site was originally the estate of Chicago businessman Samuel Cuneo. Completed in the early 1900s, the mansion showcases a stunning collection of *Arts and Crafts* architectural features, inviting visitors to step back in time and explore a world of elegance and sophistication. As you stroll through the meticulously curated gardens, you'll encounter a diverse array of plants, flowers, and themed landscapes that change with the seasons, each offering a unique sensory experience. From the vibrant spring blooms to the lush summer foliage, every visit promises new delights.  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * * *  *  *  *  *  *  *  *  *  *  *  *  *  * * *  *  *  *  *  *  * * * *  *  *  *  *  *  *  *  *  *  *  *  *  * * * * *  *  *  *  *  *  * *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * *  *  *  *  *  * *  *  *  *  *  * *  *  *  *  *  *  *  *  *  *  * * * * * * * * * * * * *  *  *  *  *  * *  *  *  *  * *  *  *  *  *  *  * *  *  *  *  *  * *  *  *  *  *  * *  *  *  *  *  * *  *  *  *  *  *  *  *  *  *  *   * *  * *  *  *  *  *  *  * *  *  *  *  *  * * *  *  *  *  *  * *  *  *  *  *  * *  * *  *  *  *  * * *  *  *  *  *  *   *  *  *  *  *  *  *  **_This unique botanical garden provides a tranquil haven for visitors, offering guided tours to enrich your understanding of the historical context and horticultural expertise involved in its creation._** Make sure to take a moment to relax by the picturesque pond or participate in seasonal events that celebrate the beauty of nature and creativity. Whether you're exploring its well-tended pathways or taking part in educational programs, **Cuneo Mansion and Gardens** presents an unforgettable experience that harmoniously integrates art, history, and nature.",
+      "content_summary": "The Cuneo Mansion and Gardens in Vernon Hills, Illinois is a historic home from 1914 with an art collection and landscaped grounds.",
+      "content_description": "The **Cuneo Mansion** was designed by architect Benjamin Marshall for Samuel Insull, a founder of General Electric. John Cuneo, Sr., founder of the Cuneo Press, bought it in 1937, and the family lived there until 1990.\n\nThe paintings, tapestries and furnishings were collected by the Cuneo family. The grounds were designed by landscape architect Jens Jensen. The house was given to Loyola University Chicago in 2009; check opening times before you visit.",
       "content_highlights": [
-        "100 acres of beautifully landscaped gardens",
-        "Restored 20th-century mansion showcasing Arts and Crafts architecture",
-        "Diverse seasonal plant displays and themed botanical areas",
-        "Guided tours that delve into the estate's rich history",
-        "Relaxing pond and picnic areas for visitors"
+        "A 1914 mansion designed by Benjamin Marshall",
+        "Paintings, tapestries and furnishings collected by the Cuneo family",
+        "Grounds designed by Jens Jensen"
       ],
-      "content_generated_at": "2026-01-25T02:03:10Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "http://luc.edu/cuneo/",
       "business_status": "OPERATIONAL",
       "google_rating": 4.6,
       "google_reviews_count": 138
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

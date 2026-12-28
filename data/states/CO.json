@@ -1,7 +1,7 @@
 {
   "state": "Colorado",
   "state_code": "CO",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-co-unknown-aspen-art-museum",
@@ -327,7 +327,7 @@
       "alternate_names": null,
       "website": "https://www.snowsportsmuseum.org",
       "status": "active",
-      "last_updated": "2026-01-17",
+      "last_updated": "2026-12-28",
       "street_address": "231 S Frontage Rd E, Vail, CO 81657, USA",
       "address_line2": null,
       "postal_code": "81657",
@@ -383,7 +383,7 @@
       "open_hour_notes": "10 AM-6 PM daily",
       "is_scoreable": false,
       "content_summary": "The Colorado Snowsports Museum and Hall of Fame celebrates the rich history and culture of snowsports in Colorado, making it a must-visit for winter sports enthusiasts and history buffs alike. Explore fascinating exhibits and engage with the legacy of legendary athletes who shaped the world of skiing and snowboarding.",
-      "content_description": "**The Colorado Snowsports Museum and Hall of Fame** is a hidden gem in the heart of Vail, inviting visitors to delve into the captivating world of winter sports. This unique museum captures the essence of Colorado's storied snowsports tradition through an array of exhibits, artifacts, and multimedia displays that chronicle decades of skiing, snowboarding, and mountain culture. The museum’s carefully curated collections showcase the evolution of snowsports, featuring memorabilia from iconic athletes and key moments in the history of winter athletics. From vintage ski gear to contemporary snowboards, every exhibit highlights the innovations and passion that have propelled the region to the forefront of the snowsport scene.     *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *     *  *  *  *  * *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * - **Architectur**ally designed around a *modern mountain lodge aesthetic*, the museum itself mirrors the beauty of its environment, allowing visitors to step into a space that feels as much a part of the mountain culture as the sports it celebrates. Throughout your visit, engage with interactive displays that bring the spirit of competition and camaraderie to life, making for a memorable, immersive experience that appeals to all ages.     *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * - Whether you're a snowsports aficionado, a visitor eager to learn about the area’s history, or a family looking for an engaging day out, **The Colorado Snowsports Museum and Hall of Fame** offers an educational and inspiring experience that will foster a newfound appreciation for the beauty and thrill of winter sports. Don’t miss out on this exhilarating journey into Colorado’s winter wonderland!     *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * -  *  *  *  *  *  *  *  *  * *  *  *  * - **  - **  - **  - **  - **  - **  - ** -",
+      "content_description": "**The Colorado Snowsports Museum and Hall of Fame** is a hidden gem in the heart of Vail, inviting visitors to delve into the captivating world of winter sports. This unique museum captures the essence of Colorado's storied snowsports tradition through an array of exhibits, artifacts, and multimedia displays that chronicle decades of skiing, snowboarding, and mountain culture. The museum’s carefully curated collections showcase the evolution of snowsports, featuring memorabilia from iconic athletes and key moments in the history of winter athletics. From vintage ski gear to contemporary snowboards, every exhibit highlights the innovations and passion that have propelled the region to the forefront of the snowsport scene.\n\nArchitecturally designed around a *modern mountain lodge aesthetic*, the museum itself mirrors the beauty of its environment, allowing visitors to step into a space that feels as much a part of the mountain culture as the sports it celebrates. Throughout your visit, engage with interactive displays that bring the spirit of competition and camaraderie to life, making for a memorable, immersive experience that appeals to all ages.\n\nWhether you're a snowsports aficionado, a visitor eager to learn about the area’s history, or a family looking for an engaging day out, **The Colorado Snowsports Museum and Hall of Fame** offers an educational and inspiring experience that will foster a newfound appreciation for the beauty and thrill of winter sports. Don’t miss out on this exhilarating journey into Colorado’s winter wonderland!",
       "content_highlights": [
         "Interactive displays showcasing the evolution of snowsports",
         "Artifacts from legendary athletes who shaped winter sports",
@@ -1155,7 +1155,7 @@
       "alternate_names": null,
       "website": "http://www.goldenhistory.org",
       "status": "active",
-      "last_updated": "2026-01-17",
+      "last_updated": "2026-12-28",
       "street_address": "923 10th St, Golden, CO 80401, USA",
       "address_line2": null,
       "postal_code": "80401",
@@ -1207,12 +1207,16 @@
       "phone": "(303) 278-3557",
       "open_hour_notes": "Visit Tuesday - Saturday",
       "is_scoreable": false,
-      "content_summary": "The Golden History Museums in Golden, Colorado, invite visitors to explore the intriguing legacy of the area's past. Home to significant historical sites and collections, this museum offers a unique glimpse into the rich tapestry of Colorado's frontier history, making it a must-visit for history enthusiasts and curious travelers alike.",
-      "content_description": "**Golden History Museums** comprises several engaging attractions, including the renowned **Molly Brown House Museum**, dedicated to the iconic Margaret ",
-      "content_highlights": [],
-      "content_generated_at": "2026-01-25T01:29:52Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_summary": "Golden History Museum tells the story of Golden, Colorado, and admission is free.",
+      "content_description": "The **Golden History Museum** introduces the people who built Golden, the events that shaped the town and its well-known breweries. It is open Tuesday to Saturday.",
+      "content_highlights": [
+        "Free admission",
+        "The people who built Golden",
+        "The story of Golden’s breweries"
+      ],
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "http://goldenhistory.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -2602,5 +2606,5 @@
       "google_reviews_count": 126
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

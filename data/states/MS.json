@@ -1,7 +1,7 @@
 {
   "state": "Mississippi",
   "state_code": "MS",
-  "last_updated": "2026-01-16T20:07:00.650934+00:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ms-unknown-delta-blues-museum",
@@ -163,7 +163,7 @@
       "alternate_names": null,
       "website": "https://maritimemuseum.org",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "115 E 1st St, Biloxi, MS 39530, USA",
       "address_line2": null,
       "postal_code": "39530",
@@ -214,7 +214,7 @@
       "phone": "(228) 435-6320",
       "is_scoreable": false,
       "content_summary": "The Maritime and Seafood Industry Museum in Biloxi, Mississippi, offers visitors a unique glimpse into the rich maritime heritage and seafood industry of the Gulf Coast. With its engaging exhibits and historical artifacts, this museum is a treasure trove for those interested in nautical history and the cultural significance of seafood in local communities.",
-      "content_description": "**The Maritime and Seafood Industry Museum** is a hidden gem that immerses guests in the vibrant world of Biloxi's maritime history and rich seafood industry. Located in the scenic coastal town of Biloxi, this museum features a captivating collection of artifacts and exhibits that highlight the crucial role that the sea has played in the lives of the Gulf Coast residents. From vintage fishing equipment to the history of boat building in the region, visitors can explore how these elements have shaped local culture and economy. The museum also pays tribute to the resilience of the fishing communities that have adapted over generations, particularly in the wake of natural disasters such as Hurricane Katrina.  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * * * * * * * * * * * * * *  *  *  * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *  *  *  *  *  *  *  *  * * * * * * * * *  *  *  *  *  *  *  *  * * * * * * * * * * * * * * * *  *  *  *  *  *  * * * * * * * * * * * * * *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * * * * * * * * * * * * * *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * * * * * * *  * *  * *  * *  * *  * * * * * * * *  *  *  **In addition to its informative displays, the museum hosts various interactive workshops and educational programs designed to engage visitors of all ages. Whether you’re trying your hand at fishing techniques or learning about sustainable seafood practices, there’s something for everyone! After exploring the exhibits, visitors can enjoy beautiful Gulf Coast views from the museum’s waterfront location, making it a perfect spot to relax and reflect on the rich maritime culture that defines this region.  * *  *  * * * * * * * * * * * * * * * * * * * **  * * * * * * * * * * * * * *  * *  *  *  *  *  **  *  *  *  *  *  **  *  *  *  *  *  *  **  *  *  *  * *  *  *  *  *  *  *",
+      "content_description": "**The Maritime and Seafood Industry Museum** is a hidden gem that immerses guests in the vibrant world of Biloxi's maritime history and rich seafood industry. Located in the scenic coastal town of Biloxi, this museum features a captivating collection of artifacts and exhibits that highlight the crucial role that the sea has played in the lives of the Gulf Coast residents. From vintage fishing equipment to the history of boat building in the region, visitors can explore how these elements have shaped local culture and economy. The museum also pays tribute to the resilience of the fishing communities that have adapted over generations, particularly in the wake of natural disasters such as Hurricane Katrina.\n\nIn addition to its informative displays, the museum hosts various interactive workshops and educational programs designed to engage visitors of all ages. Whether you’re trying your hand at fishing techniques or learning about sustainable seafood practices, there’s something for everyone! After exploring the exhibits, visitors can enjoy beautiful Gulf Coast views from the museum’s waterfront location, making it a perfect spot to relax and reflect on the rich maritime culture that defines this region.",
       "content_highlights": [
         "Authentic artifacts from Biloxi's fishing history",
         "Exhibits showcasing boatbuilding techniques",
@@ -1310,5 +1310,5 @@
       "google_reviews_count": 13
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

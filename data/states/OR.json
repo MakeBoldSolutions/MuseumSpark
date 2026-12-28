@@ -1,7 +1,7 @@
 {
   "state": "Oregon",
   "state_code": "OR",
-  "last_updated": "2026-12-28T19:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-or-unknown-albany-regional-museum",
@@ -147,7 +147,7 @@
       "alternate_names": null,
       "website": "https://www.bentoncountymuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1101 Main St, Philomath, OR 97370, USA",
       "address_line2": null,
       "postal_code": "97370",
@@ -257,7 +257,7 @@
       "google_reviews_count": 57,
       "is_scoreable": false,
       "content_summary": "The Benton County Historical Society in Philomath is a captivating destination for history enthusiasts. With its commitment to preserving local heritage, it offers visitors a glimpse into the region's rich past through engaging exhibits and community events. Don't miss your chance to explore the stories that shaped Benton County and resonate with its vibrant culture.",
-      "content_description": "**Benton County Historical Society** is a gem of historic preservation that invites visitors to step back in time and explore the unique tapestry of life in Benton County. Located in the charming town of Philomath, this museum is dedicated to the conservation of local history and culture, making it an ideal stop for those eager to connect with the area's past. The museum houses a diverse collection of artifacts, photographs, and documents that illuminate the stories of early settlers, indigenous peoples, and pivotal events that have shaped the community over the decades. Visitors can expect to find curated exhibits that rotate to showcase different aspects of Benton County's history, ensuring that each visit offers a fresh perspective on its heritage.  \n\nThe museum's architecture also contributes to its unique charm. The building itself is a historical landmark, designed to reflect the area's *architectural* heritage while providing a welcoming space for guests. In addition to the captivating exhibits, the Benton County Historical Society hosts a variety of events, including artist talks and receptions. For example, the upcoming display, “In Unexpected Harmony,” promises to be a notable highlight, featuring engaging community programs that celebrate both history and the arts. Whether you're a history buff or a casual visitor, the museum’s dedication to preserving the local narrative is evident in every exhibit, creating a rich visitor experience that is both enlightening and enjoyable.",
+      "content_description": "**Benton County Historical Society** is a gem of historic preservation that invites visitors to step back in time and explore the unique tapestry of life in Benton County. Located in the charming town of Philomath, this museum is dedicated to the conservation of local history and culture, making it an ideal stop for those eager to connect with the area's past. The museum houses a diverse collection of artifacts, photographs, and documents that illuminate the stories of early settlers, indigenous peoples, and pivotal events that have shaped the community over the decades. Visitors can expect to find curated exhibits that rotate to showcase different aspects of Benton County's history, ensuring that each visit offers a fresh perspective on its heritage. \n\nThe museum's architecture also contributes to its unique charm. The building itself is a historical landmark, designed to reflect the area's *architectural* heritage while providing a welcoming space for guests. In addition to the captivating exhibits, the Benton County Historical Society hosts a variety of events, including artist talks and receptions. Whether you're a history buff or a casual visitor, the museum’s dedication to preserving the local narrative is evident in every exhibit, creating a rich visitor experience that is both enlightening and enjoyable.",
       "content_highlights": [
         "Rotating exhibits showcasing Benton County's rich local history",
         "Artifacts and documents from early settlers and indigenous peoples",
@@ -278,7 +278,7 @@
       "alternate_names": null,
       "website": "https://cooshistory.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1210 N Front St, Coos Bay, OR 97420, USA",
       "address_line2": null,
       "postal_code": "97420",
@@ -332,8 +332,7 @@
         "In-depth exhibitions on local Indigenous culture",
         "Extensive maritime collection, including historic artifacts",
         "Interactive displays suitable for all ages",
-        "Beautiful architectural design with panoramic views",
-        "Special events and artist talks, such as 'In Unexpected Harmony'"
+        "Beautiful architectural design with panoramic views"
       ],
       "content_generated_at": "2026-01-25T03:18:14Z",
       "content_model": "gpt-4o-mini",
@@ -417,7 +416,7 @@
       "alternate_names": null,
       "website": "http://www.crossroads-arts.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "2020 Auburn Ave, Baker City, OR 97814, USA",
       "address_line2": null,
       "postal_code": "97814",
@@ -467,11 +466,10 @@
       "city_tier": 3,
       "is_scoreable": false,
       "content_summary": "The **Crossroads Carnegie Art Center** in Baker City is a hidden gem that celebrates artistic creativity while nurturing community connections. With its unique exhibits and engaging events, this art center transforms the ordinary into the extraordinary, making it a must-visit destination for art lovers and curious travelers alike.",
-      "content_description": "**Crossroads Carnegie Art Center** is a vibrant hub for artistic expression nestled in the picturesque foothills of Baker City, Oregon. This charming venue showcases a diverse array of artworks, featuring both local and regional artists, which provides visitors a unique glimpse into the creative pulse of the community. The center's mission to inspire and educate through visual arts is evident in its rotating exhibits and art programs, making it a dynamic experience for all ages. The current exhibition, *In Unexpected Harmony*, running from **November 20, 2025, to January 10, 2026**, invites attendees to explore themes of balance and collaboration, demonstrated through striking visual pieces that challenge perspectives and ignite discussions. An artist talk and reception are scheduled for November 20, offering an opportunity to engage directly with the creators behind the artworks. This interactive aspect elevates a simple visit into an immersive experience, full of dialogue and insight. As guests stroll through the main gallery, they are enveloped by the creative energy that surrounds them, making every visit feel fresh and inspiring. The **Crossroads Carnegie Art Center** isn’t just an exhibition space; it’s a nurturing ground for artistic dialogue that fosters a sense of community and appreciation for the arts. Its welcoming environment, enhanced by regular workshops and events like *Pinot & Paint*, ensures there’s always something happening that invites participation and exploration. Whether you’re an art aficionado or a curious traveler looking to delve into local culture, the **Crossroads Carnegie Art Center** promises an experience that remains in your heart long after you leave. ",
+      "content_description": "**Crossroads Carnegie Art Center** is a vibrant hub for artistic expression nestled in the picturesque foothills of Baker City, Oregon. This charming venue showcases a diverse array of artworks, featuring both local and regional artists, which provides visitors a unique glimpse into the creative pulse of the community. The center's mission to inspire and educate through visual arts is evident in its rotating exhibits and art programs, making it a dynamic experience for all ages. This interactive aspect elevates a simple visit into an immersive experience, full of dialogue and insight. As guests stroll through the main gallery, they are enveloped by the creative energy that surrounds them, making every visit feel fresh and inspiring. The **Crossroads Carnegie Art Center** isn’t just an exhibition space; it’s a nurturing ground for artistic dialogue that fosters a sense of community and appreciation for the arts. Whether you’re an art aficionado or a curious traveler looking to delve into local culture, the **Crossroads Carnegie Art Center** promises an experience that remains in your heart long after you leave.",
       "content_highlights": [
         "Engaging rotating exhibitions featuring local and regional artists",
         "Interactive artist talks and receptions for deeper connection with art",
-        "Community-focused workshops and events such as Pinot & Paint",
         "Stunning architectural features reflecting the historic essence of Baker City",
         "Unique opportunity to explore art in a welcoming, intimate setting"
       ],
@@ -559,7 +557,7 @@
       "alternate_names": null,
       "website": "http://historicdeepwoodestate.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "1116 Mission St SE, Salem, OR 97302, USA",
       "address_line2": null,
       "postal_code": "97302",
@@ -608,10 +606,9 @@
       "city_tier": 3,
       "is_scoreable": false,
       "content_summary": "Nestled in the heart of SE Salem, **Deepwood Museum & Gardens** offers a tranquil escape into historical elegance, showcasing beautifully preserved architecture and serene gardens. With engaging art exhibitions and community events, this museum invites visitors to explore the fusion of nature and culture.",
-      "content_description": "**Deepwood Museum & Gardens** is a hidden gem in SE Salem, known for its stunning blend of history, art, and nature. Housed in a Victorian mansion built in 1894, this museum not only highlights the architectural beauty of a bygone era but also immerses visitors in carefully curated exhibitions that celebrate local creativity. The upcoming exhibition, *In Unexpected Harmony*, held from November 20, 2025, to January 10, 2026, promises to captivate audiences with its innovative blend of visual art and community engagement, featuring an artist talk and reception that encourage dialogue about contemporary artistic practices. Visitors are invited to meet artists and gain insight into the creative process behind the works displayed. Art enthusiasts and casual visitors alike will appreciate the depth and diversity of presentations found throughout the year. Its tranquil gardens further add to the museum’s charm, providing a picturesque setting for leisurely strolls and reflection after exploring the inside. The blending of *artistic expression* with the lush beauty of nature exemplifies **Deepwood's** commitment to offering a serene cultural retreat. \n\nNot only does **Deepwood Museum & Gardens** showcase an array of local artists and their creations, but it also serves as a vibrant hub for community events that foster connection and collaboration. Whether attending a painting workshop or a family-friendly outdoor festival, visitors are sure to leave with new inspirations and a greater appreciation for the arts. This museum stands out as a destination that not only holds cultural significance but also bridges the gap between history, art, and the community, making it a must-visit for anyone traveling to Salem.",
+      "content_description": "**Deepwood Museum & Gardens** is a hidden gem in SE Salem, known for its stunning blend of history, art, and nature. Housed in a Victorian mansion built in 1894, this museum not only highlights the architectural beauty of a bygone era but also immerses visitors in carefully curated exhibitions that celebrate local creativity. Visitors are invited to meet artists and gain insight into the creative process behind the works displayed. Art enthusiasts and casual visitors alike will appreciate the depth and diversity of presentations found throughout the year. Its tranquil gardens further add to the museum’s charm, providing a picturesque setting for leisurely strolls and reflection after exploring the inside. The blending of *artistic expression* with the lush beauty of nature exemplifies **Deepwood's** commitment to offering a serene cultural retreat. \n\nNot only does **Deepwood Museum & Gardens** showcase an array of local artists and their creations, but it also serves as a vibrant hub for community events that foster connection and collaboration. Whether attending a painting workshop or a family-friendly outdoor festival, visitors are sure to leave with new inspirations and a greater appreciation for the arts. This museum stands out as a destination that not only holds cultural significance but also bridges the gap between history, art, and the community, making it a must-visit for anyone traveling to Salem.",
       "content_highlights": [
         "Victorian mansion architecture from 1894",
-        "Upcoming exhibition: In Unexpected Harmony",
         "Engaging artist talks and receptions",
         "Lush gardens for peaceful walks",
         "Variety of community events and workshops"
@@ -689,7 +686,7 @@
       "alternate_names": null,
       "website": "https://4rcc.com/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "676 SW 5th Ave, Ontario, OR 97914, USA",
       "address_line2": null,
       "postal_code": "97914",
@@ -817,10 +814,9 @@
       "google_reviews_count": 540,
       "is_scoreable": false,
       "content_summary": "The Four Rivers Cultural Center & Museums in Ontario, Oregon, is a vibrant cultural hub that celebrates the rich heritage of the region. With its engaging exhibits and community events, it offers visitors a unique opportunity to explore local history and diverse artistic expressions that span both the past and present.",
-      "content_description": "**Four Rivers Cultural Center & Museums** is a treasure trove of cultural exploration nestled in the heart of Ontario, Oregon. This unique institution not only showcases the heritage of the Four Rivers region—including the Snake River, Malheur River, and the surrounding areas—but also fosters a dynamic space for art and community engagement. The museum features an impressive range of exhibitions that highlight local history, Native American culture, and contemporary arts, providing a comprehensive look at the area's diverse narratives. The upcoming *Unexpected Harmony* Main Gallery exhibit, running from November 20, 2025, to January 10, 2026, promises to be an exciting event for visitors, complemented by an artist talk and a friendly reception that invites community involvement. Visitors can enjoy a fusion of visual art and cultural conversations that breed thought-provoking dialogue and inspiration. Each exhibition invites you to immerse yourself in unique stories and perspectives that are integral to understanding the region’s identity.  A particular highlight is the architecture of the museum itself—a seamless blend of contemporary design and traditional motifs that reflects the vibrant culture of the surrounding landscape. When visiting, you can expect a warm welcome from friendly staff who are eager to guide you through the exhibits and share fascinating insights into the collections. The multicultural events and workshops make it a lively destination for families, artists, and history enthusiasts alike. Explore **Four Rivers Cultural Center & Museums**, and discover a space where art, history, and community unite in unexpected ways.",
+      "content_description": "**Four Rivers Cultural Center & Museums** is a treasure trove of cultural exploration nestled in the heart of Ontario, Oregon. This unique institution not only showcases the heritage of the Four Rivers region—including the Snake River, Malheur River, and the surrounding areas—but also fosters a dynamic space for art and community engagement. The museum features an impressive range of exhibitions that highlight local history, Native American culture, and contemporary arts, providing a comprehensive look at the area's diverse narratives. Visitors can enjoy a fusion of visual art and cultural conversations that breed thought-provoking dialogue and inspiration. Each exhibition invites you to immerse yourself in unique stories and perspectives that are integral to understanding the region’s identity. A particular highlight is the architecture of the museum itself—a seamless blend of contemporary design and traditional motifs that reflects the vibrant culture of the surrounding landscape. When visiting, you can expect a warm welcome from friendly staff who are eager to guide you through the exhibits and share fascinating insights into the collections. The multicultural events and workshops make it a lively destination for families, artists, and history enthusiasts alike. Explore **Four Rivers Cultural Center & Museums**, and discover a space where art, history, and community unite in unexpected ways.",
       "content_highlights": [
         "Diversity of exhibits celebrating local and Native American culture",
-        "Upcoming 'Unexpected Harmony' exhibit focusing on community engagement",
         "Architectural design that reflects both contemporary and traditional influences",
         "Interactive workshops and community events",
         "Friendly atmosphere with knowledgeable staff to enhance your visit"
@@ -838,7 +834,7 @@
       "alternate_names": null,
       "website": "http://www.museumatwarmsprings.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "2189 US-26, Warm Springs, OR 97761, USA",
       "address_line2": null,
       "postal_code": "97761",
@@ -887,12 +883,11 @@
       "phone": "(541) 553-3331",
       "is_scoreable": false,
       "content_summary": "The Museum of Warm Springs is a captivating history museum that offers visitors a unique glimpse into the rich cultural heritage and history of the Warm Springs community. With engaging exhibitions and programs, it's a destination that connects the past with the present, making it a must-visit for anyone interested in local history.",
-      "content_description": "**Museum of Warm Springs** invites you to explore the vibrant history and cultural significance of this remarkable community. Nestled in the heart of Warm Springs, this history museum stands as a testament to the enduring spirit and traditions of its people. Visitors are treated to immersive exhibits that highlight local stories, *artistic expressions*, and *historical milestones*, providing a captivating narrative that stretches across generations. The opportunity to participate in interactive programs enriches the experience, allowing guests to engage directly with the culture and history of the region.  \n\nThe museum's architecture is equally inviting, infused with elements that reflect the local heritage. Inside, **the Unexpected Harmony Main Gallery** features rotating exhibitions, such as the upcoming showcase from November 20, 2025, to January 10, 2026. This particular exhibition promises to inspire with a reception and artist talk on November 20, inviting visitors to engage with the region's artistic community. Whether you are an art aficionado or a history buff, the museum ensures an enriching visit, encouraging learning through exploration. Every corner of the **Museum of Warm Springs** is designed to resonate with visitors' emotions, offering a warm embrace of history intertwined with contemporary artistry. ",
+      "content_description": "**Museum of Warm Springs** invites you to explore the vibrant history and cultural significance of this remarkable community. Nestled in the heart of Warm Springs, this history museum stands as a testament to the enduring spirit and traditions of its people. Visitors are treated to immersive exhibits that highlight local stories, *artistic expressions*, and *historical milestones*, providing a captivating narrative that stretches across generations. The opportunity to participate in interactive programs enriches the experience, allowing guests to engage directly with the culture and history of the region. \n\nThe museum's architecture is equally inviting, infused with elements that reflect the local heritage. Whether you are an art aficionado or a history buff, the museum ensures an enriching visit, encouraging learning through exploration. Every corner of the **Museum of Warm Springs** is designed to resonate with visitors' emotions, offering a warm embrace of history intertwined with contemporary artistry.",
       "content_highlights": [
         "Immersive exhibits celebrating local stories and heritage",
         "Engaging interactive programs for all ages",
         "Architectural design reflecting the area's cultural identity",
-        "Rotating exhibitions, including 'Unexpected Harmony' in late 2025",
         "Artist receptions connecting visitors with local creators"
       ],
       "content_generated_at": "2026-01-18T04:28:16Z",
@@ -1027,7 +1022,7 @@
       "alternate_names": null,
       "website": "https://coastarts.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "777 W Olive St, Newport, OR 97365, USA",
       "address_line2": null,
       "postal_code": "97365",
@@ -1078,7 +1073,7 @@
       "is_scoreable": false,
       "phone": "(541) 265-2787",
       "content_summary": "The Oregon Coast Council for the Arts in Newport presents a unique blend of historic preservation and contemporary creativity. Visitors can immerse themselves in the rich artistic heritage of the Oregon Coast while enjoying engaging exhibitions and community events, making it a must-visit destination for art lovers and history enthusiasts alike.",
-      "content_description": "**Oregon Coast Council for the Arts** is not just a museum; it’s a cultural hub celebrating the vibrant artistic heritage of the Oregon Coast. Nestled in the scenic town of Newport, this historic preservation museum emphasizes the connection between art, culture, and the stunning coastal environment. The space serves as a showcase for local artists, providing a platform for contemporary artwork that harmonizes with its historic roots, ensuring that visitors experience both innovation and tradition during their visit.  This unique setting invites not only art aficionados but also families and tourists looking for a culturally enriching experience.  The upcoming exhibition, *In Unexpected Harmony*, exemplifies this ethos by encouraging interaction between the audience and the showcased artwork during its opening reception on November 20, 2025.  With such dynamic offerings, every visit is enriched by the sense of community and creativity that the Council fosters.  Such events make the museum a living, breathing entity, constantly evolving with the times while honoring the past.  Each exhibition brings a new perspective to the artistic narrative of the region, leaving visitors both inspired and informed.  Whether you are an artist, a history buff, or simply someone who appreciates the beauty of art and architecture, the **Oregon Coast Council for the Arts** guarantees an unforgettable experience that resonates long after you leave.  Its charming setting combined with passionate programming makes it essential to any coastal itinerary.  The architectural features of the building itself reflect the traditional design of the area, offering a cozy, welcoming atmosphere that enhances your experience.  Be sure to explore this gem on your next journey to the Oregon Coast!",
+      "content_description": "**Oregon Coast Council for the Arts** is not just a museum; it’s a cultural hub celebrating the vibrant artistic heritage of the Oregon Coast. Nestled in the scenic town of Newport, this historic preservation museum emphasizes the connection between art, culture, and the stunning coastal environment. The space serves as a showcase for local artists, providing a platform for contemporary artwork that harmonizes with its historic roots, ensuring that visitors experience both innovation and tradition during their visit. This unique setting invites not only art aficionados but also families and tourists looking for a culturally enriching experience. With such dynamic offerings, every visit is enriched by the sense of community and creativity that the Council fosters. Such events make the museum a living, breathing entity, constantly evolving with the times while honoring the past. Each exhibition brings a new perspective to the artistic narrative of the region, leaving visitors both inspired and informed. Whether you are an artist, a history buff, or simply someone who appreciates the beauty of art and architecture, the **Oregon Coast Council for the Arts** guarantees an unforgettable experience that resonates long after you leave. Its charming setting combined with passionate programming makes it essential to any coastal itinerary. The architectural features of the building itself reflect the traditional design of the area, offering a cozy, welcoming atmosphere that enhances your experience. Be sure to explore this gem on your next journey to the Oregon Coast!",
       "content_highlights": [
         "Dynamic exhibitions showcasing local artists",
         "Historic preservation that celebrates the Oregon Coast's artistic heritage",
@@ -1158,7 +1153,7 @@
       "alternate_names": null,
       "website": "https://portlandartmuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1219 SW Park Ave, Portland, OR 97205, USA",
       "address_line2": null,
       "postal_code": "97205",
@@ -1286,12 +1281,11 @@
       "google_rating": 4.6,
       "google_reviews_count": 6137,
       "is_scoreable": true,
-      "content_summary": "Portland Art Museum is the Pacific Northwest’s essential art stop—an inviting, idea-rich museum where global masterworks meet the region’s creative identity. Come for strong Native American holdings, deep Northwest art, and a lively calendar of exhibitions (like “In Unexpected Harmony”) that keeps the galleries feeling fresh. With a central downtown location and an easy-to-navigate layout, it’s a rewarding visit for both first-timers and repeat travelers looking for focused, high-quality encounters with art.",
-      "content_description": "**Portland Art Museum** anchors Portland’s cultural core with a visitor-friendly mix of **major exhibitions** and collection-driven galleries that illuminate both the wider art world and the Pacific Northwest’s distinct visual history. Art lovers will find particular strength in **Native American art**—a crucial lens on the region’s deeper histories—alongside robust presentations of **Northwest and American art**, as well as rotating shows that spotlight modern and contemporary practices. If your trip aligns with a special exhibition, build in extra time: seasonal presentations (such as **“In Unexpected Harmony”** in the Main Gallery) often pair thoughtfully installed works with public programs like talks and receptions that deepen the experience.\n\nArchitecturally, the museum rewards slow looking: **well-scaled galleries**, controlled lighting, and a clear circulation pattern support everything from intimate works on paper to larger, immersive installations. Expect a calm, contemplative rhythm—rooms designed for sustained viewing rather than quick pass-throughs—plus the energy of an active urban museum where new ideas are regularly introduced.\n\nFor travelers, the best approach is to alternate between collection galleries and special exhibitions, pausing for details: brushwork, materials, and curatorial juxtapositions that make *art history* feel immediate. Plan to arrive early to enjoy quieter galleries, then stay later for programs—an especially satisfying way to experience Portland’s art scene as both **heritage and living practice**.",
+      "content_summary": "Portland Art Museum is the Pacific Northwest’s essential art stop—an inviting, idea-rich museum where global masterworks meet the region’s creative identity. With a central downtown location and an easy-to-navigate layout, it’s a rewarding visit for both first-timers and repeat travelers looking for focused, high-quality encounters with art.",
+      "content_description": "**Portland Art Museum** anchors Portland’s cultural core with a visitor-friendly mix of **major exhibitions** and collection-driven galleries that illuminate both the wider art world and the Pacific Northwest’s distinct visual history. Art lovers will find particular strength in **Native American art**—a crucial lens on the region’s deeper histories—alongside robust presentations of **Northwest and American art**, as well as rotating shows that spotlight modern and contemporary practices.\n\nArchitecturally, the museum rewards slow looking: **well-scaled galleries**, controlled lighting, and a clear circulation pattern support everything from intimate works on paper to larger, immersive installations. Expect a calm, contemplative rhythm—rooms designed for sustained viewing rather than quick pass-throughs—plus the energy of an active urban museum where new ideas are regularly introduced.\n\nFor travelers, the best approach is to alternate between collection galleries and special exhibitions, pausing for details: brushwork, materials, and curatorial juxtapositions that make *art history* feel immediate. Plan to arrive early to enjoy quieter galleries, then stay later for programs—an especially satisfying way to experience Portland’s art scene as both **heritage and living practice**.",
       "content_highlights": [
         "Strong Native American art holdings, offering essential context for the Pacific Northwest",
         "Deep presentation of Northwest and American art, connecting regional identity to national narratives",
-        "Rotating major exhibitions in the Main Gallery (e.g., “In Unexpected Harmony,” Nov 20, 2025–Jan 10, 2026)",
         "Public programs that enhance a museum visit—artist talks, receptions, and themed events",
         "Downtown Portland location with a gallery layout suited to lingering, close looking, and repeat visits"
       ],
@@ -1308,7 +1302,7 @@
       "alternate_names": null,
       "website": "https://sma.sou.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "555 Indiana St, Ashland, OR 97520, USA",
       "address_line2": null,
       "postal_code": "97520",
@@ -1427,10 +1421,9 @@
       "google_reviews_count": 91,
       "is_scoreable": true,
       "content_summary": "Tucked into the cultural heart of Ashland, the Schneider Museum of Art is a rewarding stop for visitors who want to see contemporary and regionally rooted art in a focused, thoughtfully curated setting. Expect rotating exhibitions that spotlight Pacific Northwest voices alongside broader national conversations, plus an intimate gallery experience that pairs beautifully with a day in Southern Oregon. Come for the shows, stay for the campus energy, and time your visit to catch an artist talk or opening reception.",
-      "content_description": "Located on the Southern Oregon University campus in Ashland, **Schneider Museum of Art** offers art lovers a concentrated, exhibition-driven museum experience—ideal between theater performances, hikes, and downtown gallery browsing. While the museum’s reputation is **regional**, its programming often reads like a sharp snapshot of contemporary practice, with an emphasis on artists connected to the Pacific Northwest and the wider West. The result is a visit that feels current and human-scaled: you’re not racing through encyclopedic holdings—you’re spending time with ideas, materials, and voices.\n\nThe museum’s strength lies in its **rotating exhibitions** and community-facing events. A season like **“In Unexpected Harmony”** (Main Gallery, November 20, 2025–January 10, 2026) signals what the Schneider does best: thematic shows that invite close looking and fresh connections across media—painting, photography, printmaking, and mixed forms often associated with *contemporary* and *experimental* approaches. For travelers, the openings are particularly memorable: an **artist talk and reception** can turn a quiet museum stop into a direct encounter with artists and curators.\n\nArchitecturally, expect a clean, purposeful museum environment that prioritizes viewing conditions—clear sightlines, controlled light, and galleries that reward slow attention. The visitor experience is relaxed and approachable: you can take in a full exhibition without fatigue, then step back into Ashland’s café-and-theater rhythm. If you’re planning a museum-forward weekend in Southern Oregon, the Schneider is a smart anchor for contemporary art with a distinct regional pulse.",
+      "content_description": "Located on the Southern Oregon University campus in Ashland, **Schneider Museum of Art** offers art lovers a concentrated, exhibition-driven museum experience—ideal between theater performances, hikes, and downtown gallery browsing. While the museum’s reputation is **regional**, its programming often reads like a sharp snapshot of contemporary practice, with an emphasis on artists connected to the Pacific Northwest and the wider West. The result is a visit that feels current and human-scaled: you’re not racing through encyclopedic holdings—you’re spending time with ideas, materials, and voices.\n\nThe museum’s strength lies in its **rotating exhibitions** and community-facing events. For travelers, the openings are particularly memorable: an **artist talk and reception** can turn a quiet museum stop into a direct encounter with artists and curators.\n\nArchitecturally, expect a clean, purposeful museum environment that prioritizes viewing conditions—clear sightlines, controlled light, and galleries that reward slow attention. The visitor experience is relaxed and approachable: you can take in a full exhibition without fatigue, then step back into Ashland’s café-and-theater rhythm. If you’re planning a museum-forward weekend in Southern Oregon, the Schneider is a smart anchor for contemporary art with a distinct regional pulse.",
       "content_highlights": [
         "Rotating contemporary exhibitions with a strong Pacific Northwest and regional emphasis",
-        "Seasonal headline shows in the Main Gallery (e.g., “In Unexpected Harmony,” Nov 20, 2025–Jan 10, 2026)",
         "Artist talks and opening receptions that deepen the museum visit through direct engagement",
         "Intimate, focused galleries designed for close looking rather than marathon viewing",
         "An easy add-on to an Ashland itinerary—pair with Oregon Shakespeare Festival, downtown galleries, and nearby outdoor scenery"
@@ -1600,7 +1593,7 @@
       "alternate_names": null,
       "website": "http://www.tamastslikt.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "47106 Wildhorse Blvd, Pendleton, OR 97801, USA",
       "address_line2": null,
       "postal_code": "97801",
@@ -1720,10 +1713,9 @@
       "google_reviews_count": 330,
       "is_scoreable": false,
       "content_summary": "The **Tamástslikt Cultural Institute** in Pendleton offers a profound journey into the heart of Native American culture, art, and history. Visitors will find immersive exhibits and authentic artifacts that tell the stories of the Confederated Tribes of the Umatilla Indian Reservation, making it a must-visit for anyone interested in indigenous heritage.",
-      "content_description": "**Tamástslikt Cultural Institute** serves as a vibrant bridge between the past and present, showcasing the rich heritage of the Confederated Tribes of the Umatilla Indian Reservation. This unique museum invites visitors to explore the interconnected narratives of history, culture, and art through a variety of engaging exhibits. Featuring both contemporary and traditional art, the institute provides an authentic view of the vibrant spirit of the Umatilla, Cayuse, and Walla Walla tribes, creating an unforgettable visitor experience. The exhibits are thoughtfully curated to encourage reflection and dialogue about the indigenous experience, making it an educational hub for all ages. In addition to its galleries, the museum hosts an artist talk and reception in the **Unexpected Harmony Main Gallery**, offering a platform for dialogue and appreciation of indigenous artistry on November 20, 2025. This event is a perfect opportunity to engage directly with artists and understand the inspiration behind their work. The rich storytelling of the exhibits, coupled with opportunities for interaction, offers a uniquely immersive experience. The striking architecture of the building itself is inspired by traditional motifs and local landscape, further enhancing the cultural dialogue within its walls. Visitors are not merely spectators but participants in a living narrative that continues to evolve and inspire. Whether you are a traveler passionate about learning, an art aficionado, or simply someone eager to understand the depth of Native American culture, **Tamástslikt Cultural Institute** will leave you with a lasting impression and a deeper appreciation for the stories that shape our collective history.",
+      "content_description": "**Tamástslikt Cultural Institute** serves as a vibrant bridge between the past and present, showcasing the rich heritage of the Confederated Tribes of the Umatilla Indian Reservation. This unique museum invites visitors to explore the interconnected narratives of history, culture, and art through a variety of engaging exhibits. Featuring both contemporary and traditional art, the institute provides an authentic view of the vibrant spirit of the Umatilla, Cayuse, and Walla Walla tribes, creating an unforgettable visitor experience. The exhibits are thoughtfully curated to encourage reflection and dialogue about the indigenous experience, making it an educational hub for all ages. This event is a perfect opportunity to engage directly with artists and understand the inspiration behind their work. The rich storytelling of the exhibits, coupled with opportunities for interaction, offers a uniquely immersive experience. The striking architecture of the building itself is inspired by traditional motifs and local landscape, further enhancing the cultural dialogue within its walls. Visitors are not merely spectators but participants in a living narrative that continues to evolve and inspire. Whether you are a traveler passionate about learning, an art aficionado, or simply someone eager to understand the depth of Native American culture, **Tamástslikt Cultural Institute** will leave you with a lasting impression and a deeper appreciation for the stories that shape our collective history.",
       "content_highlights": [
         "Immersive exhibits on the Confederated Tribes of the Umatilla Indian Reservation",
-        "Artist Talk and Reception featuring contemporary Native American artists",
         "Collection of traditional and contemporary Native American art",
         "Architectural design inspired by indigenous motifs and the local landscape",
         "Educational programs for all ages promoting cultural understanding"
@@ -1741,7 +1733,7 @@
       "alternate_names": null,
       "website": "http://www.washingtoncountymuseum.org/home/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "120 E Main St, Hillsboro, OR 97124, USA",
       "address_line2": null,
       "postal_code": "97124",
@@ -1792,11 +1784,10 @@
       "phone": "(503) 645-5353",
       "is_scoreable": false,
       "content_summary": "The Washington County Museum is a hidden gem that showcases the rich history and culture of Washington County with engaging exhibits and vibrant community programs. Visitors can experience a diverse array of artifacts and artworks that tell the story of the region's past, making it a must-visit destination for history buffs and families alike.",
-      "content_description": "**Washington County Museum** offers a captivating journey through time, celebrating the unique heritage of Washington County. With its diverse collection that includes **local artifacts**, historical documents, and varied art forms, the museum serves as a reflective mirror of the region's vibrant past. Visitors will find themselves immersed in *timeless stories* that highlight the community's evolution and resilience over the years. The museum is dedicated to community engagement and frequently hosts events and programs that connect visitors with local artists and historians, creating a dynamic atmosphere for learning and discovery. One such event is the *Artist Talk and Reception*, which takes place during the exhibition, *In Unexpected Harmony*, showcasing local talent and community creativity. It promises to be an interactive experience where art and dialogue come together in a meaningful way. \n\nBeyond the exhibits, the **Washington County Museum** is housed in a beautifully designed building that combines modern architecture with elements that nod to the historical significance of the surroundings. This interaction between the past and present creates an inviting environment for all visitors. As you stroll through the galleries, each corner invites exploration and reflection, where the displays come alive through educational panels and thoughtful installations. Whether you're a local or a traveler passing through, the museum's inviting atmosphere, dedicated staff, and rich programming make it a delightful stop that encourages you to connect deeper with the community.",
+      "content_description": "**Washington County Museum** offers a captivating journey through time, celebrating the unique heritage of Washington County. With its diverse collection that includes **local artifacts**, historical documents, and varied art forms, the museum serves as a reflective mirror of the region's vibrant past. Visitors will find themselves immersed in *timeless stories* that highlight the community's evolution and resilience over the years. The museum is dedicated to community engagement and frequently hosts events and programs that connect visitors with local artists and historians, creating a dynamic atmosphere for learning and discovery. It promises to be an interactive experience where art and dialogue come together in a meaningful way. \n\nBeyond the exhibits, the **Washington County Museum** is housed in a beautifully designed building that combines modern architecture with elements that nod to the historical significance of the surroundings. This interaction between the past and present creates an inviting environment for all visitors. As you stroll through the galleries, each corner invites exploration and reflection, where the displays come alive through educational panels and thoughtful installations. Whether you're a local or a traveler passing through, the museum's inviting atmosphere, dedicated staff, and rich programming make it a delightful stop that encourages you to connect deeper with the community.",
       "content_highlights": [
         "Engaging community programs and art exhibitions",
         "Historical artifacts detailing the region's rich past",
-        "Artist Talk and Reception events featuring local talent",
         "Beautifully designed architectural space blending modern and historical elements",
         "Educational panels that provide insights into the exhibits"
       ],
@@ -1817,7 +1808,7 @@
       "alternate_names": null,
       "website": "https://www.worldofspeed.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "27490 SW 95th Ave, Wilsonville, OR 97070, USA",
       "address_line2": null,
       "postal_code": "97070",
@@ -1871,13 +1862,12 @@
       "google_reviews_count": 1039,
       "is_scoreable": false,
       "content_summary": "The World of Speed Motorsports Museum in Wilsonville is a thrilling tribute to motorsports culture, featuring an impressive array of vehicles and memorabilia that celebrate the rich history of racing. Whether you're a die-hard racing fan or just curious about the world of speed, this museum offers an exhilarating experience that ignites the passion for automotive enthusiasts of all ages.",
-      "content_description": "**World of Speed Motorsports Museum** is not just a museum; it's an immersive journey through the world of racing that excites and educates. Located in Wilsonville, this unique museum is home to a stunning collection of over 100 vehicles, showcasing everything from iconic race cars to classic models. As you explore the exhibits, you'll be transported through racing history, from early automobiles to modern-day machines that have broken records and captured hearts. The museum also highlights the culture surrounding speed, featuring memorabilia that gives context to the evolution of motorsports and its impact on society. Whether it’s through documentaries, informative displays, or captivating artifacts, visitors can delve deep into this exhilarating world of competition and innovation.   \n\nThe architecture of the **World of Speed** both complements and enhances the energy of its exhibits, featuring sleek lines and vibrant designs that echo the theme of motion. The gallery spaces are thoughtfully arranged to allow an unobstructed view of the vehicles while promoting an interactive experience. Travelers can engage with interactive displays and participate in educational programs and events, which makes every visit a new adventure. Upcoming exhibits, such as *Unexpected Harmony,* demonstrate the museum’s commitment to evolving its programming while highlighting the relationship between art and speed. This is where autosport meets creativity—making it a destination where enthusiasts and families alike can experience the thrill of the sport's history in a captivating setting.",
+      "content_description": "**World of Speed Motorsports Museum** is not just a museum; it's an immersive journey through the world of racing that excites and educates. Located in Wilsonville, this unique museum is home to a stunning collection of over 100 vehicles, showcasing everything from iconic race cars to classic models. As you explore the exhibits, you'll be transported through racing history, from early automobiles to modern-day machines that have broken records and captured hearts. The museum also highlights the culture surrounding speed, featuring memorabilia that gives context to the evolution of motorsports and its impact on society. Whether it’s through documentaries, informative displays, or captivating artifacts, visitors can delve deep into this exhilarating world of competition and innovation. \n\nThe architecture of the **World of Speed** both complements and enhances the energy of its exhibits, featuring sleek lines and vibrant designs that echo the theme of motion. The gallery spaces are thoughtfully arranged to allow an unobstructed view of the vehicles while promoting an interactive experience. Travelers can engage with interactive displays and participate in educational programs and events, which makes every visit a new adventure. This is where autosport meets creativity—making it a destination where enthusiasts and families alike can experience the thrill of the sport's history in a captivating setting.",
       "content_highlights": [
         "Over 100 vehicles on display, including iconic race cars",
         "Educational programs and events for all ages",
         "Interactive exhibits that engage visitors",
-        "A vibrant and immersive architectural design",
-        "Special exhibits like 'Unexpected Harmony'"
+        "A vibrant and immersive architectural design"
       ],
       "content_generated_at": "2026-01-25T03:20:06Z",
       "content_model": "gpt-4o-mini",
@@ -1944,11 +1934,9 @@
       "city_tier": 2,
       "is_scoreable": true,
       "content_summary": "Corvallis’ Arts Center is a nimble, regional art museum-gallery hybrid where you visit for the thrill of what’s on view right now—often with the artists in the room. With a modest collection but an energetic exhibition calendar, it’s an ideal stop for art lovers who enjoy contemporary regional voices, approachable programming, and a close-up viewing experience. Plan your visit around an opening, talk, or evening event for the fullest sense of its community-centered atmosphere.",
-      "content_description": "**The Arts Center (Corvallis)** rewards travelers who love the immediacy of contemporary art and the intimacy of a regional venue. Rather than overwhelming you with scale, it invites close looking—time with individual works, conversations sparked in the gallery, and the feeling of being inside Corvallis’ creative ecosystem. The schedule often foregrounds rotating exhibitions and public programs; for example, *In Unexpected Harmony* is slated for the **Main Gallery** (November 20, 2025–January 10, 2026), paired with an **artist talk and reception**—a format that turns a museum visit into an encounter with ideas in progress.\n\nWith a **modest collection** and a **regional reputation**, the Arts Center’s strength is curatorial agility: expect a mix of painting, photography, printmaking, and craft-leaning practices that reflect Pacific Northwest sensibilities and current studio conversations. For art enthusiasts, this means you can return frequently and find the walls meaningfully changed—an experience closer to a well-run kunsthalle than a static collection museum.\n\nArchitecturally, the appeal lies in **gallery clarity**—clean sightlines, readable wall space, and a pace that encourages revisiting a piece from different angles. Visitor experience is enhanced by the Center’s event culture (openings, talks, and social art nights such as “Pinot & Paint”), which makes it easy to combine looking with learning. If you time it right, you’ll leave with more than images—you’ll leave with context, voices, and a sense of the local scene.",
+      "content_description": "**The Arts Center (Corvallis)** rewards travelers who love the immediacy of contemporary art and the intimacy of a regional venue. Rather than overwhelming you with scale, it invites close looking—time with individual works, conversations sparked in the gallery, and the feeling of being inside Corvallis’ creative ecosystem.\n\nWith a **modest collection** and a **regional reputation**, the Arts Center’s strength is curatorial agility: expect a mix of painting, photography, printmaking, and craft-leaning practices that reflect Pacific Northwest sensibilities and current studio conversations. For art enthusiasts, this means you can return frequently and find the walls meaningfully changed—an experience closer to a well-run kunsthalle than a static collection museum.\n\nArchitecturally, the appeal lies in **gallery clarity**—clean sightlines, readable wall space, and a pace that encourages revisiting a piece from different angles. If you time it right, you’ll leave with more than images—you’ll leave with context, voices, and a sense of the local scene.",
       "content_highlights": [
         "Main Gallery exhibitions with frequent turnover—ideal for repeat visits and discovering new regional artists",
-        "Artist talks and opening receptions (e.g., the In Unexpected Harmony talk and reception on Nov 20, 2025)",
-        "Community-forward programming that blends social energy with art viewing (including “Pinot & Paint” style events)",
         "Intimate scale that encourages slow looking and close study of individual works",
         "A reliable window into contemporary Corvallis and Pacific Northwest creative culture"
       ],
@@ -2118,7 +2106,7 @@
       "alternate_names": null,
       "website": "http://natural-history.uoregon.edu/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1680 E 15th Ave, Eugene, OR 97401, USA",
       "address_line2": null,
       "postal_code": "97401",
@@ -2169,12 +2157,11 @@
       "phone": "(541) 346-3024",
       "is_scoreable": false,
       "content_summary": "The University of Oregon Museum of Natural and Cultural History offers a fascinating glimpse into the rich natural heritage and cultural narratives of the Pacific Northwest. With engaging exhibits and interactive displays, it invites visitors to explore the interconnectedness of ecology and culture. Don't miss the opportunity to experience the region's vibrant history and natural wonders firsthand.",
-      "content_description": "**The University of Oregon Museum of Natural and Cultural History** stands as a beacon of knowledge and discovery in Eugene. Situated at the heart of the university campus, this museum delves into the intricate tapestry of the Pacific Northwest's past, showcasing both natural and cultural histories. As you step inside, you'll be greeted by **exhibits that spotlight the region's unique ecology**, from its diverse flora and fauna to its ancient geological formations. The museum's commitment to research and education resonates through its carefully curated collections, making it a vital part of the community's cultural landscape.  \n\nOne of the main draws is its comprehensive collection of *anthropological artifacts*, which highlights the rich history of Indigenous peoples and early settlers in the region. Noteworthy exhibits include reconstructions of *traditional dwellings*, showcasing the architectural ingenuity of Native American cultures. In addition to its permanent displays, the museum regularly hosts special exhibitions, such as the upcoming **In Unexpected Harmony**, which promises to be a delightful blend of art and nature. This unique approach invites visitors to reflect on the relationships between humans and their environments.  \nYou may also take part in interactive programs and educational talks, which enrich your understanding of how natural sciences and cultural narratives intertwine. The Visitor Center provides added resources and knowledgeable staff ready to enhance your experience, making **the University of Oregon Museum of Natural and Cultural History** a must-visit destination for anyone interested in the region's stories, both past and present.",
+      "content_description": "**The University of Oregon Museum of Natural and Cultural History** stands as a beacon of knowledge and discovery in Eugene. Situated at the heart of the university campus, this museum delves into the intricate tapestry of the Pacific Northwest's past, showcasing both natural and cultural histories. As you step inside, you'll be greeted by **exhibits that spotlight the region's unique ecology**, from its diverse flora and fauna to its ancient geological formations. The museum's commitment to research and education resonates through its carefully curated collections, making it a vital part of the community's cultural landscape. \n\nOne of the main draws is its comprehensive collection of *anthropological artifacts*, which highlights the rich history of Indigenous peoples and early settlers in the region. Noteworthy exhibits include reconstructions of *traditional dwellings*, showcasing the architectural ingenuity of Native American cultures. This unique approach invites visitors to reflect on the relationships between humans and their environments. \nYou may also take part in interactive programs and educational talks, which enrich your understanding of how natural sciences and cultural narratives intertwine. The Visitor Center provides added resources and knowledgeable staff ready to enhance your experience, making **the University of Oregon Museum of Natural and Cultural History** a must-visit destination for anyone interested in the region's stories, both past and present.",
       "content_highlights": [
         "Comprehensive collection of Indigenous artifacts",
         "Engaging exhibits on the region’s natural history",
         "Interactive programs and educational talks",
-        "Special exhibitions like 'In Unexpected Harmony'",
         "Visitor Center with knowledgeable staff and resources"
       ],
       "content_generated_at": "2026-01-25T03:20:39Z",
@@ -2259,7 +2246,7 @@
       "alternate_names": null,
       "website": "http://www.willamette.edu/arts/hfma/index.html",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "700 State St, Salem, OR 97301, USA",
       "address_line2": null,
       "postal_code": "97301",
@@ -2311,11 +2298,10 @@
       "phone": "(503) 370-6855",
       "is_scoreable": true,
       "content_summary": "Tucked into Willamette University in Salem, Oregon, the Hallie Ford Museum of Art is a rewarding stop for art lovers who enjoy intimate galleries and thoughtfully curated, idea-driven exhibitions. Rather than overwhelming you with scale, it invites close looking—often through rotating shows that connect regional culture to wider art histories. Visit when a special exhibition is on and you’ll get the pleasure of a campus museum at its best: smart interpretation, a calm pace, and the feeling of discovering something new.",
-      "content_description": "On the Willamette University campus in Salem, Oregon, the **Hallie Ford Museum of Art** offers the kind of focused, quietly ambitious experience that seasoned museumgoers seek out when traveling. As a university museum, it leans into **teaching-through-looking**: exhibitions are typically accompanied by clear wall texts and public programs—ideal if you enjoy leaving a gallery with not just favorites, but new context. The museum’s scale is approachable, making it easy to see everything without fatigue, and the curatorial voice—**competent and attentive to storytelling**—often connects local and regional perspectives to broader art conversations.\n\nThe museum’s strength is its **rotating exhibition calendar**, which can spotlight themes across media (painting, photography, prints, and contemporary practice) and invite fresh comparisons from room to room. A timely example is **“In Unexpected Harmony”** (Main Gallery, November 20, 2025–January 10, 2026), which—paired with an **artist talk and reception**—promises the kind of behind-the-scenes insight that turns a visit into a deeper encounter with artistic process and intention.\n\nArchitecturally, expect a **clean, gallery-forward setting** typical of strong campus museums: comfortable sightlines, controlled lighting, and a pace that encourages slow looking. For visitors, the pleasure is in the details—thoughtful hang, legible labels, and the chance to pair your museum time with Salem’s walkable downtown and the rhythms of a working university. Check the calendar before you go; here, the **exhibition is the destination**.",
+      "content_description": "On the Willamette University campus in Salem, Oregon, the **Hallie Ford Museum of Art** offers the kind of focused, quietly ambitious experience that seasoned museumgoers seek out when traveling. As a university museum, it leans into **teaching-through-looking**: exhibitions are typically accompanied by clear wall texts and public programs—ideal if you enjoy leaving a gallery with not just favorites, but new context. The museum’s scale is approachable, making it easy to see everything without fatigue, and the curatorial voice—**competent and attentive to storytelling**—often connects local and regional perspectives to broader art conversations.\n\nThe museum’s strength is its **rotating exhibition calendar**, which can spotlight themes across media (painting, photography, prints, and contemporary practice) and invite fresh comparisons from room to room.\n\nArchitecturally, expect a **clean, gallery-forward setting** typical of strong campus museums: comfortable sightlines, controlled lighting, and a pace that encourages slow looking. For visitors, the pleasure is in the details—thoughtful hang, legible labels, and the chance to pair your museum time with Salem’s walkable downtown and the rhythms of a working university. Check the calendar before you go; here, the **exhibition is the destination**.",
       "content_highlights": [
         "University-museum atmosphere with an emphasis on close looking, interpretation, and learning",
         "Rotating exhibitions that reward repeat visits and often bridge regional and broader art-historical themes",
-        "Main Gallery special exhibitions—such as “In Unexpected Harmony” (Nov 20, 2025–Jan 10, 2026)",
         "Public programs that enhance the visit, including artist talks and receptions tied to current shows",
         "Manageable, calm gallery experience—easy to see in one visit without feeling rushed or overwhelmed"
       ],
@@ -2400,5 +2386,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-12-28T19:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

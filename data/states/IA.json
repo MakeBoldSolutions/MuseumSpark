@@ -1,7 +1,7 @@
 {
   "state": "Iowa",
   "state_code": "IA",
-  "last_updated": "2026-01-17T23:05:38Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ia-unknown-cedar-rapids-museum-of-art",
@@ -1596,7 +1596,7 @@
       "alternate_names": null,
       "website": "http://www.blackiowa.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "55 12th Ave SE, Cedar Rapids, IA 52401, USA",
       "address_line2": null,
       "postal_code": "52401",
@@ -1648,7 +1648,7 @@
       "phone": "(319) 862-2101",
       "is_scoreable": false,
       "content_summary": "The African American Museum of Iowa is a vital cultural institution that celebrates and preserves the rich history and contributions of African Americans in Iowa. With engaging exhibits and interactive programs, visitors can explore stories of resilience, achievement, and identity that are often overlooked in traditional narratives. It's not just a museum; it's a transformative experience that fosters understanding and appreciation of African American culture and history.",
-      "content_description": "**The African American Museum of Iowa** offers a unique and immersive journey into the heart of African American history within the state. This innovative museum reflects the voices, stories, and experiences of African Americans in Iowa, showcasing their contributions across a wide spectrum including art, education, politics, and social justice. Through dynamic exhibits, visitors will explore important themes such as resilience, community, and cultural heritage, encouraging a deeper understanding of Illinois' diverse social fabric. It's an opportunity for all to learn and reflect on the pivotal role of African Americans in shaping the state’s history and culture.  \n\nVisitors can expect a thoughtfully designed space that encourages dialogue and engagement. Whether you are exploring shifting narratives through exhibits like ",
+      "content_description": "**The African American Museum of Iowa** offers a unique and immersive journey into the heart of African American history within the state. This innovative museum reflects the voices, stories, and experiences of African Americans in Iowa, showcasing their contributions across a wide spectrum including art, education, politics, and social justice. Through dynamic exhibits, visitors will explore important themes such as resilience, community, and cultural heritage, encouraging a deeper understanding of Iowa's diverse social fabric. It's an opportunity for all to learn and reflect on the pivotal role of African Americans in shaping the state’s history and culture.  \n\nVisitors can expect a thoughtfully designed space that encourages dialogue and engagement. Whether you are exploring shifting narratives through exhibits like ",
       "content_highlights": [
         "Engaging exhibits focusing on the African American experience in Iowa",
         "Programs and events that encourage community dialogue and connection",
@@ -2322,5 +2322,5 @@
       "google_reviews_count": 29
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

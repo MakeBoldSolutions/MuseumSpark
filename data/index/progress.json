@@ -1,10 +1,10 @@
 {
   "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
-  "generated_at": "2026-12-28T18:44:26+00:00",
+  "generated_at": "2026-12-28T19:00:49+00:00",
   "total_museums": 1263,
-  "full": 28,
-  "placeholder": 1235,
-  "full_pct": 2.22,
+  "full": 32,
+  "placeholder": 1231,
+  "full_pct": 2.53,
   "by_state": {
     "ALABAMA": {
       "total": 12,
@@ -38,8 +38,8 @@
     },
     "CALIFORNIA": {
       "total": 178,
-      "full": 22,
-      "placeholder": 156
+      "full": 26,
+      "placeholder": 152
     },
     "CANADA": {
       "total": 45,

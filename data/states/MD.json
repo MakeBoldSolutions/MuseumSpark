@@ -1,7 +1,7 @@
 {
   "state": "Maryland",
   "state_code": "MD",
-  "last_updated": "2026-01-16T20:07:00.616335+00:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-md-unknown-baltimore-museum-of-art",
@@ -310,7 +310,7 @@
       "alternate_names": null,
       "website": "https://captainaverymuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1418 E West Shady Side Rd, Shady Side, MD 20764, USA",
       "address_line2": null,
       "postal_code": "20764",
@@ -360,18 +360,17 @@
       "city_tier": 3,
       "phone": "(410) 867-4486",
       "is_scoreable": false,
-      "content_summary": "The Captain Avery Museum in Shady Side is a hidden treasure that offers a unique glimpse into Maryland's maritime history and the legacy of its local community. Embedded in a historic waterfront setting, this museum captures the essence of the region's seafaring past, making it a must-visit for history enthusiasts and families alike.",
-      "content_description": "**The Captain Avery Museum** allows visitors to truly immerse themselves in the rich maritime heritage of the Chesapeake Bay region. Housed in a quaint, historic building that dates back to the early 1900s, this museum serves as a gateway to the tales of local watermen, shipbuilders, and the intricate relationship between the community and the water. With its scenic views of the bay and charming nautical décor, the museum transports guests to a time when the waters were teeming with life and adventure. This experience is not just about observing; it's about experiencing Baltimore's maritime story firsthand.  \n\nVisitors can explore intriguing exhibits that feature *artifacts*, photographs, and personal stories that illuminate the everyday lives of those who lived and worked on the water. The museum's collections speak to a diverse range of topics, from the evolution of boatbuilding techniques to the impact of the seafood industry on local culture. **Special events**, including educational workshops and seasonal festivals, add vibrancy to the museum experience, encouraging community interaction and making each visit unique. As you navigate through the museum, you'll discover the profound connection between Baltimore and its waterways, leaving you with a deeper appreciation for this historic region. Immerse yourself in the stories, sights, and sounds of the Chesapeake at **Captain Avery Museum**.",
+      "content_summary": "The Captain Avery Museum in Shady Side, Maryland is the historic home of a Chesapeake Bay waterman, overlooking the West River.",
+      "content_description": "The house was built around 1860 for Captain Salem Avery. In the 1920s it was enlarged by the National Masonic Fishing and Country Club.\n\nThe boathouse holds the **Edna Florence**, a locally built 1937 Chesapeake Bay workboat. The museum also hosts music, art and community events. Check its website for opening times, as tours can be by appointment.",
       "content_highlights": [
-        "Intimate maritime history exhibits showcasing local watermen's stories",
-        "Historic building offering scenic views of the Chesapeake Bay",
-        "Engaging community events and workshops throughout the year",
-        "Unique artifacts related to the history of boatbuilding",
-        "Rich cultural narratives connecting Baltimore to its waterways"
+        "The home of Chesapeake Bay waterman Salem Avery",
+        "The Edna Florence, a 1937 workboat",
+        "Views of the West River",
+        "Music, art and community events"
       ],
-      "content_generated_at": "2026-01-25T02:22:20Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "https://captainaverymuseum.org/",
       "business_status": "OPERATIONAL",
       "google_rating": 4.5,
@@ -701,7 +700,7 @@
       "alternate_names": null,
       "website": "https://www.historiclondontown.org/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "839 Londontown Rd, Edgewater, MD 21037, USA",
       "address_line2": null,
       "postal_code": "21037",
@@ -752,7 +751,7 @@
       "phone": "(410) 222-1919",
       "is_scoreable": false,
       "content_summary": "Discover the enchanting **Historic London Town and Gardens** in Edgewater, where history comes alive amid beautifully preserved landscapes. This unique museum offers an immersive experience that connects visitors with the rich heritage of colonial Maryland through engaging exhibits, picturesque gardens, and interactive programs.",
-      "content_description": "**Historic London Town and Gardens** is a captivating destination that bridges the past with the present, nestled along the scenic shores of the South River. This historic preservation site brings to life the story of a once-thriving 18th-century port town, featuring original structures, archaeological finds, and lush gardens that invite visitors to stroll through history. As you explore, you’ll encounter the remnants of colonial architecture and hear stories that showcase the daily lives of the people who shaped this vibrant community. The museum's well-curated exhibits highlight everything from early trade practices to domestic life, making it a treasure trove for history buffs and curious travelers alike.        * *  ** **  * *  ** **  * *  ** **  * *  ** **   * *  * *  * *  * *   *  ! * >  ** **  *  * *  * *  * *  * *  * *  * *  ** *  * *  **  *–* * *–* * * . )_0  **  *<|  | ** !*  ** ** ' ' + ‘  * * * *  * *  ’}}*  This sense of place is enriched by themed gardens that reflect the plant life of the colonial era, allowing for a sensory experience filled with vibrant colors, scents, and sounds that transport you back in time. The immersive experience continues with hands-on activities and programs designed for families and children, ensuring that every visitor can connect with history in a meaningful way.  ** _Immerse yourself in the stories that shaped our nation_ and be inspired by the dedication to preserving this essential landmark. Whether you are on a family outing, a romantic stroll, or a solo adventure, **Historic London Town and Gardens** promises to be a memorable journey through history that will captivate your imagination.  ",
+      "content_description": "**Historic London Town and Gardens** is a captivating destination that bridges the past with the present, nestled along the scenic shores of the South River. This historic preservation site brings to life the story of a once-thriving 18th-century port town, featuring original structures, archaeological finds, and lush gardens that invite visitors to stroll through history. As you explore, you’ll encounter the remnants of colonial architecture and hear stories that showcase the daily lives of the people who shaped this vibrant community. The museum's well-curated exhibits highlight everything from early trade practices to domestic life, making it a treasure trove for history buffs and curious travelers alike.\n\nThis sense of place is enriched by themed gardens that reflect the plant life of the colonial era, allowing for a sensory experience filled with vibrant colors, scents, and sounds that transport you back in time. The immersive experience continues with hands-on activities and programs designed for families and children, ensuring that every visitor can connect with history in a meaningful way.  Immerse yourself in the stories that shaped our nation and be inspired by the dedication to preserving this essential landmark. Whether you are on a family outing, a romantic stroll, or a solo adventure, **Historic London Town and Gardens** promises to be a memorable journey through history that will captivate your imagination.",
       "content_highlights": [
         "Engaging interactive exhibits about colonial Maryland",
         "Beautifully designed themed gardens representing 18th-century flora",
@@ -1775,7 +1774,7 @@
       "alternate_names": null,
       "website": "http://www.dorchesterhistory.org/",
       "status": null,
-      "last_updated": "2026-01-15",
+      "last_updated": "2026-12-28",
       "street_address": "1003 Greenway Dr, Cambridge, MD 21613, USA",
       "address_line2": null,
       "postal_code": "21613",
@@ -1823,18 +1822,14 @@
       "notes": null,
       "city_tier": 1,
       "is_scoreable": false,
-      "content_summary": "The Heritage Museums and Gardens of Dorchester in Cambridge is a must-visit for those looking to immerse themselves in the rich history and vibrant culture of the region. With a dynamic blend of art, nature, and hands-on experiences, this museum showcases unique collections and captivating exhibits that bring Baltimore's heritage to life.",
-      "content_description": "**Heritage Museums and Gardens of Dorchester** invites you to step back in time and explore the rich tapestry of life's stories that have shaped the culture of Cambridge and beyond. Nestled in a picturesque setting, this museum offers more than just a collection of artifacts. Here, you will find a passionate curation of Baltimore's history, focusing not only on significant events but also on the everyday lives of its citizens—the workers who built the city and the lore that binds its communities together. Each exhibit is expertly designed to engage the senses, inviting visitors to see, hear, and touch the essence of Baltimore's past. This interactive nature makes it a truly unique experience for all ages. As you wander the thoughtfully curated galleries, you'll embark on a journey revealing the interplay between the city's industrial prowess and the personal stories of those who contributed to its legacy. This multifaceted approach transcends traditional museum experiences, providing a narrative that resonates with both historical enthusiasts and casual visitors alike. Additionally, the museum’s gardens are an oasis of tranquility, offering seasonal blooms and serene paths perfect for a leisurely stroll or a reflective moment amidst the natural beauty. The architecture of the museum itself is a blend of contemporary design and historical elements, allowing visitors to appreciate both the old and the new in a harmonious environment. Lastly, special programs and rotating exhibits ensure that there’s always something new to discover at **Heritage Museums and Gardens of Dorchester**, making each visit a fresh adventure into the past.",
+      "content_summary": "The Heritage Museums and Gardens of Dorchester, in Cambridge, Maryland, present the history of Dorchester County.",
+      "content_description": "This museum in Cambridge is about the history and heritage of Dorchester County, on Maryland’s Eastern Shore. Contact the museum for current exhibits and opening times before you visit.",
       "content_highlights": [
-        "Immersive exhibits highlighting worker contributions to Baltimore's history",
-        "Interactive displays that engage visitors of all ages",
-        "Stunning gardens featuring seasonal blooms and tranquil pathways",
-        "Rotating exhibits showcasing unique facets of local culture",
-        "Architectural blend of historical and contemporary design"
+        "History of Dorchester County"
       ],
-      "content_generated_at": "2026-01-25T02:24:01Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "phone": "(410) 228-7953",
       "website_google": "https://www.dorchesterhistory.com/",
       "business_status": "OPERATIONAL",
@@ -2365,5 +2360,5 @@
       "google_reviews_count": 116
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

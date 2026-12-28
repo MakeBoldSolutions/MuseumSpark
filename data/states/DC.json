@@ -1,7 +1,7 @@
 {
   "state": "District of Columbia",
   "state_code": "DC",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-dc-unknown-american-university-museum",
@@ -901,8 +901,8 @@
       "tickets_url": "https://www.eventbrite.com/e/a-day-of-community-tickets-1977387635648",
       "reservation_required": null,
       "accessibility_url": "https://npg.si.edu/access",
-      "reputation": null,
-      "collection_tier": null,
+      "reputation": 1,
+      "collection_tier": 0,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -910,15 +910,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": "Not scored yet. An earlier score was removed because it described the National Portrait Gallery in London.",
-      "score_last_verified": null,
+      "impressionist_strength": 1,
+      "modern_contemporary_strength": 3,
+      "primary_art": "Historical Art Traditions",
+      "historical_context_score": 4,
+      "priority_score": 6,
+      "scoring_version": "v3.1.T",
+      "scored_by": "assistant",
+      "score_notes": "A Smithsonian museum with more than 21,000 portraits, described as the only US museum devoted solely to portraiture. It uses portraits to interpret American history. Impressionist work is not a focus.",
+      "score_last_verified": "2026-12-28",
       "data_sources": [
         "walker_reciprocal",
         "official_website",
@@ -927,7 +927,7 @@
         "llm_scoring",
         "google_places_api"
       ],
-      "confidence": 3,
+      "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'City of Westminster' from open data; MRD: computed city_tier=3 for City of Westminster; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:12:07Z",
@@ -935,23 +935,22 @@
       "city_tier": 3,
       "phone": "(202) 633-8300",
       "is_scoreable": true,
-      "content_summary": "In the heart of Westminster, the National Portrait Gallery offers an unusually intimate way to experience British history: through faces. From Tudor power plays to modern celebrity culture, its portraits capture the evolving ideas of identity, status, and fame. The museum is celebrated internationally for pairing iconic sitters with standout artists, making it a must for art lovers who want both aesthetic pleasure and a vivid narrative of the people who shaped Britain.",
-      "content_description": "**The National Portrait Gallery** in the City of Westminster is one of London’s most rewarding stops for travelers who like their art with a strong human story. Rather than organizing the past by battles or monarchs, it builds a living timeline through portraits—images made to persuade, memorialize, and project status. Expect a compelling range of media: painted portraits, sculpture, photography, and works on paper that chart how likeness-making evolves from courtly display to modern image culture. Among the best-known treasures are the **Chandos portrait of William Shakespeare**, Hans Holbein the Younger’s sharply observed sitters from the Tudor world, and later icons such as Joshua Reynolds and Thomas Gainsborough, where *Grand Manner* ambition meets painterly bravura.\n\nArchitecturally, the gallery’s Westminster setting adds to the sense of occasion: you move through a purpose-built cultural landmark and its contemporary additions with the feeling of stepping into a national memory palace. The visitor experience is designed for looking closely—faces, fabrics, props, and gestures—so plan to slow down and compare styles: the crisp realism of *Renaissance* portraiture, the theatricality of *Baroque* and *Georgian* society painting, and the frank immediacy of modern photography.\n\nFor art enthusiasts, the pleasure lies in the mix: **canonical works you’ll recognize** alongside discoveries in quieter rooms. Allow time for curated thematic displays and temporary exhibitions, which often make surprising connections between art, politics, literature, and celebrity—and leave you seeing portraiture not as illustration, but as **a sophisticated art of identity**.",
+      "content_summary": "The Smithsonian’s National Portrait Gallery in Washington tells the story of the United States through portraits of the people who shaped it.",
+      "content_description": "The **National Portrait Gallery** was founded by Congress in 1962 and opened to the public in 1968. Its portraits show American presidents, artists, scientists, inventors, activists and performers, in paintings, sculpture, prints, drawings and photographs.\n\nThe museum shares the historic Old Patent Office Building with the Smithsonian American Art Museum, so it is easy to see both in one visit.",
       "content_highlights": [
-        "The Chandos portrait of William Shakespeare—one of the most famous images of Britain’s playwright",
-        "Tudor and Renaissance portraiture, including works associated with Hans Holbein the Younger",
-        "Georgian masters such as Joshua Reynolds and Thomas Gainsborough, showcasing the *Grand Manner* tradition",
-        "A strong photography presence tracing modern fame, politics, and cultural change through the portrait",
-        "Rotating temporary exhibitions and themed hangings that reframe British history through art and identity"
+        "Portraits of American presidents",
+        "Paintings, sculpture, prints, drawings and photographs",
+        "The historic Old Patent Office Building",
+        "Shares its building with the Smithsonian American Art Museum"
       ],
-      "content_generated_at": "2026-01-25T01:36:16Z",
-      "content_model": "gpt-5.2",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "overall_quality_score": null,
-      "collection_based_strength": null,
-      "collection_based_pas": null,
-      "effective_pas": null,
-      "outcome_tier": null,
+      "collection_based_strength": 5,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
+      "outcome_tier": "High Priority",
       "website_google": "https://npg.si.edu/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -1041,7 +1040,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 13321,
-      "primary_art_focus": null
+      "primary_art_focus": null,
+      "hat_strength": 4,
+      "eca_score": 4,
+      "reputation_level": "National",
+      "collection_level": "Flagship"
     },
     {
       "museum_id": "usa-dc-unknown-phillips-collection",
@@ -1944,5 +1947,5 @@
       "google_reviews_count": 2291
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

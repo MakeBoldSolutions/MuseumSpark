@@ -1,7 +1,7 @@
 {
   "state": "Indiana",
   "state_code": "IN",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-in-unknown-art-museum-of-greater-lafayette",
@@ -1009,8 +1009,8 @@
       "tickets_url": null,
       "reservation_required": null,
       "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
+      "reputation": 3,
+      "collection_tier": 3,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -1018,15 +1018,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
-      "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": "Not scored yet. An earlier score was removed because it described the Indianapolis Museum of Art at Newfields.",
-      "score_last_verified": null,
+      "impressionist_strength": 0,
+      "modern_contemporary_strength": 1,
+      "primary_art": "Modern/Contemporary",
+      "historical_context_score": 1,
+      "priority_score": 20,
+      "scoring_version": "v3.1.T",
+      "scored_by": "assistant",
+      "score_notes": "An art school and exhibition center founded in 1934, with a sculpture park. Its role is teaching and exhibitions rather than collecting.",
+      "score_last_verified": "2026-12-28",
       "data_sources": [
         "walker_reciprocal",
         "official_website",
@@ -1035,7 +1035,7 @@
         "llm_scoring",
         "google_places_api"
       ],
-      "confidence": 4,
+      "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Indianapolis' from open data; MRD: computed city_tier=1 for Indianapolis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:12:07Z",
@@ -1056,12 +1056,12 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": null,
-      "eca_score": null,
-      "collection_based_strength": null,
+      "eca_score": 2,
+      "collection_based_strength": 1,
       "primary_art_focus": null,
-      "collection_based_pas": null,
-      "effective_pas": null,
-      "outcome_tier": null,
+      "collection_based_pas": 1,
+      "effective_pas": 2,
+      "outcome_tier": "Consider",
       "website_google": "http://indyartcenter.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -1150,7 +1150,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 225
+      "google_reviews_count": 225,
+      "hat_strength": 0,
+      "reputation_level": "Supra-Local",
+      "collection_level": "Small"
     },
     {
       "museum_id": "usa-in-unknown-lubeznik-center-for-the-art",
@@ -1311,7 +1314,7 @@
       "alternate_names": null,
       "website": "http://www.minnetrista.net/",
       "status": null,
-      "last_updated": "2026-01-16",
+      "last_updated": "2026-12-28",
       "street_address": "1200 N Minnetrista Pkwy, Muncie, IN 47303, USA",
       "address_line2": null,
       "postal_code": "47303",
@@ -1361,18 +1364,17 @@
       "city_tier": 3,
       "phone": "(765) 282-4848",
       "is_scoreable": false,
-      "content_summary": "Discover the charm and rich local history at **Minnetrista**, a unique general museum that delves into the stories, art, and culture of Hennepin County. Its engaging exhibits and beautiful grounds make it a must-visit for both locals and travelers alike.",
-      "content_description": "**Minnetrista** offers visitors a delightful journey through the eclectic history and vibrant culture of Hennepin County. Nestled in a picturesque setting, this general museum is distinguished by its commitment to preserving regional heritage combined with contemporary exhibits. From art collections that showcase *local artists* to fascinating displays highlighting the area's rich agricultural history, every corner of the museum speaks to the heart of the community. The beautifully landscaped grounds provide an inviting atmosphere for exploration, making it an ideal spot for families and art lovers alike. Visitors can engage with hands-on experiences, connect with knowledgeable staff, or relax in the gardens while immersing themselves in the serene surroundings.  &nbsp;  Additionally, the architecture of **Minnetrista** reflects the cultural significance of the region. The museum features both modern design and historic elements, seamlessly blending the old with the new. Its commitment to dynamic programming—including workshops, lectures, and seasonal events—ensures that there's always something fresh to inspire returning visitors. Whether you're wandering through captivating exhibitions or pausing to admire the breathtaking views from the outdoor spaces, **Minnetrista** provides a rich tapestry of experiences that highlight the unique story of Hennepin County.  &nbsp;  A visit here is more than just an educational trip; it’s an opportunity to celebrate community spirit and creativity in one of Minnesota's outstanding cultural hubs.",
+      "content_summary": "Minnetrista is a 40-acre museum and gardens on the White River in Muncie, Indiana, built on the legacy of the Ball family.",
+      "content_description": "**Minnetrista Museum & Gardens** was founded in 1988. It brings together exhibits, historic homes, gardens and nature trails, and tells the story of East Central Indiana.\n\nVisitors can also see the Bob Ross Experience and the Oakhurst home, and take part in workshops, a farmers market and seasonal events.",
       "content_highlights": [
-        "Diverse art collections featuring local artists",
-        "Interactive exhibitions that invite hands-on engagement",
-        "Beautifully landscaped gardens ideal for relaxation",
-        "Dynamic programming with workshops and seasonal events",
-        "Architecture that combines historic elements with modern design"
+        "The Bob Ross Experience",
+        "Oakhurst, a historic home",
+        "Gardens and trails along the White River",
+        "Workshops, a farmers market and seasonal events"
       ],
-      "content_generated_at": "2026-01-25T02:04:42Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "website_google": "http://www.minnetrista.net/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -2329,5 +2331,5 @@
       "primary_art_focus": "Impressionist"
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }

@@ -1,7 +1,7 @@
 {
   "state": "Missouri",
   "state_code": "MO",
-  "last_updated": "2026-12-28T20:30:00Z",
+  "last_updated": "2026-12-28T22:30:00Z",
   "museums": [
     {
       "museum_id": "usa-mo-unknown-american-passenger-rail-heritage-foundation",
@@ -233,8 +233,8 @@
       "tickets_url": null,
       "reservation_required": null,
       "accessibility_url": null,
-      "reputation": null,
-      "collection_tier": null,
+      "reputation": 2,
+      "collection_tier": 3,
       "time_needed": "Half day",
       "estimated_visit_minutes": null,
       "best_season": null,
@@ -242,15 +242,15 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "impressionist_strength": null,
-      "modern_contemporary_strength": null,
+      "impressionist_strength": 0,
+      "modern_contemporary_strength": 0,
       "primary_art": null,
-      "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
-      "scored_by": null,
-      "score_notes": "Not scored yet. An earlier score was removed because it described the Saint Louis Art Museum.",
-      "score_last_verified": null,
+      "historical_context_score": 2,
+      "priority_score": 16,
+      "scoring_version": "v3.1.T",
+      "scored_by": "assistant",
+      "score_notes": "A non-collecting museum, so collection scores are 0. It has presented more than 120 exhibitions by American and international artists.",
+      "score_last_verified": "2026-12-28",
       "data_sources": [
         "walker_reciprocal",
         "official_website",
@@ -259,7 +259,7 @@
         "google_places_api",
         "llm_scoring"
       ],
-      "confidence": 2,
+      "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Missouri' from open data; MRD: computed city_tier=2 for Missouri; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:12:07Z",
@@ -349,12 +349,15 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": null,
-      "eca_score": null,
-      "collection_based_strength": null,
+      "eca_score": 3,
+      "collection_based_strength": 0,
       "primary_art_focus": null,
-      "collection_based_pas": null,
-      "effective_pas": null,
-      "outcome_tier": null
+      "collection_based_pas": 0,
+      "effective_pas": 3,
+      "outcome_tier": "Consider",
+      "hat_strength": 0,
+      "reputation_level": "Regional",
+      "collection_level": "Small"
     },
     {
       "museum_id": "usa-mo-unknown-laumeier-sculpture-park",
@@ -2106,5 +2109,5 @@
       "google_reviews_count": 822
     }
   ],
-  "updated_at": "2026-12-28T20:30:00Z"
+  "updated_at": "2026-12-28T22:30:00Z"
 }
