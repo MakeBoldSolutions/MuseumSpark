@@ -181,6 +181,21 @@ export type AllMuseumsIndex = {
   museums: Museum[];
 };
 
+export type MuseumListItem = Pick<
+  Museum,
+  | "museum_id" | "state_province" | "city" | "museum_name" | "alternate_names" | "museum_type"
+  | "primary_domain" | "time_needed" | "reputation" | "collection_based_strength" | "eca_score"
+  | "overall_quality_score" | "priority_score" | "nearby_museum_count" | "impressionist_strength"
+  | "modern_contemporary_strength" | "historical_context_score" | "must_see_candidate" | "is_scoreable"
+  | "website" | "street_address" | "postal_code" | "latitude" | "longitude" | "phone"
+>;
+
+export type MuseumList = {
+  generated_at?: string;
+  total_museums: number;
+  museums: MuseumListItem[];
+};
+
 export type StateFile = {
   state?: string;
   state_code?: string;

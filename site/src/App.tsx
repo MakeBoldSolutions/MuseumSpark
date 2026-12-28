@@ -64,11 +64,11 @@ export default function App() {
           <Route
             path="*"
             element={
-              <div className="rounded-lg border border-slate-200 bg-white p-6 text-center">
+              <div className="rounded-lg border border-line bg-panel p-6 text-center">
                 <h1 className="text-xl font-semibold">404 - Not found</h1>
-                <p className="mt-2 text-slate-700">The page you are looking for doesn't exist.</p>
+                <p className="mt-2 text-ink">The page you are looking for doesn't exist.</p>
                 <div className="mt-4">
-                  <Link to="/" className="text-blue-600 hover:underline">Return Home</Link>
+                  <Link to="/" className="text-brand hover:underline">Return Home</Link>
                 </div>
               </div>
             }

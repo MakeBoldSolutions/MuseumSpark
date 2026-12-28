@@ -11,7 +11,15 @@
   --color-muted: #625e57;
   --color-line: #ddd9d0;
   --color-brand: #982407;
+  --color-brand-deep: #6c1804;
+  --color-ember: #f2b277;
   --color-tint: #fbeeea;
+  --color-success: #2f6f4c;
+  --color-success-tint: #e8f1ec;
+  --color-warning: #8a4606;
+  --color-warning-tint: #fdf1e6;
+  --color-danger: #a8321a;
+  --color-danger-tint: #fdeae5;
   --color-footer: #161615;
   --color-on-footer: #e2ded6;
 }

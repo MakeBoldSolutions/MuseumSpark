@@ -5,24 +5,24 @@ export default function DataModelPage() {
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
       <RoadmapNav />
       {/* Header */}
-      <div className="rounded-xl bg-gradient-to-br from-indigo-600 to-purple-700 p-8 text-white shadow-xl">
+      <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Data Model Documentation</h1>
-        <p className="mt-3 text-xl text-indigo-100">
+        <p className="mt-3 text-xl text-on-footer">
           Comprehensive field reference with data sources and pipeline stages
         </p>
       </div>
 
       {/* Overview */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-slate-900">Museum Data Model</h2>
-        <p className="text-slate-700 leading-relaxed mb-4">
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-ink">Museum Data Model</h2>
+        <p className="text-ink leading-relaxed mb-4">
           Each museum record in MuseumSpark contains 50+ fields spanning identification, location, logistics, 
           scoring metrics, and enriched content. This document details every field, its data source, and the 
           pipeline phase that populates it.
         </p>
-        <div className="rounded-lg bg-blue-50 border border-blue-200 p-4">
-          <h3 className="font-bold text-blue-900 mb-2">Pipeline Phases</h3>
-          <ul className="text-sm text-slate-700 space-y-1">
+        <div className="rounded-lg bg-tint border border-brand/30 p-4">
+          <h3 className="font-bold text-brand mb-2">Pipeline Phases</h3>
+          <ul className="text-sm text-ink space-y-1">
             <li><strong>Phase 0:</strong> Identity verification (Wikidata, website validation)</li>
             <li><strong>Phase 0.5:</strong> Wikidata structured data extraction</li>
             <li><strong>Phase 0.7:</strong> Official website metadata harvesting</li>
@@ -613,8 +613,8 @@ export default function DataModelPage() {
       </FieldSection>
 
       {/* Data Sources Summary */}
-      <div className="rounded-lg border border-indigo-200 bg-indigo-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-indigo-900">Primary Data Sources</h2>
+      <div className="rounded-lg border border-brand/30 bg-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-brand">Primary Data Sources</h2>
         <div className="grid md:grid-cols-2 gap-4">
           <DataSource
             name="Walker Reciprocal Program"
@@ -650,20 +650,20 @@ export default function DataModelPage() {
       </div>
 
       {/* Field Status Legend */}
-      <div className="rounded-lg bg-slate-100 p-6">
-        <h2 className="mb-4 text-xl font-bold text-slate-900">Field Status Legend</h2>
+      <div className="rounded-lg bg-soft p-6">
+        <h2 className="mb-4 text-xl font-bold text-ink">Field Status Legend</h2>
         <div className="grid md:grid-cols-3 gap-4 text-sm">
           <div>
-            <span className="inline-block rounded bg-red-100 px-2 py-1 text-xs font-bold text-red-800">REQUIRED</span>
-            <p className="mt-1 text-slate-600">Must be present, validated during ingestion</p>
+            <span className="inline-block rounded bg-danger-tint px-2 py-1 text-xs font-bold text-danger">REQUIRED</span>
+            <p className="mt-1 text-muted">Must be present, validated during ingestion</p>
           </div>
           <div>
-            <span className="inline-block rounded bg-blue-100 px-2 py-1 text-xs font-bold text-blue-800">OPTIONAL</span>
-            <p className="mt-1 text-slate-600">May be null, populated when available</p>
+            <span className="inline-block rounded bg-tint px-2 py-1 text-xs font-bold text-brand">OPTIONAL</span>
+            <p className="mt-1 text-muted">May be null, populated when available</p>
           </div>
           <div>
-            <span className="inline-block rounded bg-purple-100 px-2 py-1 text-xs font-bold text-purple-800">COMPUTED</span>
-            <p className="mt-1 text-slate-600">Derived from other fields, not stored separately</p>
+            <span className="inline-block rounded bg-soft px-2 py-1 text-xs font-bold text-ink">COMPUTED</span>
+            <p className="mt-1 text-muted">Derived from other fields, not stored separately</p>
           </div>
         </div>
       </div>
@@ -680,12 +680,12 @@ interface FieldSectionProps {
 
 function FieldSection({ title, icon, description, children }: FieldSectionProps) {
   return (
-    <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+    <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
       <div className="mb-4 flex items-center gap-3">
         <span className="text-3xl">{icon}</span>
         <div>
-          <h2 className="text-2xl font-bold text-slate-900">{title}</h2>
-          <p className="text-sm text-slate-600">{description}</p>
+          <h2 className="text-2xl font-bold text-ink">{title}</h2>
+          <p className="text-sm text-muted">{description}</p>
         </div>
       </div>
       <div className="space-y-4">
@@ -707,30 +707,30 @@ interface FieldProps {
 
 function Field({ name, type, required, source, phase, description, example }: FieldProps) {
   return (
-    <div className="rounded-lg border border-slate-200 bg-slate-50 p-4">
+    <div className="rounded-lg border border-line bg-page p-4">
       <div className="mb-2 flex items-start justify-between gap-4">
         <div className="flex-1">
           <div className="flex items-center gap-2 flex-wrap">
-            <code className="rounded bg-slate-800 px-2 py-1 text-sm font-mono text-white">{name}</code>
-            <span className="rounded bg-blue-100 px-2 py-0.5 text-xs font-semibold text-blue-800">{type}</span>
-            {required && <span className="rounded bg-red-100 px-2 py-0.5 text-xs font-bold text-red-800">REQUIRED</span>}
+            <code className="rounded bg-footer px-2 py-1 text-sm font-mono text-white">{name}</code>
+            <span className="rounded bg-tint px-2 py-0.5 text-xs font-semibold text-brand">{type}</span>
+            {required && <span className="rounded bg-danger-tint px-2 py-0.5 text-xs font-bold text-danger">REQUIRED</span>}
           </div>
         </div>
       </div>
-      <p className="mb-3 text-sm text-slate-700">{description}</p>
+      <p className="mb-3 text-sm text-ink">{description}</p>
       <div className="grid md:grid-cols-2 gap-3 text-xs">
         <div>
-          <span className="font-semibold text-slate-600">Source:</span>
-          <div className="text-slate-700 mt-1">{source}</div>
+          <span className="font-semibold text-muted">Source:</span>
+          <div className="text-ink mt-1">{source}</div>
         </div>
         <div>
-          <span className="font-semibold text-slate-600">Phase:</span>
-          <div className="text-slate-700 mt-1">{phase}</div>
+          <span className="font-semibold text-muted">Phase:</span>
+          <div className="text-ink mt-1">{phase}</div>
         </div>
       </div>
-      <div className="mt-3 rounded bg-slate-100 p-2 text-xs">
-        <span className="font-semibold text-slate-600">Example:</span>
-        <code className="ml-2 text-slate-800">{example}</code>
+      <div className="mt-3 rounded bg-soft p-2 text-xs">
+        <span className="font-semibold text-muted">Example:</span>
+        <code className="ml-2 text-ink">{example}</code>
       </div>
     </div>
   )
@@ -744,12 +744,12 @@ interface DataSourceProps {
 
 function DataSource({ name, description, fields }: DataSourceProps) {
   return (
-    <div className="rounded-lg bg-white border border-indigo-200 p-4">
-      <h3 className="font-bold text-indigo-900 mb-2">{name}</h3>
-      <p className="text-sm text-slate-700 mb-3">{description}</p>
-      <div className="text-xs text-slate-600">
+    <div className="rounded-lg bg-panel border border-brand/30 p-4">
+      <h3 className="font-bold text-brand mb-2">{name}</h3>
+      <p className="text-sm text-ink mb-3">{description}</p>
+      <div className="text-xs text-muted">
         <span className="font-semibold">Key Fields:</span>
-        <div className="mt-1 text-slate-700">{fields}</div>
+        <div className="mt-1 text-ink">{fields}</div>
       </div>
     </div>
   )

@@ -5,17 +5,17 @@ export default function ScoringMethodologyPage() {
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
       <RoadmapNav />
       {/* Header */}
-      <div className="rounded-xl bg-gradient-to-br from-purple-600 to-blue-700 p-8 text-white shadow-xl">
+      <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Scoring Methodology</h1>
-        <p className="mt-3 text-xl text-purple-100">
+        <p className="mt-3 text-xl text-on-footer">
           Transparent, data-driven museum quality assessment — v3.1.T
         </p>
       </div>
 
       {/* Overview */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-slate-900">Overview</h2>
-        <p className="text-slate-700 leading-relaxed">
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-ink">Overview</h2>
+        <p className="text-ink leading-relaxed">
           MuseumSpark uses a multi-dimensional scoring system to help art enthusiasts discover and prioritize museums.
           The methodology combines LLM-powered analysis of curated evidence with deterministic calculations to produce
           a <strong>Priority Score</strong> (lower = higher priority) and an <strong>Outcome Tier</strong> that reflects
@@ -24,20 +24,20 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Two-Phase Scoring System */}
-      <div className="rounded-lg border border-blue-200 bg-blue-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-blue-900">Two-Phase Scoring System</h2>
+      <div className="rounded-lg border border-brand/30 bg-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-brand">Two-Phase Scoring System</h2>
         <div className="space-y-4">
-          <div className="rounded-lg bg-white p-4 border border-blue-100">
-            <h3 className="font-bold text-blue-800 mb-2">Phase 1: LLM Judgment (Pipeline Phase 2)</h3>
-            <p className="text-slate-700 text-sm">
+          <div className="rounded-lg bg-panel p-4 border border-brand/30">
+            <h3 className="font-bold text-brand mb-2">Phase 1: LLM Judgment (Pipeline Phase 2)</h3>
+            <p className="text-ink text-sm">
               An AI model analyzes curated evidence packets (Wikipedia articles, museum websites, Wikidata) to assign
               bounded scores for each collection axis and institutional signals. LLM is a judge, not a researcher —
               it only evaluates provided evidence and returns null when evidence is insufficient.
             </p>
           </div>
-          <div className="rounded-lg bg-white p-4 border border-blue-100">
-            <h3 className="font-bold text-blue-800 mb-2">Phase 2: Deterministic Calculation (Pipeline Phase 3)</h3>
-            <p className="text-slate-700 text-sm">
+          <div className="rounded-lg bg-panel p-4 border border-brand/30">
+            <h3 className="font-bold text-brand mb-2">Phase 2: Deterministic Calculation (Pipeline Phase 3)</h3>
+            <p className="text-ink text-sm">
               Priority Score and Outcome Tier are computed using fixed formulas from MRD v3.1.T.
               Same inputs always produce the same outputs. Fully auditable and reproducible. No LLM involved.
             </p>
@@ -46,9 +46,9 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Core Scoring Fields */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-6 text-2xl font-bold text-slate-900">Core Scoring Fields (MRD v3.1.T)</h2>
-        <p className="mb-6 text-slate-600">
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-6 text-2xl font-bold text-ink">Core Scoring Fields (MRD v3.1.T)</h2>
+        <p className="mb-6 text-muted">
           Art museums are scored on six dimensions using a 0–5 scale (higher = stronger attribute).
           Three dimensions measure collection axes; one measures historical interpretation depth;
           one measures exhibition/curatorial authority; one measures overall collection authority.
@@ -142,17 +142,17 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Reputation & Collection Level */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-6 text-2xl font-bold text-slate-900">Institutional Classification Fields</h2>
-        <p className="mb-4 text-slate-600 text-sm">
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-6 text-2xl font-bold text-ink">Institutional Classification Fields</h2>
+        <p className="mb-4 text-muted text-sm">
           These fields use structural evidence only. Media praise, awards, visitor numbers, and building size are
           explicitly excluded from classification evidence.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
           <div>
-            <h3 className="font-bold text-slate-800 mb-3">Reputation Level</h3>
-            <p className="text-sm text-slate-600 mb-3">
+            <h3 className="font-bold text-ink mb-3">Reputation Level</h3>
+            <p className="text-sm text-muted mb-3">
               Structural scope of institutional recognition and role — not collection strength, interpretive quality,
               or media visibility. Defaults to Local.
             </p>
@@ -164,17 +164,17 @@ export default function ScoringMethodologyPage() {
                 { level: "Supra-Local", penalty: "+3", desc: "Meaningfully outward-facing beyond one city, but not a recognized regional anchor." },
                 { level: "Local", penalty: "+4", desc: "Recognition confined primarily to the immediate city or locality. Default." },
               ].map(({ level, penalty, desc }) => (
-                <div key={level} className="flex gap-3 rounded-lg bg-slate-50 p-3 border border-slate-100">
-                  <div className="flex-shrink-0 w-32 font-semibold text-slate-800">{level} <span className="text-orange-600 font-mono text-xs">{penalty}</span></div>
-                  <div className="text-slate-600">{desc}</div>
+                <div key={level} className="flex gap-3 rounded-lg bg-page p-3 border border-line">
+                  <div className="flex-shrink-0 w-32 font-semibold text-ink">{level} <span className="text-warning font-mono text-xs">{penalty}</span></div>
+                  <div className="text-muted">{desc}</div>
                 </div>
               ))}
             </div>
           </div>
 
           <div>
-            <h3 className="font-bold text-slate-800 mb-3">Collection Level</h3>
-            <p className="text-sm text-slate-600 mb-3">
+            <h3 className="font-bold text-ink mb-3">Collection Level</h3>
+            <p className="text-sm text-muted mb-3">
               Scale and structural role of permanent holdings. Requires explicit, documentable evidence.
               Defaults to Small.
             </p>
@@ -185,9 +185,9 @@ export default function ScoringMethodologyPage() {
                 { level: "Moderate", penalty: "+2", desc: "Documented, identifiable discrete collection with some internal structure; supports interpretation in a recurring way." },
                 { level: "Small", penalty: "+4", desc: "Minimal, fragmented, or incidental holdings; exhibition-driven or insufficient evidence for Moderate. Default." },
               ].map(({ level, penalty, desc }) => (
-                <div key={level} className="flex gap-3 rounded-lg bg-slate-50 p-3 border border-slate-100">
-                  <div className="flex-shrink-0 w-24 font-semibold text-slate-800">{level} <span className="text-orange-600 font-mono text-xs">{penalty}</span></div>
-                  <div className="text-slate-600">{desc}</div>
+                <div key={level} className="flex gap-3 rounded-lg bg-page p-3 border border-line">
+                  <div className="flex-shrink-0 w-24 font-semibold text-ink">{level} <span className="text-warning font-mono text-xs">{penalty}</span></div>
+                  <div className="text-muted">{desc}</div>
                 </div>
               ))}
             </div>
@@ -196,30 +196,30 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Priority Score Formula */}
-      <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-emerald-900">Priority Score Formula (MRD v3.1.T)</h2>
-        <p className="mb-4 text-slate-700">
+      <div className="rounded-lg border border-success/30 bg-success-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-success">Priority Score Formula (MRD v3.1.T)</h2>
+        <p className="mb-4 text-ink">
           The <strong>Priority Score</strong> identifies museums with strong collections relative to their
           institutional profile. Lower scores = higher priority. Score has a <strong>floor of 1</strong>.
         </p>
 
-        <div className="rounded-lg bg-white p-6 border border-emerald-200 font-mono text-sm overflow-x-auto space-y-4">
+        <div className="rounded-lg bg-panel p-6 border border-success/30 font-mono text-sm overflow-x-auto space-y-4">
           <div>
-            <div className="text-slate-500 text-xs mb-1">Step 1 — Collection-Based PAS</div>
-            <div className="text-blue-700">Collection-Based PAS = MAX(Impressionist, Modern/Contemporary, HAT)</div>
+            <div className="text-muted text-xs mb-1">Step 1 — Collection-Based PAS</div>
+            <div className="text-brand">Collection-Based PAS = MAX(Impressionist, Modern/Contemporary, HAT)</div>
           </div>
           <div>
-            <div className="text-slate-500 text-xs mb-1">Step 2 — Effective PAS (ECA may elevate)</div>
-            <div className="text-blue-700">Effective PAS = MAX(Collection-Based PAS, ECA)</div>
+            <div className="text-muted text-xs mb-1">Step 2 — Effective PAS (ECA may elevate)</div>
+            <div className="text-brand">Effective PAS = MAX(Collection-Based PAS, ECA)</div>
           </div>
           <div>
-            <div className="text-slate-500 text-xs mb-1">Step 3 — Dual-Strength Bonus</div>
-            <div className="text-violet-700">Dual-Strength Bonus = −2 if Impressionist ≥ 3 AND Modern/Contemporary ≥ 3</div>
-            <div className="text-slate-500 text-xs mt-1">HAT does not qualify. Threshold is ≥3 (not ≥4).</div>
+            <div className="text-muted text-xs mb-1">Step 3 — Dual-Strength Bonus</div>
+            <div className="text-ink">Dual-Strength Bonus = −2 if Impressionist ≥ 3 AND Modern/Contemporary ≥ 3</div>
+            <div className="text-muted text-xs mt-1">HAT does not qualify. Threshold is ≥3 (not ≥4).</div>
           </div>
-          <div className="pt-4 border-t border-slate-200">
-            <div className="text-slate-600 mb-2">Priority Score =</div>
-            <div className="ml-4 space-y-1 text-slate-800">
+          <div className="pt-4 border-t border-line">
+            <div className="text-muted mb-2">Priority Score =</div>
+            <div className="ml-4 space-y-1 text-ink">
               <div className="font-bold">MAX(1,</div>
               <div className="ml-4">(6 − Effective PAS) × 2</div>
               <div className="ml-4">+ (6 − Historical Context Score)</div>
@@ -232,11 +232,11 @@ export default function ScoringMethodologyPage() {
         </div>
 
         <div className="mt-6 space-y-3">
-          <h3 className="font-bold text-emerald-900">Penalty Reference</h3>
+          <h3 className="font-bold text-success">Penalty Reference</h3>
           <div className="grid sm:grid-cols-2 gap-4 text-sm">
             <div>
-              <div className="font-semibold text-slate-700 mb-1">Reputation Penalty</div>
-              <div className="space-y-1 text-slate-600 font-mono">
+              <div className="font-semibold text-ink mb-1">Reputation Penalty</div>
+              <div className="space-y-1 text-muted font-mono">
                 <div>International / National = +0</div>
                 <div>Regional               = +2</div>
                 <div>Supra-Local            = +3</div>
@@ -244,8 +244,8 @@ export default function ScoringMethodologyPage() {
               </div>
             </div>
             <div>
-              <div className="font-semibold text-slate-700 mb-1">Collection Penalty</div>
-              <div className="space-y-1 text-slate-600 font-mono">
+              <div className="font-semibold text-ink mb-1">Collection Penalty</div>
+              <div className="space-y-1 text-muted font-mono">
                 <div>Flagship / Strong = +0</div>
                 <div>Moderate          = +2</div>
                 <div>Small             = +4</div>
@@ -254,22 +254,22 @@ export default function ScoringMethodologyPage() {
           </div>
         </div>
 
-        <div className="mt-6 rounded-lg bg-emerald-100 border border-emerald-200 p-4">
-          <h3 className="font-bold text-emerald-900 mb-2">Score Interpretation</h3>
-          <ul className="space-y-1 text-sm text-slate-700">
+        <div className="mt-6 rounded-lg bg-success-tint border border-success/30 p-4">
+          <h3 className="font-bold text-success mb-2">Score Interpretation</h3>
+          <ul className="space-y-1 text-sm text-ink">
             <li><strong>Score 1–5:</strong> Must-Visit destinations — exceptional quality</li>
             <li><strong>Score 6–9:</strong> High-priority with strong collections</li>
             <li><strong>Score 10–15:</strong> Worthwhile, plan if in the area</li>
             <li><strong>Score 16+:</strong> Community-oriented or lower institutional gravity</li>
-            <li className="mt-2 pt-2 border-t border-emerald-200"><strong>★ Must-See:</strong> Collection-Based PAS = 5 or Historical Context = 5</li>
+            <li className="mt-2 pt-2 border-t border-success/30"><strong>★ Must-See:</strong> Collection-Based PAS = 5 or Historical Context = 5</li>
           </ul>
         </div>
       </div>
 
       {/* Outcome Tiers */}
-      <div className="rounded-lg border border-violet-200 bg-violet-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-violet-900">Outcome Tiers (MRD v3.1.T — Behavioral Gravity Framework)</h2>
-        <p className="mb-4 text-slate-700">
+      <div className="rounded-lg border border-line bg-soft p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-ink">Outcome Tiers (MRD v3.1.T — Behavioral Gravity Framework)</h2>
+        <p className="mb-4 text-ink">
           Outcome Tiers reflect predicted visitor routing behavior and institutional merit. Tiers are assigned
           deterministically using the Priority Score and institutional signals.
         </p>
@@ -279,48 +279,48 @@ export default function ScoringMethodologyPage() {
             {
               tier: "Must-See",
               icon: "★",
-              color: "bg-emerald-100 border-emerald-300",
-              headerColor: "text-emerald-800",
+              color: "bg-success-tint border-success/30",
+              headerColor: "text-success",
               rule: "Collection-Based PAS = 5 OR Historical Context = 5",
               desc: "Canon-defining collection or historical interpretation. A trip anchor. Worth a dedicated journey regardless of other plans.",
             },
             {
               tier: "High Priority",
               icon: "▲",
-              color: "bg-blue-100 border-blue-300",
-              headerColor: "text-blue-800",
+              color: "bg-tint border-brand/30",
+              headerColor: "text-brand",
               rule: "Priority Score ≤ 9; OR Flagship Collection + PAS = 4; OR ECA ≥ 4; OR HC = 4 + National/International rep",
               desc: "Exceptional collection or curatorial authority. Worth a dedicated visit. Priority Score ≤ 9 alone is sufficient.",
             },
             {
               tier: "Regionally Important",
               icon: "◆",
-              color: "bg-violet-100 border-violet-300",
-              headerColor: "text-violet-800",
+              color: "bg-soft border-line",
+              headerColor: "text-ink",
               rule: "Score 10–15 AND Regional reputation AND functions as a primary regional art or history reference",
               desc: "Primary regional art or history reference. Plan around it when visiting the region.",
             },
             {
               tier: "Detour",
               icon: "↗",
-              color: "bg-orange-100 border-orange-300",
-              headerColor: "text-orange-800",
+              color: "bg-warning-tint border-warning/30",
+              headerColor: "text-warning",
               rule: "Specialization signal (Specialized Art Site, Specialized Cultural Site, or You Won't See This Again) AND (Effective PAS ≥ 3 OR HC ≥ 3)",
               desc: "A culturally motivated traveler would plausibly alter their route. Specialization alone is insufficient — institutional strength must also be present.",
             },
             {
               tier: "Consider",
               icon: "●",
-              color: "bg-amber-100 border-amber-300",
-              headerColor: "text-amber-800",
+              color: "bg-warning-tint border-warning/30",
+              headerColor: "text-warning",
               rule: "Worth visiting when already in the area. No routing pull.",
               desc: "Proximity-dependent value. Subtypes: Generalized Collection Museum, Locally Historic, Quirky / Memorable, Kunsthalle.",
             },
             {
               tier: "Background",
               icon: "○",
-              color: "bg-slate-100 border-slate-300",
-              headerColor: "text-slate-700",
+              color: "bg-soft border-line",
+              headerColor: "text-ink",
               rule: "Default classification. Limited travel gravity.",
               desc: "May provide local value but typically does not influence visitor routing decisions. Default for community-oriented institutions.",
             },
@@ -330,8 +330,8 @@ export default function ScoringMethodologyPage() {
                 <div className={`text-2xl font-bold flex-shrink-0 ${headerColor}`}>{icon}</div>
                 <div>
                   <div className={`font-bold text-lg ${headerColor}`}>{tier}</div>
-                  <div className="text-xs font-mono text-slate-600 mt-1 mb-2">{rule}</div>
-                  <div className="text-sm text-slate-700">{desc}</div>
+                  <div className="text-xs font-mono text-muted mt-1 mb-2">{rule}</div>
+                  <div className="text-sm text-ink">{desc}</div>
                 </div>
               </div>
             </div>
@@ -340,33 +340,33 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Design Principles */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-slate-900">Design Principles</h2>
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-ink">Design Principles</h2>
         <div className="grid md:grid-cols-2 gap-4">
-          <div className="rounded-lg bg-slate-50 p-4 border border-slate-200">
-            <h3 className="font-bold text-slate-900 mb-2">Evidence-Based</h3>
-            <p className="text-sm text-slate-700">
+          <div className="rounded-lg bg-page p-4 border border-line">
+            <h3 className="font-bold text-ink mb-2">Evidence-Based</h3>
+            <p className="text-sm text-ink">
               LLM judges only see curated evidence from reliable sources. Absence of evidence constrains scores
               downward. Null is preferred over a hallucinated score.
             </p>
           </div>
-          <div className="rounded-lg bg-slate-50 p-4 border border-slate-200">
-            <h3 className="font-bold text-slate-900 mb-2">Deterministic Calculation</h3>
-            <p className="text-sm text-slate-700">
+          <div className="rounded-lg bg-page p-4 border border-line">
+            <h3 className="font-bold text-ink mb-2">Deterministic Calculation</h3>
+            <p className="text-sm text-ink">
               Priority Score and Outcome Tier computed using fixed formulas. Same inputs always produce same outputs.
               Fully auditable and reproducible.
             </p>
           </div>
-          <div className="rounded-lg bg-slate-50 p-4 border border-slate-200">
-            <h3 className="font-bold text-slate-900 mb-2">Behavioral Gravity</h3>
-            <p className="text-sm text-slate-700">
+          <div className="rounded-lg bg-page p-4 border border-line">
+            <h3 className="font-bold text-ink mb-2">Behavioral Gravity</h3>
+            <p className="text-sm text-ink">
               Outcome Tiers reflect how a museum affects visitor routing decisions — not just institutional quality.
               Detour, Consider, and Background distinguish between route-altering, proximity-based, and low-gravity visits.
             </p>
           </div>
-          <div className="rounded-lg bg-slate-50 p-4 border border-slate-200">
-            <h3 className="font-bold text-slate-900 mb-2">Conservative by Default</h3>
-            <p className="text-sm text-slate-700">
+          <div className="rounded-lg bg-page p-4 border border-line">
+            <h3 className="font-bold text-ink mb-2">Conservative by Default</h3>
+            <p className="text-sm text-ink">
               Reputation defaults to Local. Collection Level defaults to Small. Borderline cases are classified
               downward, never upward. Strict evidentiary standards prevent inflation.
             </p>
@@ -375,36 +375,36 @@ export default function ScoringMethodologyPage() {
       </div>
 
       {/* Known Limitations */}
-      <div className="rounded-lg border border-amber-200 bg-amber-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-amber-900">Known Limitations</h2>
-        <ul className="space-y-2 text-sm text-slate-700">
+      <div className="rounded-lg border border-warning/30 bg-warning-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-warning">Known Limitations</h2>
+        <ul className="space-y-2 text-sm text-ink">
           <li className="flex items-start gap-2">
-            <span className="text-amber-600 font-bold">•</span>
+            <span className="text-warning font-bold">•</span>
             <span><strong>Art Museum Focus:</strong> Currently only art museums are scored. Science, history, and specialty museums are included but not scored.</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-amber-600 font-bold">•</span>
+            <span className="text-warning font-bold">•</span>
             <span><strong>Walker Reciprocal Scope:</strong> Dataset covers Walker Art Reciprocal Program members only. Not a comprehensive museum directory.</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-amber-600 font-bold">•</span>
+            <span className="text-warning font-bold">•</span>
             <span><strong>Evidence Dependent:</strong> Museums with limited Wikipedia coverage or unclear websites may have null scores or lower confidence ratings.</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-amber-600 font-bold">•</span>
+            <span className="text-warning font-bold">•</span>
             <span><strong>Snapshot in Time:</strong> Scores reflect permanent collections and are updated periodically but may not capture recent acquisitions.</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-amber-600 font-bold">•</span>
+            <span className="text-warning font-bold">•</span>
             <span><strong>Subjective Boundaries:</strong> The line between score levels (e.g., Strong vs. Flagship) involves judgment. We strive for consistency and document reasoning in score_notes.</span>
           </li>
         </ul>
       </div>
 
       {/* Version Info */}
-      <div className="rounded-lg bg-slate-100 p-4 text-center text-sm text-slate-600">
+      <div className="rounded-lg bg-soft p-4 text-center text-sm text-muted">
         <div><strong>Scoring Version:</strong> MRD v3.1.T (March 2026)</div>
-        <div className="mt-1 text-xs text-slate-500">
+        <div className="mt-1 text-xs text-muted">
           Key changes from v3.0: HAT (Historical Art Traditions) third scoring axis; Supra-Local reputation tier;
           Dual-Strength bonus threshold lowered to ≥3; new Priority Score formula with Effective PAS; Outcome Tier system;
           Kunsthalle Museum and Community Art Center institution types added.
@@ -427,23 +427,23 @@ interface ScoreRubricProps {
 
 function ScoreRubric({ title, scale, description, rubric }: ScoreRubricProps) {
   return (
-    <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+    <div className="rounded-lg border border-line bg-page p-5">
       <div className="mb-3">
         <div className="flex items-center justify-between">
-          <h3 className="text-lg font-bold text-slate-900">{title}</h3>
-          <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-800">Scale: {scale}</span>
+          <h3 className="text-lg font-bold text-ink">{title}</h3>
+          <span className="rounded-full bg-tint px-3 py-1 text-xs font-bold text-brand">Scale: {scale}</span>
         </div>
-        <p className="mt-2 text-sm text-slate-600">{description}</p>
+        <p className="mt-2 text-sm text-muted">{description}</p>
       </div>
       <div className="space-y-2">
         {rubric.map((item) => (
-          <div key={item.value} className="flex gap-3 rounded-lg bg-white p-3 border border-slate-100">
-            <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-blue-600 text-sm font-bold text-white">
+          <div key={item.value} className="flex gap-3 rounded-lg bg-panel p-3 border border-line">
+            <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-brand text-sm font-bold text-white">
               {item.value}
             </div>
             <div className="flex-1">
-              <div className="font-semibold text-slate-900">{item.label}</div>
-              <div className="text-sm text-slate-600">{item.description}</div>
+              <div className="font-semibold text-ink">{item.label}</div>
+              <div className="text-sm text-muted">{item.description}</div>
             </div>
           </div>
         ))}

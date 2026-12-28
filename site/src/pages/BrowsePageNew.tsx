@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { loadAllMuseums } from '../lib/api'
-import type { Museum } from '../lib/types'
+import { loadMuseumList } from '../lib/api'
+import type { MuseumListItem } from '../lib/types'
 
 type SortKey = 'state_province' | 'city' | 'museum_name' | 'museum_type' | 'time_needed' | 'reputation' | 'collection_based_strength' | 'overall_quality_score' | 'priority_score' | 'nearby_museum_count' | 'eca_score'
 
@@ -35,7 +35,7 @@ const ECA_MAP: Record<number, string> = {
 export default function BrowsePage() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
-  const [museums, setMuseums] = useState<Museum[]>([])
+  const [museums, setMuseums] = useState<MuseumListItem[]>([])
 
   const [q, setQ] = useState('')
   const [stateFilter, setStateFilter] = useState<string>('')
@@ -48,7 +48,7 @@ export default function BrowsePage() {
 
   useEffect(() => {
     let cancelled = false
-    loadAllMuseums()
+    loadMuseumList()
       .then((data) => {
         if (cancelled) return
         setMuseums(data.museums ?? [])
@@ -85,7 +85,7 @@ export default function BrowsePage() {
   const filtered = useMemo(() => {
     const qn = q.trim().toLowerCase()
 
-    const out: Museum[] = []
+    const out: MuseumListItem[] = []
     for (const m of museums) {
       // Text search
       if (qn) {
@@ -230,8 +230,8 @@ export default function BrowsePage() {
     return (
       <div className="flex items-center justify-center py-20">
         <div className="text-center">
-          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-blue-600 border-r-transparent"></div>
-          <p className="mt-4 text-slate-600">Loading museums...</p>
+          <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-solid border-brand border-r-transparent"></div>
+          <p className="mt-4 text-muted">Loading museums...</p>
         </div>
       </div>
     )
@@ -239,9 +239,9 @@ export default function BrowsePage() {
 
   if (error) {
     return (
-      <div className="rounded-lg border border-red-200 bg-red-50 p-6">
-        <h2 className="text-lg font-semibold text-red-900">Error Loading Data</h2>
-        <p className="mt-2 text-red-700">{error}</p>
+      <div className="rounded-lg border border-danger/30 bg-danger-tint p-6">
+        <h2 className="text-lg font-semibold text-danger">Error Loading Data</h2>
+        <p className="mt-2 text-danger">{error}</p>
       </div>
     )
   }
@@ -249,23 +249,23 @@ export default function BrowsePage() {
   return (
     <div className="space-y-6">
       {/* Hero Section */}
-      <div className="rounded-xl bg-gradient-to-br from-blue-600 to-purple-700 p-8 text-white shadow-xl">
+      <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Museum Master Data</h1>
-        <p className="mt-3 text-xl text-blue-100">
+        <p className="mt-3 text-xl text-on-footer">
           {museums.length.toLocaleString()} museums • {scoredCount} with AI-powered art scoring
         </p>
       </div>
 
       {/* Filters */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-4 text-lg font-semibold text-slate-900">Filters & Search</h2>
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-4 text-lg font-semibold text-ink">Filters & Search</h2>
         
         {/* Search */}
         <div className="mb-4">
           <input
             type="text"
             placeholder="Search by museum name or city..."
-            className="w-full rounded-md border border-slate-300 px-4 py-2 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+            className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
             value={q}
             onChange={(e) => setQ(e.target.value)}
           />
@@ -274,9 +274,9 @@ export default function BrowsePage() {
         {/* Filters Row */}
         <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
           <div>
-            <label className="block text-sm font-medium text-slate-700 mb-2">State</label>
+            <label className="block text-sm font-medium text-ink mb-2">State</label>
             <select
-              className="w-full rounded-md border border-slate-300 px-4 py-2 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+              className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
               value={stateFilter}
               onChange={(e) => setStateFilter(e.target.value)}
             >
@@ -288,9 +288,9 @@ export default function BrowsePage() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-slate-700 mb-2">Type</label>
+            <label className="block text-sm font-medium text-ink mb-2">Type</label>
             <select
-              className="w-full rounded-md border border-slate-300 px-4 py-2 focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+              className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
               value={domainFilter}
               onChange={(e) => setDomainFilter(e.target.value)}
             >
@@ -305,25 +305,25 @@ export default function BrowsePage() {
             <label className="flex items-center gap-2 cursor-pointer">
               <input
                 type="checkbox"
-                className="h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-2 focus:ring-blue-500/20"
+                className="h-4 w-4 rounded border-line text-brand focus:ring-2 focus:ring-brand/20"
                 checked={showScoredOnly}
                 onChange={(e) => setShowScoredOnly(e.target.checked)}
               />
-              <span className="text-sm font-medium text-slate-700">AI-Scored Only ({scoredCount})</span>
+              <span className="text-sm font-medium text-ink">AI-Scored Only ({scoredCount})</span>
             </label>
           </div>
         </div>
       </div>
 
       {/* Results Summary */}
-      <div className="flex items-center justify-between text-sm text-slate-600">
+      <div className="flex items-center justify-between text-sm text-muted">
         <div className="flex items-center gap-4">
           <span>
             Showing {((page - 1) * pageSize) + 1}–{Math.min(page * pageSize, sorted.length)} of {sorted.length.toLocaleString()} museums
           </span>
           <button
             onClick={handleDownloadCSV}
-            className="flex items-center gap-2 rounded-md border border-emerald-500 bg-emerald-50 px-3 py-1.5 text-sm font-medium text-emerald-700 hover:bg-emerald-100"
+            className="flex items-center gap-2 rounded-md border border-success bg-success-tint px-3 py-1.5 text-sm font-medium text-success hover:bg-success-tint"
           >
             <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -336,7 +336,7 @@ export default function BrowsePage() {
             <button
               onClick={() => setPage(Math.max(1, page - 1))}
               disabled={page === 1}
-              className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:bg-page disabled:opacity-50 disabled:cursor-not-allowed"
             >
               ← Prev
             </button>
@@ -344,7 +344,7 @@ export default function BrowsePage() {
             <button
               onClick={() => setPage(Math.min(totalPages, page + 1))}
               disabled={page === totalPages}
-              className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:bg-page disabled:opacity-50 disabled:cursor-not-allowed"
             >
               Next →
             </button>
@@ -353,10 +353,10 @@ export default function BrowsePage() {
       </div>
 
       {/* Table */}
-      <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white shadow-sm">
+      <div className="overflow-x-auto rounded-lg border border-line bg-panel shadow-sm">
         <table className="w-full border-collapse text-sm">
           <thead>
-            <tr className="border-b border-slate-200 bg-slate-50">
+            <tr className="border-b border-line bg-page">
               <SortableHeader label="State" sortKey="state_province" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="City" sortKey="city" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="Museum Name" sortKey="museum_name" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
@@ -371,33 +371,33 @@ export default function BrowsePage() {
           </thead>
           <tbody>
             {paged.map((museum, idx) => (
-              <tr key={museum.museum_id} className={`border-b border-slate-100 hover:bg-slate-50 ${idx % 2 === 0 ? 'bg-white' : 'bg-slate-50/30'}`}>
-                <td className="px-4 py-3 text-slate-700">{museum.state_province}</td>
-                <td className="px-4 py-3 text-slate-700">{museum.city}</td>
+              <tr key={museum.museum_id} className={`border-b border-line hover:bg-page ${idx % 2 === 0 ? 'bg-panel' : 'bg-page/30'}`}>
+                <td className="px-4 py-3 text-ink">{museum.state_province}</td>
+                <td className="px-4 py-3 text-ink">{museum.city}</td>
                 <td className="px-4 py-3">
                   <Link
                     to={`/museums/${museum.museum_id}`}
-                    className="font-medium text-blue-600 hover:underline"
+                    className="font-medium text-brand hover:underline"
                   >
                     {museum.museum_name}
-                    {museum.must_see_candidate && <span className="ml-1 text-rose-500" title="Must-See Candidate">★</span>}
+                    {museum.must_see_candidate && <span className="ml-1 text-brand" title="Must-See Candidate">★</span>}
                   </Link>
                 </td>
-                <td className="px-4 py-3 text-slate-600">{museum.museum_type || '—'}</td>
-                <td className="px-4 py-3 text-slate-600">{museum.time_needed || '—'}</td>
-                <td className="px-4 py-3 text-slate-600">
+                <td className="px-4 py-3 text-muted">{museum.museum_type || '—'}</td>
+                <td className="px-4 py-3 text-muted">{museum.time_needed || '—'}</td>
+                <td className="px-4 py-3 text-muted">
                   {museum.reputation !== null && museum.reputation !== undefined ? REPUTATION_MAP[museum.reputation] : '—'}
                 </td>
-                <td className="px-4 py-3 text-slate-600">
+                <td className="px-4 py-3 text-muted">
                   {museum.collection_based_strength !== null && museum.collection_based_strength !== undefined ? COLLECTION_STRENGTH_MAP[museum.collection_based_strength] : '—'}
                 </td>
-                <td className="px-4 py-3 text-center font-medium text-emerald-700">
+                <td className="px-4 py-3 text-center font-medium text-success">
                   {museum.overall_quality_score !== null && museum.overall_quality_score !== undefined ? museum.overall_quality_score : '—'}
                 </td>
-                <td className="px-4 py-3 text-center font-medium text-blue-700">
+                <td className="px-4 py-3 text-center font-medium text-brand">
                   {museum.priority_score !== null && museum.priority_score !== undefined ? museum.priority_score.toFixed(1) : '—'}
                 </td>
-                <td className="px-4 py-3 text-center text-slate-600">
+                <td className="px-4 py-3 text-center text-muted">
                   {museum.nearby_museum_count || '—'}
                 </td>
               </tr>
@@ -408,21 +408,21 @@ export default function BrowsePage() {
 
       {/* Pagination Bottom */}
       {totalPages > 1 && (
-        <div className="flex items-center justify-center gap-2 border-t border-slate-200 pt-6">
+        <div className="flex items-center justify-center gap-2 border-t border-line pt-6">
           <button
             onClick={() => setPage(Math.max(1, page - 1))}
             disabled={page === 1}
-            className="rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="rounded-md border border-line px-4 py-2 text-sm font-medium text-ink hover:bg-page disabled:opacity-50 disabled:cursor-not-allowed"
           >
             ← Previous
           </button>
-          <span className="px-4 py-2 text-sm text-slate-600">
+          <span className="px-4 py-2 text-sm text-muted">
             Page {page} of {totalPages}
           </span>
           <button
             onClick={() => setPage(Math.min(totalPages, page + 1))}
             disabled={page === totalPages}
-            className="rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="rounded-md border border-line px-4 py-2 text-sm font-medium text-ink hover:bg-page disabled:opacity-50 disabled:cursor-not-allowed"
           >
             Next →
           </button>
@@ -450,7 +450,7 @@ function SortableHeader({
   const isActive = currentSort === sortKey
   return (
     <th 
-      className="px-4 py-3 text-left font-semibold text-slate-700 cursor-pointer hover:bg-slate-100 select-none"
+      className="px-4 py-3 text-left font-semibold text-ink cursor-pointer hover:bg-soft select-none"
       onClick={() => {
         if (isActive) {
           onToggleDesc()
@@ -462,7 +462,7 @@ function SortableHeader({
       <div className="flex items-center gap-1">
         {label}
         {isActive && (
-          <span className="text-blue-600">{desc ? '↓' : '↑'}</span>
+          <span className="text-brand">{desc ? '↓' : '↑'}</span>
         )}
       </div>
     </th>

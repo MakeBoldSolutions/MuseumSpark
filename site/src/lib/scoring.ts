@@ -4,19 +4,19 @@ import type { Museum, OutcomeTier, ReputationLevel, CollectionLevel } from "./ty
 // v3.1.T: Priority Score has a floor of 1. Lower = higher priority.
 
 export function getPriorityScoreColor(score: number | null | undefined): string {
-  if (score == null) return "text-slate-400";
-  if (score <= 5) return "text-emerald-600 font-bold";
-  if (score <= 9) return "text-blue-600 font-semibold";
-  if (score <= 15) return "text-amber-600";
-  return "text-slate-500";
+  if (score == null) return "text-muted";
+  if (score <= 5) return "text-success font-bold";
+  if (score <= 9) return "text-brand font-semibold";
+  if (score <= 15) return "text-warning";
+  return "text-muted";
 }
 
 export function getPriorityScoreBadgeColor(score: number | null | undefined): string {
-  if (score == null) return "bg-slate-100 text-slate-500";
-  if (score <= 5) return "bg-emerald-100 text-emerald-800 ring-emerald-600/20";
-  if (score <= 9) return "bg-blue-100 text-blue-800 ring-blue-600/20";
-  if (score <= 15) return "bg-amber-100 text-amber-800 ring-amber-600/20";
-  return "bg-slate-100 text-slate-600";
+  if (score == null) return "bg-soft text-muted";
+  if (score <= 5) return "bg-success-tint text-success ring-success/20";
+  if (score <= 9) return "bg-tint text-brand ring-brand/20";
+  if (score <= 15) return "bg-warning-tint text-warning ring-warning/20";
+  return "bg-soft text-muted";
 }
 
 export function getPriorityScoreLabel(score: number | null | undefined): string {
@@ -36,25 +36,25 @@ export const getScoreLabel = getPriorityScoreLabel;
 
 export function getOutcomeTierColor(tier: OutcomeTier | string | null | undefined): string {
   switch (tier) {
-    case "Must-See":         return "text-emerald-700 font-bold";
-    case "High Priority":    return "text-blue-700 font-semibold";
-    case "Regionally Important": return "text-violet-700 font-semibold";
-    case "Detour":           return "text-orange-600 font-semibold";
-    case "Consider":         return "text-amber-600";
-    case "Background":       return "text-slate-500";
-    default:                 return "text-slate-400";
+    case "Must-See":         return "text-success font-bold";
+    case "High Priority":    return "text-brand font-semibold";
+    case "Regionally Important": return "text-ink font-semibold";
+    case "Detour":           return "text-warning font-semibold";
+    case "Consider":         return "text-warning";
+    case "Background":       return "text-muted";
+    default:                 return "text-muted";
   }
 }
 
 export function getOutcomeTierBadgeColor(tier: OutcomeTier | string | null | undefined): string {
   switch (tier) {
-    case "Must-See":         return "bg-emerald-100 text-emerald-800 ring-emerald-600/20";
-    case "High Priority":    return "bg-blue-100 text-blue-800 ring-blue-600/20";
-    case "Regionally Important": return "bg-violet-100 text-violet-800 ring-violet-600/20";
-    case "Detour":           return "bg-orange-100 text-orange-800 ring-orange-600/20";
-    case "Consider":         return "bg-amber-100 text-amber-800 ring-amber-600/20";
-    case "Background":       return "bg-slate-100 text-slate-600 ring-slate-400/20";
-    default:                 return "bg-slate-100 text-slate-400";
+    case "Must-See":         return "bg-success-tint text-success ring-success/20";
+    case "High Priority":    return "bg-tint text-brand ring-brand/20";
+    case "Regionally Important": return "bg-soft text-ink ring-line/20";
+    case "Detour":           return "bg-warning-tint text-warning ring-warning/20";
+    case "Consider":         return "bg-warning-tint text-warning ring-warning/20";
+    case "Background":       return "bg-soft text-muted ring-line";
+    default:                 return "bg-soft text-muted";
   }
 }
 
@@ -93,12 +93,12 @@ export function getOutcomeTierDescription(tier: OutcomeTier | string | null | un
 
 export function getReputationBadgeColor(level: ReputationLevel | string | null | undefined): string {
   switch (level) {
-    case "International": return "bg-purple-100 text-purple-800";
-    case "National":      return "bg-blue-100 text-blue-800";
-    case "Regional":      return "bg-teal-100 text-teal-800";
-    case "Supra-Local":   return "bg-amber-100 text-amber-800";
-    case "Local":         return "bg-slate-100 text-slate-600";
-    default:              return "bg-slate-100 text-slate-400";
+    case "International": return "bg-soft text-ink";
+    case "National":      return "bg-tint text-brand";
+    case "Regional":      return "bg-soft text-ink";
+    case "Supra-Local":   return "bg-warning-tint text-warning";
+    case "Local":         return "bg-soft text-muted";
+    default:              return "bg-soft text-muted";
   }
 }
 
@@ -106,11 +106,11 @@ export function getReputationBadgeColor(level: ReputationLevel | string | null |
 
 export function getCollectionLevelBadgeColor(level: CollectionLevel | string | null | undefined): string {
   switch (level) {
-    case "Flagship": return "bg-emerald-100 text-emerald-800";
-    case "Strong":   return "bg-blue-100 text-blue-800";
-    case "Moderate": return "bg-amber-100 text-amber-800";
-    case "Small":    return "bg-slate-100 text-slate-600";
-    default:         return "bg-slate-100 text-slate-400";
+    case "Flagship": return "bg-success-tint text-success";
+    case "Strong":   return "bg-tint text-brand";
+    case "Moderate": return "bg-warning-tint text-warning";
+    case "Small":    return "bg-soft text-muted";
+    default:         return "bg-soft text-muted";
   }
 }
 

@@ -1,4 +1,4 @@
-import { cp, rm, stat } from 'node:fs/promises'
+import { readdir, cp, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import url from 'node:url'
@@ -12,6 +12,59 @@ const repoRoot = path.resolve(siteRoot, '..')
 const srcDataDir = path.join(repoRoot, 'data')
 const destDataDir = path.join(siteRoot, 'public', 'data')
 
+// The browse page, its filters and its CSV download use only these fields. The full index is over 14 MB.
+const listFields = [
+  'museum_id', 'state_province', 'city', 'museum_name', 'alternate_names', 'museum_type', 'primary_domain',
+  'time_needed', 'reputation', 'collection_based_strength', 'eca_score', 'overall_quality_score',
+  'priority_score', 'nearby_museum_count', 'impressionist_strength', 'modern_contemporary_strength',
+  'historical_context_score', 'must_see_candidate', 'is_scoreable', 'website', 'street_address',
+  'postal_code', 'latitude', 'longitude', 'phone',
+]
+
+// Kept in the repo's data/ but never published: reviewers' personal data and Google content we may not
+// republish, plus notes written for maintainers.
+const privateFields = ['google_reviews', 'google_reviews_count', 'google_rating', 'row_notes_internal']
+
+async function removePrivateFields() {
+  const statesDir = path.join(destDataDir, 'states')
+  const files = [
+    path.join(destDataDir, 'index', 'all-museums.json'),
+    path.join(destDataDir, 'index', 'all-museums-enriched.json'),
+    ...(await readdir(statesDir)).filter((name) => name.endsWith('.json')).map((name) => path.join(statesDir, name)),
+  ].filter((file) => existsSync(file))
+  for (const file of files) {
+    const data = JSON.parse(await readFile(file, 'utf8'))
+    for (const museum of data.museums ?? []) {
+      for (const field of privateFields) delete museum[field]
+    }
+    await writeFile(file, JSON.stringify(data))
+  }
+
+  // Stop the build if a new or restructured data file would publish them anyway. The schema only names the fields.
+  const markers = [...privateFields.map((field) => `"${field}"`), 'google.com/maps/contrib/', 'googleusercontent.com']
+  for (const entry of await readdir(destDataDir, { recursive: true, withFileTypes: true })) {
+    if (!entry.isFile() || entry.name.endsWith('.schema.json')) continue
+    const file = path.join(entry.parentPath, entry.name)
+    const text = await readFile(file, 'utf8')
+    const found = markers.find((marker) => text.includes(marker))
+    if (found) throw new Error(`${path.relative(destDataDir, file)} still contains ${found}`)
+  }
+  console.log(`[OK] Private fields removed from ${files.length} files`)
+}
+
+async function writeMuseumList() {
+  const enriched = path.join(destDataDir, 'index', 'all-museums-enriched.json')
+  const source = existsSync(enriched) ? enriched : path.join(destDataDir, 'index', 'all-museums.json')
+  const index = JSON.parse(await readFile(source, 'utf8'))
+  const museums = index.museums.map((museum) =>
+    Object.fromEntries(listFields.filter((field) => museum[field] != null).map((field) => [field, museum[field]])),
+  )
+  if (museums.length === 0) throw new Error(`No museums in ${source}`)
+  const target = path.join(destDataDir, 'index', 'museum-list.json')
+  await writeFile(target, JSON.stringify({ generated_at: index.generated_at, total_museums: museums.length, museums }))
+  console.log(`[OK] Museum list -> ${museums.length} museums, ${Math.round((await stat(target)).size / 1024)} KB`)
+}
+
 async function main() {
   if (!existsSync(srcDataDir)) {
     throw new Error(`Expected data directory at: ${srcDataDir}`)
@@ -23,7 +76,9 @@ async function main() {
   }
 
   // Copy the repo's data/ into site/public/data so Vite serves it.
-  await cp(srcDataDir, destDataDir, { recursive: true })
+  // Not published: archives, API response caches, the pipeline's per-museum working folders (states/XX/m_*) and its backups.
+  const isWorkingFile = (name) => name === 'cache' || name === 'archive' || name.startsWith('m_') || name.includes('.backup')
+  await cp(srcDataDir, destDataDir, { recursive: true, filter: (source) => !isWorkingFile(path.basename(source)) })
 
   // Quick sanity check for key artifacts.
   const mustExist = [
@@ -33,6 +88,9 @@ async function main() {
   for (const p of mustExist) {
     await stat(p)
   }
+
+  await removePrivateFields()
+  await writeMuseumList()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

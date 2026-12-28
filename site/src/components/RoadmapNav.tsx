@@ -5,12 +5,12 @@ export default function RoadmapNav() {
     [
       'rounded-md px-4 py-2 text-sm font-medium transition-colors',
       isActive 
-        ? 'bg-blue-600 text-white shadow-sm' 
-        : 'text-slate-700 hover:bg-blue-50 hover:text-blue-700',
+        ? 'bg-brand text-white shadow-sm'
+        : 'text-ink hover:bg-tint hover:text-brand',
     ].join(' ')
 
   return (
-    <nav className="mb-8 rounded-lg border border-slate-200 bg-white p-2 shadow-sm">
+    <nav className="mb-8 rounded-lg border border-line bg-panel p-2 shadow-sm">
       <div className="flex flex-wrap items-center gap-2">
         <NavLink to="/roadmap" className={navLinkClass} end>
           📍 Roadmap

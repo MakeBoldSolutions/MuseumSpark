@@ -1,4 +1,4 @@
-import type { AllMuseumsIndex, ProgressIndex, StateFile } from "./types";
+import type { AllMuseumsIndex, MuseumList, ProgressIndex, StateFile } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -23,6 +23,12 @@ async function fetchJson<T>(pathname: string): Promise<T> {
   }
 }
 
+/** Every museum, with only the fields the browse page needs. Made by scripts/sync-data.mjs. */
+export function loadMuseumList(): Promise<MuseumList> {
+  return fetchJson<MuseumList>("data/index/museum-list.json");
+}
+
+/** The full index, over 14 MB. Use loadMuseumList for lists. */
 export function loadAllMuseums(): Promise<AllMuseumsIndex> {
   // Try enriched index first, fallback to base index
   return fetchJson<AllMuseumsIndex>(

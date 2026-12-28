@@ -5,17 +5,17 @@ export default function DataPipelinePage() {
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
       <RoadmapNav />
       {/* Header */}
-      <div className="rounded-xl bg-gradient-to-br from-teal-600 to-blue-700 p-8 text-white shadow-xl">
+      <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Data Pipeline Documentation</h1>
-        <p className="mt-3 text-xl text-teal-100">
+        <p className="mt-3 text-xl text-on-footer">
           From raw roster to enriched museum intelligence: Our 10-phase quality assurance process
         </p>
       </div>
 
       {/* Executive Summary */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-slate-900">Pipeline Overview</h2>
-        <p className="text-slate-700 leading-relaxed mb-4">
+      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-ink">Pipeline Overview</h2>
+        <p className="text-ink leading-relaxed mb-4">
           MuseumSpark transforms a simple membership roster into a rich, validated dataset through a rigorous 
           10-phase enrichment pipeline. Each phase adds layers of verified information from authoritative sources 
           before any AI/LLM processing begins. This approach ensures data quality, transparency, and auditability.
@@ -28,8 +28,8 @@ export default function DataPipelinePage() {
       </div>
 
       {/* Design Philosophy */}
-      <div className="rounded-lg border border-blue-200 bg-blue-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-blue-900">Design Philosophy</h2>
+      <div className="rounded-lg border border-brand/30 bg-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-brand">Design Philosophy</h2>
         <div className="grid md:grid-cols-2 gap-4">
           <Principle 
             icon="🎯"
@@ -56,7 +56,7 @@ export default function DataPipelinePage() {
 
       {/* Pipeline Stages */}
       <div className="space-y-6">
-        <h2 className="text-3xl font-bold text-slate-900">Pipeline Stages</h2>
+        <h2 className="text-3xl font-bold text-ink">Pipeline Stages</h2>
 
         {/* Ingestion */}
         <PipelineStage
@@ -66,10 +66,10 @@ export default function DataPipelinePage() {
           description="The foundation of our dataset: 1,269+ museums from the Walker Art Reciprocal Program membership list."
         >
           <SubSection title="Input Source">
-            <p className="text-sm text-slate-700 mb-3">
-              <strong>File:</strong> <code className="bg-slate-100 px-2 py-1 rounded text-xs">data/index/walker-reciprocal.csv</code>
+            <p className="text-sm text-ink mb-3">
+              <strong>File:</strong> <code className="bg-soft px-2 py-1 rounded text-xs">data/index/walker-reciprocal.csv</code>
             </p>
-            <div className="text-sm text-slate-700">
+            <div className="text-sm text-ink">
               <strong>Fields Provided:</strong>
               <ul className="list-disc list-inside ml-4 mt-2 space-y-1">
                 <li><strong>STATE:</strong> Full state/province name (e.g., "Colorado")</li>
@@ -81,18 +81,18 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Processing Steps">
-            <ol className="list-decimal list-inside space-y-2 text-sm text-slate-700">
+            <ol className="list-decimal list-inside space-y-2 text-sm text-ink">
               <li><strong>Validation:</strong> Verify CSV integrity, check required headers, validate URLs</li>
               <li><strong>Normalization:</strong> Convert state names to two-letter codes (Colorado → CO)</li>
-              <li><strong>ID Generation:</strong> Create stable museum_id slugs (e.g., <code className="bg-slate-100 px-1">usa-co-denver-denver-art-museum</code>)</li>
+              <li><strong>ID Generation:</strong> Create stable museum_id slugs (e.g., <code className="bg-soft px-1">usa-co-denver-denver-art-museum</code>)</li>
               <li><strong>Duplicate Detection:</strong> Match by website URL and (state, name, city) tuple to avoid duplicates</li>
               <li><strong>Stub Creation:</strong> Initialize placeholder records with required schema fields</li>
             </ol>
           </SubSection>
 
           <SubSection title="Output">
-            <div className="text-sm text-slate-700">
-              <p className="mb-2"><strong>State Files:</strong> <code className="bg-slate-100 px-2 py-1 rounded text-xs">data/states/&#123;STATE_CODE&#125;.json</code></p>
+            <div className="text-sm text-ink">
+              <p className="mb-2"><strong>State Files:</strong> <code className="bg-soft px-2 py-1 rounded text-xs">data/states/&#123;STATE_CODE&#125;.json</code></p>
               <p className="mb-3">Each museum record starts with:</p>
               <ul className="list-disc list-inside ml-4 space-y-1">
                 <li>museum_id, museum_name, city, state_province, country</li>
@@ -119,7 +119,7 @@ export default function DataPipelinePage() {
           description="Validates addresses and establishes geographic identity using Google's authoritative location database."
         >
           <SubSection title="Data Sources">
-            <ul className="list-disc list-inside space-y-1 text-sm text-slate-700">
+            <ul className="list-disc list-inside space-y-1 text-sm text-ink">
               <li><strong>Google Places API:</strong> Official business listings with verified addresses</li>
               <li><strong>Geocoding API:</strong> Coordinate validation and place ID assignment</li>
             </ul>
@@ -151,7 +151,7 @@ export default function DataPipelinePage() {
           description="Enriches records with structured knowledge from Wikidata, the world's largest open knowledge base."
         >
           <SubSection title="Data Sources">
-            <ul className="list-disc list-inside space-y-1 text-sm text-slate-700">
+            <ul className="list-disc list-inside space-y-1 text-sm text-ink">
               <li><strong>Wikidata API:</strong> Structured entity data with verified identifiers</li>
               <li><strong>SPARQL Queries:</strong> Precise data extraction using semantic queries</li>
             </ul>
@@ -168,8 +168,8 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Matching Strategy">
-            <p className="text-sm text-slate-700 mb-2">Museums matched using multiple strategies:</p>
-            <ol className="list-decimal list-inside space-y-1 text-sm text-slate-700 ml-4">
+            <p className="text-sm text-ink mb-2">Museums matched using multiple strategies:</p>
+            <ol className="list-decimal list-inside space-y-1 text-sm text-ink ml-4">
               <li>Website URL exact match</li>
               <li>Official name + location (city, state)</li>
               <li>Alternate names + location</li>
@@ -194,8 +194,8 @@ export default function DataPipelinePage() {
           <SubSection title="Extraction Targets">
             <div className="grid md:grid-cols-2 gap-4 text-sm">
               <div>
-                <h4 className="font-bold text-slate-900 mb-2">Visitor Information</h4>
-                <ul className="list-disc list-inside space-y-1 text-slate-700">
+                <h4 className="font-bold text-ink mb-2">Visitor Information</h4>
+                <ul className="list-disc list-inside space-y-1 text-ink">
                   <li>Hours of operation</li>
                   <li>Admission prices and policies</li>
                   <li>Ticketing/reservation links</li>
@@ -203,8 +203,8 @@ export default function DataPipelinePage() {
                 </ul>
               </div>
               <div>
-                <h4 className="font-bold text-slate-900 mb-2">Technical Metadata</h4>
-                <ul className="list-disc list-inside space-y-1 text-slate-700">
+                <h4 className="font-bold text-ink mb-2">Technical Metadata</h4>
+                <ul className="list-disc list-inside space-y-1 text-ink">
                   <li>Structured data (Schema.org)</li>
                   <li>Social media links</li>
                   <li>Contact information (phone, email)</li>
@@ -226,11 +226,11 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Technical Approach">
-            <div className="rounded-lg bg-slate-50 border border-slate-200 p-4 text-sm">
-              <p className="text-slate-700 mb-3">
+            <div className="rounded-lg bg-page border border-line p-4 text-sm">
+              <p className="text-ink mb-3">
                 <strong>Respectful Scraping:</strong> We follow robots.txt, use polite delays, and cache results.
               </p>
-              <ul className="list-disc list-inside space-y-1 text-slate-700">
+              <ul className="list-disc list-inside space-y-1 text-ink">
                 <li><strong>Rate Limiting:</strong> Maximum 1 request per 2 seconds per domain</li>
                 <li><strong>Caching:</strong> 30-day cache to minimize repeat requests</li>
                 <li><strong>User Agent:</strong> Identifies as MuseumSpark with contact info</li>
@@ -264,14 +264,14 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="City Tier Algorithm">
-            <div className="rounded-lg bg-blue-50 border border-blue-200 p-4 text-sm">
-              <p className="text-slate-700 mb-2"><strong>Classification Logic:</strong></p>
-              <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4">
+            <div className="rounded-lg bg-tint border border-brand/30 p-4 text-sm">
+              <p className="text-ink mb-2"><strong>Classification Logic:</strong></p>
+              <ul className="list-disc list-inside space-y-1 text-ink ml-4">
                 <li><strong>Tier 1 (Major Hub):</strong> Population ≥ 1,000,000 OR major metro area (NYC, LA, Chicago, etc.)</li>
                 <li><strong>Tier 2 (Medium City):</strong> Population 100,000 - 999,999</li>
                 <li><strong>Tier 3 (Small Town):</strong> Population &lt; 100,000</li>
               </ul>
-              <p className="text-slate-600 mt-3 italic">
+              <p className="text-muted mt-3 italic">
                 Data source: US Census Bureau population estimates (latest available year)
               </p>
             </div>
@@ -292,16 +292,16 @@ export default function DataPipelinePage() {
           description="Extracts detailed background information from Wikipedia articles for art museums."
         >
           <SubSection title="Scope">
-            <div className="rounded-lg bg-amber-50 border border-amber-200 p-4 text-sm">
-              <p className="text-slate-700">
-                <strong>⚠️ Art Museums Only:</strong> This phase processes museums where <code className="bg-amber-100 px-1">primary_domain = "Art"</code>. 
+            <div className="rounded-lg bg-warning-tint border border-warning/30 p-4 text-sm">
+              <p className="text-ink">
+                <strong>⚠️ Art Museums Only:</strong> This phase processes museums where <code className="bg-warning-tint px-1">primary_domain = "Art"</code>.
                 Other museum types skip this phase as it focuses on art collection analysis.
               </p>
             </div>
           </SubSection>
 
           <SubSection title="Extraction Process">
-            <ol className="list-decimal list-inside space-y-2 text-sm text-slate-700">
+            <ol className="list-decimal list-inside space-y-2 text-sm text-ink">
               <li><strong>Article Discovery:</strong> Match museum to Wikipedia article via Wikidata link or search API</li>
               <li><strong>Content Extraction:</strong> Parse article text, infoboxes, and structured data</li>
               <li><strong>Collections Analysis:</strong> Identify mentions of collection strengths (Impressionist, Modern, etc.)</li>
@@ -311,8 +311,8 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Cached Data">
-            <p className="text-sm text-slate-700 mb-2">Stored in: <code className="bg-slate-100 px-2 py-1 rounded text-xs">data/states/&#123;STATE&#125;/&#123;MUSEUM_ID&#125;/cache/wikipedia.json</code></p>
-            <ul className="list-disc list-inside space-y-1 text-sm text-slate-700 ml-4">
+            <p className="text-sm text-ink mb-2">Stored in: <code className="bg-soft px-2 py-1 rounded text-xs">data/states/&#123;STATE&#125;/&#123;MUSEUM_ID&#125;/cache/wikipedia.json</code></p>
+            <ul className="list-disc list-inside space-y-1 text-sm text-ink ml-4">
               <li>Full article text (first 5,000 words)</li>
               <li>Extracted infobox data</li>
               <li>Article metadata (last edited, page ID)</li>
@@ -335,7 +335,7 @@ export default function DataPipelinePage() {
           description="Cross-references with IRS nonprofit database and other CSV data sources to fill gaps."
         >
           <SubSection title="Data Sources">
-            <ul className="list-disc list-inside space-y-1 text-sm text-slate-700">
+            <ul className="list-disc list-inside space-y-1 text-sm text-ink">
               <li><strong>IRS 990 Filings:</strong> Nonprofit tax returns with addresses and phone numbers</li>
               <li><strong>IMLS Database:</strong> Institute of Museum and Library Services registry</li>
               <li><strong>Local Datasets:</strong> State-specific museum databases</li>
@@ -351,9 +351,9 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Matching Strategy">
-            <div className="rounded-lg bg-slate-50 border border-slate-200 p-4 text-sm">
-              <p className="text-slate-700 mb-2"><strong>Fuzzy Matching Algorithm:</strong></p>
-              <ol className="list-decimal list-inside space-y-1 text-slate-700 ml-4">
+            <div className="rounded-lg bg-page border border-line p-4 text-sm">
+              <p className="text-ink mb-2"><strong>Fuzzy Matching Algorithm:</strong></p>
+              <ol className="list-decimal list-inside space-y-1 text-ink ml-4">
                 <li>Exact name match + state</li>
                 <li>Normalized name (remove "The", "Museum of", etc.) + state</li>
                 <li>Levenshtein distance &lt; 3 + city match</li>
@@ -377,34 +377,34 @@ export default function DataPipelinePage() {
           description="AI-powered judgment of collection quality using curated evidence packets. This is the FIRST use of LLM in the pipeline."
         >
           <SubSection title="Eligibility Gate">
-            <div className="rounded-lg bg-purple-50 border border-purple-200 p-4 text-sm">
-              <p className="text-slate-700 mb-2">
+            <div className="rounded-lg bg-soft border border-line p-4 text-sm">
+              <p className="text-ink mb-2">
                 <strong>🎯 Strict Eligibility Criteria:</strong> Only museums meeting ALL requirements are scored:
               </p>
-              <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4">
-                <li><code className="bg-purple-100 px-1">primary_domain = "Art"</code></li>
+              <ul className="list-disc list-inside space-y-1 text-ink ml-4">
+                <li><code className="bg-soft px-1">primary_domain = "Art"</code></li>
                 <li>Valid Wikipedia article cached (Phase 1.5)</li>
                 <li>Website content available (Phase 0.7)</li>
-                <li><code className="bg-purple-100 px-1">is_scoreable = true</code> (set by Phase 0.5)</li>
+                <li><code className="bg-soft px-1">is_scoreable = true</code> (set by Phase 0.5)</li>
               </ul>
             </div>
           </SubSection>
 
           <SubSection title="LLM Model">
-            <div className="rounded-lg bg-blue-50 border border-blue-200 p-4 text-sm">
-              <p className="text-slate-700 mb-2"><strong>Current Model:</strong> Claude 3.5 Sonnet (Anthropic)</p>
-              <p className="text-slate-700 mb-3">
+            <div className="rounded-lg bg-tint border border-brand/30 p-4 text-sm">
+              <p className="text-ink mb-2"><strong>Current Model:</strong> Claude 3.5 Sonnet (Anthropic)</p>
+              <p className="text-ink mb-3">
                 <strong>Why Claude?</strong> Superior reasoning for nuanced cultural judgments, strong instruction following, 
                 and honest "I don't know" responses when evidence is insufficient.
               </p>
-              <p className="text-slate-600 italic">
+              <p className="text-muted italic">
                 Future: May use ensemble of models (Claude + GPT-4) with disagreement flagging.
               </p>
             </div>
           </SubSection>
 
           <SubSection title="Evidence Packets">
-            <p className="text-sm text-slate-700 mb-3">
+            <p className="text-sm text-ink mb-3">
               The LLM receives <strong>curated evidence</strong>—not raw data dumps—to ensure high-quality judgments:
             </p>
             <div className="space-y-2 text-sm">
@@ -442,11 +442,11 @@ export default function DataPipelinePage() {
           </SubSection>
 
           <SubSection title="Judge Role Design">
-            <div className="rounded-lg bg-green-50 border border-green-200 p-4 text-sm">
-              <p className="text-slate-700 mb-2">
+            <div className="rounded-lg bg-success-tint border border-success/30 p-4 text-sm">
+              <p className="text-ink mb-2">
                 <strong>🎭 LLM as Judge, Not Researcher:</strong> The key insight that makes this work:
               </p>
-              <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4">
+              <ul className="list-disc list-inside space-y-1 text-ink ml-4">
                 <li><strong>No fact-finding:</strong> LLM doesn't search or discover information</li>
                 <li><strong>Bounded judgment:</strong> All scores use defined scales with rubrics</li>
                 <li><strong>Null when uncertain:</strong> LLM returns null rather than guessing</li>
@@ -471,12 +471,12 @@ export default function DataPipelinePage() {
           description="LLM generates visitor-friendly descriptions and highlights for top museums."
         >
           <SubSection title="Scope">
-            <div className="rounded-lg bg-amber-50 border border-amber-200 p-4 text-sm">
-              <p className="text-slate-700">
+            <div className="rounded-lg bg-warning-tint border border-warning/30 p-4 text-sm">
+              <p className="text-ink">
                 <strong>📝 Selective Generation:</strong> Content created only for museums with:
               </p>
-              <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4 mt-2">
-                <li><code className="bg-amber-100 px-1">overall_quality_score ≥ 14</code> (Very Good or better)</li>
+              <ul className="list-disc list-inside space-y-1 text-ink ml-4 mt-2">
+                <li><code className="bg-warning-tint px-1">overall_quality_score ≥ 14</code> (Very Good or better)</li>
                 <li>Complete scoring data from Phase 2</li>
                 <li>OR manually flagged for content generation</li>
               </ul>
@@ -509,7 +509,7 @@ export default function DataPipelinePage() {
           description="Provides basic scoring for museums that don't qualify for LLM analysis."
         >
           <SubSection title="Purpose">
-            <p className="text-sm text-slate-700 mb-3">
+            <p className="text-sm text-ink mb-3">
               Museums outside the art domain (Science, History, Specialty) receive heuristic estimates to enable 
               basic filtering and sorting in the browse interface.
             </p>
@@ -517,17 +517,17 @@ export default function DataPipelinePage() {
 
           <SubSection title="Heuristic Rules">
             <div className="space-y-3 text-sm">
-              <div className="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <h4 className="font-bold text-slate-900 mb-2">Reputation (0-3)</h4>
-                <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4">
+              <div className="rounded-lg bg-page border border-line p-3">
+                <h4 className="font-bold text-ink mb-2">Reputation (0-3)</h4>
+                <ul className="list-disc list-inside space-y-1 text-ink ml-4">
                   <li>If museum_name contains "National": reputation = 1</li>
                   <li>If city_tier = 1 (major hub): reputation = 2</li>
                   <li>Otherwise: reputation = 3</li>
                 </ul>
               </div>
-              <div className="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <h4 className="font-bold text-slate-900 mb-2">Collection Tier (0-3)</h4>
-                <ul className="list-disc list-inside space-y-1 text-slate-700 ml-4">
+              <div className="rounded-lg bg-page border border-line p-3">
+                <h4 className="font-bold text-ink mb-2">Collection Tier (0-3)</h4>
+                <ul className="list-disc list-inside space-y-1 text-ink ml-4">
                   <li>If museum_type contains "National" or "State": collection_tier = 1</li>
                   <li>If city_tier ≤ 2: collection_tier = 2</li>
                   <li>Otherwise: collection_tier = 3</li>
@@ -560,9 +560,9 @@ export default function DataPipelinePage() {
 
           <SubSection title="Formulas">
             <div className="space-y-4">
-              <div className="rounded-lg bg-emerald-50 border border-emerald-200 p-4 text-sm">
-                <h4 className="font-bold text-emerald-900 mb-2">Priority Score (Lower = Better) — MRD v3</h4>
-                <pre className="bg-white p-3 rounded border border-emerald-300 overflow-x-auto text-xs font-mono">
+              <div className="rounded-lg bg-success-tint border border-success/30 p-4 text-sm">
+                <h4 className="font-bold text-success mb-2">Priority Score (Lower = Better) — MRD v3</h4>
+                <pre className="bg-panel p-3 rounded border border-success/30 overflow-x-auto text-xs font-mono">
 {`Primary Art Strength = max(Impressionist, Modern/Contemporary)
 
 Priority Score = 
@@ -575,9 +575,9 @@ Priority Score =
                 </pre>
               </div>
 
-              <div className="rounded-lg bg-blue-50 border border-blue-200 p-4 text-sm">
-                <h4 className="font-bold text-blue-900 mb-2">Quality Score (Higher = Better) — MRD v3</h4>
-                <pre className="bg-white p-3 rounded border border-blue-300 overflow-x-auto text-xs font-mono">
+              <div className="rounded-lg bg-tint border border-brand/30 p-4 text-sm">
+                <h4 className="font-bold text-brand mb-2">Quality Score (Higher = Better) — MRD v3</h4>
+                <pre className="bg-panel p-3 rounded border border-brand/30 overflow-x-auto text-xs font-mono">
 {`Quality Score = 
   Primary Art Strength × 3
   + Historical Context × 2
@@ -591,10 +591,10 @@ Priority Score =
           </SubSection>
 
           <SubSection title="Score Breakdown Logging">
-            <p className="text-sm text-slate-700 mb-2">
+            <p className="text-sm text-ink mb-2">
               Every score calculation is logged with component breakdown for auditability:
             </p>
-            <div className="rounded-lg bg-slate-100 border border-slate-200 p-3 text-xs font-mono overflow-x-auto">
+            <div className="rounded-lg bg-soft border border-line p-3 text-xs font-mono overflow-x-auto">
 {`{
   "museum_id": "usa-co-denver-denver-art-museum",
   "priority_score": 7.5,
@@ -621,44 +621,44 @@ Priority Score =
       </div>
 
       {/* Output & Validation */}
-      <div className="rounded-lg border border-green-200 bg-green-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-green-900">Final Output & Validation</h2>
+      <div className="rounded-lg border border-success/30 bg-success-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-success">Final Output & Validation</h2>
         
         <div className="space-y-4">
           <div>
-            <h3 className="font-bold text-green-900 mb-2">Master Index Build</h3>
-            <p className="text-sm text-slate-700 mb-2">
+            <h3 className="font-bold text-success mb-2">Master Index Build</h3>
+            <p className="text-sm text-ink mb-2">
               After pipeline completion, state files are aggregated into the master index:
             </p>
-            <code className="block bg-white px-3 py-2 rounded border border-green-300 text-xs">
+            <code className="block bg-panel px-3 py-2 rounded border border-success/30 text-xs">
               data/index/all-museums.json
             </code>
           </div>
 
           <div>
-            <h3 className="font-bold text-green-900 mb-2">Quality Metrics</h3>
+            <h3 className="font-bold text-success mb-2">Quality Metrics</h3>
             <div className="grid md:grid-cols-2 gap-3 text-sm">
-              <div className="rounded-lg bg-white border border-green-200 p-3">
-                <div className="font-semibold text-slate-900">Field Completeness</div>
-                <div className="text-slate-600 text-xs mt-1">
+              <div className="rounded-lg bg-panel border border-success/30 p-3">
+                <div className="font-semibold text-ink">Field Completeness</div>
+                <div className="text-muted text-xs mt-1">
                   % of required fields populated per museum
                 </div>
               </div>
-              <div className="rounded-lg bg-white border border-green-200 p-3">
-                <div className="font-semibold text-slate-900">Source Attribution</div>
-                <div className="text-slate-600 text-xs mt-1">
+              <div className="rounded-lg bg-panel border border-success/30 p-3">
+                <div className="font-semibold text-ink">Source Attribution</div>
+                <div className="text-muted text-xs mt-1">
                   Every field tracked to authoritative source
                 </div>
               </div>
-              <div className="rounded-lg bg-white border border-green-200 p-3">
-                <div className="font-semibold text-slate-900">Verification Dates</div>
-                <div className="text-slate-600 text-xs mt-1">
+              <div className="rounded-lg bg-panel border border-success/30 p-3">
+                <div className="font-semibold text-ink">Verification Dates</div>
+                <div className="text-muted text-xs mt-1">
                   Timestamp of last validation/update
                 </div>
               </div>
-              <div className="rounded-lg bg-white border border-green-200 p-3">
-                <div className="font-semibold text-slate-900">Confidence Scores</div>
-                <div className="text-slate-600 text-xs mt-1">
+              <div className="rounded-lg bg-panel border border-success/30 p-3">
+                <div className="font-semibold text-ink">Confidence Scores</div>
+                <div className="text-muted text-xs mt-1">
                   LLM self-assessment + data source reliability
                 </div>
               </div>
@@ -668,34 +668,34 @@ Priority Score =
       </div>
 
       {/* Why This Matters */}
-      <div className="rounded-lg border border-indigo-200 bg-indigo-50 p-6 shadow-sm">
-        <h2 className="mb-4 text-2xl font-bold text-indigo-900">Why This Approach Works</h2>
-        <div className="space-y-4 text-sm text-slate-700">
+      <div className="rounded-lg border border-brand/30 bg-tint p-6 shadow-sm">
+        <h2 className="mb-4 text-2xl font-bold text-brand">Why This Approach Works</h2>
+        <div className="space-y-4 text-sm text-ink">
           <div className="flex gap-3">
             <span className="text-2xl flex-shrink-0">🎯</span>
             <div>
-              <h3 className="font-bold text-slate-900 mb-1">No Hallucinations</h3>
+              <h3 className="font-bold text-ink mb-1">No Hallucinations</h3>
               <p>LLM only sees verified facts from authoritative sources. Can't invent data because it doesn't do research—only judgment.</p>
             </div>
           </div>
           <div className="flex gap-3">
             <span className="text-2xl flex-shrink-0">🔍</span>
             <div>
-              <h3 className="font-bold text-slate-900 mb-1">Full Transparency</h3>
+              <h3 className="font-bold text-ink mb-1">Full Transparency</h3>
               <p>Every score can be traced to source evidence. Pipeline runs logged with input/output snapshots.</p>
             </div>
           </div>
           <div className="flex gap-3">
             <span className="text-2xl flex-shrink-0">⚡</span>
             <div>
-              <h3 className="font-bold text-slate-900 mb-1">Efficient Use of AI</h3>
+              <h3 className="font-bold text-ink mb-1">Efficient Use of AI</h3>
               <p>LLM only processes ~15% of museums (art museums with sufficient evidence). Rest use deterministic methods.</p>
             </div>
           </div>
           <div className="flex gap-3">
             <span className="text-2xl flex-shrink-0">🔄</span>
             <div>
-              <h3 className="font-bold text-slate-900 mb-1">Reproducible & Auditable</h3>
+              <h3 className="font-bold text-ink mb-1">Reproducible & Auditable</h3>
               <p>Deterministic phases produce identical results. LLM temperature = 0 for consistency. All runs logged with timestamps.</p>
             </div>
           </div>
@@ -703,34 +703,34 @@ Priority Score =
       </div>
 
       {/* Future Enhancements */}
-      <div className="rounded-lg bg-slate-100 p-6">
-        <h2 className="mb-4 text-xl font-bold text-slate-900">Planned Enhancements</h2>
-        <ul className="space-y-2 text-sm text-slate-700">
+      <div className="rounded-lg bg-soft p-6">
+        <h2 className="mb-4 text-xl font-bold text-ink">Planned Enhancements</h2>
+        <ul className="space-y-2 text-sm text-ink">
           <li className="flex items-start gap-2">
-            <span className="text-blue-600">▪</span>
+            <span className="text-brand">▪</span>
             <span><strong>Ensemble Scoring:</strong> Use multiple LLM models with disagreement flagging for human review</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-blue-600">▪</span>
+            <span className="text-brand">▪</span>
             <span><strong>Continuous Updates:</strong> Automated monthly pipeline runs to catch museum changes</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-blue-600">▪</span>
+            <span className="text-brand">▪</span>
             <span><strong>Crowdsourced Validation:</strong> Allow users to flag outdated info or suggest corrections</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-blue-600">▪</span>
+            <span className="text-brand">▪</span>
             <span><strong>Expand Domains:</strong> Extend LLM scoring to Science and History museums</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="text-blue-600">▪</span>
+            <span className="text-brand">▪</span>
             <span><strong>International Expansion:</strong> Add European and Asian museums</span>
           </li>
         </ul>
       </div>
 
       {/* Version Info */}
-      <div className="rounded-lg bg-slate-100 p-4 text-center text-sm text-slate-600">
+      <div className="rounded-lg bg-soft p-4 text-center text-sm text-muted">
         <div><strong>Pipeline Version:</strong> MRD v3.0 (January 2026)</div>
         <div className="mt-1"><strong>Total Phases:</strong> 10 (Ingestion + 9 enrichment phases)</div>
         <div className="mt-1"><strong>Typical Runtime:</strong> 2-4 hours per state (varies by museum count)</div>
@@ -743,10 +743,10 @@ Priority Score =
 
 function StatCard({ label, value, icon }: { label: string; value: string; icon: string }) {
   return (
-    <div className="rounded-lg bg-slate-50 border border-slate-200 p-4 text-center">
+    <div className="rounded-lg bg-page border border-line p-4 text-center">
       <div className="text-3xl mb-2">{icon}</div>
-      <div className="text-2xl font-bold text-slate-900">{value}</div>
-      <div className="text-sm text-slate-600">{label}</div>
+      <div className="text-2xl font-bold text-ink">{value}</div>
+      <div className="text-sm text-muted">{label}</div>
     </div>
   )
 }
@@ -756,8 +756,8 @@ function Principle({ icon, title, description }: { icon: string; title: string; 
     <div className="flex gap-3">
       <span className="text-2xl flex-shrink-0">{icon}</span>
       <div>
-        <h3 className="font-bold text-blue-900">{title}</h3>
-        <p className="text-sm text-slate-700 mt-1">{description}</p>
+        <h3 className="font-bold text-brand">{title}</h3>
+        <p className="text-sm text-ink mt-1">{description}</p>
       </div>
     </div>
   )
@@ -773,10 +773,10 @@ interface PipelineStageProps {
 
 function PipelineStage({ phase, subtitle, status, description, children }: PipelineStageProps) {
   const statusColors = {
-    seed: { bg: 'bg-slate-50', border: 'border-slate-300', badge: 'bg-slate-200 text-slate-800' },
-    enrichment: { bg: 'bg-blue-50', border: 'border-blue-300', badge: 'bg-blue-200 text-blue-900' },
-    computation: { bg: 'bg-green-50', border: 'border-green-300', badge: 'bg-green-200 text-green-900' },
-    ai: { bg: 'bg-purple-50', border: 'border-purple-300', badge: 'bg-purple-200 text-purple-900' },
+    seed: { bg: 'bg-page', border: 'border-line', badge: 'bg-line text-ink' },
+    enrichment: { bg: 'bg-tint', border: 'border-brand/30', badge: 'bg-tint text-brand' },
+    computation: { bg: 'bg-success-tint', border: 'border-success/30', badge: 'bg-success-tint text-success' },
+    ai: { bg: 'bg-soft', border: 'border-line', badge: 'bg-soft text-ink' },
   }
 
   const colors = statusColors[status]
@@ -793,15 +793,15 @@ function PipelineStage({ phase, subtitle, status, description, children }: Pipel
       <div className="mb-4 flex items-start justify-between gap-4 flex-wrap">
         <div>
           <div className="flex items-center gap-3 mb-2">
-            <h3 className="text-2xl font-bold text-slate-900">{phase}</h3>
+            <h3 className="text-2xl font-bold text-ink">{phase}</h3>
             <span className={`rounded-full px-3 py-1 text-xs font-bold ${colors.badge}`}>
               {statusLabels[status]}
             </span>
           </div>
-          <h4 className="text-lg font-semibold text-slate-700">{subtitle}</h4>
+          <h4 className="text-lg font-semibold text-ink">{subtitle}</h4>
         </div>
       </div>
-      <p className="text-slate-700 mb-6">{description}</p>
+      <p className="text-ink mb-6">{description}</p>
       <div className="space-y-6">
         {children}
       </div>
@@ -812,7 +812,7 @@ function PipelineStage({ phase, subtitle, status, description, children }: Pipel
 function SubSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <h4 className="font-bold text-slate-900 mb-3">{title}</h4>
+      <h4 className="font-bold text-ink mb-3">{title}</h4>
       {children}
     </div>
   )
@@ -823,10 +823,10 @@ function FieldList({ fields }: { fields: Array<{ name: string; description: stri
     <ul className="space-y-2">
       {fields.map((field) => (
         <li key={field.name} className="flex gap-2 text-sm">
-          <code className="flex-shrink-0 rounded bg-slate-800 px-2 py-1 text-xs font-mono text-white">
+          <code className="flex-shrink-0 rounded bg-footer px-2 py-1 text-xs font-mono text-white">
             {field.name}
           </code>
-          <span className="text-slate-700">{field.description}</span>
+          <span className="text-ink">{field.description}</span>
         </li>
       ))}
     </ul>
@@ -835,26 +835,26 @@ function FieldList({ fields }: { fields: Array<{ name: string; description: stri
 
 function EvidenceItem({ source, content }: { source: string; content: string }) {
   return (
-    <div className="rounded-lg bg-white border border-slate-200 p-3 flex gap-3">
-      <span className="flex-shrink-0 rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-800">
+    <div className="rounded-lg bg-panel border border-line p-3 flex gap-3">
+      <span className="flex-shrink-0 rounded-full bg-tint px-3 py-1 text-xs font-bold text-brand">
         {source}
       </span>
-      <span className="text-slate-700">{content}</span>
+      <span className="text-ink">{content}</span>
     </div>
   )
 }
 
 function QualityGate({ checks }: { checks: string[] }) {
   return (
-    <div className="rounded-lg bg-green-50 border border-green-300 p-4 mt-6">
+    <div className="rounded-lg bg-success-tint border border-success/30 p-4 mt-6">
       <div className="flex items-center gap-2 mb-3">
         <span className="text-xl">✓</span>
-        <h4 className="font-bold text-green-900">Quality Gates</h4>
+        <h4 className="font-bold text-success">Quality Gates</h4>
       </div>
       <ul className="space-y-1.5">
         {checks.map((check, idx) => (
-          <li key={idx} className="flex gap-2 text-sm text-slate-700">
-            <span className="text-green-600 flex-shrink-0">✓</span>
+          <li key={idx} className="flex gap-2 text-sm text-ink">
+            <span className="text-success flex-shrink-0">✓</span>
             <span>{check}</span>
           </li>
         ))}
