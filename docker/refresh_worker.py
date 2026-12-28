@@ -30,6 +30,7 @@ import threading
 import time
 import urllib.error
 import urllib.request
+from collections import deque
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -40,6 +41,8 @@ KINDS = {"closed": "May have closed", "renamed": "May have a new name", "website
 STALLED_SECONDS = 600
 FAILURES_BEFORE_ISSUE = 3
 RUNS_KEPT = 10
+CHANGES_KEPT = 50       # For each run
+TOKEN_CHECK_SECONDS = 86400
 UNITS = {"m": 60, "h": 3600, "d": 86400}
 
 
@@ -97,12 +100,45 @@ class GitHub:
         with urllib.request.urlopen(request, timeout=30) as response:
             return json.loads(response.read() or b"{}")
 
+    def check(self, url: str, scheme: str, body: bytes | None = None) -> tuple[int, str | None]:
+        """The status code for the token, and when the token expires if GitHub says so."""
+        secret = self.settings.token if scheme == "Bearer" else base64.b64encode(f"x-access-token:{self.settings.token}".encode()).decode()
+        request = urllib.request.Request(url, data=body, headers={"Authorization": f"{scheme} {secret}", "User-Agent": "data-refresh/1.0"})
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return response.status, response.headers.get("github-authentication-token-expiration")
+        except urllib.error.HTTPError as error:
+            return error.code, error.headers.get("github-authentication-token-expiration")
+
+    def token_state(self) -> dict:
+        """Whether the token can do its work. Changes nothing on GitHub."""
+        if not self.settings.token:
+            return {"ok": self.settings.dry_run, "text": "No token is set. A dry run does not need one."}
+        api = f"https://api.github.com/repos/{self.settings.repository}"
+        code, expires = self.check(f"{api}/git/ref/heads/main", "Bearer")
+        if code == 401:
+            return {"ok": False, "text": "GitHub does not accept the token. It may have expired or been revoked."}
+        if code != 200:
+            return {"ok": None, "text": f"The token could not be checked: GitHub answered {code}."}
+        # What git asks before a push. GitHub refuses it here when the token cannot write.
+        push, _ = self.check(f"https://github.com/{self.settings.repository}.git/info/refs?service=git-receive-pack", "Basic")
+        # An issue without a title is never created: 422 means that only the title is missing.
+        issue, _ = self.check(f"{api}/issues", "Bearer", b"{}")
+        lacking = [name for name, refused in (("Contents", push in (401, 403, 404)), ("Issues", issue in (401, 403, 404))) if refused]
+        if lacking:
+            return {"ok": False, "expires": expires, "text": f"The token works, but cannot write: {' and '.join(lacking)}. Set this to read and write on GitHub."}
+        if push != 200 or issue != 422:
+            return {"ok": None, "expires": expires, "text": f"GitHub accepts the token, but its write access could not be checked ({push}, {issue})."}
+        return {"ok": True, "expires": expires, "text": "Works, and can write contents and issues."}
+
 
 class Worker:
     def __init__(self, settings: Settings, github=None):
         self.settings, self.github = settings, github or GitHub(settings)
         self.repo, self.stop, self.requested = settings.state / "repo", threading.Event(), threading.Event()
         self.started_at, self.running_since, self.summary = time.time(), None, ""
+        self.changes: list[dict] = []
+        self.lines: deque[str] = deque(maxlen=500)   # The log of the current run
         settings.state.mkdir(parents=True, exist_ok=True)
 
     # --- Memory ---
@@ -118,6 +154,21 @@ class Worker:
         partial = path.with_suffix(".part")
         partial.write_text(json.dumps(value, indent=1), encoding="utf-8")
         partial.replace(path)
+
+    def say(self, text: str, stamp: bool = True) -> None:
+        """Writes to the container's log and to the run's own log, which the status page shows."""
+        if self.settings.token:
+            text = text.replace(self.settings.token, "***")
+        log(text) if stamp else print(text, flush=True)
+        self.lines.extend((time.strftime("%H:%M:%S ", time.gmtime()) + line if stamp and not n else line)[:1000] for n, line in enumerate(text.splitlines()))
+
+    def run_log(self) -> str:
+        if self.running_since:
+            return "\n".join(list(self.lines))
+        try:
+            return (self.settings.state / "last-run.log").read_text(encoding="utf-8")
+        except OSError:
+            return ""
 
     def beat(self) -> None:
         (self.settings.state / "heartbeat").write_text(str(time.time()), encoding="utf-8")
@@ -157,9 +208,15 @@ class Worker:
     def run_job(self) -> dict:
         report = self.settings.state / "report.json"
         report.unlink(missing_ok=True)
-        env = {k: v for k, v in os.environ.items() if k not in ("GITHUB_TOKEN", "GITHUB_TOKEN_FILE")} | {"PYTHONDONTWRITEBYTECODE": "1", "PYTHONIOENCODING": "utf-8"}
+        env = {k: v for k, v in os.environ.items() if k not in ("GITHUB_TOKEN", "GITHUB_TOKEN_FILE")} | {"PYTHONDONTWRITEBYTECODE": "1", "PYTHONIOENCODING": "utf-8", "PYTHONUNBUFFERED": "1"}
         job = subprocess.Popen([sys.executable, "scripts/refresh/job.py", "--state", str(self.settings.state / "job"), "--report", str(report)],
-                               cwd=self.repo, env=env)
+                               cwd=self.repo, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+
+        def pass_on() -> None:
+            for line in job.stdout:
+                self.say(line.rstrip(), stamp=False)
+        reader = threading.Thread(target=pass_on, daemon=True)
+        reader.start()
         deadline = time.monotonic() + self.settings.timeout
         try:
             while job.poll() is None:
@@ -171,6 +228,7 @@ class Worker:
             if job.poll() is None:
                 job.kill()
                 job.wait()
+            reader.join(5)
         if job.returncode:
             raise RuntimeError("The refresh job failed; the container's log says why")
         return json.loads(report.read_text(encoding="utf-8"))
@@ -180,7 +238,7 @@ class Worker:
         self.latest()
         report = self.run_job()
         facts = report["art"]
-        self.summary = facts["summary"]
+        self.summary, self.changes = facts["summary"], facts.get("changes", [])
         touched = [line[3:].strip('"') for line in self.git("status", "--porcelain", "--untracked-files=all").splitlines()]
         if extra := sorted(set(touched) - set(PUBLISHED)):
             raise RuntimeError(f"The job changed files it should not: {', '.join(extra[:5])}")
@@ -202,13 +260,15 @@ class Worker:
                 self.push("HEAD:refs/heads/main")
                 result = "published"
             self.tell(HELD, None)
+        self.write("latest.json", {"at": time.time(), "result": result, "concerns": facts["concerns"], "on_branch": bool(touched),
+                                   "museums": report["museums"], "inventory": facts.get("inventory")})
         self.tell(LOOK, self.look_text(report["museums"]))
-        log(f"Run finished: {result}. {facts['summary']}")
+        self.say(f"Run finished: {result}. {facts['summary']}")
         return result
 
     def push(self, target: str) -> None:
         if self.settings.dry_run:
-            log(f"Dry run: would push {target}\n{self.git('show', '--stat', '--format=%B', 'HEAD')}")
+            self.say(f"Dry run: would push {target}\n{self.git('show', '--stat', '--format=%B', 'HEAD')}")
         else:
             self.git("push", "-q", "origin", target, publish=True)
 
@@ -229,7 +289,7 @@ class Worker:
         if digest == (known or {}).get("digest"):
             return
         if self.settings.dry_run:
-            log(f"Dry run: would {'write' if body else 'close'} the issue '{title}'\n{body or ''}")
+            self.say(f"Dry run: would {'write' if body else 'close'} the issue '{title}'\n{body or ''}")
             return
         is_open = False
         if known:
@@ -254,10 +314,12 @@ class Worker:
     # --- The schedule ---
 
     def attempt(self) -> bool:
-        self.running_since, self.summary = time.time(), ""
+        self.lines.clear()
+        self.running_since, self.summary, self.changes = time.time(), "", []
         try:
             return self.run_and_remember()
         finally:
+            (self.settings.state / "last-run.log").write_text("\n".join(self.lines), encoding="utf-8")
             self.running_since = None
 
     def run_and_remember(self) -> bool:
@@ -265,7 +327,7 @@ class Worker:
 
         def runs(result: str, text: str) -> list[dict]:
             this = {"at": self.running_since, "seconds": round(time.time() - self.running_since), "result": result, "text": text,
-                    "dry_run": self.settings.dry_run}
+                    "dry_run": self.settings.dry_run, "changes": self.changes[:CHANGES_KEPT], "changed": len(self.changes)}
             return [this, *status.get("runs", [])][:RUNS_KEPT]
 
         try:
@@ -274,7 +336,7 @@ class Worker:
             if self.stop.is_set():
                 return False   # Stopping the container is not a failure
             failures = status.get("failures", 0) + 1
-            log(f"Run failed ({failures} in a row): {error}")
+            self.say(f"Run failed ({failures} in a row): {error}")
             self.write("status.json", {**status, "failures": failures, "last_attempt": time.time(), "problem": str(error)[-500:],
                                        "runs": runs("failed", str(error)[-500:])})
             if failures == FAILURES_BEFORE_ISSUE:
@@ -289,7 +351,7 @@ class Worker:
         try:
             self.tell(title, body)
         except Exception as error:
-            log(f"The issue '{title}' could not be updated: {error}")
+            self.say(f"The issue '{title}' could not be updated: {error}")
 
     def next_run(self) -> float:
         status = self.read("status.json")
@@ -307,10 +369,21 @@ class Worker:
             if self.requested.is_set() or self.stop.wait(1):
                 return
 
+    def check_token(self) -> None:
+        try:
+            state = self.github.token_state()
+        except Exception as error:
+            state = {"ok": None, "text": f"The token could not be checked: {error}"}
+        self.write("token.json", {"at": time.time(), **state})
+
     def forever(self) -> None:
         log(f"Started. Every {self.settings.interval // 3600} hours{', dry run' if self.settings.dry_run else ''}")
+        checked = float("-inf")
         while not self.stop.is_set():
             self.beat()
+            if time.monotonic() - checked >= TOKEN_CHECK_SECONDS:
+                self.check_token()
+                checked = time.monotonic()
             if self.requested.is_set() or time.time() >= self.next_run():
                 self.running_since = time.time()   # Before the request is cleared, so that the page never says "waiting"
                 self.requested.clear()

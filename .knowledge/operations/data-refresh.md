@@ -55,7 +55,16 @@ The repository is public, so the issues are too.
 
 ## The status page
 
-It shows whether the refresh works, the next run, the last ten runs and the open issues, and has a "Refresh now" button.
+It shows:
+
+- whether the refresh works, the next run, and whether the GitHub token works, can write, and when it expires. The token is
+  checked at the start and once a day, without changing anything on GitHub
+- what needs a person: why an update was held, and museums that may have closed, been renamed or lost their website
+- the last ten runs, with the museums whose number of paintings changed, and the log of the last run
+- what the dataset has, and which museums lack a position, address, description or score
+
+The lists come from the last finished run. A correction shows after the next one.
+
 The button starts the same checked run as the schedule, and the next scheduled run is then a full interval later. In a dry
 run it publishes nothing.
 

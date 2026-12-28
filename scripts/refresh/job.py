@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HOLDINGS = ROOT / "data" / "art" / "holdings.json"
 MUSEUMS = ROOT / "data" / "index" / "all-museums.json"
+PROGRESS = ROOT / "data" / "index" / "progress.json"
 IGNORED = ROOT / "reports" / "refresh" / "ignore.csv"
 
 _spec = importlib.util.spec_from_file_location("build_art_holdings", ROOT / "scripts" / "builders" / "build-art-holdings.py")
@@ -90,6 +91,29 @@ def unusual(old: dict, new: dict) -> list[str]:
     return concerns
 
 
+def changes(old: dict, new: dict, names: dict[str, str]) -> list[dict]:
+    """Museums whose number of paintings changed, largest change first."""
+    before, after = totals(old), totals(new)
+    found = [{"museum_id": key, "name": names.get(key, key), "before": before.get(key, 0), "after": after.get(key, 0)}
+             for key in before.keys() | after.keys() if before.get(key, 0) != after.get(key, 0)]
+    return sorted(found, key=lambda c: (-abs(c["after"] - c["before"]), c["museum_id"]))
+
+
+def inventory(facts: dict, museums: list[dict], complete: int | None) -> dict:
+    """What the dataset has, and which museums lack something. Closed museums are not counted as gaps."""
+    lacks = lambda museum, field: str(museum.get(field) or "").strip().lower() in ("", "unknown", "tbd", "n/a")
+    gaps = {"No position, so distance search cannot place them": lambda m: m.get("latitude") is None or m.get("longitude") is None,
+            "No street address": lambda m: lacks(m, "street_address"),
+            "No description": lambda m: lacks(m, "content_summary"),
+            "Art museums without a priority score": lambda m: bool(m.get("is_scoreable")) and m.get("priority_score") is None}
+    current = [m for m in museums if m.get("status") != "closed"]
+    owned = totals(facts)
+    return {"museums": len(museums), "closed": len(museums) - len(current), "complete": complete,
+            "with_art": len(owned), "artists": len(facts["artists"]), "paintings": sum(owned.values()), "retrieved_on": facts.get("retrieved_on"),
+            "gaps": [{"what": what, "museums": [{"museum_id": m["museum_id"], "name": m["museum_name"]} for m in current if missing(m)]}
+                     for what, missing in gaps.items()]}
+
+
 def run(*arguments: str) -> subprocess.CompletedProcess:
     return subprocess.run([sys.executable, *arguments], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
 
@@ -109,7 +133,10 @@ def refresh_art() -> dict:
             concerns.append(name)
             print(checked.stdout[-3000:], checked.stderr[-1000:], flush=True)
     before, after = totals(old), totals(new)
-    return {"changed": without_date(old) != without_date(new), "concerns": concerns,
+    museums = read(MUSEUMS)["museums"]
+    return {"inventory": inventory(old if concerns else new, museums, (read(PROGRESS) or {}).get("full")),   # What the site shows
+            "changes": changes(old, new, {m["museum_id"]: m["museum_name"] for m in museums}),
+            "changed": without_date(old) != without_date(new), "concerns": concerns,
             "summary": f"{len(new['artists'])} artists and {sum(after.values())} paintings in {len(after)} museums "
                        f"(was {len(old['artists'])}, {sum(before.values())} and {len(before)})"}
 

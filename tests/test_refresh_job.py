@@ -81,3 +81,16 @@ def test_a_new_name_is_reported_until_our_record_has_it():
 def test_a_website_that_only_blocks_programs_is_not_reported(page, front, expected):
     answers = {"https://museum.example/visit": page, "https://museum.example/": front}
     assert job.website_problem("https://museum.example/visit", answers.get) == expected
+
+
+def test_lists_the_museums_that_changed_with_the_largest_change_first():
+    found = job.changes(facts(a=5, b=20, same=1), facts(a=6, same=1, new=3), {"a": "Museum A"})
+    assert [(c["museum_id"], c["name"], c["before"], c["after"]) for c in found] == [("b", "b", 20, 0), ("new", "new", 0, 3), ("a", "Museum A", 5, 6)]
+
+
+def test_the_inventory_counts_gaps_but_not_for_closed_museums():
+    whole = museum("whole") | {"content_summary": "Text", "priority_score": 3}
+    bare = museum("bare") | {"latitude": None, "street_address": "Unknown"}
+    found = job.inventory(facts(whole=7), [whole, bare, bare | {"museum_id": "shut", "status": "closed"}], 1)
+    assert (found["museums"], found["closed"], found["with_art"], found["paintings"]) == (3, 1, 1, 7)
+    assert [[m["museum_id"] for m in gap["museums"]] for gap in found["gaps"]] == [["bare"]] * 4

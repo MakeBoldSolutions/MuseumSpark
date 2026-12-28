@@ -155,8 +155,9 @@ def test_the_token_is_not_given_to_the_job_or_left_on_disk(worker, monkeypatch):
     worker.latest()
     script = worker.repo / "scripts" / "refresh" / "job.py"
     script.parent.mkdir(parents=True)
-    script.write_text("import json, os, sys\njson.dump({'token': 'GITHUB_TOKEN' in os.environ}, open(sys.argv[4], 'w'))\n")
+    script.write_text("import json, os, sys\nprint('caf\\u00e9 from the job')\njson.dump({'token': 'GITHUB_TOKEN' in os.environ}, open(sys.argv[4], 'w'))\n")
     assert worker.run_job() == {"token": False}
+    assert list(worker.lines) == ["café from the job"]
     assert "secret-token" not in (worker.repo / ".git" / "config").read_text()
 
 
