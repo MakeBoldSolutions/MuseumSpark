@@ -117,3 +117,11 @@ def test_keeps_the_last_ten_runs(worker):
 @pytest.mark.parametrize("value, text", [(20, "less than a minute"), (60, "1 minute"), (7 * 86400, "7 days"), (5400, "2 hours")])
 def test_words_a_duration(value, text):
     assert dashboard.duration(value) == text
+
+
+def test_the_image_can_copy_every_file_it_needs():
+    folder = PROJECT_ROOT / "docker"
+    allowed = (folder / "refresh.Dockerfile.dockerignore").read_text(encoding="utf-8").split()
+    lines = (folder / "refresh.Dockerfile").read_text(encoding="utf-8").splitlines()
+    copied = [name for line in lines if line.startswith("COPY ") for name in line.split()[1:-1]]
+    assert copied and [name for name in copied if f"!{name}" not in allowed] == []
