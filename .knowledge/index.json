@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2026-12-28T20:22:09Z"
+    "at": "2026-12-28T20:26:54Z"
   },
   "roots": [
     {
@@ -77,38 +77,6 @@
       "title": "Download Museums as CSV",
       "headings": [
         "Download Museums as CSV"
-      ]
-    },
-    {
-      "id": "repo-story-2026-04-12",
-      "type": "research-or-context",
-      "form": "flat-document",
-      "role": "research-or-context",
-      "path": ".knowledge/guides/repo-story/repo-story-2026-04-12.md",
-      "title": "Repo Story (2026-04-12)",
-      "headings": [
-        "Repository Story: MuseumSpark",
-        "Executive Summary",
-        "Technical Analysis",
-        "Development Velocity",
-        "Contributor Dynamics",
-        "Quality Signals",
-        "Governance & Process Maturity",
-        "Architecture & Technology",
-        "Change Patterns",
-        "Milestone Timeline",
-        "Constitution Alignment",
-        "Developer FAQ",
-        "What does this project do?",
-        "What tech stack does it use?",
-        "Where do I start?",
-        "How do I run it locally?",
-        "How do I run the tests?",
-        "What is the branching/PR workflow?",
-        "Who do I ask when I'm stuck?",
-        "What areas of the code change most often?",
-        "Are there coding standards I must follow?",
-        "What version is currently released?"
       ]
     },
     {

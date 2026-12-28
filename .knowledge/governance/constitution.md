@@ -9,7 +9,7 @@ Removed sections: None
 Other edits: document paths updated; Development Workflow names DevSpark instead of SpecKit
 Dependent files: AGENTS.md, CLAUDE.md, README.md, .github/copilot-instructions.md (updated)
 Follow-up TODOs:
-  - Controlled Vocabularies lists `reputation` as 0-3; the schema and scoring code use 0-4 with Supra-Local at 3
+  - `reputation` means two things in the code: phases 2 and 1.75 write 3 for Local, as in Controlled Vocabularies, but phase 3 reads 3 as Supra-Local
 -->
 
 # MuseumSpark Constitution

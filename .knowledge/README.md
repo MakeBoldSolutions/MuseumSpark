@@ -21,4 +21,4 @@ What is true about MuseumSpark now. When documents disagree, follow the order in
 | [Site deployment](operations/site-deployment.md) | Publishing the site |
 | [CSV export](guides/csv-export.md) | Downloading museums from the site |
 | [Planned API](reference/planned-api.md) | The intended backend, not built |
-| [Repo stories](guides/repo-story/) | Dated snapshots of the project's history |
+| [Repo story, April 2026](guides/repo-story/repo-story-2026-04-28.md) | A dated snapshot of the project's history |

@@ -10,13 +10,14 @@ The authoritative seed roster is stored in `data/index/walker-reciprocal.csv` (e
 
 ## Dataset Workflow
 
-1. Validate `data/index/walker-reciprocal.csv`
-2. Add all museums to `data/index/all-museums.json` (master list)
-3. Add museums by state to `data/states/{state}.json` and enrich each record until complete
+1. Edit or enrich records in `data/states/{state}.json`, the source of truth
+2. Validate with `python scripts/validation/validate-json.py`
+3. Score with `python scripts/phases/phase3_priority.py`
+4. Rebuild `data/index/` with `scripts/builders/`; never edit those JSON files by hand
 
 ## Current Project Status
 
-This is an early-stage project with comprehensive design documentation but no implemented code yet. The project uses a specification-driven development approach with the DevSpark workflow.
+The static site is live at <https://museum.makeboldspark.com/>, and the enrichment pipeline and tests are in place. The API, accounts and trip planning are designed but not built.
 
 ## Development Workflow
 
@@ -80,13 +81,7 @@ Full specification: `.knowledge/reference/product-requirements.md` (authoritativ
 
 ### API Design
 
-RESTful API specification is defined in `.knowledge/reference/planned-api.md` with:
-
-- Base resource: `/museums`
-- Full CRUD operations (GET, POST, PUT, PATCH, DELETE)
-- Query filtering by location, type, reputation, collection tier, and priority score
-- JWT bearer token authentication (OAuth2-style) with role-based access (admin/editor/viewer)
-- JSON format with pagination support
+No API exists. The intended contract is in `.knowledge/reference/planned-api.md`.
 
 ## Key Design Decisions
 
@@ -110,20 +105,16 @@ Start at `.knowledge/README.md`, which lists every current document.
 
 ## Technology Stack
 
-The technology stack has not yet been implemented. When implementing, consider:
+- **Site** (`site/`): React, TypeScript, Vite, Tailwind CSS, React Router; published by GitHub Pages on every push to `main`
+- **Pipeline** (`scripts/`): Python 3.11+
+- **Tests** (`tests/`): pytest
 
-- Frontend: React-based trip planner interface
-- Backend: RESTful API service
-- AI Integration: OpenAI API integration (ChatGPT-class models) for conversational discovery
-- Deployment: Azure cloud infrastructure
-- Authentication: JWT bearer tokens (OAuth2-style)
+## Before Committing
 
-## Getting Started with Development
+```bash
+python scripts/validation/validate-json.py
+python -m pytest tests -q
+cd site && npm run build
+```
 
-Since this is a greenfield project:
-
-1. Use DevSpark workflow to create detailed specifications before coding
-2. Reference the data model in `.knowledge/reference/dataset-design.md` for entity design
-3. Follow the API schema in `.knowledge/reference/planned-api.md` for endpoint implementation
-4. Ensure the priority scoring algorithm is implemented exactly as specified
-5. Plan for both U.S. and international museum data from the start
+Everything under `data/` is published with the site, except what `site/scripts/sync-data.mjs` excludes.

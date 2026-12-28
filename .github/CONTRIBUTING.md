@@ -70,7 +70,7 @@ The test suite lives in `tests/` and runs with pytest:
 pytest tests/ -v
 ```
 
-Tests cover two areas:
+Tests cover the scoring formula, the schema, the built index, museum records and text, and the location matching. The main ones:
 - **`test_phase3_priority.py`** — deterministic priority score formula
   (`compute_priority_score`, `assign_outcome_tier`) from MRD v3.1.T.
 - **`test_schema_validator.py`** — JSON Schema validation of state museum files.
@@ -116,7 +116,7 @@ rather than force-pushing a history rewrite — the team will plan the cleanup.
 
 Only maintainers cut releases. Steps:
 
-1. Update `CHANGELOG.md` with the new version header and summary.
+1. Update `CHANGELOG.md` with the new version header and summary, and `version` in `site/package.json`.
 2. Commit: `git commit -m "docs: update CHANGELOG for vX.Y.Z"`.
 3. Tag: `git tag -a vX.Y.Z -m "vX.Y.Z"`.
 4. Push tag: `git push origin vX.Y.Z`.
@@ -130,5 +130,6 @@ launch with user accounts and personalization.
 ### Documentation
 
 - Use Markdown.
-- Keep `MasterRequirements.md` as the source of truth for scope and scoring.
+- Keep current documentation in `.knowledge/`; start at its [README](../.knowledge/README.md).
+- `.knowledge/reference/product-requirements.md` is the source of truth for scope and scoring.
 

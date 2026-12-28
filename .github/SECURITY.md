@@ -6,8 +6,8 @@ Risk assessment is performed on the current `main` branch.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| v0.1.x  | :white_check_mark: |
-| < v0.1  | :x:                |
+| v0.2.x  | :white_check_mark: |
+| < v0.2  | :x:                |
 
 ## Reporting a Vulnerability
 

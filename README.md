@@ -4,10 +4,9 @@
 > Curate, prioritize, and optimize your museum visits across North America.
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
-![Phase](https://img.shields.io/badge/Phase-1_Data_Enrichment-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Dataset](https://img.shields.io/badge/Museums-1,263_Tracked-purple)
-![Data Quality](https://img.shields.io/badge/Enriched-0.08%25-orange)
+![Scored](https://img.shields.io/badge/Priority_Scores-250-orange)
 
 **Live Site**: [https://museum.makeboldspark.com/](https://museum.makeboldspark.com/)
 
@@ -21,7 +20,7 @@
 
 Rather than a simple directory, MuseumSpark provides:
 
-- **Priority Scoring**: Rank museums by artistic strength (Impressionist & Modern/Contemporary collections), historical context, and reputation
+- **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
 - **Personalized Experience**: (Coming Phase 4) Save favorites, track visits, generate custom itineraries with AI assistance
@@ -41,22 +40,12 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 - Detailed museum pages with contact info, hours, and enrichment data
 
 ### 📊 Data Quality Dashboard
-- Real-time progress tracking of dataset enrichment
+- Progress of dataset enrichment, updated with each data build
 - State-by-state completeness metrics
 - Transparency on data source and validation status
 
 ### 🛠️ Multi-Phase Enrichment Pipeline
-**Phase 0**: Identity verification (Wikidata, website validation)  
-**Phase 0.5**: Wikidata structured data extraction  
-**Phase 0.7**: Official website metadata harvesting  
-**Phase 1**: Backbone data (address, city tier, museum type)  
-**Phase 1.5**: Wikipedia article extraction  
-**Phase 1.75**: Heuristic fallback for missing data  
-**Phase 1.8**: CSV lookup integration  
-**Phase 1.9**: Museum planner metadata (product owner scores & notes)  
-**Phase 2**: Expert scoring (collections, historical context)  
-**Phase 2.5**: Rich content extraction  
-**Phase 3**: Priority score calculation
+Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; language models then score art museums and write descriptions. A fixed formula calculates every priority score. See the [enrichment pipeline](.knowledge/operations/enrichment-pipeline.md).
 
 ### 🔐 Data Quality Assurance
 - JSON Schema validation for all museum records
@@ -67,60 +56,14 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 
 ## 🗺️ Development Roadmap
 
-### ✅ Phase 0–1: Data Foundation (Current Phase — 80% Complete)
-**Status**: Active development  
-**Progress**: 1 of 1,263 museums fully enriched (0.08%)
+| Phase | Focus | Status |
+|---|---|---|
+| 1 | Public data for every museum, and the static site | In progress |
+| 2 | Scoring art museums with language models | First pass done; 250 museums have a priority score |
+| 3 | Data audit and review of the scores | Planned |
+| 4 | Accounts, favorites and trip planning, with a [planned API](.knowledge/reference/planned-api.md) | Planned |
 
-**Completed**:
-- ✅ React + Vite static site with browse/search/filter functionality
-- ✅ Museum detail pages with state file drill-down
-- ✅ Progress dashboard tracking enrichment status
-- ✅ JSON Schema validation pipeline
-- ✅ Multi-phase data enrichment architecture
-- ✅ Wikidata, Wikipedia, and website scraping infrastructure
-- ✅ Walker Art Reciprocal roster ingestion and indexing
-
-**In Progress**:
-- 🔄 Dataset enrichment (continuing Phase 0–1.8 pipeline runs)
-- 🔄 GitHub Pages deployment configuration
-
-**Next Steps**:
-- Scale enrichment runs to complete remaining 1,268 museums
-- Implement caching strategies for external API calls
-- Begin Phase 2 scoring for art-focused museums
-
----
-
-### 🧠 Phase 2: Expert Scoring (Planned Q2 2026)
-**Goal**: Assign priority scores to art museums based on collection strength
-
-**Key Activities**:
-- Define scoring rubric for Impressionist and Modern/Contemporary collections
-- Expert review of major museums (Tier 1 cities first)
-- Historical context quality assessment
-- Reputation and collection tier classification
-
----
-
-### 🤖 Phase 2.5–3: AI-Assisted Content & Validation (Planned Q3 2026)
-**Goal**: Leverage LLMs for deeper museum analysis
-
-**Approach**:
-- Claude/OpenAI agents to analyze museum websites for collection depth
-- Automated extraction of signature artists, special exhibitions
-- Quality validation and expert auditing of AI-generated scores
-
----
-
-### 🚀 Phase 4: Interactive Platform (Planned Q4 2026)
-**Goal**: Full-featured travel companion with personalization
-
-**Features**:
-- FastAPI backend with user authentication
-- Save favorites and track visited museums
-- Trip planning and itinerary generation
-- AI travel agent for personalized recommendations
-- SQLite persistence for user data
+The [roadmap page](https://museum.makeboldspark.com/roadmap) has the details. Changes in each version are in the [changelog](CHANGELOG.md).
 
 ---
 
@@ -227,31 +170,10 @@ python scripts/builders/build-index.py
 ```
 MuseumSpark/
 ├── .github/              # GitHub configuration
-├── data/                 # Museum dataset (single source of truth)
-│   ├── archive/          # Historical data and old test runs
-│   │   ├── old_runs_20260116-20260117/  # Archived test runs
-│   │   └── temp_files_archive/          # Archived temp files
-│   ├── cache/            # Runtime caches (gitignored)
-│   │   ├── http/         # HTTP response cache
-│   │   ├── wikidata/     # Wikidata query cache
-│   │   ├── wikipedia_population/  # Wikipedia data cache
-│   │   ├── open-data/    # OpenStreetMap cache
-│   │   ├── phase0/       # Phase 0 enrichment cache
-│   │   └── phase2/       # Phase 2 enrichment cache
-│   ├── index/            # Generated indices for the app
-│   │   ├── all-museums.json         # Master museum list
-│   │   ├── all-museums-enriched.json  # Enriched master list
-│   │   ├── progress.json             # Enrichment progress
-│   │   ├── missing-report.json       # Data gap analysis
-│   │   ├── tour-planning-scores.json # Priority scores
-│   │   └── walker-reciprocal.csv     # Original roster
-│   ├── runs/             # Pipeline run outputs (gitignored)
-│   ├── schema/           # JSON Schema definitions
-│   │   └── museum.schema.json
-│   └── states/           # Per-state museum records (canonical)
-│       ├── alabama.json
-│       ├── alaska.json
-│       └── ... (58 states/provinces/territories)
+├── data/                 # Museum dataset, published with the site
+│   ├── index/            # Lists and reports built from the state files
+│   ├── schema/           # JSON Schema
+│   └── states/           # Museum records (source of truth)
 ├── .knowledge/           # Current project documentation (start at README.md)
 ├── .devspark/            # DevSpark framework (do not edit)
 ├── .archive/             # Retired documents
@@ -259,6 +181,7 @@ MuseumSpark/
 │   ├── builders/         # Index building scripts
 │   ├── phases/           # Enrichment phase implementations
 │   ├── pipeline/         # Pipeline orchestration
+│   ├── sources/          # Product owner's spreadsheets
 │   ├── validation/       # Data validation tools
 │   ├── analyze_*.py      # Analysis scripts
 │   └── requirements.txt  # Python dependencies
@@ -268,7 +191,7 @@ MuseumSpark/
 │   ├── src/              # React source code
 │   │   ├── components/   # UI components
 │   │   ├── pages/        # Route pages
-│   │   └── App.jsx       # Main app component
+│   │   └── App.tsx       # Main app component
 │   ├── package.json
 │   └── vite.config.ts
 ├── CLAUDE.md             # AI assistant context document
@@ -280,33 +203,14 @@ MuseumSpark/
 
 ## 📊 Dataset Overview
 
-### Current Status (as of January 18, 2026)
-- **Total Museums**: 1,263
-- **Fully Enriched**: 1 (0.08%)
-- **Placeholder Records**: 1,268 (99.92%)
-
-### Geographic Coverage
-Museums across **58 jurisdictions**:
-- **United States**: 50 states + DC + Puerto Rico
-- **Canada**: All provinces and territories
-- **International**: Bermuda, Mexico
+### Current Status (December 28, 2026)
+- **Museums**: 1,263, in 52 state and region files
+- **With a priority score**: 250
+- **Complete records**: 32 (2.5%)
 
 ### Data Quality Levels
 - **FULL**: Complete enrichment with all required fields validated
 - **PLACEHOLDER**: Basic name/state only; awaiting enrichment
-
-### Enrichment Pipeline Phases
-Each museum progresses through 10+ enrichment phases:
-- **Phase 0**: Identity & website validation
-- **Phase 0.5**: Wikidata integration
-- **Phase 0.7**: Website metadata extraction
-- **Phase 1**: Address, city tier, museum type
-- **Phase 1.5**: Wikipedia article content
-- **Phase 1.75**: Heuristic fallback for missing data
-- **Phase 1.8**: CSV reference lookup
-- **Phase 2**: Collection scoring (art museums only)
-- **Phase 2.5**: Rich content extraction
-- **Phase 3**: Priority score calculation
 
 ---
 
@@ -336,19 +240,12 @@ python scripts/check_wikipedia_coverage.py
 python scripts/phase2_validation_report.py
 ```
 
-### Quality Metrics
-- Schema compliance: 100% (all records pass JSON Schema)
-- Address completeness: Varies by state (tracked in progress.json)
-- Wikidata coverage: ~85% of museums have Wikidata IDs
-- Wikipedia articles: ~40% have associated articles
-
 ---
 
 ## Repo Story
 
 An evidence-based narrative of this repository's development history, contributor patterns, and architecture:
 - [Repo Story (2026-04-28)](.knowledge/guides/repo-story/repo-story-2026-04-28.md)
-- [Repo Story (2026-04-12)](.knowledge/guides/repo-story/repo-story-2026-04-12.md)
 
 ---
 
