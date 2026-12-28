@@ -1,5 +1,29 @@
 @import "tailwindcss";
 
+/* Make Bold Spark colors and fonts, with the names used by the shared Tailwind themes. */
+@theme {
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+  --font-display: "Be Vietnam Pro", "Inter Tight", system-ui, sans-serif;
+  --color-page: #f8f6f2;
+  --color-panel: #ffffff;
+  --color-soft: #efece4;
+  --color-ink: #1e1e1e;
+  --color-muted: #625e57;
+  --color-line: #ddd9d0;
+  --color-brand: #982407;
+  --color-tint: #fbeeea;
+  --color-footer: #161615;
+  --color-on-footer: #e2ded6;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
 html,
 body {
   height: 100%;

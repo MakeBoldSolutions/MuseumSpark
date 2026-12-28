@@ -11,17 +11,24 @@ import DataPipelinePage from './pages/DataPipelinePage'
 function Nav() {
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     [
-      'rounded-md px-3 py-2 text-sm font-medium',
-      isActive ? 'bg-slate-900 text-white' : 'text-slate-700 hover:bg-slate-100',
+      'rounded-lg px-3 py-2 text-sm',
+      isActive ? 'bg-tint font-semibold text-brand' : 'font-medium text-muted hover:bg-soft hover:text-ink',
     ].join(' ')
 
   return (
-    <header className="border-b border-slate-200 bg-white sticky top-0 z-50">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <Link to="/" className="flex items-center gap-2 text-lg font-bold text-slate-900 hover:text-blue-700">
-          <span className="text-xl">🏛️</span> MuseumSpark
+    <header className="sticky top-0 z-50 border-b border-line bg-panel">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3">
+        <Link to="/" className="flex items-center gap-3 text-ink" aria-label="MuseumSpark by MakeBoldSpark home">
+          <svg className="h-[19px] w-9 shrink-0" viewBox="0 0 412 208" aria-hidden="true">
+            <path fill="#982407" d="M287.64 207.95H0L236.35 24.05z" />
+            <path fill="currentColor" d="M412 207.95H103.29L368.03 0z" />
+          </svg>
+          <span className="flex flex-col leading-tight">
+            <span className="font-display text-lg leading-none font-extrabold tracking-tight">MuseumSpark</span>
+            <span className="mt-1 text-[0.625rem] leading-none font-bold tracking-[0.12em] text-brand uppercase">by MakeBoldSpark</span>
+          </span>
         </Link>
-        <nav className="flex items-center gap-1 md:gap-2">
+        <nav className="flex flex-wrap items-center gap-1 md:gap-2" aria-label="Primary navigation">
           <NavLink to="/" className={navLinkClass} end>
             Home
           </NavLink>
@@ -42,9 +49,9 @@ function Nav() {
 
 export default function App() {
   return (
-    <div className="min-h-dvh bg-slate-50 text-slate-900">
+    <div className="flex min-h-dvh flex-col bg-page text-ink">
       <Nav />
-      <main className="mx-auto max-w-6xl px-4 py-6 md:py-10">
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 md:py-10">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowsePage />} />
@@ -68,11 +75,12 @@ export default function App() {
           />
         </Routes>
       </main>
-      <footer className="border-t border-slate-200 bg-white py-4 text-center text-sm text-slate-500">
+      <footer className="bg-footer px-4 py-6 text-center text-sm text-on-footer">
         <p>
           <a href="https://museum.makeboldspark.com/" className="hover:underline">MuseumSpark</a> —
-          built by <a href="https://markhazleton.com" className="hover:underline">Mark Hazleton</a> ·
-          <a href="https://makeboldsolutions.com" className="hover:underline">Make Bold Solutions</a>
+          built by <a href="https://markhazleton.com" className="hover:underline">Mark Hazleton</a> ·{' '}
+          <a href="https://makeboldsolutions.com" className="hover:underline">Make Bold Solutions</a> ·
+          part of <a href="https://makeboldspark.com" className="hover:underline">MakeBoldSpark</a>
         </p>
       </footer>
     </div>
