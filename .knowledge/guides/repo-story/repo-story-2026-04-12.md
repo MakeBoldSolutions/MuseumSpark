@@ -1,3 +1,9 @@
+---
+id: repo-story-2026-04-12
+type: research-or-context
+title: Repo Story (2026-04-12)
+---
+
 # Repository Story: MuseumSpark
 
 > Generated 2026-04-12 | Window: 12 months | Scope: full

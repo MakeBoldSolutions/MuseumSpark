@@ -170,7 +170,7 @@ The index file will be created at `data/index/all-museums.json`.
 
 ## Priority Score Calculation
 
-Priority scores are calculated using the formula from `.documentation/history/architecture/DataSetDesign.md`:
+Priority scores are calculated using the formula from `.knowledge/reference/dataset-design.md`:
 
 ```
 Priority Score =

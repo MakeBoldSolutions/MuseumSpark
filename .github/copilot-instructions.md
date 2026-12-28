@@ -28,18 +28,18 @@ MuseumSpark is a Museum Trip Planning Application designed to help **Walker Art 
 
 When making suggestions, always respect this authority chain:
 
-1. **[.documentation/memory/constitution.md](../.documentation/memory/constitution.md)** — Project law, supersedes all other docs
-2. **[.documentation/history/architecture/MasterRequirements.md](../.documentation/history/architecture/MasterRequirements.md)** — Authoritative product requirements (Product Owner)
-3. **[.documentation/history/architecture/DataSetDesign.md](../.documentation/history/architecture/DataSetDesign.md)** — Dataset structure and methodology
+1. **[.knowledge/governance/constitution.md](../.knowledge/governance/constitution.md)** — Project law, supersedes all other docs
+2. **[.knowledge/reference/product-requirements.md](../.knowledge/reference/product-requirements.md)** — Authoritative product requirements (Product Owner)
+3. **[.knowledge/reference/dataset-design.md](../.knowledge/reference/dataset-design.md)** — Dataset structure and methodology
 4. **[data/schema/museum.schema.json](../data/schema/museum.schema.json)** — Validation rules and field definitions
-5. **[.documentation/history/architecture/ApplicationArchitecture.md](../.documentation/history/architecture/ApplicationArchitecture.md)** — System design
-6. **[.documentation/history/architecture/MuseumAPI.md](../.documentation/history/architecture/MuseumAPI.md)** — API specification (Phase 4)
+5. **[.knowledge/architecture/system-architecture.md](../.knowledge/architecture/system-architecture.md)** — System design
+6. **[.knowledge/reference/planned-api.md](../.knowledge/reference/planned-api.md)** — API specification (Phase 4)
 
 **Never suggest changes that conflict with these documents without explicit user confirmation.**
 
 ## �📋 Constitutional Principles (NON-NEGOTIABLE)
 
-These principles from `.documentation/memory/constitution.md` override all other guidance:
+These principles from `.knowledge/governance/constitution.md` override all other guidance:
 
 ### 1. Data-First Architecture
 - Dataset structure in `data/schema/museum.schema.json` is authoritative
@@ -55,12 +55,12 @@ These principles from `.documentation/memory/constitution.md` override all other
   ```
 
 ### 3. Specification-Driven Development
-- No code implementation without approved specification in `.documentation/specs/`
+- No code implementation without approved specification in `.devspark.work/specs/`
 - Follow SpecKit workflow: Specify → Clarify → Plan → Tasks → Implement → Analyze
-- Specifications MUST reference `.documentation/history/architecture/DataSetDesign.md` and `.documentation/history/architecture/MuseumAPI.md`
+- Specifications MUST reference `.knowledge/reference/dataset-design.md` and `.knowledge/reference/planned-api.md`
 
 ### 4. Algorithmic Integrity
-- Priority scoring algorithm in `.documentation/history/architecture/DataSetDesign.md` is canonical
+- Priority scoring algorithm in `.knowledge/reference/dataset-design.md` is canonical
 - MUST NOT alter without documentation update and versioning
 - All implementations MUST produce identical results given identical inputs
 - Track algorithm version in `scoring_version` field
@@ -353,29 +353,26 @@ Same scale as Impressionist Strength
 
 ### Documentation Organization
 
-**CRITICAL**: All documentation MUST be placed in `/.documentation` following this structure:
+Each document has one home, chosen by its purpose:
 
 ```
-.documentation/
-├── memory/                           # Constitution and governance memory
-├── commands/                         # Command overrides
-├── scripts/                          # Script overrides
-├── specs/                            # Feature specifications
-├── releases/                         # Release artifacts
-├── copilot/                          # Copilot-specific docs and session notes
-└── history/                          # Migrated user-facing architecture/reference docs
+.knowledge/                           # What is true now; start at README.md
+├── architecture/                     # How the system works
+├── governance/                       # Constitution
+├── guides/                           # User guides and repo stories
+├── operations/                       # Pipeline, keys, deployment
+├── patterns/                         # Engineering rules
+└── reference/                        # Requirements, dataset design, planned API
+.devspark.work/                       # Temporary work: specs, plans, audits, session notes
+.archive/                             # Retired documents; do not rely on them
+.devspark/                            # Installed framework; do not edit
 ```
 
 **Rules**:
-1. **NEVER** create markdown documents outside `/.documentation`
-2. **ALL AI-generated documentation (.md files) MUST go to `/.documentation/copilot/session-{date}/`**
-   - Session notes, analysis, summaries, work logs
-   - Use format: `session-YYYYMMDD/` (e.g., `session-20260126/`)
-   - **NEVER place .md files in source code folders** (`scripts/`, `site/`, `data/`, etc.)
-3. Place feature documentation in `/.documentation/history/features/`
-4. Update `/.documentation/history/README.md` when adding new sections
-5. Link to canonical documents rather than duplicating content
-6. This file (`.github/copilot-instructions.md`) is the ONLY exception to the /Documentation rule
+1. Update the existing document in `.knowledge/` when behaviour changes, rather than adding a new one
+2. Put specifications, analysis and session notes in `.devspark.work/`, never in `scripts/`, `site/` or `data/`
+3. Delete content that is no longer true; Git keeps the history
+4. Update `.knowledge/README.md` when adding a document
 
 ### Code Organization
 
@@ -419,7 +416,7 @@ data/                                 # Dataset and artifacts
 
 **For all feature development**:
 
-1. **Specify**: Create specification in `.documentation/specs/`
+1. **Specify**: Create specification in `.devspark.work/specs/`
    ```bash
    # Use speckit.specify skill
    ```
@@ -474,7 +471,7 @@ data/                                 # Dataset and artifacts
 **Modifying the data model**:
 
 1. Update `data/schema/museum.schema.json` with semantic version bump
-2. Update `.documentation/history/architecture/DataSetDesign.md`
+2. Update `.knowledge/reference/dataset-design.md`
 3. Create migration script if needed
 4. Update affected scripts and validators
 5. Test against existing dataset
@@ -525,7 +522,7 @@ data/                                 # Dataset and artifacts
 
 #### Implementing API Endpoint
 ```
-// Implement GET /museums endpoint per .documentation/history/architecture/MuseumAPI.md
+// Implement GET /museums endpoint per .knowledge/reference/planned-api.md
 // Include: Query filtering, pagination, JWT auth check
 // Validate: Response matches schema, error handling for malformed queries
 // Test: Create integration test with sample queries
@@ -577,13 +574,13 @@ tests/
 
 ❌ **Don't**:
 - Implement features without specification
-- Create documentation outside `/.documentation` folder
+- Put documentation in source code folders
 - Skip error handling in pipeline scripts
 - Use hardcoded paths or credentials
 
 ✅ **Do**:
 - Follow SpecKit workflow
-- Place all docs in `/.documentation` with proper structure
+- Keep current documentation in `.knowledge/` and temporary work in `.devspark.work/`
 - Use try-except with informative error messages
 - Use environment variables or config files for credentials
 
@@ -591,14 +588,14 @@ tests/
 
 ❌ **Don't**:
 - Create .md files in `scripts/`, `site/`, `data/`, or any source code folder
-- Save session notes or AI analysis outside `/.documentation/copilot/session-{date}/`
+- Save session notes or AI analysis outside `.devspark.work/`
 - Create README.md files in feature branches (update existing docs instead)
 - Generate documentation summaries in working directories
 
 ✅ **Do**:
-- Always use `/.documentation/copilot/session-YYYYMMDD/` for AI-generated content
+- Use `.devspark.work/` for AI-generated notes and analysis
 - Update existing documentation files rather than creating new ones
-- Link to canonical docs in `/.documentation/history/architecture/` when referencing specs
+- Link to canonical docs in `.knowledge/reference/` when referencing specs
 
 ### Architecture Violations
 
@@ -618,17 +615,17 @@ tests/
 
 **Always consult these before generating code**:
 
-1. **Data Model**: [.documentation/history/architecture/DataSetDesign.md](../.documentation/history/architecture/DataSetDesign.md)
+1. **Data Model**: [.knowledge/reference/dataset-design.md](../.knowledge/reference/dataset-design.md)
    - Canonical field definitions
    - Priority scoring algorithm
    - Data quality standards
 
-2. **API Specification**: [.documentation/history/architecture/MuseumAPI.md](../.documentation/history/architecture/MuseumAPI.md)
+2. **API Specification**: [.knowledge/reference/planned-api.md](../.knowledge/reference/planned-api.md)
    - Endpoint definitions
    - Request/response schemas
    - Authentication requirements
 
-3. **Constitution**: `.documentation/memory/constitution.md`
+3. **Constitution**: `.knowledge/governance/constitution.md`
    - Non-negotiable principles
    - Governance and compliance
    - Amendment process
@@ -648,12 +645,12 @@ tests/
 **"Should I generate this code?"**
 
 ```
-Is there a specification in .documentation/specs/?
+Is there a specification in .devspark.work/specs/?
 ├─ No → Create specification first (use speckit.specify)
 └─ Yes → Continue
 
 Does it modify the data model?
-├─ Yes → Update schema + DataSetDesign.md + version bump
+├─ Yes → Update schema + dataset-design.md + version bump
 └─ No → Continue
 
 Does it process museum records?
@@ -662,8 +659,8 @@ Does it process museum records?
 
 Does it create documentation?
 ├─ Yes → Is it AI-generated session notes/analysis?
-│   ├─ Yes → Place in /.documentation/copilot/session-YYYYMMDD/
-│   └─ No → Place in /.documentation/history/features/ or /.documentation/history/architecture/
+│   ├─ Yes → Place in .devspark.work/
+│   └─ No → Update the matching document in .knowledge/
 └─ No → Continue
 
 Generate code following:
@@ -713,7 +710,7 @@ python scripts/validate_cache_vs_state.py
 ## 🎓 Summary: Key Points for AI Assistants
 
 ### Always Remember
-1. **MasterRequirements.md drives all decisions** — it's the Product Owner's authoritative spec
+1. **product-requirements.md drives all decisions** — it's the Product Owner's authoritative spec
 2. **Constitution v2.0.0 is project law** — never contradict it
 3. **Reputation uses integers (0-3)** — not strings like "International"
 4. **Scoring uses 6 dimensions** — don't forget ECA and collection_based_strength
@@ -722,24 +719,24 @@ python scripts/validate_cache_vs_state.py
 7. **State files are canonical** — index files are derived (rebuild via build-index.py)
 8. **Never Replace Known With Null** — preserve existing data during enrichment
 9. **Python 3.11+ required** — use modern type hints
-10. **AI-generated docs ONLY in /.documentation/copilot/session-{date}/** — never in source folders
+10. **AI-generated notes ONLY in .devspark.work/** — never in source folders
 
 ### Quick Validation Checklist
 - [ ] Does this change align with the constitution?
-- [ ] Does this respect the MasterRequirements.md scoring algorithm?
+- [ ] Does this respect the product-requirements.md scoring algorithm?
 - [ ] Have I used integer scales for reputation/collection_tier/city_tier?
 - [ ] Have I validated against the JSON schema?
 - [ ] Have I preserved existing non-null values?
 - [ ] Have I tracked provenance with data_sources/address_source?
 - [ ] Have I followed the Python 3.11+ standards?
-- [ ] Have I placed AI-generated docs in /.documentation/copilot/session-YYYYMMDD/ (not in source folders)?
+- [ ] Have I placed AI-generated notes in .devspark.work/ (not in source folders)?
 
 ---
 
 **For runtime development guidance, consult [CLAUDE.md](../CLAUDE.md).**
 
-**For constitutional principles, consult [.documentation/memory/constitution.md](../.documentation/memory/constitution.md).**
+**For constitutional principles, consult [.knowledge/governance/constitution.md](../.knowledge/governance/constitution.md).**
 
-**For product requirements, consult [.documentation/history/architecture/MasterRequirements.md](../.documentation/history/architecture/MasterRequirements.md).**
+**For product requirements, consult [.knowledge/reference/product-requirements.md](../.knowledge/reference/product-requirements.md).**
 
-**For complete documentation index, visit [.documentation/history/README.md](../.documentation/history/README.md).**
+**For complete documentation index, visit [.knowledge/README.md](../.knowledge/README.md).**

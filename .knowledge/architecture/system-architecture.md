@@ -1,0 +1,60 @@
+---
+id: system-architecture
+type: architecture
+title: MuseumSpark System Architecture
+source_of_truth:
+  - scripts/pipeline/run-complete-pipeline.py
+  - scripts/builders/build-index.py
+  - site/scripts/sync-data.mjs
+  - site/src/App.tsx
+  - .github/workflows/pages.yml
+appliesTo:
+  - site/**
+  - scripts/builders/**
+links:
+  references:
+    - dataset-design
+    - enrichment-pipeline
+    - site-deployment
+    - planned-api
+---
+
+# MuseumSpark System Architecture
+
+MuseumSpark is a static site over a JSON dataset. There is no server, database or sign-in.
+The intended API is described in [planned-api.md](../reference/planned-api.md).
+
+```mermaid
+flowchart LR
+  R[Walker roster CSV] --> S[data/states/*.json]
+  P[Python pipeline] --> S
+  S --> I[data/index/*.json]
+  S --> Y[site/scripts/sync-data.mjs]
+  I --> Y
+  Y --> D[site/public/data]
+  D --> V[Vite build] --> G[GitHub Pages]
+```
+
+## Dataset
+
+- `data/states/{state}.json` holds the canonical museum records.
+- `data/schema/museum.schema.json` defines a valid record.
+- `data/index/` is derived. Rebuild it with the scripts in `scripts/builders/`; never edit it by hand.
+  The exception is `walker-reciprocal.csv`, the seed roster.
+
+## Pipeline
+
+Python scripts in `scripts/phases/` fill in and score the state files, one phase at a time. See
+[enrichment-pipeline.md](../operations/enrichment-pipeline.md).
+
+## Site
+
+- React, TypeScript, Vite, Tailwind CSS and React Router, in `site/`.
+- All searching, filtering and sorting happens in the browser.
+- `site/scripts/sync-data.mjs` runs before every dev start and build. It copies `data/` into
+  `site/public/data`, writes a small `museum-list.json` for browsing, and writes one file per museum.
+
+**Anything placed under `data/` is published** unless `sync-data.mjs` excludes it. It skips names equal to
+`cache` or `archive`, names starting with `m_`, and names containing `.backup`. It also removes Google
+reviews, ratings and maintainers' notes, and stops the build if any remain. Keep unpublished inputs out of
+`data/`; the product owner's spreadsheets live in `scripts/sources/` for this reason.

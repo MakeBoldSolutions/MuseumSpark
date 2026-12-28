@@ -4,9 +4,8 @@
     "!**/node_modules/**",
     "!**/.venv/**",
     "!**/.archive/**",
-    "!Documentation/**",
     "!**/.devspark/**",
-    "!.documentation/repo-story/**",
+    "!.knowledge/guides/repo-story/**",
     "!.github/agents/**"
   ],
   "config": {
@@ -16,6 +15,7 @@
     "MD012": false,
     "MD013": false,
     "MD024": false,
+    "MD025": { "front_matter_title": "" },
     "MD026": false,
     "MD029": false,
     "MD022": false,

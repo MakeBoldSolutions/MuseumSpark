@@ -5,7 +5,7 @@ This module enriches museums with product owner metadata from the museum_planner
 spreadsheet. This includes manually curated scores, notes, and planning metadata that
 the product owner maintains over time.
 
-Data Source: .documentation/history/_source/museum_planner_MASTER_*.xlsx
+Data Source: scripts/sources/museum_planner_MASTER_*.xlsx
 
 Fields Provided:
     - planner_priority_score: Product owner's priority score
@@ -80,7 +80,7 @@ except ImportError:
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 RUNS_DIR = PROJECT_ROOT / "data" / "runs"
-DOC_SOURCE_DIR = PROJECT_ROOT / "Documentation" / "_source"
+DOC_SOURCE_DIR = PROJECT_ROOT / "scripts" / "sources"
 
 # Configure stdout for UTF-8 on Windows
 if sys.platform == "win32":

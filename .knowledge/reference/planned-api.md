@@ -1,8 +1,22 @@
-# MuseumSpark API
+---
+id: planned-api
+type: research-or-context
+title: Planned MuseumSpark API (not built)
+links:
+  references:
+    - product-requirements
+    - dataset-design
+    - system-architecture
+---
+
+# Planned MuseumSpark API
+
+> **Not built.** The current application is a static site with no server. This is the intended contract for a
+> future FastAPI and SQLite backend. See [system-architecture.md](../architecture/system-architecture.md) for what exists.
 
 **Last updated:** 2026-01-15  
-**Status:** Canonical API specification for MuseumSpark.  
-**Authority**: This document implements the requirements defined in [MasterRequirements.md](MasterRequirements.md), which is the authoritative product specification written by the Product Owner.
+**Status:** Planned.  
+**Authority**: This document implements the requirements defined in [product-requirements.md](product-requirements.md), which is the authoritative product specification written by the Product Owner.
 
 This document defines the HTTP API surface for:
 
@@ -13,11 +27,11 @@ This document defines the HTTP API surface for:
 
 It is designed to align with:
 
-- `Documentation/MasterRequirements.md` (authoritative product requirements and scoring algorithm)
+- `.knowledge/reference/product-requirements.md` (authoritative product requirements and scoring algorithm)
 - `data/index/walker-reciprocal.csv` (seed roster of reciprocal museums)
 - `data/schema/museum.schema.json` (authoritative museum record model)
-- `Documentation/DataSetDesign.md` (dataset methodology + scoring)
-- `Documentation/ApplicationArchitecture.md` (deployment + components)
+- `.knowledge/reference/dataset-design.md` (dataset methodology + scoring)
+- `.knowledge/architecture/system-architecture.md` (current components)
 
 ---
 
@@ -98,8 +112,8 @@ Query parameters (selected):
 - Text: `q` (partial match on `museum_name`)
 - Location: `city`, `state_province`, `country`
 - Classification: `primary_domain`, `museum_type`, `audience_focus`, `status`, `best_season`
-- Quality: `reputation`, `collection_tier`, `min_confidence`
-- Art/scoring: `min_priority_score`, `max_priority_score`, `min_impressionist_strength`, `min_modern_contemporary_strength`, `min_historical_context_score`, `min_exhibitions_curatorial_authority`, `min_collection_based_strength`, `primary_art`, `is_scored`
+- Quality: `reputation_level`, `collection_level`, `min_confidence`
+- Art/scoring: `min_priority_score`, `max_priority_score`, `min_impressionist_strength`, `min_modern_contemporary_strength`, `min_historical_context_score`, `min_hat_strength`, `min_eca_score`, `min_collection_based_strength`, `primary_art`, `is_scored`
 - Travel: `time_needed`, `min_estimated_visit_minutes`, `max_estimated_visit_minutes`
 - Pagination: `limit`, `offset`
 
@@ -116,9 +130,9 @@ Response: `200 OK`
       "state_province": "Illinois",
       "country": "USA",
       "primary_domain": "Art",
-      "reputation": 0,
-      "collection_tier": 0,
-      "priority_score": -2.5,
+      "reputation_level": "International",
+      "collection_level": "Flagship",
+      "priority_score": 1,
       "is_scored": true
     }
   ]
@@ -279,9 +293,9 @@ Suggested HTTP status usage:
 ## 8. Consistency Rules (Non-negotiable)
 
 - Museum field names/types MUST match `data/schema/museum.schema.json`.
-- Priority scoring behavior MUST match `Documentation/MasterRequirements.md` (authoritative product requirements).
-- Priority scoring implementation details in `Documentation/DataSetDesign.md` MUST align with MasterRequirements.md.
+- Priority scoring behavior MUST match `.knowledge/reference/product-requirements.md` (authoritative product requirements).
+- Priority scoring implementation details in `.knowledge/reference/dataset-design.md` MUST align with product-requirements.md.
 - Public read endpoints MUST NOT require auth for basic browsing (unless explicitly changed across the docs).
 - AI endpoints MUST be server-side and rate-limited.
-- Reputation field MUST use integer scale (0=International, 1=National, 2=Regional, 3=Local), not string values.
+- `reputation_level` and `collection_level` MUST use the string values in the schema. Priority scores are integers of 1 or more.
 - Non-art museums MUST have `is_scored: false` and `priority_score: null`.

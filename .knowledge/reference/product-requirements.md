@@ -1,3 +1,16 @@
+---
+id: product-requirements
+type: authoritative-reference
+title: MuseumSpark Master Requirements (MRD)
+aliases:
+  - MRD
+  - priority score formula
+  - outcome tiers
+appliesTo:
+  - scripts/phases/phase3_priority.py
+  - site/src/lib/scoring.ts
+---
+
 MuseumSpark: A Museum Travel Prioritization System
 
 Master Requirements Document (MRD)

@@ -4,20 +4,6 @@ This directory contains scripts for validating and managing the MuseumSpark muse
 
 ## Scripts Overview
 
-### build-museum-list-csv-from-narm.py
-Builds a structured CSV of every museum listed in `.documentation/history/_source/NARM-Winter-2025.pdf`.
-
-**Features:**
-- Extracts museums from the NARM roster PDF
-- Writes `data/index/museum-list.csv`
-- Adds a `source` column set to `NARM-2025`
-- Merges in metadata from `data/index/all-museums.json` when a match is found
-
-**Usage:**
-```bash
-python scripts/build-museum-list-csv-from-narm.py
-```
-
 ### builders/build-location-data.py
 Finds free replacements (OpenStreetMap, Wikidata, IMLS) for the Google positions, addresses, phone numbers and hours.
 Writes `reports/locations/`; it does not change any museum. See [its guide](../reports/locations/README.md).
@@ -228,13 +214,6 @@ Lower scores indicate higher priority for visit planning.
 pip install -r scripts/requirements.txt
 ```
 
-### Python: ModuleNotFoundError: No module named 'pdfplumber'
-
-**Solution:** Install dependencies (includes `pdfplumber` used by `build-museum-list-csv-from-narm.py`):
-```bash
-pip install -r scripts/requirements.txt
-```
-
 ### PowerShell: Script cannot be loaded because running scripts is disabled
 
 **Solution:** Enable script execution (Windows):
@@ -259,6 +238,6 @@ chmod +x scripts/build-index.py
 
 ## Additional Resources
 
-- **Data Model**: See `.documentation/history/architecture/DataSetDesign.md` for complete data model specification
-- **API Specification**: See `.documentation/history/architecture/MuseumAPI.md` for REST API design
+- **Data Model**: See `.knowledge/reference/dataset-design.md` for complete data model specification
+- **API Specification**: See `.knowledge/reference/planned-api.md` for REST API design
 - **Data README**: See `data/README.md` for field definitions and data entry guidelines

@@ -1,3 +1,14 @@
+---
+id: planner-metadata-sync
+type: operations-runbook
+title: Planner Spreadsheet Sync (Phase 1.9)
+source_of_truth:
+  - scripts/phases/phase1_9_planner_metadata.py
+appliesTo:
+  - scripts/phases/phase1_9_planner_metadata.py
+  - scripts/sources/**
+---
+
 # Phase 1.9: Museum Planner Metadata Integration
 
 ## Overview
@@ -111,7 +122,7 @@ python scripts/phases/phase1_9_planner_metadata.py --state CA --force
 python scripts/phases/phase1_9_planner_metadata.py --all-states --spreadsheet path/to/file.xlsx
 ```
 
-If no spreadsheet is specified, Phase 1.9 automatically finds the most recent `museum_planner_MASTER_*.xlsx` file in `Documentation/_source/`.
+If no spreadsheet is specified, Phase 1.9 automatically finds the most recent `museum_planner_MASTER_*.xlsx` file in `scripts/sources/`.
 
 ## Caching & Performance
 
@@ -133,24 +144,6 @@ Phase 1.9 intelligently skips re-work:
    - `--force` flag bypasses all caching
    - Forces re-sync of all matched museums
    - Useful after manual state file edits
-
-### Performance Comparison
-
-**First run** (no museums synced):
-- Processes 179 museums: ~5 seconds
-- Updates all 172 matched: ~3 seconds
-- **Total: ~8 seconds**
-
-**Second run** (spreadsheet unchanged):
-- Processes 179 museums: ~5 seconds
-- Skips all 172 (already current): instant
-- **Total: ~5 seconds** (40% faster)
-
-**Third run** (25 museums updated in spreadsheet):
-- Processes 179 museums: ~5 seconds
-- Updates 25 museums: ~1 second
-- Skips 147 museums: instant
-- **Total: ~6 seconds**
 
 ### When Museums Are Skipped
 
@@ -258,7 +251,7 @@ If match rate is below 90%:
 
 ### No Spreadsheet Found
 If Phase 1.9 can't find the spreadsheet:
-1. Verify file exists in `Documentation/_source/`
+1. Verify file exists in `scripts/sources/`
 2. Check filename starts with `museum_planner_MASTER`
 3. Ensure file extension is `.xlsx`
 4. Or specify path explicitly with `--spreadsheet`
@@ -279,59 +272,9 @@ This is normal and good for performance:
 - Use `--force` if you want to re-sync anyway
 - Edit spreadsheet to trigger updates on next run
 
-## Future Enhancements
-
-Potential improvements for Phase 1.9:
-
-1. **Bidirectional Sync**: Export state file data back to spreadsheet for review
-2. **Conflict Resolution**: Flag where planner scores differ significantly from automated scores
-3. **Change Tracking**: Log what changed between runs for audit trail
-4. **Match Quality**: Report fuzzy match confidence scores
-5. **Bulk Import**: Support multiple spreadsheet tabs or files for different museum types
-
-## Example: Before and After
-
-### Before Phase 1.9
-```json
-{
-  "museum_name": "Anchorage Museum",
-  "city": "Anchorage",
-  "state_province": "Alaska",
-  "museum_type": "Art Museum",
-  "reputation": 3,
-  "collection_tier": 3
-}
-```
-
-### After Phase 1.9
-```json
-{
-  "museum_name": "Anchorage Museum",
-  "city": "Anchorage",
-  "state_province": "Alaska",
-  "museum_type": "Art Museum",
-  "reputation": 3,
-  "collection_tier": 3,
-  "planner_priority_score": 8,
-  "planner_outcome_tier": "High Priority",
-  "planner_reputation_level": "National",
-  "planner_collection_level": "Strong",
-  "planner_historical_context": 4,
-  "planner_impressionist_strength": 2,
-  "planner_modern_contemporary_strength": 3,
-  "planner_traditional_strength": 2,
-  "planner_exhibition_advantage": 4,
-  "planner_collection_pas": 3,
-  "planner_effective_pas": 4,
-  "planner_notes": "Flagship multidisciplinary institution...",
-  "planner_data_updated_at": "2026-01-24T21:25:52Z",
-  "data_sources": ["...", "museum_planner_spreadsheet"]
-}
-```
-
 ## See Also
 
-- [Phase 1 Backbone](../../../scripts/phases/phase1_backbone.py) - Deterministic enrichment
-- [Phase 1.8 CSV Lookup](../../../scripts/phases/phase1_8_csv_lookup.py) - IRS 990 database enrichment
-- [Phase 2 Scoring](../../../scripts/phases/phase2_scoring.py) - Automated LLM scoring
-- [Data Pipeline Overview](../../../scripts/README.md)
+- [Phase 1 Backbone](../../scripts/phases/phase1_backbone.py) - Deterministic enrichment
+- [Phase 1.8 CSV Lookup](../../scripts/phases/phase1_8_csv_lookup.py) - IRS 990 database enrichment
+- [Phase 2 Scoring](../../scripts/phases/phase2_scoring.py) - Automated LLM scoring
+- [Enrichment pipeline](enrichment-pipeline.md)

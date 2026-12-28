@@ -1,20 +1,15 @@
 <!--
 SYNC IMPACT REPORT
 ==================
-Version change: (new) → 1.0.0
-Modified principles: N/A (initial ratification)
-Added sections:
-  - Core Principles (8 principles)
-  - Document Hierarchy
-  - Controlled Vocabularies
-  - Development Workflow
-  - Governance
-Removed sections: N/A
-Templates requiring updates:
-  ✅ .devspark/templates/plan-template.md - "Constitution Check" section compatible
-  ✅ .devspark/templates/spec-template.md - No changes needed
-  ✅ .devspark/templates/tasks-template.md - No changes needed
-Follow-up TODOs: None
+Version change: 1.0.0 -> 2.0.0
+Modified principles:
+  - VIII. Documentation Structure: one documentation folder -> the DevSpark folders (.knowledge/, .devspark.work/, .archive/)
+Added sections: None
+Removed sections: None
+Other edits: document paths updated; Development Workflow names DevSpark instead of SpecKit
+Dependent files: AGENTS.md, CLAUDE.md, README.md, .github/copilot-instructions.md (updated)
+Follow-up TODOs:
+  - Controlled Vocabularies lists `reputation` as 0-3; the schema and scoring code use 0-4 with Supra-Local at 3
 -->
 
 # MuseumSpark Constitution
@@ -55,7 +50,7 @@ The dataset structure is authoritative. All application layers conform to the ca
 - State files (`data/states/{state}.json`) are the canonical source of truth
 - Index files (`data/index/`) MUST be derived via rebuild scripts, never edited directly
 - JSON Schema (`data/schema/museum.schema.json`) is the authoritative definition of record structure
-- Schema changes require formal documentation update in `.documentation/history/architecture/DataSetDesign.md`
+- Schema changes require formal documentation update in `.knowledge/reference/dataset-design.md`
 - All API, frontend, and service layers MUST conform to the canonical data model
 
 ### V. Data Provenance (NON-NEGOTIABLE)
@@ -71,7 +66,7 @@ All data enrichment MUST maintain traceability and preserve existing information
 
 The priority scoring algorithm is canonical and deterministic.
 
-- Priority scoring formula defined in `.documentation/history/architecture/MasterRequirements.md` (Section 5) is authoritative
+- Priority scoring formula defined in `.knowledge/reference/product-requirements.md` (Section 5) is authoritative
 - Algorithm changes MUST update MRD + version bump + migration plan
 - All implementations MUST produce identical results given identical inputs
 - Algorithm version MUST be tracked in `scoring_version` field
@@ -87,24 +82,25 @@ Testing is strongly encouraged to ensure pipeline and application reliability.
 
 ### VIII. Documentation Structure (NON-NEGOTIABLE)
 
-All documentation MUST reside in the `/.documentation/` folder with defined structure.
+Each document has one home, chosen by its purpose.
 
-- NEVER create markdown documents outside `/.documentation/` folder (except `.github/copilot-instructions.md` and `CLAUDE.md`)
-- AI-generated session documentation MUST go to `/.documentation/copilot/session-YYYYMMDD/`
-- Feature documentation MUST be placed in `/.documentation/history/features/`
-- Architecture documentation MUST be placed in `/.documentation/history/architecture/`
-- Update `/.documentation/history/README.md` when adding new sections
+- `.knowledge/` holds what is true now: architecture, governance, reference, patterns, operations and guides. Update or delete content that is no longer true; Git keeps the history
+- `.devspark.work/` holds temporary work: specifications, plans, tasks, audits and session notes
+- `.archive/` holds retired documents. Nothing current may depend on it
+- `.devspark/` holds the installed framework and MUST NOT be edited
+- A README that explains the folder it sits in is allowed anywhere, as are the files that tools expect elsewhere (`AGENTS.md`, `CLAUDE.md`, `CHANGELOG.md`, `.github/`)
+- Update `.knowledge/README.md` when adding a document
 
 ## Document Hierarchy
 
 When making decisions, respect this authority chain:
 
 1. **This Constitution** — Project law, supersedes all other docs
-2. **[.documentation/history/architecture/MasterRequirements.md](../history/architecture/MasterRequirements.md)** — Authoritative product requirements (Product Owner)
-3. **[.documentation/history/architecture/DataSetDesign.md](../history/architecture/DataSetDesign.md)** — Dataset structure and methodology
+2. **[product-requirements.md](../reference/product-requirements.md)** — Authoritative product requirements (Product Owner)
+3. **[dataset-design.md](../reference/dataset-design.md)** — Dataset structure and methodology
 4. **[data/schema/museum.schema.json](../../data/schema/museum.schema.json)** — Validation rules and field definitions
-5. **[.documentation/history/architecture/ApplicationArchitecture.md](../history/architecture/ApplicationArchitecture.md)** — System design
-6. **[.documentation/history/architecture/MuseumAPI.md](../history/architecture/MuseumAPI.md)** — API specification (Phase 4)
+5. **[system-architecture.md](../architecture/system-architecture.md)** — System design
+6. **[planned-api.md](../reference/planned-api.md)** — Planned API, not built
 
 ## Controlled Vocabularies
 
@@ -122,16 +118,16 @@ When generating museum records, use exact enum values:
 
 ## Development Workflow
 
-This project uses **SpecKit** for specification-driven development:
+This project uses **DevSpark** for specification-driven development:
 
-1. **Specify**: Create specification in `.documentation/specs/`
+1. **Specify**: Create specification in `.devspark.work/specs/`
 2. **Clarify**: Identify underspecified areas
 3. **Plan**: Execute implementation planning
 4. **Tasks**: Generate actionable, dependency-ordered tasks
 5. **Implement**: Execute implementation
 6. **Analyze**: Cross-artifact consistency check
 
-No code implementation without approved specification in `.documentation/specs/` (RECOMMENDED).
+No code implementation without approved specification in `.devspark.work/specs/` (RECOMMENDED).
 
 ## Governance
 
@@ -148,4 +144,4 @@ No code implementation without approved specification in `.documentation/specs/`
 - Compliance reviews SHOULD occur quarterly or after major milestones
 - All PRs/reviews SHOULD verify compliance with this constitution
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-30 | **Last Amended**: 2026-01-30
+**Version**: 2.0.0 | **Ratified**: 2026-01-30 | **Last Amended**: 2026-12-28

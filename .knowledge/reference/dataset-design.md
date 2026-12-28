@@ -1,8 +1,23 @@
-📘 MuseumSpark Dataset Design
+---
+id: dataset-design
+type: authoritative-reference
+title: MuseumSpark Dataset Design
+source_of_truth:
+  - data/schema/museum.schema.json
+appliesTo:
+  - data/schema/**
+  - data/states/**
+links:
+  references:
+    - product-requirements
+---
+
+# MuseumSpark Dataset Design
+
 Walker Art Reciprocal Program — Product Brief & Methodology Specification
 
 **Version:** v3.1.T (2026-03-14)
-**Authority**: This document implements the requirements defined in [MasterRequirements.md](MasterRequirements.md), which is the authoritative product specification written by the Product Owner.
+**Authority**: This document implements the requirements defined in [product-requirements.md](product-requirements.md), which is the authoritative product specification written by the Product Owner.
 
 ## Purpose
 

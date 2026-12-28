@@ -252,12 +252,9 @@ MuseumSpark/
 │       ├── alabama.json
 │       ├── alaska.json
 │       └── ... (58 states/provinces/territories)
-├── .documentation/       # Unified AI/user docs + DevSpark overrides
-│   ├── history/          # Migrated legacy product/user-facing docs
-│   ├── memory/           # Constitution and governance memory
-│   ├── commands/         # DevSpark command overrides
-│   ├── releases/         # Release artifacts
-│   └── ...
+├── .knowledge/           # Current project documentation (start at README.md)
+├── .devspark/            # DevSpark framework (do not edit)
+├── .archive/             # Retired documents
 ├── scripts/              # Python data pipeline
 │   ├── builders/         # Index building scripts
 │   ├── phases/           # Enrichment phase implementations
@@ -274,9 +271,6 @@ MuseumSpark/
 │   │   └── App.jsx       # Main app component
 │   ├── package.json
 │   └── vite.config.ts
-├── specs/                # Feature specifications
-│   └── 001-museum-trip-planner/
-├── CLEANUP.md            # Maintenance and cleanup guide
 ├── CLAUDE.md             # AI assistant context document
 ├── LICENSE               # MIT License
 └── README.md             # This file
@@ -353,8 +347,8 @@ python scripts/phase2_validation_report.py
 ## Repo Story
 
 An evidence-based narrative of this repository's development history, contributor patterns, and architecture:
-- [Repo Story (2026-04-28)](.documentation/repo-story/repo-story-2026-04-28.md)
-- [Repo Story (2026-04-12)](.documentation/repo-story/repo-story-2026-04-12.md)
+- [Repo Story (2026-04-28)](.knowledge/guides/repo-story/repo-story-2026-04-28.md)
+- [Repo Story (2026-04-12)](.knowledge/guides/repo-story/repo-story-2026-04-12.md)
 
 ---
 
@@ -408,7 +402,7 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 - **Issues**: [GitHub Issues](https://github.com/MakeBoldSolutions/MuseumSpark/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/MakeBoldSolutions/MuseumSpark/discussions)
-- **Documentation**: [.documentation folder](.documentation/)
+- **Documentation**: [.knowledge](.knowledge/README.md)
 - **Project Updates**: Watch this repository for releases
 
 ---
@@ -416,7 +410,7 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 ## 🧹 Maintenance
 
 For information on project cleanup, archiving old data, and maintaining a clean workspace:
-- See [.documentation/copilot/harvest-2026-04-28.md](.documentation/copilot/harvest-2026-04-28.md) for recent maintenance actions
+- Retired documents are kept in `.archive/`
 - Temp files and test runs are automatically gitignored
 - Archive directories preserve historical data without cluttering the workspace
 

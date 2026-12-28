@@ -178,4 +178,4 @@ temp_*.json
 .pytest_cache/
 
 # DevSpark - personal overrides (never commit)
-.documentation/*/commands/
+.devspark.work/*/commands/
