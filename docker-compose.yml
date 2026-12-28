@@ -1,4 +1,4 @@
-# The scheduled data refresh for MuseumSpark. The site itself is on GitHub Pages; this has no web page and no ports.
+# The scheduled data refresh for MuseumSpark, with a small status page. The site itself is on GitHub Pages.
 # How to set it up: .knowledge/operations/data-refresh.md
 
 name: museumspark-refresh
@@ -11,6 +11,10 @@ services:
     image: museumspark-refresh:local
     pull_policy: build   # Built here, never published
     init: true
+    ports:
+      # The status page. It has no sign-in: this computer only by default. For the home network, set BIND_ADDRESS to the
+      # server's address there. Never put it on the internet.
+      - "${BIND_ADDRESS:-127.0.0.1}:${WEB_PORT:-8087}:8080"
     restart: unless-stopped
     environment:
       # A fine-grained token for this repository only: Contents and Issues, read and write

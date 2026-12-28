@@ -4,6 +4,7 @@ type: operations-runbook
 title: Data Refresh
 source_of_truth:
   - docker/refresh_worker.py
+  - docker/refresh_dashboard.py
   - scripts/refresh/job.py
   - docker-compose.yml
 aliases:
@@ -13,8 +14,8 @@ aliases:
 
 # Data Refresh
 
-A container refreshes the free data once a week and publishes it when nothing looks wrong. It is one worker without a
-web page or open port. The site stays on GitHub Pages.
+A container refreshes the free data once a week and publishes it when nothing looks wrong. It is one worker with
+a small status page. The site stays on GitHub Pages.
 
 ## The rule: free public information only
 
@@ -52,6 +53,17 @@ without that line the next roster import could add the museum a second time.
 
 The repository is public, so the issues are too.
 
+## The status page
+
+It shows whether the refresh works, the next run, the last ten runs and the open issues, and has a "Refresh now" button.
+The button starts the same checked run as the schedule, and the next scheduled run is then a full interval later. In a dry
+run it publishes nothing.
+
+- By default only the server itself can open it, on port 8087. For the home network, set the stack variable `BIND_ADDRESS`
+  to the server's address on that network, and `WEB_PORT` if 8087 is taken. Then open `http://<that address>:8087`.
+- It has no sign-in. Anyone who can reach it can read the status and start a run, so never put it on the internet.
+- It never shows the token.
+
 ## Setting it up in Portainer
 
 1. On GitHub, make a fine-grained personal access token for this repository only, with **Contents** and **Issues** set to
@@ -60,7 +72,9 @@ The repository is public, so the issues are too.
 3. Add the stack variables `GITHUB_TOKEN` and `REFRESH_DRY_RUN=true`, and deploy. The first run starts at once.
 4. Read the container's log. It says what it would publish, and ends with "Run finished".
 5. Remove `REFRESH_DRY_RUN` and update the stack. A dry run counts as a run, so the first real one is a week later. To
-   start one now, open the container's console and run `python refresh_worker.py --once`.
+   start one now, use "Refresh now" on the status page.
+
+To change a setting later, edit the variables of the stack, not of the container, and redeploy the stack.
 
 `docker-compose.secrets.yml` reads the token from a file instead, which keeps it out of Portainer.
 
@@ -70,6 +84,8 @@ The repository is public, so the issues are too.
 | `REFRESH_RETRY` | `1h` | Wait after a failed run; doubles each time, up to a day |
 | `REFRESH_TIMEOUT` | `30m` | Longest time a run can take |
 | `REFRESH_DRY_RUN` | `false` | `true` publishes nothing |
+| `BIND_ADDRESS` | `127.0.0.1` | Address of the status page |
+| `WEB_PORT` | `8087` | Port of the status page |
 
 ## Updating it
 

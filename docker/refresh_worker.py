@@ -7,7 +7,8 @@ Each run gets the latest main, runs scripts/refresh/job.py from it, and then:
 - puts unusual changes on the branch data-refresh-review and opens a GitHub issue
 - keeps one GitHub issue with the museums a person should look at
 
-It can commit two files only (PUBLISHED). Anything else the job changes stops the run.
+It can commit two files only (PUBLISHED). Anything else the job changes stops the run. refresh_dashboard.py shows the
+status on a web page and can ask for a run now.
 
 Usage:
     python refresh_worker.py                  # keeps running
@@ -38,6 +39,7 @@ HELD, LOOK, FAILING = "Data refresh: changes held for review", "Data refresh: mu
 KINDS = {"closed": "May have closed", "renamed": "May have a new name", "website": "Website problems"}
 STALLED_SECONDS = 600
 FAILURES_BEFORE_ISSUE = 3
+RUNS_KEPT = 10
 UNITS = {"m": 60, "h": 3600, "d": 86400}
 
 
@@ -99,7 +101,8 @@ class GitHub:
 class Worker:
     def __init__(self, settings: Settings, github=None):
         self.settings, self.github = settings, github or GitHub(settings)
-        self.repo, self.stop = settings.state / "repo", threading.Event()
+        self.repo, self.stop, self.requested = settings.state / "repo", threading.Event(), threading.Event()
+        self.started_at, self.running_since, self.summary = time.time(), None, ""
         settings.state.mkdir(parents=True, exist_ok=True)
 
     # --- Memory ---
@@ -177,6 +180,7 @@ class Worker:
         self.latest()
         report = self.run_job()
         facts = report["art"]
+        self.summary = facts["summary"]
         touched = [line[3:].strip('"') for line in self.git("status", "--porcelain", "--untracked-files=all").splitlines()]
         if extra := sorted(set(touched) - set(PUBLISHED)):
             raise RuntimeError(f"The job changed files it should not: {', '.join(extra[:5])}")
@@ -250,7 +254,20 @@ class Worker:
     # --- The schedule ---
 
     def attempt(self) -> bool:
+        self.running_since, self.summary = time.time(), ""
+        try:
+            return self.run_and_remember()
+        finally:
+            self.running_since = None
+
+    def run_and_remember(self) -> bool:
         status = self.read("status.json")
+
+        def runs(result: str, text: str) -> list[dict]:
+            this = {"at": self.running_since, "seconds": round(time.time() - self.running_since), "result": result, "text": text,
+                    "dry_run": self.settings.dry_run}
+            return [this, *status.get("runs", [])][:RUNS_KEPT]
+
         try:
             result = self.run()
         except Exception as error:
@@ -258,11 +275,13 @@ class Worker:
                 return False   # Stopping the container is not a failure
             failures = status.get("failures", 0) + 1
             log(f"Run failed ({failures} in a row): {error}")
-            self.write("status.json", {**status, "failures": failures, "last_attempt": time.time(), "problem": str(error)[-500:]})
+            self.write("status.json", {**status, "failures": failures, "last_attempt": time.time(), "problem": str(error)[-500:],
+                                       "runs": runs("failed", str(error)[-500:])})
             if failures == FAILURES_BEFORE_ISSUE:
                 self.try_to_tell(FAILING, f"The last {failures} runs failed. Nothing was published. The container's log has the details.")
             return False
-        self.write("status.json", {"failures": 0, "last_attempt": time.time(), "last_success": time.time(), "result": result})
+        self.write("status.json", {"failures": 0, "last_attempt": time.time(), "last_success": time.time(), "result": result,
+                                   "runs": runs(result, self.summary)})
         self.try_to_tell(FAILING, None)
         return True
 
@@ -278,13 +297,25 @@ class Worker:
             return status["last_attempt"] + min(self.settings.retry * 2 ** min(failures - 1, 10), 86400)
         return status.get("last_success", -self.settings.interval) + self.settings.interval
 
+    def ask_for_run(self) -> None:
+        """Starts a run soon. Does nothing while one is running."""
+        if not self.running_since:
+            self.requested.set()
+
+    def wait(self) -> None:
+        for _ in range(30):
+            if self.requested.is_set() or self.stop.wait(1):
+                return
+
     def forever(self) -> None:
         log(f"Started. Every {self.settings.interval // 3600} hours{', dry run' if self.settings.dry_run else ''}")
         while not self.stop.is_set():
             self.beat()
-            if time.time() >= self.next_run():
+            if self.requested.is_set() or time.time() >= self.next_run():
+                self.running_since = time.time()   # Before the request is cleared, so that the page never says "waiting"
+                self.requested.clear()
                 self.attempt()
-            self.stop.wait(30)
+            self.wait()
         log("Stopped")
 
     def health_problem(self) -> str | None:
@@ -314,6 +345,11 @@ def main() -> int:
         signal.signal(name, lambda *_: worker.stop.set())
     if args.once:
         return 0 if worker.attempt() else 1
+    try:
+        import refresh_dashboard
+        refresh_dashboard.start(worker)
+    except OSError as error:   # The refresh matters more than its page
+        log(f"The dashboard could not start: {error}")
     worker.forever()
     return 0
 

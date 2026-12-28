@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2026-12-28T22:41:23Z"
+    "at": "2026-12-28T22:42:46Z"
   },
   "roots": [
     {
@@ -138,6 +138,7 @@
         "The rule: free public information only",
         "What a run does",
         "Issues it opens",
+        "The status page",
         "Setting it up in Portainer",
         "Updating it",
         "Not included yet"

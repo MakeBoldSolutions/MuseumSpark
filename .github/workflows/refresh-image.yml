@@ -40,5 +40,11 @@ jobs:
       - name: Build
         run: docker compose build
 
+      - name: The status page answers
+        run: |
+          docker compose up -d
+          curl --fail --silent --show-error --retry 10 --retry-delay 1 --retry-all-errors http://127.0.0.1:8087/ | grep 'MuseumSpark data refresh'
+          docker compose down --volumes
+
       - name: One run that publishes nothing
         run: docker compose run --rm refresh python refresh_worker.py --once
