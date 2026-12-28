@@ -20,5 +20,5 @@ What is true about MuseumSpark now. When documents disagree, follow the order in
 | [API keys](operations/api-keys.md) | Keys the pipeline needs |
 | [Site deployment](operations/site-deployment.md) | Publishing the site |
 | [CSV export](guides/csv-export.md) | Downloading museums from the site |
-| [Planned API](reference/planned-api.md) | The intended backend, not built |
+| [Planned API](reference/planned-api.md) | The first back end plan, superseded by ApiSpark |
 | [Repo story, April 2026](guides/repo-story/repo-story-2026-04-28.md) | A dated snapshot of the project's history |

@@ -33,4 +33,10 @@ npm run preview
   signed-in member once accounts exist. A test and a lint rule check this. That is why the Make Bold Spark family bar is
   not used here; the footer links to it instead.
 - In the repository settings, the Pages source must be "GitHub Actions".
+- Accounts and favorites are off unless the build step in `pages.yml` sets `VITE_ACCOUNTS: 'on'`. Turn them on only when
+  <https://makeboldspark.com/api/members/museumspark/auth/user> answers 401. Before that it answers 404 or 503. To close
+  accounts again, remove the setting and push; what members saved stays in ApiSpark.
+- To work on accounts, run ApiSpark with `MuseumSpark__Enabled=true`, `ConnectionStrings__MuseumSpark` and
+  `MuseumSpark__DevelopmentOrigins__0=http://localhost:5173`. Then start the site with `VITE_ACCOUNTS=on`, an empty
+  `VITE_API_BASE_URL` and `API_PROXY` set to ApiSpark's address.
 - To undo a bad deployment, revert the commit on `main`; the workflow publishes the previous state again.

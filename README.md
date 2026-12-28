@@ -61,7 +61,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 | 1 | Public data for every museum, and the static site | In progress |
 | 2 | Scoring art museums with language models | First pass done; 250 museums have a priority score |
 | 3 | Data audit and review of the scores | Planned |
-| 4 | Accounts, favorites and trip planning, with a [planned API](.knowledge/reference/planned-api.md) | Planned |
+| 4 | Accounts, favorites and trip planning, with ApiSpark as the back end | Accounts and favorites built, not open yet |
 
 The [roadmap page](https://museum.makeboldspark.com/roadmap) has the details. Changes in each version are in the [changelog](CHANGELOG.md).
 
@@ -88,15 +88,12 @@ The [roadmap page](https://museum.makeboldspark.com/roadmap) has the details. Ch
 - **Museum Websites** - Official hours, addresses, descriptions
 - **Walker Art Center** - Reciprocal membership roster
 
-### Future Backend (Phase 4)
-- **FastAPI** - Modern Python API framework
-- **SQLite** - Embedded database for user data
-- **PydanticAI** - Structured LLM interactions
-- **OpenAI/Anthropic** - AI-powered content generation
+### Backend (Phase 4)
+- **[ApiSpark](https://github.com/MakeBoldSolutions/MakeBoldSpark.com)** - The shared Make Bold Spark back end holds accounts and favorites. Browsing does not use it
 
 ### Deployment
 - **Phase 1**: GitHub Pages (static hosting)
-- **Phase 4**: Azure Windows Server VM (self-hosted)
+- **Phase 4**: The site stays on GitHub Pages; ApiSpark runs on an Azure VM
 
 ---
 

@@ -1,0 +1,51 @@
+import type { ReactNode } from 'react'
+
+export default function PrivacyPage() {
+  return (
+    <div className="mx-auto max-w-3xl space-y-8 leading-relaxed text-ink">
+      <header>
+        <h1 className="text-3xl font-bold">Privacy</h1>
+        <p className="mt-3 text-lg text-muted">You can browse every museum without an account. This page says what happens if you have one.</p>
+      </header>
+      <Section title="What we keep">
+        <ul className="list-disc space-y-2 pl-6">
+          <li>Your name, your email address and a scrambled form of your password.</li>
+          <li>The museums you save, and when you saved them.</li>
+          <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
+          <li>Technical logs of requests. They leave out who you are and which museums you save.</li>
+        </ul>
+      </Section>
+      <Section title="Who can see it">
+        <p>
+          Only you can see your favorites on this site. Administrators see your name, your email address and whether your
+          account is approved. The site gives them no way to look at your favorites, but the people who run the server could
+          read its database. We do not sell your data, show ads or use it for marketing.
+        </p>
+      </Section>
+      <Section title="Other companies involved">
+        <p>
+          GitHub and Cloudflare deliver this site and Google provides its fonts. They see your internet address. Accounts are
+          kept on a server hosted on Microsoft Azure.
+        </p>
+      </Section>
+      <Section title="Deleting">
+        <p>
+          You can remove a favorite at any time. Deleting your account, on the Account page, deletes your favorites with it.
+          Backup copies keep deleted data until they expire.
+        </p>
+      </Section>
+      <Section title="Questions">
+        <p>Contact us through <a href="https://makeboldsolutions.com" className="text-brand underline">Make Bold Solutions</a>.</p>
+      </Section>
+    </div>
+  )
+}
+
+function Section({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section>
+      <h2 className="mb-2 text-xl font-semibold">{title}</h2>
+      {children}
+    </section>
+  )
+}

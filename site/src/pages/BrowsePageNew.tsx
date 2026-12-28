@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { loadMuseumList } from '../lib/api'
 import type { MuseumListItem } from '../lib/types'
+import { useMembers } from '../members/context'
+import FavoriteButton from '../members/FavoriteButton'
 
 type SortKey = 'state_province' | 'city' | 'museum_name' | 'museum_type' | 'time_needed' | 'reputation' | 'collection_based_strength' | 'overall_quality_score' | 'priority_score' | 'nearby_museum_count' | 'eca_score'
 
@@ -33,6 +35,7 @@ const ECA_MAP: Record<number, string> = {
 }
 
 export default function BrowsePage() {
+  const { open } = useMembers()
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
   const [museums, setMuseums] = useState<MuseumListItem[]>([])
@@ -357,6 +360,7 @@ export default function BrowsePage() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b border-line bg-page">
+              {open && <th className="px-2 py-3"><span className="sr-only">Favorite</span></th>}
               <SortableHeader label="State" sortKey="state_province" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="City" sortKey="city" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="Museum Name" sortKey="museum_name" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
@@ -372,6 +376,7 @@ export default function BrowsePage() {
           <tbody>
             {paged.map((museum, idx) => (
               <tr key={museum.museum_id} className={`border-b border-line hover:bg-page ${idx % 2 === 0 ? 'bg-panel' : 'bg-page/30'}`}>
+                {open && <td className="px-2 py-1"><FavoriteButton museum={museum} compact /></td>}
                 <td className="px-4 py-3 text-ink">{museum.state_province}</td>
                 <td className="px-4 py-3 text-ink">{museum.city}</td>
                 <td className="px-4 py-3">

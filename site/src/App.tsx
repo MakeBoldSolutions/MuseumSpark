@@ -7,8 +7,14 @@ import RoadmapPage from './pages/RoadmapPage'
 import ScoringMethodologyPage from './pages/ScoringMethodologyPage'
 import DataModelPage from './pages/DataModelPage'
 import DataPipelinePage from './pages/DataPipelinePage'
+import MemberProvider from './members/MemberProvider'
+import { AccountPage, FavoritesPage, MembersOnly } from './members/MemberPages'
+import { RequestAccountPage, ResetPasswordPage, SignInPage } from './members/SignInPages'
+import PrivacyPage from './members/PrivacyPage'
+import { useMembers } from './members/context'
 
 function Nav() {
+  const { open, status } = useMembers()
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     [
       'rounded-lg px-3 py-2 text-sm',
@@ -41,13 +47,52 @@ function Nav() {
           <NavLink to="/progress" className={navLinkClass}>
             Progress
           </NavLink>
+          {open && status === 'signed-out' && (
+            <NavLink to="/sign-in" className={navLinkClass}>
+              Sign in
+            </NavLink>
+          )}
+          {open && status !== 'signed-out' && (
+            <>
+              <NavLink to="/favorites" className={navLinkClass}>
+                Favorites
+              </NavLink>
+              <NavLink to="/account" className={navLinkClass}>
+                Account
+              </NavLink>
+            </>
+          )}
         </nav>
       </div>
     </header>
   )
 }
 
-export default function App() {
+/** What happened to something the visitor did, wherever they are on the site. */
+function Notice() {
+  const { notice, setNotice } = useMembers()
+  return (
+    <div role="status" className="sticky bottom-0 z-40">
+      {notice && (
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-t-lg border border-line bg-panel px-4 py-3 text-sm text-ink shadow-lg">
+          <span>{notice}</span>
+          <button type="button" onClick={() => setNotice(null)} className="font-medium text-brand hover:underline">Close</button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+export default function App({ accounts }: { accounts?: boolean }) {
+  return (
+    <MemberProvider open={accounts}>
+      <Site />
+    </MemberProvider>
+  )
+}
+
+function Site() {
+  const { open } = useMembers()
   return (
     <div className="flex min-h-dvh flex-col bg-page text-ink">
       <Nav />
@@ -61,6 +106,16 @@ export default function App() {
           <Route path="/roadmap/pipeline" element={<DataPipelinePage />} />
           <Route path="/progress" element={<ProgressPage />} />
           <Route path="/museums/:museumId" element={<MuseumDetailPage />} />
+          {open && (
+            <>
+              <Route path="/sign-in" element={<SignInPage />} />
+              <Route path="/request-account" element={<RequestAccountPage />} />
+              <Route path="/reset-password" element={<ResetPasswordPage />} />
+              <Route path="/favorites" element={<MembersOnly><FavoritesPage /></MembersOnly>} />
+              <Route path="/account" element={<MembersOnly><AccountPage /></MembersOnly>} />
+              <Route path="/privacy" element={<PrivacyPage />} />
+            </>
+          )}
           <Route
             path="*"
             element={
@@ -75,12 +130,14 @@ export default function App() {
           />
         </Routes>
       </main>
+      <Notice />
       <footer className="bg-footer px-4 py-6 text-center text-sm text-on-footer">
         <p>
           <a href="https://museum.makeboldspark.com/" className="hover:underline">MuseumSpark</a> —
           built by <a href="https://markhazleton.com" className="hover:underline">Mark Hazleton</a> ·{' '}
           <a href="https://makeboldsolutions.com" className="hover:underline">Make Bold Solutions</a> ·
           part of <a href="https://makeboldspark.com" className="hover:underline">MakeBoldSpark</a>
+          {open && <> · <Link to="/privacy" className="hover:underline">Privacy</Link></>}
         </p>
       </footer>
     </div>

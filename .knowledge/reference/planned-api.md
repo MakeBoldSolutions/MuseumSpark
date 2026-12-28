@@ -1,7 +1,7 @@
 ---
 id: planned-api
 type: research-or-context
-title: Planned MuseumSpark API (not built)
+title: Planned MuseumSpark API (superseded)
 links:
   references:
     - product-requirements
@@ -9,13 +9,15 @@ links:
     - system-architecture
 ---
 
-# Planned MuseumSpark API
+# Planned MuseumSpark API (superseded)
 
-> **Not built.** The current application is a static site with no server. This is the intended contract for a
-> future FastAPI and SQLite backend. See [system-architecture.md](../architecture/system-architecture.md) for what exists.
+> **Superseded on 2026-12-28.** No FastAPI back end will be built. ApiSpark is the back end: its contracts are
+> `.knowledge/system/contracts/museums.yaml` (public museum data) and `museumspark-members.yaml` (accounts and favorites)
+> in the MakeBoldSpark.com repository. The feature ideas below are kept for trips and AI planning; the hosting, paths,
+> sign-in method and roles are not. See [system-architecture.md](../architecture/system-architecture.md) for what exists.
 
 **Last updated:** 2026-01-15  
-**Status:** Planned.  
+**Status:** Superseded.  
 **Authority**: This document implements the requirements defined in [product-requirements.md](product-requirements.md), which is the authoritative product specification written by the Product Owner.
 
 This document defines the HTTP API surface for:

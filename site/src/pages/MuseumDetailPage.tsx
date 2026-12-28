@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import MuseumText from '../components/MuseumText'
+import FavoriteButton from '../members/FavoriteButton'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
 import type { Museum } from '../lib/types'
@@ -196,6 +197,7 @@ export default function MuseumDetailPage() {
               {museum.country && <span>• {museum.country}</span>}
             </div>
             <h1 className="text-3xl font-bold text-ink sm:text-4xl">{museum.museum_name}</h1>
+            <FavoriteButton museum={museum} />
             {museum.alternate_names && museum.alternate_names.length > 0 && (
               <p className="text-sm text-muted">Also known as: {museum.alternate_names.join(', ')}</p>
             )}

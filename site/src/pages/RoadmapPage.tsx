@@ -60,7 +60,7 @@ export default function RoadmapPage() {
           <strong>Focus:</strong> A dynamic, personalized, and mobile-friendly application.
         </p>
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
-          <li><strong>Backend API:</strong> Python-based API to handle complex logic and data persistence.</li>
+          <li><strong>Backend API:</strong> The shared Make Bold Spark API stores accounts and what members save. Browsing works without it.</li>
           <li><strong>User Integration:</strong> Accounts for saving favorites, "Visited" lists, and custom notes.</li>
           <li><strong>Trip Planning Agent:</strong> Interactive AI agents to help plan trips, optimizing for routing and museum priorities.</li>
           <li><strong>Crowdsourced Enrichment:</strong> allowing users to contribute visit notes and background data to further enrich the dataset.</li>

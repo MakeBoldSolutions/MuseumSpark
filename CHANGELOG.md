@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Pages for accounts and favorites: ask for an account, sign in, reset a password, manage the account, see favorites, and a privacy notice. Hearts in the list and on museum pages save a museum. All of it is off until `VITE_ACCOUNTS` is `on` in the site's build.
+
 ### Security
 
 - Museum descriptions are shown as text. HTML in them can no longer run on the page.

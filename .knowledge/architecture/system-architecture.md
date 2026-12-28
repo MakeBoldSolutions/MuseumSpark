@@ -22,7 +22,7 @@ links:
 # MuseumSpark System Architecture
 
 MuseumSpark is a static site over a JSON dataset. There is no server, database or sign-in.
-The intended API is described in [planned-api.md](../reference/planned-api.md).
+Accounts and favorites use ApiSpark, in the MakeBoldSpark.com repository, and are off until the build sets `VITE_ACCOUNTS`.
 
 ```mermaid
 flowchart LR
