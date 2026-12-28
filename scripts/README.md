@@ -43,6 +43,7 @@ another museum, add a row and run it again. It never changes a museum that is al
 | `builders/build-missing-report.py` | `data/index/missing-report.json` |
 | `builders/build-location-data.py` | `reports/locations/`; see [its guide](../reports/locations/README.md). It changes no museum |
 | `builders/build-art-holdings.py` | `data/art/holdings.json`, who painted what a museum owns; see [its guide](../reports/art/README.md) |
+| `builders/build-places.py` | `data/places/places.json`, the towns on the search page, from GeoNames |
 
 `build-index.py` copies priority scores from the state files, so run `phases/phase3_priority.py` first.
 

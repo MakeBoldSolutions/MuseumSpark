@@ -53,6 +53,9 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 
 - React, TypeScript, Vite, Tailwind CSS and React Router, in `site/`.
 - All searching, filtering and sorting happens in the browser.
+- `/search` finds museums by artist and distance. It downloads a list of artists, one file for the chosen artist and,
+  when needed, the towns in `data/places/places.json`: at most 150 KB compressed together. The visitor's own position stays in
+  memory and must never reach an address, a request or storage; a test checks this.
 - `site/scripts/sync-data.mjs` runs before every dev start and build. It copies `data/` into
   `site/public/data`, writes a small `museum-list.json` for browsing, and writes one file per museum.
 

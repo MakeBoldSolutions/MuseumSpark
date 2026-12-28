@@ -13,8 +13,8 @@
     "notes": 300,
     "museum_type": 51,
     "time_estimate": 40,
-    "street_address": 3,
-    "postal_code": 3
+    "street_address": 4,
+    "postal_code": 4
   },
   "missing_by_state": {
     "ALABAMA": {
@@ -140,6 +140,8 @@
       "confidence": 22,
       "primary_domain": 7,
       "notes": 7,
+      "street_address": 1,
+      "postal_code": 1,
       "time_estimate": 1
     },
     "HAWAII": {
@@ -851,6 +853,11 @@
         "state_province": "DELAWARE"
       },
       {
+        "museum_id": "usa-ga-unknown-milton-historical-society",
+        "museum_name": "Milton Historical Society",
+        "state_province": "GEORGIA"
+      },
+      {
         "museum_id": "usa-nm-unknown-corrales-arts-center",
         "museum_name": "Corrales Arts Center",
         "state_province": "NEW MEXICO"
@@ -866,6 +873,11 @@
         "museum_id": "usa-de-unknown-winterthur-museum-country-estate",
         "museum_name": "Winterthur Museum & Country Estate",
         "state_province": "DELAWARE"
+      },
+      {
+        "museum_id": "usa-ga-unknown-milton-historical-society",
+        "museum_name": "Milton Historical Society",
+        "state_province": "GEORGIA"
       },
       {
         "museum_id": "usa-nm-unknown-corrales-arts-center",

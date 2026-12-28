@@ -1475,14 +1475,14 @@
       "website": "https://www.miltongahistoricalsociety.com/",
       "status": null,
       "last_updated": "2026-01-16",
-      "street_address": "210 Union St, Milton, DE 19968, USA",
+      "street_address": "Unknown",
       "address_line2": null,
-      "postal_code": "19968",
-      "latitude": 38.7792359,
-      "longitude": -75.3116474,
-      "place_id": "ChIJS_CnJUK-uIkRhIO27Ei3Bvg",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "Unknown",
+      "latitude": null,
+      "longitude": null,
+      "place_id": null,
+      "address_source": null,
+      "address_last_verified": null,
       "museum_type": "Historic Preservation",
       "primary_domain": "History",
       "topics": null,
@@ -1522,56 +1522,13 @@
       "updated_at": "2026-03-14T19:54:28Z",
       "notes": "CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
-      "phone": "(302) 684-1010",
-      "website_google": "https://www.historicmilton.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 36,
+      "phone": null,
+      "website_google": null,
+      "business_status": null,
+      "opening_hours_structured": null,
+      "open_now": null,
+      "google_rating": null,
+      "google_reviews_count": null,
       "is_scoreable": false,
       "content_summary": "The Milton Historical Society offers a captivating glimpse into the rich history of Milton, showcasing the town's journey through time. With a dedicated focus on historic preservation, the museum resonates with local heritage and provides a unique, engaging experience that's both educational and inspiring.",
       "content_description": "**Milton Historical Society** stands as a beacon of cultural heritage, inviting visitors to explore the fascinating narrative of Milton. Established to preserve and promote the history of this charming town, the museum offers a diverse range of artifacts, photographs, and interactive displays that illustrate the lives of those who inhabited this area over the centuries. From early Native American tribes to the establishment of the town itself, each exhibit unveils layers of stories waiting to be told, allowing visitors to walk through history with every display.  This focus on *historic preservation* not only enriches the minds of guests but also helps maintain the legacy of Milton for future generations.  The museum's architecture is an added treat, showcasing local design influences that echo the town's storied past, creating a backdrop as engaging as the exhibits themselves.  The visitor experience here is both personal and enriching, with knowledgeable staff ready to share insights and anecdotes that bring the exhibits to life.  Special events and curated workshops further enhance your visit, providing hands-on experiences that deepen your understanding of local history.  Discover how Milton evolved and the significant moments that shaped its community through inspiring storytelling and immersive exhibits at the **Milton Historical Society**.",

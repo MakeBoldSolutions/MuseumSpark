@@ -757,8 +757,8 @@
       "street_address": "Unknown",
       "address_line2": null,
       "postal_code": "Unknown",
-      "latitude": null,
-      "longitude": null,
+      "latitude": 39.805833,
+      "longitude": -75.600833,
       "place_id": null,
       "address_source": null,
       "address_last_verified": null,
@@ -791,7 +791,8 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "http://www.winterthur.org"
+        "http://www.winterthur.org",
+        "https://www.wikidata.org/wiki/Q2585168"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",

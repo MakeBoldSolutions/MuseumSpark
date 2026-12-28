@@ -13,7 +13,13 @@ export default function HomePage() {
             MuseumSpark is a travel prioritization system designed to help you plan the perfect museum visit. 
             Rank collections by artistic strength, historical context, and travel efficiency.
           </p>
-          <div className="pt-4">
+          <div className="flex flex-wrap justify-center gap-4 pt-4">
+            <Link
+              to="/search"
+              className="inline-flex items-center justify-center rounded-md bg-white px-8 py-3 text-base font-medium text-ink shadow-lg transition-colors hover:bg-soft"
+            >
+              Find Art Near You
+            </Link>
             <Link
               to="/browse"
               className="inline-flex items-center justify-center rounded-md bg-brand px-8 py-3 text-base font-medium text-white shadow-lg transition-colors hover:bg-brand-deep"

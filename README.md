@@ -36,6 +36,7 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 
 ### 🔍 Comprehensive Museum Browser
 - **1,302 museums**: 1,263 from the Walker Art Reciprocal Program and 39 more with notable painting collections
+- Find the closest museums that own paintings by an artist, from a town or your own location
 - Browse by state/province, search by name, filter by attributes
 - Detailed museum pages with contact info, hours, and enrichment data
 
@@ -278,6 +279,7 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 ### Data Attribution
 - **Walker Art Center**: Original reciprocal membership roster
 - **Wikidata**: CC0 (Public Domain)
+- **GeoNames**: CC BY 4.0, the towns on the search page
 - **Wikipedia**: CC BY-SA 3.0
 - **Museum Websites**: Factual data extraction (fair use)
 

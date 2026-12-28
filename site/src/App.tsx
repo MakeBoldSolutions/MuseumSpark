@@ -1,5 +1,6 @@
 import { Link, NavLink, Route, Routes } from 'react-router-dom'
 import BrowsePage from './pages/BrowsePageNew'
+import SearchPage from './search/SearchPage'
 import MuseumDetailPage from './pages/MuseumDetailPage'
 import ProgressPage from './pages/ProgressPage'
 import HomePage from './pages/HomePage'
@@ -37,6 +38,9 @@ function Nav() {
         <nav className="flex flex-wrap items-center gap-1 md:gap-2" aria-label="Primary navigation">
           <NavLink to="/" className={navLinkClass} end>
             Home
+          </NavLink>
+          <NavLink to="/search" className={navLinkClass}>
+            Find art
           </NavLink>
           <NavLink to="/browse" className={navLinkClass}>
             Browse
@@ -100,6 +104,7 @@ function Site() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowsePage />} />
+          <Route path="/search" element={<SearchPage />} />
           <Route path="/roadmap" element={<RoadmapPage />} />
           <Route path="/roadmap/scoring" element={<ScoringMethodologyPage />} />
           <Route path="/roadmap/data-model" element={<DataModelPage />} />

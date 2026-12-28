@@ -12,13 +12,13 @@ const repoRoot = path.resolve(siteRoot, '..')
 const srcDataDir = path.join(repoRoot, 'data')
 const destDataDir = path.join(siteRoot, 'public', 'data')
 
-// The browse page, its filters and its CSV download use only these fields. The full index is over 14 MB.
+// The browse and search pages, their filters and the CSV download use only these fields. The full index is over 14 MB.
 const listFields = [
   'museum_id', 'state_province', 'city', 'museum_name', 'alternate_names', 'museum_type', 'primary_domain',
   'time_needed', 'reputation', 'collection_based_strength', 'eca_score', 'overall_quality_score',
   'priority_score', 'nearby_museum_count', 'impressionist_strength', 'modern_contemporary_strength',
   'historical_context_score', 'must_see_candidate', 'is_scoreable', 'website', 'street_address',
-  'postal_code', 'latitude', 'longitude', 'phone',
+  'postal_code', 'latitude', 'longitude', 'phone', 'status',
 ]
 
 // Kept in the repo's data/ but never published: reviewers' personal data and Google content we may not
@@ -95,6 +95,41 @@ async function readArt() {
   return art
 }
 
+const plainWords = (text) => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[.'’]/g, '').split(/[^\p{L}\p{N}]+/u).filter(Boolean)
+
+const artistNamesKept = 4
+
+/** Other names with a word that the names before it do not have, such as "Il Guercino". Initials add nothing. */
+function usefulNames(name, others) {
+  const known = new Set(plainWords(name))
+  return others.filter((other) => {
+    const added = plainWords(other).filter((word) => word.length > 2 && !known.has(word))
+    if (!added.length || /[^\p{Script=Latin}\p{M}\p{P}\p{Zs}\d]/u.test(other)) return false
+    added.forEach((word) => known.add(word))
+    return true
+  }).slice(0, artistNamesKept)
+}
+
+// For the search page: a small list of all artists, and one file per artist with the museums that own their paintings.
+async function writeArtistFiles() {
+  const artDir = path.join(destDataDir, 'art')
+  const { source, retrieved_on, artists, holdings } = JSON.parse(await readFile(path.join(artDir, 'holdings.json'), 'utf8'))
+  const byArtist = Map.groupBy(holdings, (holding) => holding.artist)
+  await mkdir(path.join(artDir, 'artists'))
+  const list = []
+  for (const [id, { name, other_names, paintings }] of Object.entries(artists)) {
+    if (!/^Q\d+$/.test(id)) throw new Error(`Artist ID cannot be used as a file name: ${id}`)
+    const owned = (byArtist.get(id) ?? []).map(({ museum_id, paintings, notable, shared_with }) =>
+      ({ museum_id, paintings, notable: notable.slice(0, 3), ...(shared_with && { shared: true }) }))
+    if (!owned.length) continue
+    list.push([id, name, owned.length, ...usefulNames(name, other_names)])
+    await writeFile(path.join(artDir, 'artists', `${id}.json`), JSON.stringify({ source, retrieved_on, id, name, paintings, holdings: owned }))
+  }
+  if (!list.length) throw new Error('No artists in data/art/holdings.json')
+  await writeFile(path.join(artDir, 'artists.json'), JSON.stringify(list))
+  console.log(`[OK] Artist files -> ${list.length}`)
+}
+
 // One small file per museum, so a museum page does not download its whole state.
 async function writeMuseumFiles() {
   const statesDir = path.join(destDataDir, 'states')
@@ -141,6 +176,7 @@ async function main() {
   const mustExist = [
     path.join(destDataDir, 'index', 'all-museums.json'),
     path.join(destDataDir, 'index', 'progress.json'),
+    path.join(destDataDir, 'places', 'places.json'),
   ]
   for (const p of mustExist) {
     await stat(p)
@@ -149,6 +185,7 @@ async function main() {
   await removePrivateFields()
   await writeMuseumList()
   await writeMuseumFiles()
+  await writeArtistFiles()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

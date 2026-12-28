@@ -559,8 +559,8 @@
       "street_address": "13 Poplar Street",
       "address_line2": null,
       "postal_code": "01930",
-      "latitude": null,
-      "longitude": null,
+      "latitude": 42.615,
+      "longitude": -70.662,
       "place_id": null,
       "address_source": "official_website",
       "address_last_verified": "2026-01-15",
@@ -593,7 +593,8 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "https://www.capeannmuseum.org"
+        "https://www.capeannmuseum.org",
+        "https://www.wikidata.org/wiki/Q15694003"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Gloucester' from open data; MRD: computed city_tier=3 for Gloucester; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",

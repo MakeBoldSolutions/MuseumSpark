@@ -1,3 +1,4 @@
+import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
 import type { AllMuseumsIndex, Museum, MuseumList, ProgressIndex } from "./types";
 
 function assetUrl(pathname: string): string {
@@ -26,6 +27,21 @@ async function fetchJson<T>(pathname: string): Promise<T> {
 /** Every museum, with only the fields the browse page needs. Made by scripts/sync-data.mjs. */
 export function loadMuseumList(): Promise<MuseumList> {
   return fetchJson<MuseumList>("data/index/museum-list.json");
+}
+
+/** Every artist in the art facts, for the search page. Made by scripts/sync-data.mjs. */
+export async function loadArtists(): Promise<Artist[]> {
+  return readArtists(await fetchJson<ArtistRow[]>("data/art/artists.json"));
+}
+
+/** The museums that own paintings by one artist. */
+export function loadHoldings(artistId: string): Promise<ArtistHoldings> {
+  return fetchJson<ArtistHoldings>(`data/art/artists/${encodeURIComponent(artistId)}.json`);
+}
+
+/** US and Canadian towns, to search from. */
+export async function loadPlaces(): Promise<Place[]> {
+  return readPlaces(await fetchJson<PlacesFile>("data/places/places.json"));
 }
 
 /** The full index, over 14 MB. Use loadMuseumList for lists. */
