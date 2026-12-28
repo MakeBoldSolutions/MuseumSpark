@@ -4,6 +4,7 @@
 
 ### Added
 
+- Museum pages list the artists whose paintings the museum owns, with the number of paintings and links to the source. The facts come from Wikidata through `scripts/builders/build-art-holdings.py`.
 - Pages for accounts and favorites: ask for an account, sign in, reset a password, manage the account, see favorites, and a privacy notice. Hearts in the list and on museum pages save a museum. All of it is off until `VITE_ACCOUNTS` is `on` in the site's build.
 
 ### Security
@@ -14,6 +15,10 @@
 ### Fixed
 
 - Museums with a stored `reputation` of 3 are scored as Local, not Supra-Local. 81 museums are rescored. The schema now limits `reputation` to 0-3.
+
+### Removed
+
+- Artist lists that a language model wrote without a source (`signature_artists`) are no longer published.
 
 ---
 

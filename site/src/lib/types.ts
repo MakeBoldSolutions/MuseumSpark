@@ -1,4 +1,17 @@
+/** Who painted what a museum owns, from Wikidata. Made by scripts/builders/build-art-holdings.py. */
+export type MuseumArt = {
+  source: string;
+  retrieved_on: string;
+  /** All artists, also the ones that are not listed. */
+  artist_count: number;
+  /** The collection is shown at more than one museum. */
+  shared: boolean;
+  artists: { id: string; name: string; paintings: number; notable: { id: string; title: string }[] }[];
+};
+
 export type Museum = {
+  art?: MuseumArt;
+
   // Identification
   museum_id: string;
   country: string;

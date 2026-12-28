@@ -37,6 +37,7 @@ are in [enrichment-pipeline.md](../.knowledge/operations/enrichment-pipeline.md)
 | `builders/build-progress.py` | `data/index/progress.json` |
 | `builders/build-missing-report.py` | `data/index/missing-report.json` |
 | `builders/build-location-data.py` | `reports/locations/`; see [its guide](../reports/locations/README.md). It changes no museum |
+| `builders/build-art-holdings.py` | `data/art/holdings.json`, who painted what a museum owns; see [its guide](../reports/art/README.md) |
 
 `build-index.py` copies priority scores from the state files, so run `phases/phase3_priority.py` first.
 

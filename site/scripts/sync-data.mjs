@@ -25,11 +25,23 @@ const listFields = [
 // republish, plus notes written for maintainers.
 const privateFields = ['google_reviews', 'google_reviews_count', 'google_rating', 'row_notes_internal']
 
+// Artist lists that a language model wrote without a source. data/art/holdings.json has the real ones.
+const inventedFields = ['signature_artists']
+
+function removeInventedFields(value) {
+  if (Array.isArray(value)) value.forEach(removeInventedFields)
+  else if (value && typeof value === 'object') {
+    for (const field of inventedFields) delete value[field]
+    Object.values(value).forEach(removeInventedFields)
+  }
+}
+
 async function removePrivateFields() {
   const statesDir = path.join(destDataDir, 'states')
   const files = [
     path.join(destDataDir, 'index', 'all-museums.json'),
     path.join(destDataDir, 'index', 'all-museums-enriched.json'),
+    path.join(destDataDir, 'index', 'tour-planning-scores.json'),
     ...(await readdir(statesDir)).filter((name) => name.endsWith('.json')).map((name) => path.join(statesDir, name)),
   ].filter((file) => existsSync(file))
   for (const file of files) {
@@ -37,11 +49,12 @@ async function removePrivateFields() {
     for (const museum of data.museums ?? []) {
       for (const field of privateFields) delete museum[field]
     }
+    removeInventedFields(data)
     await writeFile(file, JSON.stringify(data))
   }
 
   // Stop the build if a new or restructured data file would publish them anyway. The schema only names the fields.
-  const markers = [...privateFields.map((field) => `"${field}"`), 'google.com/maps/contrib/', 'googleusercontent.com']
+  const markers = [...[...privateFields, ...inventedFields].map((field) => `"${field}"`), 'google.com/maps/contrib/', 'googleusercontent.com']
   for (const entry of await readdir(destDataDir, { recursive: true, withFileTypes: true })) {
     if (!entry.isFile() || entry.name.endsWith('.schema.json')) continue
     const file = path.join(entry.parentPath, entry.name)
@@ -65,12 +78,30 @@ async function writeMuseumList() {
   console.log(`[OK] Museum list -> ${museums.length} museums, ${Math.round((await stat(target)).size / 1024)} KB`)
 }
 
+// Enough for the museum page. Some museums have paintings by hundreds of artists, and the files have to stay small.
+const artistsOnPage = 24
+
+async function readArt() {
+  const { source, retrieved_on, artists, holdings } = JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8'))
+  const art = new Map()
+  // Holdings are sorted by museum, most paintings first.
+  for (const { museum_id, artist, paintings, notable, shared_with } of holdings) {
+    if (!art.has(museum_id)) art.set(museum_id, { source, retrieved_on, artist_count: 0, shared: false, artists: [] })
+    const museum = art.get(museum_id)
+    museum.artist_count += 1
+    museum.shared ||= Boolean(shared_with)
+    if (museum.artists.length < artistsOnPage) museum.artists.push({ id: artist, name: artists[artist].name, paintings, notable })
+  }
+  return art
+}
+
 // One small file per museum, so a museum page does not download its whole state.
 async function writeMuseumFiles() {
   const statesDir = path.join(destDataDir, 'states')
   const museumsDir = path.join(destDataDir, 'museums')
   await mkdir(museumsDir)
   const written = new Set()
+  const art = await readArt()
   for (const name of (await readdir(statesDir)).filter((file) => file.endsWith('.json'))) {
     const { museums = [] } = JSON.parse(await readFile(path.join(statesDir, name), 'utf8'))
     for (const museum of museums) {
@@ -78,15 +109,17 @@ async function writeMuseumFiles() {
       if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Museum ID cannot be used as a file name: ${id}`)
       if (written.has(id)) throw new Error(`Museum ID used twice: ${id}`)
       written.add(id)
-      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify(museum))
+      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify(art.has(id) ? { ...museum, art: art.get(id) } : museum))
     }
   }
+  const unknown = [...art.keys()].filter((id) => !written.has(id))
+  if (unknown.length) throw new Error(`Art facts for unknown museums, run build-art-holdings.py again: ${unknown.join(', ')}`)
   const index = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
   const missing = index.museums.filter((museum) => !written.has(museum.museum_id)).length
   if (missing || written.size !== index.museums.length) {
     throw new Error(`${written.size} museum files, ${index.museums.length} museums in the index, ${missing} without a file`)
   }
-  console.log(`[OK] Museum files -> ${written.size}`)
+  console.log(`[OK] Museum files -> ${written.size}, ${art.size} with art facts`)
 }
 
 async function main() {

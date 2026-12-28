@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import MuseumText from '../components/MuseumText'
+import MuseumArtists from '../components/MuseumArtists'
 import FavoriteButton from '../members/FavoriteButton'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
@@ -354,6 +355,12 @@ export default function MuseumDetailPage() {
                   )}
                 </div>
               </div>
+            </Section>
+          )}
+
+          {museum.art && (
+            <Section title="Artists in the Collection">
+              <MuseumArtists art={museum.art} />
             </Section>
           )}
 

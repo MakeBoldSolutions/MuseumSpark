@@ -1,0 +1,341 @@
+﻿collection,name,place,is_museum,paintings,nearby_museums,link
+Q160236,Metropolitan Museum of Art,Manhattan,yes,3350,usa-ny-new-york-museum-of-arts-and-design usa-ny-new-york-rubin-museum-of-art usa-ny-unknown-bronx-museum-of-the-arts,https://www.wikidata.org/wiki/Q160236
+Q214867,National Gallery of Art,"Washington, D.C.",yes,2591,usa-dc-unknown-national-portrait-gallery usa-dc-unknown-corcoran-gallery-of-art usa-dc-unknown-national-building-museum,https://www.wikidata.org/wiki/Q214867
+Q2338135,Musée national des beaux-arts du Québec,La Cité-Limoilou,yes,2147,,https://www.wikidata.org/wiki/Q2338135
+Q188740,Museum of Modern Art,Manhattan,yes,982,usa-ny-new-york-museum-of-arts-and-design usa-ny-new-york-rubin-museum-of-art usa-ny-unknown-bronx-museum-of-the-arts,https://www.wikidata.org/wiki/Q188740
+Q1059456,New York Historical,Manhattan,yes,552,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-american-folk-art-museum usa-ny-unknown-bard-graduate-center,https://www.wikidata.org/wiki/Q1059456
+Q1032442,Canadian War Museum,Ottawa,yes,352,,https://www.wikidata.org/wiki/Q1032442
+Q1816301,Seattle Art Museum,Seattle,yes,289,usa-wa-seattle-frye-art-museum usa-wa-unknown-bellevue-art-museum usa-wa-unknown-cascadia-art-museum,https://www.wikidata.org/wiki/Q1816301
+Q1752085,Norton Simon Museum,Pasadena,yes,222,usa-ca-unknown-pasadena-museum-of-history usa-ca-los-angeles-museum-of-contemporary-art-moca usa-ca-los-angeles-institute-of-contemporary-art,https://www.wikidata.org/wiki/Q1752085
+Q210081,Walters Art Museum,Baltimore,yes,205,usa-md-unknown-baltimore-museum-of-art usa-md-unknown-maryland-historical-society,https://www.wikidata.org/wiki/Q210081
+Q2420849,Hispanic Society of America,Manhattan,yes,140,usa-ny-unknown-sugar-hill-children-s-museum-of-art-storytelling,https://www.wikidata.org/wiki/Q2420849
+Q4693034,Agnes Etherington Art Centre,Ontario,yes,90,,https://www.wikidata.org/wiki/Q4693034
+Q1075126,Freer Gallery of Art,"Washington, D.C.",yes,75,usa-dc-unknown-corcoran-gallery-of-art,https://www.wikidata.org/wiki/Q1075126
+Q1400558,"The Huntington Library, Art Museum, and Botanical Gardens",San Marino,yes,67,,https://www.wikidata.org/wiki/Q1400558
+Q1620553,Hirshhorn Museum and Sculpture Garden,"Washington, D.C.",yes,51,,https://www.wikidata.org/wiki/Q1620553
+Q1129820,"Cooper Hewitt, Smithsonian Design Museum",Manhattan,yes,46,usa-ny-new-york-museum-of-arts-and-design usa-ny-new-york-solomon-r-guggenheim-museum,https://www.wikidata.org/wiki/Q1129820
+Q1264942,Dumbarton Oaks,"Washington, D.C.",yes,45,usa-dc-unknown-dumbarton-house usa-dc-unknown-tudor-place-historic-house-and-garden,https://www.wikidata.org/wiki/Q1264942
+Q128316,Honolulu Museum of Art,Honolulu,yes,40,usa-hi-unknown-hawaiian-mission-houses-historic-site-and-archives,https://www.wikidata.org/wiki/Q128316
+Q3140304,Hood Museum of Art,Hanover,yes,37,,https://www.wikidata.org/wiki/Q3140304
+Q592116,Jewish Museum,Manhattan,yes,30,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-solomon-r-guggenheim-museum usa-ny-new-york-el-museo-del-barrio,https://www.wikidata.org/wiki/Q592116
+Q5142014,Colby College Museum of Art,Maine,yes,29,,https://www.wikidata.org/wiki/Q5142014
+Q502218,National Academy of Design,Manhattan,yes,29,usa-ny-new-york-rubin-museum-of-art usa-ny-new-york-salmagundi-club usa-ny-new-york-helen-frankenthaler-foundation,https://www.wikidata.org/wiki/Q502218
+Q18563658,Vanderbilt Museum of Art,Nashville,yes,29,,https://www.wikidata.org/wiki/Q18563658
+Q2999991,Dahesh Museum of Art,Manhattan,yes,23,usa-ny-new-york-rubin-museum-of-art usa-ny-new-york-museum-of-arts-and-design usa-ny-unknown-bronx-museum-of-the-arts,https://www.wikidata.org/wiki/Q2999991
+Q1519050,McMaster Museum of Art,Ontario,yes,23,,https://www.wikidata.org/wiki/Q1519050
+Q6023573,Eskenazi Museum of Art,Indiana,yes,21,,https://www.wikidata.org/wiki/Q6023573
+Q5478803,Frances Lehman Loeb Art Center,"New York, Poughkeepsie",yes,21,,https://www.wikidata.org/wiki/Q5478803
+Q7895060,University of Arizona Museum of Art,Tucson,yes,21,usa-az-unknown-tucson-museum-of-art usa-az-tuscon-museum-of-contemporary-art,https://www.wikidata.org/wiki/Q7895060
+Q4967319,Brigham Young University Museum of Art,Provo,yes,18,,https://www.wikidata.org/wiki/Q4967319
+Q58880168,Syracuse University Art Museum,Syracuse,yes,18,usa-ny-syracuse-everson-museum-of-art,https://www.wikidata.org/wiki/Q58880168
+Q7367636,Rose Art Museum,Waltham,yes,17,usa-ma-boston-college-mcmullen-museum-of-art usa-ma-boston-museum-of-fine-arts usa-ma-framingham-danforth-museum-of-art,https://www.wikidata.org/wiki/Q7367636
+Q4958223,Brauer Museum of Art,Valparaiso,yes,15,,https://www.wikidata.org/wiki/Q4958223
+Q3303786,Meadows Museum,Texas,yes,15,,https://www.wikidata.org/wiki/Q3303786
+Q2422767,SCAD Museum of Art,Savannah,yes,15,usa-ga-savannah-telfair-museum-of-art usa-ga-unknown-andrew-low-house,https://www.wikidata.org/wiki/Q2422767
+Q283998,Arizona State University Art Museum,Tempe,yes,14,usa-az-unknown-phoenix-art-museum usa-az-unknown-scottsdale-museum-of-contemporary-art,https://www.wikidata.org/wiki/Q283998
+Q5238285,David Owsley Museum of Art Ball State University,Indiana,yes,14,,https://www.wikidata.org/wiki/Q5238285
+Q6868358,Minnesota Marine Art Museum,Winona,yes,12,,https://www.wikidata.org/wiki/Q6868358
+Q59468,Neue Galerie,Manhattan,yes,12,usa-ny-new-york-solomon-r-guggenheim-museum usa-ny-unknown-bard-graduate-center,https://www.wikidata.org/wiki/Q59468
+Q861608,National Museum of Women in the Arts,"Washington, D.C.",yes,11,usa-dc-unknown-national-building-museum usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery usa-dc-unknown-national-portrait-gallery,https://www.wikidata.org/wiki/Q861608
+Q2018138,Olana State Historic Site,Greenport,yes,11,,https://www.wikidata.org/wiki/Q2018138
+Q14715727,Mount Holyoke College Art Museum,South Hadley,yes,9,usa-ma-unknown-smith-college-museum-of-art,https://www.wikidata.org/wiki/Q14715727
+Q1478423,The Morgan Library & Museum,Manhattan,yes,9,,https://www.wikidata.org/wiki/Q1478423
+Q18325633,USC Fisher Museum of Art,Los Angeles,yes,9,usa-ca-los-angeles-museum-of-contemporary-art-moca,https://www.wikidata.org/wiki/Q18325633
+Q4791956,Arkell Museum,New York,yes,8,,https://www.wikidata.org/wiki/Q4791956
+Q5417223,Evergreen Museum & Library,Baltimore,yes,8,,https://www.wikidata.org/wiki/Q5417223
+Q28809160,The Johnson Collection,Spartanburg,yes,8,,https://www.wikidata.org/wiki/Q28809160
+Q115406903,Bryan Gallery of Christian Art,New York City,yes,7,,https://www.wikidata.org/wiki/Q115406903
+Q105516884,Lehigh University Art Galleries,Pennsylvania,yes,7,usa-pa-unknown-national-museum-of-industrial-history,https://www.wikidata.org/wiki/Q105516884
+Q6843409,Midwest Museum of American Art,Elkhart,yes,7,usa-in-university-of-norte-dame-snite-museum-of-art usa-in-unknown-south-bend-museum-of-art,https://www.wikidata.org/wiki/Q6843409
+Q841700,Colonial Williamsburg,Williamsburg,yes,6,,https://www.wikidata.org/wiki/Q841700
+Q15265207,Palmer Museum of Art,Penn State University Park,yes,6,,https://www.wikidata.org/wiki/Q15265207
+Q125631318,Snite Museum of Art,Indiana,yes,6,,https://www.wikidata.org/wiki/Q125631318
+Q1851516,Walker Art Center,Minneapolis,yes,6,,https://www.wikidata.org/wiki/Q1851516
+Q1190282,Independence National Historical Park,Philadelphia,yes,5,usa-pa-unknown-national-liberty-museum usa-pa-philadelphia-national-constitution-center usa-pa-philadelphia-national-museum-of-american-jewish-history,https://www.wikidata.org/wiki/Q1190282
+Q18325665,International Art Museum of America,San Francisco,yes,5,usa-ca-san-francisco-asian-art-museum usa-ca-san-francisco-cartoon-art-museum usa-ca-unknown-fine-arts-museums-of-san-francisco,https://www.wikidata.org/wiki/Q18325665
+Q14714813,National Museum of Wildlife Art,Jackson,yes,5,,https://www.wikidata.org/wiki/Q14714813
+Q18325651,Benton Museum of Art,Claremont,yes,4,usa-ca-unknown-claremont-museum-of-art usa-ca-unknown-sasse-museum-of-art usa-ca-pomona-american-museum-of-ceramic-art,https://www.wikidata.org/wiki/Q18325651
+Q18343172,Drexel University Collection,Philadelphia,yes,4,,https://www.wikidata.org/wiki/Q18343172
+Q16893816,La Salle University Art Museum,,yes,4,,https://www.wikidata.org/wiki/Q16893816
+Q28810791,Museum of Early Southern Decorative Arts,North Carolina,yes,4,,https://www.wikidata.org/wiki/Q28810791
+Q18342605,Samuel Dorsky Museum of Art,New York,yes,4,usa-ny-new-york-museum-of-arts-and-design usa-ny-new-york-rubin-museum-of-art,https://www.wikidata.org/wiki/Q18342605
+Q7589033,St. Johnsbury Athenaeum,St. Johnsbury,yes,4,,https://www.wikidata.org/wiki/Q7589033
+Q7703108,Terra Museum of American Art,Illinois,yes,4,usa-il-chicago-museum-of-contemporary-art usa-il-unknown-american-writers-museum usa-il-university-of-chicago-smart-museum-of-art,https://www.wikidata.org/wiki/Q7703108
+Q116007233,The Owings Gallery,Santa Fe,yes,4,,https://www.wikidata.org/wiki/Q116007233
+Q4664440,Abby Aldrich Rockefeller Folk Art Museum,Williamsburg,yes,3,,https://www.wikidata.org/wiki/Q4664440
+Q4770539,American Museum of Western Art – The Anschutz Collection,"Colorado, Denver, Denver County",yes,3,usa-co-unknown-denver-art-museum usa-co-unknown-denver-firefighters-museum,https://www.wikidata.org/wiki/Q4770539
+Q863050,Cincinnati Museum Center at Union Terminal,Cincinnati,yes,3,usa-oh-unknown-cincinnati-art-museum,https://www.wikidata.org/wiki/Q863050
+Q478408,Filoli,San Mateo County,yes,3,,https://www.wikidata.org/wiki/Q478408
+Q126181018,Hallmark Art Collection,Kansas City,yes,3,,https://www.wikidata.org/wiki/Q126181018
+Q72941119,Oglethorpe University Museum of Art,DeKalb County,yes,3,usa-ga-atlanta-high-museum-of-art,https://www.wikidata.org/wiki/Q72941119
+Q1140168,Staten Island Museum,Staten Island,yes,3,,https://www.wikidata.org/wiki/Q1140168
+Q17060100,The Broad,Los Angeles County,yes,3,usa-ca-los-angeles-museum-of-contemporary-art-moca,https://www.wikidata.org/wiki/Q17060100
+Q7934315,Virginia Historical Society,Virginia,yes,3,usa-va-richmond-virginia-museum-of-fine-arts,https://www.wikidata.org/wiki/Q7934315
+Q87189238,Wriston Art Center Galleries,Wisconsin,yes,3,usa-wi-unknown-trout-museum-of-art usa-wi-unknown-history-museum-at-the-castle,https://www.wikidata.org/wiki/Q87189238
+Q19758539,Blanden Art Museum,Fort Dodge,yes,2,,https://www.wikidata.org/wiki/Q19758539
+Q5075091,Charles Allis Art Museum,Milwaukee,yes,2,usa-wi-unknown-milwaukee-art-museum usa-wi-marquette-university-haggerty-museum-of-art usa-wi-unknown-jewish-museum-milwaukee,https://www.wikidata.org/wiki/Q5075091
+Q28802120,Flaten Art Museum,Northfield,yes,2,,https://www.wikidata.org/wiki/Q28802120
+Q20180409,Hampton University Museum,Hampton,yes,2,,https://www.wikidata.org/wiki/Q20180409
+Q20711578,Lucas Museum of Narrative Art,Los Angeles,yes,2,usa-ca-los-angeles-museum-of-contemporary-art-moca,https://www.wikidata.org/wiki/Q20711578
+Q18325671,Mills College Art Museum,Oakland,yes,2,usa-ca-unknown-saint-mary-s-college-museum-of-art usa-ca-san-francisco-asian-art-museum usa-ca-san-francisco-cartoon-art-museum,https://www.wikidata.org/wiki/Q18325671
+Q6978296,National Scouting Museum,Cimarron,yes,2,,https://www.wikidata.org/wiki/Q6978296
+Q47038408,Ottawa Art Gallery,Ottawa,yes,2,canada-zz-on-national-gallery-of-canada,https://www.wikidata.org/wiki/Q47038408
+Q7330766,Richmond Art Museum,Indiana,yes,2,,https://www.wikidata.org/wiki/Q7330766
+Q7507891,Sid Richardson Museum,Fort Worth,yes,2,,https://www.wikidata.org/wiki/Q7507891
+Q7603435,State Museum of Pennsylvania,Harrisburg,yes,2,usa-pa-harrisburg-susquehanna-art-museum,https://www.wikidata.org/wiki/Q7603435
+Q2376587,The Hermitage,Davidson County,yes,2,,https://www.wikidata.org/wiki/Q2376587
+Q7761208,The Robert McLaughlin Gallery,Oshawa,yes,2,,https://www.wikidata.org/wiki/Q7761208
+Q105589776,American Philosophical Society Library & Museum,Pennsylvania,yes,1,,https://www.wikidata.org/wiki/Q105589776
+Q4769571,Annmary Brown Memorial,Rhode Island,yes,1,usa-ri-unknown-rhode-island-historical-society-john-brown-house-museum usa-ri-unknown-providence-athenaeum usa-ri-providence-risd-museum-of-art,https://www.wikidata.org/wiki/Q4769571
+Q21993250,Audain Art Museum,Whistler,yes,1,,https://www.wikidata.org/wiki/Q21993250
+Q826520,Bishop Museum,Honolulu County,yes,1,,https://www.wikidata.org/wiki/Q826520
+Q16825824,Castellani Art Museum,Lewiston,yes,1,,https://www.wikidata.org/wiki/Q16825824
+Q5084160,Charleston Museum,South Carolina,yes,1,usa-sc-charleston-halsey-institute-of-contemporary-art,https://www.wikidata.org/wiki/Q5084160
+Q5171545,Cornell Museum of Art & American Culture,Florida,yes,1,,https://www.wikidata.org/wiki/Q5171545
+Q3798323,DAR Museum,"Washington, D.C.",yes,1,usa-dc-unknown-american-university-museum usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum,https://www.wikidata.org/wiki/Q3798323
+Q5279920,"Diplomatic Reception Rooms, U.S. Department of State",,yes,1,usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum usa-dc-unknown-corcoran-gallery-of-art usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery,https://www.wikidata.org/wiki/Q5279920
+Q5282214,Dishman Art Museum,"Texas, Beaumont",yes,1,usa-tx-beaumont-art-museum-of-southeast-texas,https://www.wikidata.org/wiki/Q5282214
+Q3270206,"Dwight D. Eisenhower Presidential Library, Museum and Boyhood Home",Abilene,yes,1,,https://www.wikidata.org/wiki/Q3270206
+Q5350016,Eiteljorg Museum of American Indians and Western Art,Indiana,yes,1,usa-in-unknown-indiana-state-museum-and-historic-sites,https://www.wikidata.org/wiki/Q5350016
+Q5460633,Florence Griswold Museum,Old Lyme,yes,1,,https://www.wikidata.org/wiki/Q5460633
+Q60715231,Forest Lawn Museum,Glendale,yes,1,,https://www.wikidata.org/wiki/Q60715231
+Q60754794,Gaylord-Pickens Oklahoma Heritage Museum,,yes,1,,https://www.wikidata.org/wiki/Q60754794
+Q18343137,Godwin-Ternbach Museum,New York City,yes,1,,https://www.wikidata.org/wiki/Q18343137
+Q18342546,Grand Valley State University Art Gallery,Grand Rapids,yes,1,,https://www.wikidata.org/wiki/Q18342546
+Q14709503,Greenville County Museum of Art,Greenville,yes,1,usa-sc-greenville-upcountry-history-museum,https://www.wikidata.org/wiki/Q14709503
+Q16972698,Grey Art Gallery,Manhattan,yes,1,usa-ny-new-york-rubin-museum-of-art usa-ny-new-york-museum-of-arts-and-design usa-ny-unknown-bronx-museum-of-the-arts,https://www.wikidata.org/wiki/Q16972698
+Q5913507,Housatonic Museum of Art,Connecticut,yes,1,,https://www.wikidata.org/wiki/Q5913507
+Q6184792,Jersey City Museum,Jersey City,yes,1,usa-ny-unknown-museum-of-the-city-of-new-york,https://www.wikidata.org/wiki/Q6184792
+Q6716306,MIT Museum,Massachusetts,yes,1,,https://www.wikidata.org/wiki/Q6716306
+Q2650982,Marble House,Newport,yes,1,,https://www.wikidata.org/wiki/Q2650982
+Q115491504,Monhegan Museum of Art & History,"Maine, Monhegan Island",yes,1,,https://www.wikidata.org/wiki/Q115491504
+Q18325605,Montana Museum of Art & Culture,Missoula,yes,1,usa-mt-unknown-missoula-art-museum,https://www.wikidata.org/wiki/Q18325605
+Q14875325,Museum London,Ontario,yes,1,,https://www.wikidata.org/wiki/Q14875325
+Q1478298,Museum of Vancouver,Vancouver,yes,1,,https://www.wikidata.org/wiki/Q1478298
+Q3330329,Musée Dufresne-Nincheri,Montreal,yes,1,,https://www.wikidata.org/wiki/Q3330329
+Q3329595,Musée d'art de Joliette,Joliette,yes,1,,https://www.wikidata.org/wiki/Q3329595
+Q3073495,National Museum of African American History and Culture,"Washington, D.C.",yes,1,usa-dc-unknown-corcoran-gallery-of-art,https://www.wikidata.org/wiki/Q3073495
+Q2502709,Natural History Museum of Los Angeles County,Exposition Park,yes,1,usa-ca-los-angeles-lacma,https://www.wikidata.org/wiki/Q2502709
+Q3250126,Naval History & Heritage Command,"Washington, D.C.",yes,1,,https://www.wikidata.org/wiki/Q3250126
+Q21979750,New Wight Art Gallery,Los Angeles,yes,1,,https://www.wikidata.org/wiki/Q21979750
+Q1467467,Parthenon,Nashville,yes,1,,https://www.wikidata.org/wiki/Q1467467
+Q85717596,Payne Gallery,Bethlehem,yes,1,,https://www.wikidata.org/wiki/Q85717596
+Q3373833,Peale Museum,Baltimore,yes,1,usa-md-unknown-reginald-f-lewis-museum-of-maryland-african-american-history usa-md-unknown-maryland-historical-society,https://www.wikidata.org/wiki/Q3373833
+Q7274108,R. W. Norton Art Gallery,Louisiana,yes,1,,https://www.wikidata.org/wiki/Q7274108
+Q1754354,Richard Nixon Presidential Library and Museum,Yorba Linda,yes,1,,https://www.wikidata.org/wiki/Q1754354
+Q18341889,Rockford Art Museum,Rockford,yes,1,,https://www.wikidata.org/wiki/Q18341889
+Q18325652,Ruth Chandler Williamson Gallery,Claremont,yes,1,,https://www.wikidata.org/wiki/Q18325652
+Q16980484,Ruth and Elmer Wellin Museum of Art,New York,yes,1,,https://www.wikidata.org/wiki/Q16980484
+Q15693924,Sargent House Museum,Gloucester,yes,1,,https://www.wikidata.org/wiki/Q15693924
+Q131626,Smithsonian Institution,,yes,1,,https://www.wikidata.org/wiki/Q131626
+Q7581250,Springville Museum of Art,Springville,yes,1,,https://www.wikidata.org/wiki/Q7581250
+Q7603364,State Historical Society of Iowa,Iowa,yes,1,,https://www.wikidata.org/wiki/Q7603364
+Q112666201,The Bennett Collection,Texas,yes,1,,https://www.wikidata.org/wiki/Q112666201
+Q7753203,The National Museum of Play,Rochester,yes,1,,https://www.wikidata.org/wiki/Q7753203
+Q124485910,Trotter Museum-Gallery,Pacific Grove,yes,1,,https://www.wikidata.org/wiki/Q124485910
+Q7856653,Tuscaloosa Museum of Art,Tuscaloosa,yes,1,,https://www.wikidata.org/wiki/Q7856653
+Q7863253,United States Naval Academy Museum,Annapolis,yes,1,usa-md-unknown-hammond-harwood-house usa-md-annapolis-elizabeth-myers-mitchell-gallery-st-john-s-college,https://www.wikidata.org/wiki/Q7863253
+Q7894833,University Museum of Contemporary Art,Massachusetts,yes,1,usa-ma-unknown-mead-art-museum,https://www.wikidata.org/wiki/Q7894833
+Q2095464,Vizcaya Museum and Gardens,Miami,yes,1,,https://www.wikidata.org/wiki/Q2095464
+Q8038231,Wright Museum of Art,Beloit,yes,1,,https://www.wikidata.org/wiki/Q8038231
+Q115676811,collection of the Musée d’art contemporain de Montréal,Montreal,no,211,,https://www.wikidata.org/wiki/Q115676811
+Q46596638,Andrew W. Mellon collection,,no,146,,https://www.wikidata.org/wiki/Q46596638
+Q2074027,Samuel H. Kress Collection,,no,145,,https://www.wikidata.org/wiki/Q2074027
+Q56555805,Sidney Janis Gallery,,no,109,,https://www.wikidata.org/wiki/Q56555805
+Q115676902,Lavalin Collection of the Musée d'art contemporain de Montréal,Montreal,no,87,,https://www.wikidata.org/wiki/Q115676902
+Q15638014,Leiden Collection,New York City,no,86,,https://www.wikidata.org/wiki/Q15638014
+Q503176,Christie's,,no,84,,https://www.wikidata.org/wiki/Q503176
+Q35525,White House,"Washington, D.C.",no,67,usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery usa-dc-unknown-corcoran-gallery-of-art usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum,https://www.wikidata.org/wiki/Q35525
+Q73704791,James Vigeveno Galleries,Los Angeles,no,47,,https://www.wikidata.org/wiki/Q73704791
+Q114704176,Ann & Gordon Getty Collection,,no,46,,https://www.wikidata.org/wiki/Q114704176
+Q116254299,Joey and Toby Tanenbaum Collection,,no,41,,https://www.wikidata.org/wiki/Q116254299
+Q7703087,Terra Foundation for American Art,,no,39,,https://www.wikidata.org/wiki/Q7703087
+Q126266122,The American British Art Center,New York City,no,32,,https://www.wikidata.org/wiki/Q126266122
+Q21004295,Rose-Marie and Eijk van Otterloo Collection,Boston,no,30,,https://www.wikidata.org/wiki/Q21004295
+Q654762,Sotheby's,,no,28,usa-ny-new-york-asia-society,https://www.wikidata.org/wiki/Q654762
+Q119142499,Karen B. Cohen Collection,,no,25,,https://www.wikidata.org/wiki/Q119142499
+Q68110244,Henry and Rose Pearlman collection,,no,23,,https://www.wikidata.org/wiki/Q68110244
+Q73018209,Hammer Galleries,,no,17,,https://www.wikidata.org/wiki/Q73018209
+Q77718000,Kasser Mochary Art Foundation,,no,17,,https://www.wikidata.org/wiki/Q77718000
+Q113632284,Paul G. Allen Collection,,no,15,,https://www.wikidata.org/wiki/Q113632284
+Q116681003,Horvitz Collection,,no,14,,https://www.wikidata.org/wiki/Q116681003
+Q131311259,Sarah Campbell Blaffer Foundation,,no,14,,https://www.wikidata.org/wiki/Q131311259
+Q77432087,Vose Galleries of Boston,Boston,no,13,,https://www.wikidata.org/wiki/Q77432087
+Q18524023,Maxwell Galleries,,no,12,,https://www.wikidata.org/wiki/Q18524023
+Q790646,Avery Architectural and Fine Arts Library,Manhattan,no,11,,https://www.wikidata.org/wiki/Q790646
+Q142391555,Jackson T. Stephens Charitable Trust for Art,,no,10,,https://www.wikidata.org/wiki/Q142391555
+Q126392389,Collection of A. Jerrold Perenchio,,no,9,,https://www.wikidata.org/wiki/Q126392389
+Q28494516,Q28494516,,no,9,,https://www.wikidata.org/wiki/Q28494516
+Q1798499,Nova Southeastern University,Fort Lauderdale,no,8,,https://www.wikidata.org/wiki/Q1798499
+Q112114368,John Quinn Art Collection,,no,6,,https://www.wikidata.org/wiki/Q112114368
+Q913250,Library and Archives Canada,,no,6,canada-zz-on-national-gallery-of-canada,https://www.wikidata.org/wiki/Q913250
+Q1878804,Lyndhurst,Tarrytown,no,6,,https://www.wikidata.org/wiki/Q1878804
+Q98908473,White Fund,,no,6,,https://www.wikidata.org/wiki/Q98908473
+Q17058970,Newport Restoration Foundation,Rhode Island,no,5,usa-ri-unknown-newport-art-museum-art-association,https://www.wikidata.org/wiki/Q17058970
+Q133521678,Q133521678,Joliette,no,5,,https://www.wikidata.org/wiki/Q133521678
+Q110763513,Resnick art collection,,no,5,,https://www.wikidata.org/wiki/Q110763513
+Q75607514,Suida-Manning Collection,,no,5,,https://www.wikidata.org/wiki/Q75607514
+Q62101859,Widener Collection,,no,5,,https://www.wikidata.org/wiki/Q62101859
+Q64532898,drawings in the National Gallery of Art,,no,5,,https://www.wikidata.org/wiki/Q64532898
+Q73520259,Achim Moeller Fine Art,,no,4,,https://www.wikidata.org/wiki/Q73520259
+Q21083428,Bader collection,Milwaukee,no,4,,https://www.wikidata.org/wiki/Q21083428
+Q585521,Biltmore Estate,Asheville,no,4,,https://www.wikidata.org/wiki/Q585521
+Q67429134,European Paintings,,no,4,,https://www.wikidata.org/wiki/Q67429134
+Q728116,Folger Shakespeare Library,"Washington, D.C.",no,4,,https://www.wikidata.org/wiki/Q728116
+Q106518606,Myron Kunin Collection of American Art,Minneapolis,no,4,,https://www.wikidata.org/wiki/Q106518606
+Q7370843,Rough Point,Newport,no,4,,https://www.wikidata.org/wiki/Q7370843
+Q841180,Senate of Canada,,no,4,,https://www.wikidata.org/wiki/Q841180
+Q47404068,Susan and Matthew Weatherbie Collection,Massachusetts,no,4,,https://www.wikidata.org/wiki/Q47404068
+Q49117,University of Pennsylvania,Philadelphia,no,4,usa-pa-philadelphia-institute-of-contemporary-art-university-of-pennsylvania usa-pa-philadelphia-university-of-pennsylvania-museum-of-archaeology-and-anthropology,https://www.wikidata.org/wiki/Q49117
+Q130224388,Whyte Bookshop & Gallery,"Washington, D.C.",no,4,,https://www.wikidata.org/wiki/Q130224388
+Q4854158,Bancroft Library,Berkeley,no,3,usa-ca-unknown-doug-adams-gallery usa-ca-unknown-university-of-california-at-berkeley-art-museum,https://www.wikidata.org/wiki/Q4854158
+Q894583,Boston Public Library,Boston,no,3,usa-ma-unknown-boston-athenaeum usa-ma-unknown-nichols-house-museum,https://www.wikidata.org/wiki/Q894583
+Q18347314,Dalzell Hatfield Galleries,Los Angeles,no,3,,https://www.wikidata.org/wiki/Q18347314
+Q73521404,Ferargil Galleries,,no,3,,https://www.wikidata.org/wiki/Q73521404
+Q96959908,Fisher Governor Foundation,,no,3,,https://www.wikidata.org/wiki/Q96959908
+Q6389614,Kennedy Galleries,,no,3,,https://www.wikidata.org/wiki/Q6389614
+Q3296532,Séminaire de Québec,La Cité-Limoilou,no,3,canada-zz-qc-mus-e-de-la-civilisation,https://www.wikidata.org/wiki/Q3296532
+Q7772624,The Vilcek Foundation,New York City,no,3,,https://www.wikidata.org/wiki/Q7772624
+Q7775173,The Winnipeg Foundation,Winnipeg,no,3,,https://www.wikidata.org/wiki/Q7775173
+Q54109,United States Capitol,"Washington, D.C.",no,3,usa-dc-unknown-jewish-historical-society-of-greater-washington-lilian-albert-small-jewish-museum,https://www.wikidata.org/wiki/Q54109
+Q918708,United States Capitol rotunda,"Washington, D.C.",no,3,usa-dc-unknown-jewish-historical-society-of-greater-washington-lilian-albert-small-jewish-museum,https://www.wikidata.org/wiki/Q918708
+Q18793192,Barbara Piasecka Johnson Collection,,no,2,,https://www.wikidata.org/wiki/Q18793192
+Q106547048,Berger Collection,,no,2,,https://www.wikidata.org/wiki/Q106547048
+Q28816867,Bill Hodges Gallery,New York City,no,2,usa-ny-new-york-whitney-museum-of-american-art usa-ny-unknown-one-club,https://www.wikidata.org/wiki/Q28816867
+Q49114,Brown University,Providence,no,2,usa-ri-unknown-rhode-island-historical-society-john-brown-house-museum usa-ri-unknown-providence-athenaeum usa-ri-providence-risd-museum-of-art,https://www.wikidata.org/wiki/Q49114
+Q22341583,Brown University Library,Providence,no,2,usa-ri-unknown-rhode-island-historical-society-john-brown-house-museum usa-ri-unknown-providence-athenaeum usa-ri-providence-risd-museum-of-art,https://www.wikidata.org/wiki/Q22341583
+Q5063128,Century Association,Midtown Manhattan,no,2,usa-ny-unknown-paley-center-for-media,https://www.wikidata.org/wiki/Q5063128
+Q30257911,Colonial Williamsburg Foundation,Williamsburg,no,2,,https://www.wikidata.org/wiki/Q30257911
+Q113489086,David E. Weisman and Jacqueline E. Michel Collection,,no,2,,https://www.wikidata.org/wiki/Q113489086
+Q5773954,Historical Society of Pennsylvania,Philadelphia,no,2,,https://www.wikidata.org/wiki/Q5773954
+Q131454,Library of Congress,"Washington, D.C.",no,2,,https://www.wikidata.org/wiki/Q131454
+Q10288073,M. Knoedler & Co.,New York City,no,2,,https://www.wikidata.org/wiki/Q10288073
+Q3278330,Mainbocher,,no,2,,https://www.wikidata.org/wiki/Q3278330
+Q6740737,Malabar Farm State Park,Richland County,no,2,,https://www.wikidata.org/wiki/Q6740737
+Q6771667,Marlborough Fine Art,"London, Manhattan",no,2,,https://www.wikidata.org/wiki/Q6771667
+Q308439,National Park Service,,no,2,,https://www.wikidata.org/wiki/Q308439
+Q72081274,"New Milford Historical Society, Connecticut",Connecticut,no,2,,https://www.wikidata.org/wiki/Q72081274
+Q78088174,Newhouse Galleries,,no,2,,https://www.wikidata.org/wiki/Q78088174
+Q64946756,Prints in the National Gallery of Art,,no,2,,https://www.wikidata.org/wiki/Q64946756
+Q56099147,Saidenberg Gallery,,no,2,,https://www.wikidata.org/wiki/Q56099147
+Q62274663,Samuel H. Kress Collection of the National Gallery of Art,"Washington, D.C.",no,2,,https://www.wikidata.org/wiki/Q62274663
+Q137771155,Sarofim Foundation,,no,2,,https://www.wikidata.org/wiki/Q137771155
+Q121289906,The Pierre and Tana Matisse Foundation,New York City,no,2,,https://www.wikidata.org/wiki/Q121289906
+Q49120,Tufts University,Massachusetts,no,2,,https://www.wikidata.org/wiki/Q49120
+Q11701,United States House of Representatives,"Washington, D.C.",no,2,,https://www.wikidata.org/wiki/Q11701
+Q174710,"University of California, Los Angeles",Los Angeles,no,2,usa-ca-unknown-los-angeles-contemporary-exhibitions usa-ca-los-angeles-fowler-museum-at-ucla,https://www.wikidata.org/wiki/Q174710
+Q1755318,University of Wisconsin–Milwaukee,Milwaukee,no,2,,https://www.wikidata.org/wiki/Q1755318
+Q8010584,William H. Seward House,New York,no,2,,https://www.wikidata.org/wiki/Q8010584
+Q300254,AXA Equitable Center,Manhattan,no,1,usa-ny-unknown-paley-center-for-media usa-ny-new-york-museum-of-arts-and-design,https://www.wikidata.org/wiki/Q300254
+Q4674763,Acquavella Galleries,Manhattan,no,1,usa-ny-new-york-frick-collection usa-ny-new-york-asia-society usa-ny-new-york-solomon-r-guggenheim-museum,https://www.wikidata.org/wiki/Q4674763
+Q62274675,Ailsa Mellon Bruce Collection,,no,1,,https://www.wikidata.org/wiki/Q62274675
+Q4742987,American Antiquarian Society,Massachusetts,no,1,usa-ma-unknown-worcester-art-museum,https://www.wikidata.org/wiki/Q4742987
+Q136028848,American Friends Musées d’Orsay et de l’Orangerie,,no,1,,https://www.wikidata.org/wiki/Q136028848
+Q1364093,Archdiocese of Baltimore,,no,1,usa-md-unknown-maryland-historical-society,https://www.wikidata.org/wiki/Q1364093
+Q18581661,Aurora Trust,,no,1,,https://www.wikidata.org/wiki/Q18581661
+Q30270958,Barker Welfare Foundation,Glen Head,no,1,,https://www.wikidata.org/wiki/Q30270958
+Q814779,Beinecke Rare Book & Manuscript Library,New Haven,no,1,usa-ct-unknown-yale-university-art-gallery usa-ct-unknown-yale-center-for-british-art usa-ct-unknown-yale-peabody-museum-of-natural-history,https://www.wikidata.org/wiki/Q814779
+Q4881873,Belair Mansion,"Prince George's County, Bowie",no,1,,https://www.wikidata.org/wiki/Q4881873
+Q4916241,Birger Sandzén Memorial Gallery,,no,1,,https://www.wikidata.org/wiki/Q4916241
+Q995265,Bryn Mawr College,Lower Merion Township,no,1,,https://www.wikidata.org/wiki/Q995265
+Q127163876,Caldwell Gallery Hudson,Hudson,no,1,,https://www.wikidata.org/wiki/Q127163876
+Q2933976,California State Parks,,no,1,,https://www.wikidata.org/wiki/Q2933976
+Q64624131,Canadian War Memorials Fund,,no,1,,https://www.wikidata.org/wiki/Q64624131
+Q5069535,Chamber of Commerce of the State of New York,New York City,no,1,,https://www.wikidata.org/wiki/Q5069535
+Q50771274,Cheney Library,Hoosick Falls,no,1,,https://www.wikidata.org/wiki/Q50771274
+Q62275030,Corcoran Collection (William A. Clark Collection),,no,1,,https://www.wikidata.org/wiki/Q62275030
+Q72702245,"Dedham Historical Society, Maine",Penobscot County,no,1,,https://www.wikidata.org/wiki/Q72702245
+Q496302,Deere & Company,,no,1,,https://www.wikidata.org/wiki/Q496302
+Q5288048,Doe Memorial Library,Berkeley,no,1,usa-ca-unknown-doug-adams-gallery usa-ca-unknown-university-of-california-at-berkeley-art-museum,https://www.wikidata.org/wiki/Q5288048
+Q5445553,Ferré Foundation,,no,1,,https://www.wikidata.org/wiki/Q5445553
+Q3073214,Flag House & Star-Spangled Banner Museum,Maryland,no,1,usa-md-unknown-reginald-f-lewis-museum-of-maryland-african-american-history,https://www.wikidata.org/wiki/Q3073214
+Q57657856,Friends of American Art Collection,Chicago,no,1,,https://www.wikidata.org/wiki/Q57657856
+Q2748031,Gagosian Gallery,"Paris, Rome, Manhattan, Mayfair, Beverly Hills, St Pancras",no,1,,https://www.wikidata.org/wiki/Q2748031
+Q5543334,George Perkins Marsh Boyhood Home,Woodstock,no,1,usa-vt-unknown-woodstock-history-center,https://www.wikidata.org/wiki/Q5543334
+Q432637,George Washington University,Loudoun County,no,1,usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum,https://www.wikidata.org/wiki/Q432637
+Q333886,Georgetown University,"Washington, D.C.",no,1,usa-dc-unknown-tudor-place-historic-house-and-garden,https://www.wikidata.org/wiki/Q333886
+Q63413835,Government of Ontario Art Collection,,no,1,,https://www.wikidata.org/wiki/Q63413835
+Q125415026,Grogan & Company,,no,1,,https://www.wikidata.org/wiki/Q125415026
+Q97323207,H. Shickman Gallery,New York City,no,1,,https://www.wikidata.org/wiki/Q97323207
+Q5646250,Hampton National Historic Site,Baltimore County,no,1,,https://www.wikidata.org/wiki/Q5646250
+Q5676326,Harvard Club of New York,Manhattan,no,1,usa-ny-unknown-paley-center-for-media,https://www.wikidata.org/wiki/Q5676326
+Q378143,Hearst Castle,San Simeon,no,1,,https://www.wikidata.org/wiki/Q378143
+Q5773453,Historic Charleston Foundation,Charleston,no,1,usa-sc-unknown-south-carolina-historical-society-museum usa-sc-charleston-gibbs-museum-of-art,https://www.wikidata.org/wiki/Q5773453
+Q3719374,Houghton Library,Cambridge,no,1,usa-ma-cambridge-harvard-art-museum-the-fogg-busch-reisinger-and-arthur-m-sackler-museums,https://www.wikidata.org/wiki/Q3719374
+Q943853,Hudson River school,,no,1,,https://www.wikidata.org/wiki/Q943853
+Q37156,IBM,,no,1,,https://www.wikidata.org/wiki/Q37156
+Q5983323,Ian Woodner Family Collection,,no,1,,https://www.wikidata.org/wiki/Q5983323
+Q1420342,JSTOR,New York City,no,1,,https://www.wikidata.org/wiki/Q1420342
+Q6238357,John Hay Library,Providence,no,1,usa-ri-unknown-rhode-island-historical-society-john-brown-house-museum usa-ri-unknown-providence-athenaeum usa-ri-providence-risd-museum-of-art,https://www.wikidata.org/wiki/Q6238357
+Q858729,Johns Hopkins School of Medicine,Baltimore,no,1,,https://www.wikidata.org/wiki/Q858729
+Q111359233,Justina M. Barnicke Gallery,,no,1,,https://www.wikidata.org/wiki/Q111359233
+Q24024925,Kleinberger Galleries,,no,1,,https://www.wikidata.org/wiki/Q24024925
+Q1279761,Larz Anderson House,"Washington, D.C.",no,1,usa-dc-unknown-dumbarton-house usa-dc-unknown-phillips-collection usa-dc-unknown-international-arts-and-artists-hillyer-art-space,https://www.wikidata.org/wiki/Q1279761
+Q1809286,Lawrence University,Appleton,no,1,usa-wi-unknown-trout-museum-of-art usa-wi-unknown-history-museum-at-the-castle,https://www.wikidata.org/wiki/Q1809286
+Q28870481,M.S. Rau Antiques,New Orleans,no,1,,https://www.wikidata.org/wiki/Q28870481
+Q568532,MGM Resorts International,,no,1,,https://www.wikidata.org/wiki/Q568532
+Q69477864,Malden Public Library,Malden,no,1,,https://www.wikidata.org/wiki/Q69477864
+Q17109505,Maryland State Archives,Annapolis,no,1,usa-md-annapolis-elizabeth-myers-mitchell-gallery-st-john-s-college,https://www.wikidata.org/wiki/Q17109505
+Q6784286,Massachusetts Historical Society,Boston,no,1,usa-ma-unknown-needham-historical-society usa-ma-unknown-lexington-historical-society usa-ma-boston-museum-of-fine-arts,https://www.wikidata.org/wiki/Q6784286
+Q29441896,Michael Altman Fine Art,New York City,no,1,usa-ny-new-york-frick-collection usa-ny-new-york-asia-society usa-ny-new-york-museum-of-american-illustration,https://www.wikidata.org/wiki/Q29441896
+Q205036,Mount Royal Park,Montreal,no,1,canada-zz-qc-montreal-museum-of-fine-arts,https://www.wikidata.org/wiki/Q205036
+Q38945047,National Archives at College Park,College Park,no,1,,https://www.wikidata.org/wiki/Q38945047
+Q1492249,National Assembly of Quebec,,no,1,,https://www.wikidata.org/wiki/Q1492249
+Q60,New York City,New York,no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-museum-of-chinese-in-america usa-ny-new-york-museum-of-american-finance,https://www.wikidata.org/wiki/Q60
+Q1065206,New York City Hall,Manhattan,no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-museum-of-american-finance usa-ny-unknown-china-institute,https://www.wikidata.org/wiki/Q1065206
+Q219555,New York Public Library,"Manhattan, The Bronx, Staten Island",no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-museum-of-american-finance usa-ny-unknown-china-institute,https://www.wikidata.org/wiki/Q219555
+Q49210,New York University,"New York City, Manhattan",no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-unknown-new-museum usa-ny-new-york-salmagundi-club,https://www.wikidata.org/wiki/Q49210
+Q309331,Ohio State University,Columbus,no,1,usa-oh-columbus-wexner-center-for-the-arts-ohio-state-university,https://www.wikidata.org/wiki/Q309331
+Q2018559,Old Westbury Gardens,Old Westbury,no,1,,https://www.wikidata.org/wiki/Q2018559
+Q18524025,Owen Gallery,,no,1,,https://www.wikidata.org/wiki/Q18524025
+Q475689,Parliament of Canada,,no,1,,https://www.wikidata.org/wiki/Q475689
+Q75073004,Paul Rosenberg & Co.,,no,1,,https://www.wikidata.org/wiki/Q75073004
+Q18621174,Pauline Allen Gill Foundation,,no,1,,https://www.wikidata.org/wiki/Q18621174
+Q142324747,Peabody Art Collection,,no,1,,https://www.wikidata.org/wiki/Q142324747
+Q67164948,Perls Galleries,New York City,no,1,,https://www.wikidata.org/wiki/Q67164948
+Q16975475,Porcellian Club,Cambridge,no,1,usa-ma-cambridge-harvard-art-museum-the-fogg-busch-reisinger-and-arthur-m-sackler-museums,https://www.wikidata.org/wiki/Q16975475
+Q908444,Power Corporation of Canada,,no,1,,https://www.wikidata.org/wiki/Q908444
+Q21578,Princeton University,Princeton,no,1,usa-nj-unknown-princeton-university-art-museum usa-nj-unknown-new-jersey-state-museum,https://www.wikidata.org/wiki/Q21578
+Q105622935,Q105622935,Capitale-Nationale,no,1,,https://www.wikidata.org/wiki/Q105622935
+Q18535263,Questroyal Fine Art,,no,1,,https://www.wikidata.org/wiki/Q18535263
+Q7309853,"Rehs Galleries, Inc.",Manhattan,no,1,usa-ny-unknown-paley-center-for-media usa-ny-new-york-museum-of-american-illustration usa-ny-new-york-museum-of-arts-and-design,https://www.wikidata.org/wiki/Q7309853
+Q2281281,Rhode Island State House,Providence,no,1,usa-ri-providence-risd-museum-of-art usa-ri-unknown-providence-athenaeum,https://www.wikidata.org/wiki/Q2281281
+Q126936807,Riverdale Drapery Fabrics,New York City,no,1,,https://www.wikidata.org/wiki/Q126936807
+Q7354692,Rock Springs High School,Wyoming,no,1,,https://www.wikidata.org/wiki/Q7354692
+Q62274660,Rosenwald Collection,,no,1,,https://www.wikidata.org/wiki/Q62274660
+Q125999011,Ross L. Peacock Madison Avenue Gallery,New York City,no,1,,https://www.wikidata.org/wiki/Q125999011
+Q72024491,Roy Lichtenstein Foundation,,no,1,,https://www.wikidata.org/wiki/Q72024491
+Q1726892,Russell Sage College,New York,no,1,,https://www.wikidata.org/wiki/Q1726892
+Q499451,Rutgers University,New Jersey,no,1,usa-nj-new-brunswick-zimmerli-art-museum,https://www.wikidata.org/wiki/Q499451
+Q130298711,Saks Galleries,Denver,no,1,usa-co-unknown-denver-art-museum,https://www.wikidata.org/wiki/Q130298711
+Q30272990,Samuel H. Kress Foundation,New York City,no,1,usa-ny-new-york-asia-society usa-ny-new-york-solomon-r-guggenheim-museum usa-ny-new-york-frick-collection,https://www.wikidata.org/wiki/Q30272990
+Q115074359,San Francisco Stock Exchange building,San Francisco,no,1,usa-ca-san-francisco-sfmoma usa-ca-unknown-chinese-culture-center-of-san-franisco usa-ca-san-francisco-california-historical-society-museum,https://www.wikidata.org/wiki/Q115074359
+Q53790434,Schaeffer Galleries,,no,1,,https://www.wikidata.org/wiki/Q53790434
+Q608132,Scouting America,,no,1,,https://www.wikidata.org/wiki/Q608132
+Q123476151,Sotheby's New York,New York City,no,1,,https://www.wikidata.org/wiki/Q123476151
+Q7587500,St. Charles Borromeo Seminary,Pennsylvania,no,1,,https://www.wikidata.org/wiki/Q7587500
+Q554511,State Dining Room,"Washington, D.C.",no,1,usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery usa-dc-unknown-corcoran-gallery-of-art usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum,https://www.wikidata.org/wiki/Q554511
+Q1140241,State University of New York,New York,no,1,usa-ny-albany-irish-american-heritage-museum,https://www.wikidata.org/wiki/Q1140241
+Q642271,The Cigna Group,,no,1,,https://www.wikidata.org/wiki/Q642271
+Q7788530,Thomas Cole House,New York,no,1,,https://www.wikidata.org/wiki/Q7788530
+Q1355822,Touro Synagogue,Newport,no,1,usa-ri-unknown-newport-art-museum-art-association,https://www.wikidata.org/wiki/Q1355822
+Q115803026,Turner Microphone Company,,no,1,,https://www.wikidata.org/wiki/Q115803026
+Q7885811,Union League Club of Chicago,Chicago,no,1,usa-il-unknown-art-institute-of-chicago usa-il-columbia-college-museum-of-contemporary-photography usa-il-unknown-american-writers-museum,https://www.wikidata.org/wiki/Q7885811
+Q3549996,Union League Club of New York,New York,no,1,,https://www.wikidata.org/wiki/Q3549996
+Q789915,United States Department of State,,no,1,usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum usa-dc-unknown-corcoran-gallery-of-art usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery,https://www.wikidata.org/wiki/Q789915
+Q66096,United States Senate,,no,1,,https://www.wikidata.org/wiki/Q66096
+Q3050859,United Way,,no,1,,https://www.wikidata.org/wiki/Q3050859
+Q3275637,University of Central Oklahoma,Edmond,no,1,,https://www.wikidata.org/wiki/Q3275637
+Q519427,University of Denver,Denver,no,1,,https://www.wikidata.org/wiki/Q519427
+Q238101,University of Minnesota,"Saint Paul, Minneapolis, Falcon Heights",no,1,usa-mn-minneapolis-weisman-art-museum,https://www.wikidata.org/wiki/Q238101
+Q625103,University of Missouri–St. Louis,"Missouri, St. Louis County, Normandy, Bellerive Acres, Bel-Nor, Cool Valley",no,1,usa-mo-unknown-saint-louis-art-museum,https://www.wikidata.org/wiki/Q625103
+Q2092214,University of North Carolina Wilmington,Wilmington,no,1,,https://www.wikidata.org/wiki/Q2092214
+Q149990,University of Rochester,Rochester,no,1,,https://www.wikidata.org/wiki/Q149990
+Q4614,University of Southern California,Los Angeles,no,1,,https://www.wikidata.org/wiki/Q4614
+Q967165,University of York,"Heslington, York",no,1,,https://www.wikidata.org/wiki/Q967165
+Q7971902,Washington Hebrew Congregation,"Washington, D.C.",no,1,usa-dc-unknown-american-university-museum,https://www.wikidata.org/wiki/Q7971902
+Q1785291,Washington and Lee University,Lexington,no,1,usa-va-unknown-george-c-marshall-museum,https://www.wikidata.org/wiki/Q1785291
+Q126391391,White House Foods,,no,1,,https://www.wikidata.org/wiki/Q126391391
+Q127272907,Winston Art Group,,no,1,,https://www.wikidata.org/wiki/Q127272907
+Q2583293,Yale University Library,New Haven,no,1,usa-ct-unknown-yale-university-art-gallery usa-ct-unknown-yale-center-for-british-art usa-ct-unknown-yale-peabody-museum-of-natural-history,https://www.wikidata.org/wiki/Q2583293
+Q126310740,public art of Syracuse University,Syracuse,no,1,,https://www.wikidata.org/wiki/Q126310740
