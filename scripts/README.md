@@ -18,6 +18,16 @@ Builds a structured CSV of every museum listed in `.documentation/history/_sourc
 python scripts/build-museum-list-csv-from-narm.py
 ```
 
+### builders/build-location-data.py
+Finds free replacements (OpenStreetMap, Wikidata, IMLS) for the Google positions, addresses, phone numbers and hours.
+Writes `reports/locations/`; it does not change any museum. See [its guide](../reports/locations/README.md).
+
+**Usage:**
+```bash
+python scripts/builders/build-location-data.py             # uses the downloads in data/cache/free-sources
+python scripts/builders/build-location-data.py --refresh   # downloads the sources again (about 45 MB)
+```
+
 ### build-walker-reciprocal-csv.py
 Builds a structured CSV of every museum listed in `data/index/walker-reciprocal.html`.
 
