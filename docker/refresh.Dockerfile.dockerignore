@@ -1,3 +1,4 @@
 *
 !scripts/requirements.txt
 !docker/refresh_worker.py
+!docker/refresh_dashboard.py
