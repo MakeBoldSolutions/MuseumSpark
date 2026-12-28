@@ -1,7 +1,7 @@
 {
   "state": "Oregon",
   "state_code": "OR",
-  "last_updated": "2026-01-17T23:05:41Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-or-unknown-albany-regional-museum",
@@ -1887,20 +1887,22 @@
       "museum_id": "usa-or-corvallis-arts-center",
       "country": "USA",
       "state_province": "Oregon",
-      "city": "Newport",
+      "city": "Corvallis",
       "museum_name": "Arts Center",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Arts Center",
+        "Corvallis Arts Center"
+      ],
       "website": "http://theartscenter.net/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "777 NW Beach Dr, Newport, OR 97365, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "700 SW Madison Ave, Corvallis, OR 97333, USA",
       "address_line2": null,
-      "postal_code": "97365",
-      "latitude": 44.6387137,
-      "longitude": -124.0620179,
-      "place_id": "ChIJEYcPOMzXwVQRq8FbR3vKiLM",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "97333",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "primary_domain": "Art",
       "topics": null,
@@ -1932,8 +1934,7 @@
         "openstreetmap",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
-        "google_places_api"
+        "museum_planner_spreadsheet"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Corvallis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
@@ -1972,76 +1973,7 @@
       "collection_based_pas": 1,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "phone": "(541) 265-6540",
-      "website_google": "https://coastarts.org/visual-arts-center/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 4:00 PM",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: 12:00 – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 67
+      "phone": "5417541551"
     },
     {
       "museum_id": "usa-or-eugene-jordan-schnitzer-museum-of-art-university-of-oregon",
@@ -2468,5 +2400,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }

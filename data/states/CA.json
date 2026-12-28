@@ -1,7 +1,7 @@
 {
   "state": "California",
   "state_code": "CA",
-  "last_updated": "2026-12-28T18:45:00Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ca-los-angeles-lacma",
@@ -19266,26 +19266,28 @@
       "museum_id": "usa-ca-long-beach-university-art-museum",
       "country": "USA",
       "state_province": "California",
-      "city": "Orange",
-      "museum_name": "University Art Museum",
-      "alternate_names": null,
+      "city": "Long Beach",
+      "museum_name": "Carolyn Campagna Kleefeld Contemporary Art Museum",
+      "alternate_names": [
+        "University Art Museum",
+        "Kleefeld Contemporary"
+      ],
       "website": "http://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "167 N Atchison St, Orange, CA 92866, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1250 Bellflower Blvd, Long Beach, CA 90840, USA",
       "address_line2": null,
-      "postal_code": "92866",
-      "latitude": 33.7889918,
-      "longitude": -117.8565962,
-      "place_id": "ChIJAyVZcN7Z3IARobA3OnHN3xA",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "90840",
+      "latitude": 33.78345,
+      "longitude": -118.114658,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "primary_domain": "Art",
       "topics": null,
       "audience_focus": null,
-      "open_hours_url": "http://www.csulb.edu/admissions",
-      "tickets_url": "http://www.csulb.edu/admissions",
+      "open_hours_url": null,
+      "tickets_url": null,
       "reservation_required": null,
       "accessibility_url": "http://www.csulb.edu/information-technology/accessible-technology/accessibility-statement",
       "reputation": 0,
@@ -19311,7 +19313,6 @@
         "official_website",
         "http://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -19339,76 +19340,7 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "phone": "(714) 516-5880",
-      "website_google": "http://www.hilbertmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 539,
+      "phone": "5629855761",
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -25048,5 +24980,5 @@
       "google_reviews_count": 157
     }
   ],
-  "updated_at": "2026-12-28T18:45:00Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }

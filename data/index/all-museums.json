@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:30:46Z",
+  "generated_at": "2026-12-28T18:35:09Z",
   "total_museums": 1263,
   "museums": [
     {
@@ -10613,7 +10613,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -14576,7 +14576,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -22710,7 +22710,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -22864,7 +22864,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -22984,32 +22984,34 @@
       "museum_id": "usa-ca-long-beach-university-art-museum",
       "country": "USA",
       "state_province": "California",
-      "city": "Orange",
-      "museum_name": "University Art Museum",
-      "alternate_names": null,
+      "city": "Long Beach",
+      "museum_name": "Carolyn Campagna Kleefeld Contemporary Art Museum",
+      "alternate_names": [
+        "University Art Museum",
+        "Kleefeld Contemporary"
+      ],
       "website": "http://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "167 N Atchison St, Orange, CA 92866, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1250 Bellflower Blvd, Long Beach, CA 90840, USA",
       "address_line2": null,
-      "postal_code": "92866",
-      "latitude": 33.7889918,
-      "longitude": -117.8565962,
-      "place_id": "ChIJAyVZcN7Z3IARobA3OnHN3xA",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "90840",
+      "latitude": 33.78345,
+      "longitude": -118.114658,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "topics": null,
       "audience_focus": null,
-      "open_hours_url": "http://www.csulb.edu/admissions",
-      "tickets_url": "http://www.csulb.edu/admissions",
+      "open_hours_url": null,
+      "tickets_url": null,
       "reservation_required": null,
       "accessibility_url": "http://www.csulb.edu/information-technology/accessible-technology/accessibility-statement",
       "reputation": 0,
       "collection_tier": 0,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 0,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -23024,7 +23026,6 @@
         "official_website",
         "http://www.csulb.edu/carolyn-campagna-kleefeld-contemporary-art-museum",
         "museums_csv",
-        "google_places_api",
         "llm_scoring",
         "museum_planner_spreadsheet"
       ],
@@ -23052,76 +23053,7 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "phone": "(714) 516-5880",
-      "website_google": "http://www.hilbertmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 539,
+      "phone": "5629855761",
       "primary_art_focus": "Modern/Contemporary",
       "primary_domain": "Art",
       "time_needed": "Half day",
@@ -76845,20 +76777,22 @@
       "museum_id": "usa-ma-lenox-mount",
       "country": "USA",
       "state_province": "Massachusetts",
-      "city": "Princeton",
+      "city": "Lenox",
       "museum_name": "Mount",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Mount",
+        "The Mount, Edith Wharton’s Home"
+      ],
       "website": "http://www.edithwharton.org/",
       "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "345 Mountain Rd, Princeton, MA 01541, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "2 Plunkett St, Lenox, MA 01240, USA",
       "address_line2": null,
-      "postal_code": "01541",
-      "latitude": 42.4916067,
-      "longitude": -71.8797161,
-      "place_id": "ChIJwWdFQDnj44kRoH87s2TJYag",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "01240",
+      "latitude": 42.33398,
+      "longitude": -73.27898,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "topics": null,
       "audience_focus": null,
@@ -76884,8 +76818,7 @@
         "walker_reciprocal",
         "openstreetmap",
         "official_website",
-        "http://www.edithwharton.org",
-        "google_places_api"
+        "http://www.edithwharton.org"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Lenox; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",
@@ -76906,96 +76839,7 @@
       "content_generated_at": "2026-01-25T02:20:29Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(978) 464-2987",
-      "website_google": "https://www.mass.gov/locations/wachusett-mountain-state-reservation",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2130"
-            },
-            "open": {
-              "day": 0,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2130"
-            },
-            "open": {
-              "day": 1,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2130"
-            },
-            "open": {
-              "day": 2,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2130"
-            },
-            "open": {
-              "day": 3,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2130"
-            },
-            "open": {
-              "day": 4,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2130"
-            },
-            "open": {
-              "day": 5,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2130"
-            },
-            "open": {
-              "day": 6,
-              "time": "0630"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 6:30 AM – 9:30 PM",
-          "Tuesday: 6:30 AM – 9:30 PM",
-          "Wednesday: 6:30 AM – 9:30 PM",
-          "Thursday: 6:30 AM – 9:30 PM",
-          "Friday: 6:30 AM – 9:30 PM",
-          "Saturday: 6:30 AM – 9:30 PM",
-          "Sunday: 6:30 AM – 9:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4229,
+      "phone": "4135515111",
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -89610,7 +89454,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -90291,7 +90135,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -90447,7 +90291,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -91106,20 +90950,22 @@
       "museum_id": "usa-mo-st-louis-field-house",
       "country": "USA",
       "state_province": "Missouri",
-      "city": "Springfield",
+      "city": "St. Louis",
       "museum_name": "Field House",
-      "alternate_names": null,
-      "website": "http://eugenefieldhouse.org/",
+      "alternate_names": [
+        "Field House Museum",
+        "Eugene Field House"
+      ],
+      "website": "https://fieldhousemuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "2235 W Kingsley St, Springfield, MO 65807, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "634 S Broadway, St. Louis, MO 63102, USA",
       "address_line2": null,
-      "postal_code": "65807",
-      "latitude": 37.14202,
-      "longitude": -93.3240349,
-      "place_id": "ChIJue_QODxkz4cRrLFw6rnuUGM",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "63102",
+      "latitude": 38.62047,
+      "longitude": -90.19185,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "General Museum",
       "topics": null,
       "audience_focus": null,
@@ -91131,7 +90977,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -91144,8 +90990,7 @@
       "data_sources": [
         "walker_reciprocal",
         "openstreetmap",
-        "museums_csv",
-        "google_places_api"
+        "museums_csv"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for St. Louis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt",
@@ -91153,24 +90998,19 @@
       "updated_at": "2026-03-14T19:58:12Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
-      "phone": "(417) 874-2500",
+      "phone": "3144214689",
       "is_scoreable": false,
-      "content_summary": "The **World Chess Hall of Fame** in St. Louis is a must-visit destination for chess enthusiasts and casual visitors alike. Celebrating the game and its cultural impact through art and exhibits, it offers a unique blend of creativity, strategy, and entertainment that captivates all age groups.",
-      "content_description": "**World Chess Hall of Fame** is not just a museum; it's a vibrant celebration of chess in its many forms. Located in the heart of St. Louis, this remarkable venue marries the art of chess with cultural exhibits, making it a fascinating stop whether you're an avid player or a curious visitor. The museum features changing exhibitions that highlight the rich history of chess, showcasing artistic interpretations of the game alongside rare artifacts and memorabilia from some of the greatest players in history. Here, visitors can explore the intricate connections between chess and art, science, and music through thoughtfully curated displays. Each exhibit offers insights into how chess has shaped creativity and inspired innovation across various disciplines.  \n\nThe architecture of the museum itself is a nod to the sophistication of the game. Spacious galleries are interspersed with intimate settings for events, workshops, and special programs, encouraging social interaction among fellow chess fans. The Hall of Fame honors legendary players, commemorating their contributions to the sport and preserving the legacy of chess through interactive and immersive experiences. Furthermore, the incorporation of artistic endeavors, such as chess-inspired murals and installations, ensures that each visit is unique and engaging. For anyone seeking to deepen their appreciation of chess, or simply enjoy a creative and thought-provoking experience, the **World Chess Hall of Fame** is a definitive destination in the vibrant city of St. Louis.",
+      "content_summary": "The Field House Museum in downtown St. Louis is the historic home of Eugene Field, the “Children’s Poet”, and his father Roswell Field, an attorney on the Dred Scott case.",
+      "content_description": "The **Field House Museum** opened in 1936 as the first historic house museum in St. Louis. Guided tours of the house tell the story of Eugene Field, known as the “Children’s Poet”, and of his father, Roswell Field, an attorney on the Dred Scott case.\n\nThe museum also has rotating exhibits, the Eugene Field Library and a gift shop. Check its website for opening days before you visit.",
       "content_highlights": [
-        "Interactive exhibits celebrating chess history and culture",
-        "Multimedia displays featuring iconic chess games",
-        "Art installations inspired by the game of chess",
-        "The prestigious Chess Hall of Fame honoring legendary players",
-        "Special events, workshops, and tournaments for all ages"
+        "Guided tours of a 19th-century St. Louis home",
+        "The story of Eugene Field, the “Children’s Poet”",
+        "Roswell Field’s part in the Dred Scott case",
+        "Rotating exhibits and the Eugene Field Library"
       ],
-      "content_generated_at": "2026-01-25T02:35:59Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://parkboard.org/fieldhouse",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.4,
-      "google_reviews_count": 422,
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -91207,7 +91047,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -91366,7 +91206,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 3,
+      "nearby_museum_count": 4,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -102838,7 +102678,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -103067,7 +102907,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -104177,7 +104017,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105131,20 +104971,22 @@
       "museum_id": "usa-nm-san-antonio-el-comino-real-historic-trail-site",
       "country": "USA",
       "state_province": "New Mexico",
-      "city": "Santa Fe",
-      "museum_name": "El Comino Real Historic Trail Site",
-      "alternate_names": null,
+      "city": "San Antonio",
+      "museum_name": "El Camino Real Historic Trail Site",
+      "alternate_names": [
+        "El Comino Real Historic Trail Site",
+        "El Camino Real International Heritage Center"
+      ],
       "website": "http://www.nmmonuments.org/el-camino-real",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "5683 Agua Fria St, Santa Fe, NM 87507, USA",
+      "status": "closed",
+      "last_updated": "2026-12-28",
+      "street_address": "300 E County Rd 1598, San Antonio, NM 87832, USA",
       "address_line2": null,
-      "postal_code": "87507",
-      "latitude": 35.6401882,
-      "longitude": -106.0513845,
-      "place_id": "ChIJ66OiMZBbGIcRlrGq_WSPD3s",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "87832",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "topics": null,
       "audience_focus": null,
@@ -105156,7 +104998,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105169,119 +105011,24 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "http://www.nmmonuments.org/el-camino-real",
-        "google_places_api"
+        "http://www.nmmonuments.org/el-camino-real"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=1 for San Antonio; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: Page not found (404) at http://www.nmmonuments.org/el-camino-real; Inferred primary_domain=History from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T19:59:36Z",
       "notes": null,
-      "city_tier": 1,
+      "city_tier": 3,
       "is_scoreable": false,
-      "content_summary": "El Comino Real Historic Trail Site in San Antonio offers a captivating journey through history, showcasing the cultural significance of the famed Royal Road. With a blend of scenic views and rich stories, it's an essential stop for anyone eager to delve into the heritage of the region and its role in shaping Texas.",
-      "content_description": "**El Comino Real Historic Trail Site** invites visitors to embark on a remarkable journey along the storied paths of one of Texas's most important historical routes. This site commemorates the Royal Road, which played a crucial role in the early trade and communication between Mexico and the burgeoning settlements of Texas. As you walk along the scenic trails, you will have the opportunity to reflect on the rich tapestry of cultures that influenced the area—from Native American tribes to Spanish explorers and beyond. Each step tells a story of connection and transformation, making it an invaluable experience for history buffs and casual visitors alike.  \n\nExplore the surrounding landscapes that once served as vital corridors for travelers and traders. The site is designed to provide insights through interpretative signs, which paint a vivid picture of this region’s past. As you take in the serene environment, you'll appreciate the beauty of the natural surroundings, offering a moment of reflection amidst history. While there are no extensive collections like those found in larger museums, **El Comino Real** compensates with the authenticity of its experience and its unparalleled context in Texas's heritage. The site serves as a gateway to understanding the foundational aspects of both the native and colonial influences that shaped this diverse state. Whether you're on a leisurely stroll or a purposeful exploration, expect to leave the site enriched with knowledge and a deeper appreciation for Texas’s historical significance.",
-      "content_highlights": [
-        "Scenic walking trails along the historic route",
-        "Rich historical background of trade and communication",
-        "Interpretative signs detailing the site's significance",
-        "Connection point between diverse cultures",
-        "Serene natural surroundings perfect for reflection"
-      ],
-      "content_generated_at": "2026-01-25T02:52:55Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://santafenm.gov/public-works/parks-and-open-space/parks/city-parks-list-alphabetical",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2200"
-            },
-            "open": {
-              "day": 0,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2200"
-            },
-            "open": {
-              "day": 1,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2200"
-            },
-            "open": {
-              "day": 2,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2200"
-            },
-            "open": {
-              "day": 3,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2200"
-            },
-            "open": {
-              "day": 4,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2200"
-            },
-            "open": {
-              "day": 5,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2200"
-            },
-            "open": {
-              "day": 6,
-              "time": "0600"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 6:00 AM – 10:00 PM",
-          "Tuesday: 6:00 AM – 10:00 PM",
-          "Wednesday: 6:00 AM – 10:00 PM",
-          "Thursday: 6:00 AM – 10:00 PM",
-          "Friday: 6:00 AM – 10:00 PM",
-          "Saturday: 6:00 AM – 10:00 PM",
-          "Sunday: 6:00 AM – 10:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 29,
+      "content_summary": "Permanently closed. This New Mexico state historic site near San Antonio told the story of El Camino Real de Tierra Adentro, the historic road between Mexico City and northern New Mexico.",
+      "content_description": "**This site is permanently closed.** It was a New Mexico state heritage center near San Antonio, New Mexico, about El Camino Real de Tierra Adentro, the historic road between Mexico City and northern New Mexico.\n\nThe route itself is now a National Historic Trail with other places to visit along it.",
+      "content_highlights": [],
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
+      "phone": null,
       "primary_domain": "History",
-      "time_needed": "Half day",
+      "time_needed": null,
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
       "historical_context_score": null,
@@ -105316,7 +105063,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105479,7 +105226,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105650,7 +105397,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105802,7 +105549,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -105955,7 +105702,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -106096,7 +105843,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 9,
+      "nearby_museum_count": 8,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -127538,7 +127285,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -128385,20 +128132,22 @@
       "museum_id": "usa-or-corvallis-arts-center",
       "country": "USA",
       "state_province": "Oregon",
-      "city": "Newport",
+      "city": "Corvallis",
       "museum_name": "Arts Center",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Arts Center",
+        "Corvallis Arts Center"
+      ],
       "website": "http://theartscenter.net/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "777 NW Beach Dr, Newport, OR 97365, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "700 SW Madison Ave, Corvallis, OR 97333, USA",
       "address_line2": null,
-      "postal_code": "97365",
-      "latitude": 44.6387137,
-      "longitude": -124.0620179,
-      "place_id": "ChIJEYcPOMzXwVQRq8FbR3vKiLM",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "97333",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Art Museum",
       "topics": null,
       "audience_focus": null,
@@ -128410,7 +128159,7 @@
       "collection_tier": 3,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 1,
+      "nearby_museum_count": 0,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -128425,8 +128174,7 @@
         "openstreetmap",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
-        "google_places_api"
+        "museum_planner_spreadsheet"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Corvallis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
@@ -128465,76 +128213,7 @@
       "collection_based_pas": 1,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "phone": "(541) 265-6540",
-      "website_google": "https://coastarts.org/visual-arts-center/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 4:00 PM",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: 12:00 – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 67,
+      "phone": "5417541551",
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -129120,7 +128799,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -129635,7 +129314,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -130207,7 +129886,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -130651,7 +130330,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -130829,7 +130508,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -131472,7 +131151,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -131634,7 +131313,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -131796,7 +131475,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132230,7 +131909,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132307,7 +131986,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132457,7 +132136,7 @@
       "collection_tier": 3,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132615,7 +132294,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132667,20 +132346,21 @@
       "museum_id": "usa-pa-unknown-print-center",
       "country": "USA",
       "state_province": "Pennsylvania",
-      "city": "Wichita",
+      "city": "Philadelphia",
       "museum_name": "Print Center",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Print Center"
+      ],
       "website": "http://www.printcenter.org/",
       "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "630 N Pennsylvania Ave, Wichita, KS 67214, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1614 Latimer St, Philadelphia, PA 19103, USA",
       "address_line2": null,
-      "postal_code": "67214",
-      "latitude": 37.6956926,
-      "longitude": -97.3182863,
-      "place_id": "ChIJq4gQOovjuocRScLltosJ0cs",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "19103",
+      "latitude": 39.948111,
+      "longitude": -75.168556,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "topics": null,
       "audience_focus": null,
@@ -132692,7 +132372,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 0,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -132705,15 +132385,14 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "http://www.printcenter.org",
-        "google_places_api"
+        "http://www.printcenter.org"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:02:13Z",
       "notes": null,
-      "city_tier": 3,
+      "city_tier": 1,
       "is_scoreable": false,
       "content_summary": "The Print Center in Philadelphia is a vibrant hub for contemporary prints and works on paper, celebrating the art of printmaking and its evolution. Visitors can immerse themselves in innovative exhibitions and engage with artists who challenge traditional boundaries—making it a must-see destination for art lovers and curiosities alike.",
       "content_description": "**The Print Center** has stood as a bastion of printmaking and works on paper since its founding in 1915, making it one of the oldest nonprofit spaces dedicated to this art form in the United States. Nestled in the heart of Philadelphia, the center emphasizes the dialogue between contemporary art and traditional techniques, displaying exhibitions that showcase bold, innovative works that push the boundaries of printmaking. Its significance lies not only in the art presented, but also in its role as an incubator for new ideas and methods in the print community. Visitors to **The Print Center** can expect to witness the ever-evolving landscape of printmaking, from limited edition prints to experimental practices, providing a unique insight into this multifaceted art form. At any given time, audiences can discover projects that highlight the work of both emerging and established artists, often incorporating interactive elements to engage viewers in the creative process. \n\nThe architectural design of **The Print Center** complements its artistic mission. The intimate gallery spaces allow for up-close interactions with the artwork, fostering a personal connection between the viewer and the piece. The programming includes workshops, lectures, and artist talks, enabling visitors to gain deeper insights into the techniques and concepts behind the artworks on display, as well as the opportunity to engage with artists directly. The sense of community within **The Print Center** fosters an enriching experience, making it not just a museum, but a vibrant space for understanding the significance of print in contemporary culture. Whether you are a seasoned art aficionado or a curious newcomer, a visit to **The Print Center** is sure to leave a lasting impression on your artistic sensibilities.",
@@ -132727,76 +132406,7 @@
       "content_generated_at": "2026-01-25T03:24:39Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(316) 262-2662",
-      "website_google": "http://www.docuplex.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0800"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 8:00 AM – 4:30 PM",
-          "Tuesday: 8:00 AM – 4:30 PM",
-          "Wednesday: 8:00 AM – 4:30 PM",
-          "Thursday: 8:00 AM – 4:30 PM",
-          "Friday: 8:00 AM – 4:30 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 20,
+      "phone": "2157356090",
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -133146,7 +132756,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -133296,7 +132906,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -133758,7 +133368,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -135341,7 +134951,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -135474,7 +135084,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -135617,7 +135227,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -135770,7 +135380,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -135905,7 +135515,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -136026,7 +135636,7 @@
       "collection_tier": 1,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -136165,7 +135775,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -136298,7 +135908,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -136450,7 +136060,7 @@
       "collection_tier": null,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
@@ -136603,7 +136213,7 @@
       "collection_tier": 2,
       "estimated_visit_minutes": null,
       "best_season": null,
-      "nearby_museum_count": 24,
+      "nearby_museum_count": 25,
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,

@@ -5,7 +5,7 @@
   "placeholder": 1205,
   "full_pct": 4.59,
   "missing_overall": {
-    "status": 1049,
+    "status": 1048,
     "collection_tier": 926,
     "reputation": 871,
     "confidence": 871,
@@ -13,7 +13,8 @@
     "notes": 262,
     "museum_type": 51,
     "street_address": 3,
-    "postal_code": 3
+    "postal_code": 3,
+    "time_estimate": 1
   },
   "missing_by_state": {
     "ALABAMA": {
@@ -295,14 +296,15 @@
       "notes": 7
     },
     "NEW MEXICO": {
-      "status": 30,
+      "status": 29,
       "collection_tier": 24,
       "reputation": 23,
       "confidence": 23,
       "notes": 13,
       "primary_domain": 8,
       "street_address": 1,
-      "postal_code": 1
+      "postal_code": 1,
+      "time_estimate": 1
     },
     "NEW YORK": {
       "status": 90,
@@ -803,6 +805,13 @@
         "museum_id": "bermuda-zz-paget-the-masterworks-museum-of-bermuda-art",
         "museum_name": "The Masterworks Museum of Bermuda Art",
         "state_province": "BERMUDA"
+      }
+    ],
+    "time_estimate": [
+      {
+        "museum_id": "usa-nm-san-antonio-el-comino-real-historic-trail-site",
+        "museum_name": "El Camino Real Historic Trail Site",
+        "state_province": "NEW MEXICO"
       }
     ],
     "museum_type": [

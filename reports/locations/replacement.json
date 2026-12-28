@@ -2243,6 +2243,22 @@
    }
   },
   {
+   "museum_id": "usa-ca-long-beach-university-art-museum",
+   "latitude": 33.783424,
+   "longitude": -118.114418,
+   "position_source": "osm",
+   "street_address": "1250 N Bellflower Blvd",
+   "street_address_source": "imls",
+   "postal_code": "90840",
+   "postal_code_source": "imls",
+   "phone": "+1-562-985-5761",
+   "phone_source": "imls",
+   "source_records": {
+    "osm": "way/35568170",
+    "imls": "8409504234"
+   }
+  },
+  {
    "museum_id": "usa-ca-los-angeles-chinese-american-museum",
    "latitude": 34.055714,
    "longitude": -118.239212,
@@ -7258,6 +7274,23 @@
    }
   },
   {
+   "museum_id": "usa-ma-lenox-mount",
+   "latitude": 42.331008,
+   "longitude": -73.282023,
+   "position_source": "osm",
+   "street_address": "2 Plunkett Street",
+   "street_address_source": "osm",
+   "postal_code": "01240",
+   "postal_code_source": "osm",
+   "phone": "+1-413-551-5100",
+   "phone_source": "osm",
+   "opening_hours": "Mo-Su 10:00-17:00",
+   "opening_hours_source": "osm",
+   "source_records": {
+    "osm": "way/213733157"
+   }
+  },
+  {
    "museum_id": "usa-ma-lincoln-decordova-sculpture-park-and-museum",
    "latitude": 42.430142,
    "longitude": -71.311123,
@@ -8583,6 +8616,22 @@
    }
   },
   {
+   "museum_id": "usa-mo-st-louis-field-house",
+   "latitude": 38.620212,
+   "longitude": -90.191906,
+   "position_source": "osm",
+   "street_address": "634 South Broadway",
+   "street_address_source": "osm",
+   "postal_code": "63102",
+   "postal_code_source": "osm",
+   "phone": "+1-314-421-4689",
+   "phone_source": "imls",
+   "source_records": {
+    "osm": "way/1350987738",
+    "imls": "8402900375"
+   }
+  },
+  {
    "museum_id": "usa-mo-st-louis-mildred-lane-kemper-art-museum",
    "latitude": 38.647165,
    "longitude": -90.302656,
@@ -9804,6 +9853,21 @@
    "position_source": "wikidata",
    "source_records": {
     "wikidata": "Q68088639"
+   }
+  },
+  {
+   "museum_id": "usa-nm-san-antonio-el-comino-real-historic-trail-site",
+   "latitude": 33.94024,
+   "longitude": -106.78082,
+   "position_source": "imls",
+   "street_address": "300 East County Road #1598",
+   "street_address_source": "imls",
+   "postal_code": "87832",
+   "postal_code_source": "imls",
+   "phone": "+1-505-854-3600",
+   "phone_source": "imls",
+   "source_records": {
+    "imls": "8403500064"
    }
   },
   {
@@ -12355,6 +12419,17 @@
    "street_address_source": "osm",
    "source_records": {
     "osm": "way/354970510"
+   }
+  },
+  {
+   "museum_id": "usa-pa-unknown-print-center",
+   "latitude": 39.948151,
+   "longitude": -75.168554,
+   "position_source": "osm",
+   "street_address": "1614 Latimer Street",
+   "street_address_source": "osm",
+   "source_records": {
+    "osm": "node/6775400144"
    }
   },
   {

@@ -1,7 +1,7 @@
 {
   "state": "Massachusetts",
   "state_code": "MA",
-  "last_updated": "2026-12-28T18:45:00Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-ma-unknown-arlington-historical-society-museum-jason-russell-house",
@@ -6804,20 +6804,22 @@
       "museum_id": "usa-ma-lenox-mount",
       "country": "USA",
       "state_province": "Massachusetts",
-      "city": "Princeton",
+      "city": "Lenox",
       "museum_name": "Mount",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Mount",
+        "The Mount, Edith Wharton’s Home"
+      ],
       "website": "http://www.edithwharton.org/",
       "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "345 Mountain Rd, Princeton, MA 01541, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "2 Plunkett St, Lenox, MA 01240, USA",
       "address_line2": null,
-      "postal_code": "01541",
-      "latitude": 42.4916067,
-      "longitude": -71.8797161,
-      "place_id": "ChIJwWdFQDnj44kRoH87s2TJYag",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "01240",
+      "latitude": 42.33398,
+      "longitude": -73.27898,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "primary_domain": null,
       "topics": null,
@@ -6848,8 +6850,7 @@
         "walker_reciprocal",
         "openstreetmap",
         "official_website",
-        "http://www.edithwharton.org",
-        "google_places_api"
+        "http://www.edithwharton.org"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Lenox; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage",
@@ -6870,96 +6871,7 @@
       "content_generated_at": "2026-01-25T02:20:29Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(978) 464-2987",
-      "website_google": "https://www.mass.gov/locations/wachusett-mountain-state-reservation",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2130"
-            },
-            "open": {
-              "day": 0,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2130"
-            },
-            "open": {
-              "day": 1,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2130"
-            },
-            "open": {
-              "day": 2,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2130"
-            },
-            "open": {
-              "day": 3,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2130"
-            },
-            "open": {
-              "day": 4,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2130"
-            },
-            "open": {
-              "day": 5,
-              "time": "0630"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2130"
-            },
-            "open": {
-              "day": 6,
-              "time": "0630"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 6:30 AM – 9:30 PM",
-          "Tuesday: 6:30 AM – 9:30 PM",
-          "Wednesday: 6:30 AM – 9:30 PM",
-          "Thursday: 6:30 AM – 9:30 PM",
-          "Friday: 6:30 AM – 9:30 PM",
-          "Saturday: 6:30 AM – 9:30 PM",
-          "Sunday: 6:30 AM – 9:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4229
+      "phone": "4135515111"
     },
     {
       "museum_id": "usa-ma-lincoln-decordova-sculpture-park-and-museum",
@@ -7995,5 +7907,5 @@
       "google_reviews_count": 179
     }
   ],
-  "updated_at": "2026-12-28T18:45:00Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }

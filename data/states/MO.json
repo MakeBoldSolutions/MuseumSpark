@@ -1,7 +1,7 @@
 {
   "state": "Missouri",
   "state_code": "MO",
-  "last_updated": "2026-01-16T20:07:00.643571+00:00Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-mo-unknown-american-passenger-rail-heritage-foundation",
@@ -1721,20 +1721,22 @@
       "museum_id": "usa-mo-st-louis-field-house",
       "country": "USA",
       "state_province": "Missouri",
-      "city": "Springfield",
+      "city": "St. Louis",
       "museum_name": "Field House",
-      "alternate_names": null,
-      "website": "http://eugenefieldhouse.org/",
+      "alternate_names": [
+        "Field House Museum",
+        "Eugene Field House"
+      ],
+      "website": "https://fieldhousemuseum.org/",
       "status": null,
-      "last_updated": "2026-01-16",
-      "street_address": "2235 W Kingsley St, Springfield, MO 65807, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "634 S Broadway, St. Louis, MO 63102, USA",
       "address_line2": null,
-      "postal_code": "65807",
-      "latitude": 37.14202,
-      "longitude": -93.3240349,
-      "place_id": "ChIJue_QODxkz4cRrLFw6rnuUGM",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "63102",
+      "latitude": 38.62047,
+      "longitude": -90.19185,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "General Museum",
       "primary_domain": null,
       "topics": null,
@@ -1764,8 +1766,7 @@
       "data_sources": [
         "walker_reciprocal",
         "openstreetmap",
-        "museums_csv",
-        "google_places_api"
+        "museums_csv"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for St. Louis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt",
@@ -1773,24 +1774,19 @@
       "updated_at": "2026-03-14T19:58:12Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
-      "phone": "(417) 874-2500",
+      "phone": "3144214689",
       "is_scoreable": false,
-      "content_summary": "The **World Chess Hall of Fame** in St. Louis is a must-visit destination for chess enthusiasts and casual visitors alike. Celebrating the game and its cultural impact through art and exhibits, it offers a unique blend of creativity, strategy, and entertainment that captivates all age groups.",
-      "content_description": "**World Chess Hall of Fame** is not just a museum; it's a vibrant celebration of chess in its many forms. Located in the heart of St. Louis, this remarkable venue marries the art of chess with cultural exhibits, making it a fascinating stop whether you're an avid player or a curious visitor. The museum features changing exhibitions that highlight the rich history of chess, showcasing artistic interpretations of the game alongside rare artifacts and memorabilia from some of the greatest players in history. Here, visitors can explore the intricate connections between chess and art, science, and music through thoughtfully curated displays. Each exhibit offers insights into how chess has shaped creativity and inspired innovation across various disciplines.  \n\nThe architecture of the museum itself is a nod to the sophistication of the game. Spacious galleries are interspersed with intimate settings for events, workshops, and special programs, encouraging social interaction among fellow chess fans. The Hall of Fame honors legendary players, commemorating their contributions to the sport and preserving the legacy of chess through interactive and immersive experiences. Furthermore, the incorporation of artistic endeavors, such as chess-inspired murals and installations, ensures that each visit is unique and engaging. For anyone seeking to deepen their appreciation of chess, or simply enjoy a creative and thought-provoking experience, the **World Chess Hall of Fame** is a definitive destination in the vibrant city of St. Louis.",
+      "content_summary": "The Field House Museum in downtown St. Louis is the historic home of Eugene Field, the “Children’s Poet”, and his father Roswell Field, an attorney on the Dred Scott case.",
+      "content_description": "The **Field House Museum** opened in 1936 as the first historic house museum in St. Louis. Guided tours of the house tell the story of Eugene Field, known as the “Children’s Poet”, and of his father, Roswell Field, an attorney on the Dred Scott case.\n\nThe museum also has rotating exhibits, the Eugene Field Library and a gift shop. Check its website for opening days before you visit.",
       "content_highlights": [
-        "Interactive exhibits celebrating chess history and culture",
-        "Multimedia displays featuring iconic chess games",
-        "Art installations inspired by the game of chess",
-        "The prestigious Chess Hall of Fame honoring legendary players",
-        "Special events, workshops, and tournaments for all ages"
+        "Guided tours of a 19th-century St. Louis home",
+        "The story of Eugene Field, the “Children’s Poet”",
+        "Roswell Field’s part in the Dred Scott case",
+        "Rotating exhibits and the Eugene Field Library"
       ],
-      "content_generated_at": "2026-01-25T02:35:59Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://parkboard.org/fieldhouse",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.4,
-      "google_reviews_count": 422
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual"
     },
     {
       "museum_id": "usa-mo-st-louis-mildred-lane-kemper-art-museum",
@@ -2110,5 +2106,5 @@
       "google_reviews_count": 822
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }

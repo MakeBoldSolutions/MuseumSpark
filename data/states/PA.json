@@ -1,7 +1,7 @@
 {
   "state": "Pennsylvania",
   "state_code": "PA",
-  "last_updated": "2026-01-17T23:05:42Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-pa-unknown-adams-county-historical-society",
@@ -3673,20 +3673,21 @@
       "museum_id": "usa-pa-unknown-print-center",
       "country": "USA",
       "state_province": "Pennsylvania",
-      "city": "Wichita",
+      "city": "Philadelphia",
       "museum_name": "Print Center",
-      "alternate_names": null,
+      "alternate_names": [
+        "The Print Center"
+      ],
       "website": "http://www.printcenter.org/",
       "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "630 N Pennsylvania Ave, Wichita, KS 67214, USA",
+      "last_updated": "2026-12-28",
+      "street_address": "1614 Latimer St, Philadelphia, PA 19103, USA",
       "address_line2": null,
-      "postal_code": "67214",
-      "latitude": 37.6956926,
-      "longitude": -97.3182863,
-      "place_id": "ChIJq4gQOovjuocRScLltosJ0cs",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "19103",
+      "latitude": 39.948111,
+      "longitude": -75.168556,
+      "address_source": "official_website",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "primary_domain": null,
       "topics": null,
@@ -3716,15 +3717,14 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "http://www.printcenter.org",
-        "google_places_api"
+        "http://www.printcenter.org"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T20:02:13Z",
       "notes": null,
-      "city_tier": 3,
+      "city_tier": 1,
       "is_scoreable": false,
       "content_summary": "The Print Center in Philadelphia is a vibrant hub for contemporary prints and works on paper, celebrating the art of printmaking and its evolution. Visitors can immerse themselves in innovative exhibitions and engage with artists who challenge traditional boundaries—making it a must-see destination for art lovers and curiosities alike.",
       "content_description": "**The Print Center** has stood as a bastion of printmaking and works on paper since its founding in 1915, making it one of the oldest nonprofit spaces dedicated to this art form in the United States. Nestled in the heart of Philadelphia, the center emphasizes the dialogue between contemporary art and traditional techniques, displaying exhibitions that showcase bold, innovative works that push the boundaries of printmaking. Its significance lies not only in the art presented, but also in its role as an incubator for new ideas and methods in the print community. Visitors to **The Print Center** can expect to witness the ever-evolving landscape of printmaking, from limited edition prints to experimental practices, providing a unique insight into this multifaceted art form. At any given time, audiences can discover projects that highlight the work of both emerging and established artists, often incorporating interactive elements to engage viewers in the creative process. \n\nThe architectural design of **The Print Center** complements its artistic mission. The intimate gallery spaces allow for up-close interactions with the artwork, fostering a personal connection between the viewer and the piece. The programming includes workshops, lectures, and artist talks, enabling visitors to gain deeper insights into the techniques and concepts behind the artworks on display, as well as the opportunity to engage with artists directly. The sense of community within **The Print Center** fosters an enriching experience, making it not just a museum, but a vibrant space for understanding the significance of print in contemporary culture. Whether you are a seasoned art aficionado or a curious newcomer, a visit to **The Print Center** is sure to leave a lasting impression on your artistic sensibilities.",
@@ -3738,76 +3738,7 @@
       "content_generated_at": "2026-01-25T03:24:39Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(316) 262-2662",
-      "website_google": "http://www.docuplex.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0800"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 8:00 AM – 4:30 PM",
-          "Tuesday: 8:00 AM – 4:30 PM",
-          "Wednesday: 8:00 AM – 4:30 PM",
-          "Thursday: 8:00 AM – 4:30 PM",
-          "Friday: 8:00 AM – 4:30 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 20
+      "phone": "2157356090"
     },
     {
       "museum_id": "usa-pa-unknown-reading-public-museum",
@@ -8172,5 +8103,5 @@
       "google_reviews_count": 315
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }

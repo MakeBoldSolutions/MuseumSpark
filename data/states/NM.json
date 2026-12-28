@@ -1,7 +1,7 @@
 {
   "state": "New Mexico",
   "state_code": "NM",
-  "last_updated": "2026-01-17T23:05:40Z",
+  "last_updated": "2026-12-28T19:30:00Z",
   "museums": [
     {
       "museum_id": "usa-nm-unknown-516-arts",
@@ -2958,20 +2958,22 @@
       "museum_id": "usa-nm-san-antonio-el-comino-real-historic-trail-site",
       "country": "USA",
       "state_province": "New Mexico",
-      "city": "Santa Fe",
-      "museum_name": "El Comino Real Historic Trail Site",
-      "alternate_names": null,
+      "city": "San Antonio",
+      "museum_name": "El Camino Real Historic Trail Site",
+      "alternate_names": [
+        "El Comino Real Historic Trail Site",
+        "El Camino Real International Heritage Center"
+      ],
       "website": "http://www.nmmonuments.org/el-camino-real",
-      "status": null,
-      "last_updated": "2026-01-15",
-      "street_address": "5683 Agua Fria St, Santa Fe, NM 87507, USA",
+      "status": "closed",
+      "last_updated": "2026-12-28",
+      "street_address": "300 E County Rd 1598, San Antonio, NM 87832, USA",
       "address_line2": null,
-      "postal_code": "87507",
-      "latitude": 35.6401882,
-      "longitude": -106.0513845,
-      "place_id": "ChIJ66OiMZBbGIcRlrGq_WSPD3s",
-      "address_source": "google_places",
-      "address_last_verified": "2026-03-14",
+      "postal_code": "87832",
+      "latitude": null,
+      "longitude": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-28",
       "museum_type": "Specialty",
       "primary_domain": "History",
       "topics": null,
@@ -2982,7 +2984,7 @@
       "accessibility_url": null,
       "reputation": null,
       "collection_tier": null,
-      "time_needed": "Half day",
+      "time_needed": null,
       "estimated_visit_minutes": null,
       "best_season": null,
       "nearby_museum_count": 0,
@@ -3001,117 +3003,22 @@
       "data_sources": [
         "walker_reciprocal",
         "official_website",
-        "http://www.nmmonuments.org/el-camino-real",
-        "google_places_api"
+        "http://www.nmmonuments.org/el-camino-real"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=1 for San Antonio; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: Page not found (404) at http://www.nmmonuments.org/el-camino-real; Inferred primary_domain=History from name/type",
       "created_at": "2026-01-15",
       "updated_at": "2026-03-14T19:59:36Z",
       "notes": null,
-      "city_tier": 1,
+      "city_tier": 3,
       "is_scoreable": false,
-      "content_summary": "El Comino Real Historic Trail Site in San Antonio offers a captivating journey through history, showcasing the cultural significance of the famed Royal Road. With a blend of scenic views and rich stories, it's an essential stop for anyone eager to delve into the heritage of the region and its role in shaping Texas.",
-      "content_description": "**El Comino Real Historic Trail Site** invites visitors to embark on a remarkable journey along the storied paths of one of Texas's most important historical routes. This site commemorates the Royal Road, which played a crucial role in the early trade and communication between Mexico and the burgeoning settlements of Texas. As you walk along the scenic trails, you will have the opportunity to reflect on the rich tapestry of cultures that influenced the area—from Native American tribes to Spanish explorers and beyond. Each step tells a story of connection and transformation, making it an invaluable experience for history buffs and casual visitors alike.  \n\nExplore the surrounding landscapes that once served as vital corridors for travelers and traders. The site is designed to provide insights through interpretative signs, which paint a vivid picture of this region’s past. As you take in the serene environment, you'll appreciate the beauty of the natural surroundings, offering a moment of reflection amidst history. While there are no extensive collections like those found in larger museums, **El Comino Real** compensates with the authenticity of its experience and its unparalleled context in Texas's heritage. The site serves as a gateway to understanding the foundational aspects of both the native and colonial influences that shaped this diverse state. Whether you're on a leisurely stroll or a purposeful exploration, expect to leave the site enriched with knowledge and a deeper appreciation for Texas’s historical significance.",
-      "content_highlights": [
-        "Scenic walking trails along the historic route",
-        "Rich historical background of trade and communication",
-        "Interpretative signs detailing the site's significance",
-        "Connection point between diverse cultures",
-        "Serene natural surroundings perfect for reflection"
-      ],
-      "content_generated_at": "2026-01-25T02:52:55Z",
-      "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://santafenm.gov/public-works/parks-and-open-space/parks/city-parks-list-alphabetical",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2200"
-            },
-            "open": {
-              "day": 0,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2200"
-            },
-            "open": {
-              "day": 1,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2200"
-            },
-            "open": {
-              "day": 2,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2200"
-            },
-            "open": {
-              "day": 3,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2200"
-            },
-            "open": {
-              "day": 4,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2200"
-            },
-            "open": {
-              "day": 5,
-              "time": "0600"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2200"
-            },
-            "open": {
-              "day": 6,
-              "time": "0600"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 6:00 AM – 10:00 PM",
-          "Tuesday: 6:00 AM – 10:00 PM",
-          "Wednesday: 6:00 AM – 10:00 PM",
-          "Thursday: 6:00 AM – 10:00 PM",
-          "Friday: 6:00 AM – 10:00 PM",
-          "Saturday: 6:00 AM – 10:00 PM",
-          "Sunday: 6:00 AM – 10:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 29
+      "content_summary": "Permanently closed. This New Mexico state historic site near San Antonio told the story of El Camino Real de Tierra Adentro, the historic road between Mexico City and northern New Mexico.",
+      "content_description": "**This site is permanently closed.** It was a New Mexico state heritage center near San Antonio, New Mexico, about El Camino Real de Tierra Adentro, the historic road between Mexico City and northern New Mexico.\n\nThe route itself is now a National Historic Trail with other places to visit along it.",
+      "content_highlights": [],
+      "content_generated_at": "2026-12-28T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual",
+      "phone": null
     },
     {
       "museum_id": "usa-nm-santa-fe-center-for-contemporary-arts",
@@ -4188,5 +4095,5 @@
       "google_reviews_count": 231
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T19:30:00Z"
 }
