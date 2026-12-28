@@ -1701,7 +1701,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 16,
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "As a design-focused museum (product/industrial/graphic/fashion/architectural design), there is no evidence of a permanent Impressionist fine-art painting collection, so Impressionist strength is scored negligible. Design museums commonly emphasize modern and contemporary design objects, suggesting moderate modern/contemporary relevance, but the provided evidence does not document specific permanent holdings; overall collection tier and reputation appear local/small from the limited information g",
@@ -1717,7 +1717,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Georgia' from open data; MRD: computed city_tier=3 for Georgia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(404) 979-6455",
@@ -2885,7 +2885,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 16,
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is dedicated to art and artists of the American South and the provided evidence does not indicate any emphasis on French/European Impressionism, so Impressionist strength is scored negligible. With a sizable permanent collection (5,000+ works) but a regional, thematic focus, it is best characterized as a moderate-tier collection with likely limited Modern/Contemporary depth and a solid-but-not-clearly-documented level of historical interpretive framing.",
@@ -2902,7 +2902,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Augusta; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(706) 724-7501",
@@ -4060,5 +4060,5 @@
       "google_reviews_count": 481
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

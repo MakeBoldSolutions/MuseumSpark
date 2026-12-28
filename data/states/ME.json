@@ -193,7 +193,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "CMCA is described as a contemporary arts institution focused on a year-round program of changing exhibitions, with no evidence of a permanent Impressionist collection (so Impressionist is negligible). Its focus suggests some modern/contemporary strength, but the evidence emphasizes temporary programming rather than permanent holdings, keeping the score modest. Educational programs and talks imply some interpretive context, and its Rockland location points to a primarily local reputation and smal",
@@ -209,7 +209,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Maine' from open data; MRD: computed city_tier=3 for Maine; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(207) 701-5005",
@@ -1033,7 +1033,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 2,
-      "priority_score": 17,
+      "priority_score": 18,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided evidence does not describe the University of Maine Museum of Art’s permanent collection or interpretive approach, so category strengths and historical context cannot be scored from this record. As a university art museum in Bangor with no cited major holdings, it is most consistent with a primarily local reputation and a moderate (not flagship) collection tier by inference.",
@@ -1047,7 +1047,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Bangor; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "is_scoreable": true,
@@ -1818,5 +1818,5 @@
       "google_reviews_count": 184
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

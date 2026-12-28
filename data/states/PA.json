@@ -4990,7 +4990,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 4,
-      "priority_score": 13,
+      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is devoted to American art with a concentration on southwestern Pennsylvania, implying a respectable but not encyclopedic permanent collection (moderate tier) and primarily local/regional stature. No explicit evidence of major Impressionist holdings suggests only minor representation, while the presence of a kinetic sculpture and a modernized facility points to some modern/contemporary content. The emphasis on pioneering regional investigations supports a relatively strong historical/",
@@ -5004,7 +5004,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Pennsylvania' from open data; MRD: computed city_tier=3 for Pennsylvania; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(724) 837-1500",
@@ -5837,7 +5837,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Impressionist",
       "historical_context_score": 1,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided evidence only establishes that Susquehanna Art Museum is a nonprofit art museum in Harrisburg, without details on permanent collection scope or strengths, so Impressionist/Modern-Contemporary and historical-context scores cannot be determined. Based on being a city museum with limited broader signals, it is scored as primarily local in reputation and estimated as a moderate-tier collection absent evidence of flagship holdings.",
@@ -5854,7 +5854,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Harrisburg; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: DNS lookup failed for http://www.sqart.org; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(717) 233-8668",
@@ -7523,7 +7523,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 14,
+      "priority_score": 15,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The collection is strongly regional (Delaware Valley artists) with named holdings leaning toward 19th–early 20th-century American art rather than French Impressionism, so Impressionist strength is negligible. Some 20th-century and later artists (e.g., Nelson Shanks, Barbara Bullock) suggest minor modern/contemporary representation. As a focused regional museum, it likely provides some historical framing for local art history, with a moderate overall collection tier and primarily local reputation",
@@ -7540,7 +7540,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=1 for Philadelphia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "2152487183",
@@ -8103,5 +8103,5 @@
       "google_reviews_count": 315
     }
   ],
-  "updated_at": "2026-12-28T19:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

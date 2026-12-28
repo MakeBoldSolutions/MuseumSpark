@@ -224,8 +224,8 @@
         "reputation": {
           "type": ["integer", "null"],
           "minimum": 0,
-          "maximum": 4,
-          "description": "DEPRECATED: Use reputation_level (string). Legacy integer mapping: 0=International, 1=National, 2=Regional, 3=Supra-Local, 4=Local"
+          "maximum": 3,
+          "description": "DEPRECATED: Use reputation_level (string). Legacy integer mapping: 0=International, 1=National, 2=Regional, 3=Local"
         },
         "collection_level": {
           "type": ["string", "null"],

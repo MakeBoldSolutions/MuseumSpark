@@ -2207,7 +2207,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Impressionist",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The evidence provides no specifics about permanent collection highlights, so Impressionist and Modern/Contemporary strengths are estimated as minor rather than absent. The museum’s setting in a National Register Queen Anne house suggests some historical framing and interpretive potential, but collection scope and broader reputation appear primarily local, implying a small institution.",
@@ -2223,7 +2223,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Manitowoc; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(920) 686-3090",
@@ -2365,7 +2365,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 14,
+      "priority_score": 15,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence indicates a university art museum with a sizable permanent collection (~10,000 works) but limited on-view space, suggesting a moderate overall collection tier. A prominent Keith Haring mural points to at least moderate modern/contemporary representation, but the evidence does not specify Impressionist holdings. As a campus museum in Milwaukee, it appears primarily local in reputation, and no clear evidence is provided about the depth of chronological/historical interpretive framing.",
@@ -2381,7 +2381,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Marquette University; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(414) 288-1669",
@@ -2639,5 +2639,5 @@
       "google_reviews_count": 445
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

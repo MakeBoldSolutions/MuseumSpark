@@ -75,8 +75,8 @@ export type Museum = {
   collection_level?: "Flagship" | "Strong" | "Moderate" | "Small" | null;
 
   // Legacy integer fields (kept for backwards compatibility with existing data)
-  /** @deprecated Use reputation_level. 0=International, 1=National, 2=Regional, 3=Supra-Local, 4=Local */
-  reputation?: 0 | 1 | 2 | 3 | 4 | null;
+  /** @deprecated Use reputation_level. 0=International, 1=National, 2=Regional, 3=Local */
+  reputation?: 0 | 1 | 2 | 3 | null;
   /** @deprecated Use collection_level. 0=Flagship, 1=Strong, 2=Moderate, 3=Small */
   collection_tier?: 0 | 1 | 2 | 3 | null;
 

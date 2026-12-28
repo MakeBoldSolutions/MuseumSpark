@@ -950,7 +950,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 4,
-      "priority_score": 13,
+      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The Wikipedia summary emphasizes European works on paper, 19th-century American painting, and decorative arts, with no explicit Impressionist holdings, suggesting only minor Impressionist representation at most. Contemporary art is explicitly included, but without evidence of major depth, so Modern/Contemporary is rated moderate. As a long-established art museum with educational programs and an associated historic house on campus, it likely provides good historical framing despite being primaril",
@@ -966,7 +966,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'New London' from open data; MRD: computed city_tier=3 for New London; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(860) 443-2545",
@@ -2915,7 +2915,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia states the Aldrich has no permanent collection and is dedicated solely to exhibiting contemporary art, so Impressionism is negligible and collection tier is necessarily small/limited. Despite its contemporary focus, the lack of a permanent collection reduces confidence in scoring collection-based modern/contemporary strength; interpretive context is inferred as moderate given thematic exhibitions but not evidenced for permanent galleries.",
@@ -2932,7 +2932,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Ridgefield; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(203) 438-4519",
@@ -3413,5 +3413,5 @@
       "google_reviews_count": 119
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

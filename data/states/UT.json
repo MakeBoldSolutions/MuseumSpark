@@ -42,7 +42,7 @@
       "modern_contemporary_strength": 4,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 4,
-      "priority_score": 11,
+      "priority_score": 12,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "NEHMA is explicitly focused on modern and contemporary art of the Western United States, with a 5,500-object collection and emphasis on movements like Beat, post-surrealism, and Bay Area Abstract Expressionism, supporting a strong modern/contemporary score. No evidence indicates Impressionist holdings, so Impressionism is scored negligible. As an accredited academic museum with art-historical movement framing, it likely provides good interpretive context; its scope appears regionally focused rat",
@@ -56,7 +56,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(435) 797-0165",
@@ -516,5 +516,5 @@
       "google_reviews_count": 970
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

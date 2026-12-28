@@ -2276,7 +2276,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 16,
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence indicates a university museum focused on Oregon-related art and historical artifacts rather than canonical European movements, so Impressionism is likely negligible and modern/contemporary representation is likely minor. As a museum combining art and historical artifacts, it likely provides some interpretive framing, but the evidence does not confirm strong chronological or comprehensive context. Being a regional university museum in Salem (third-largest in Oregon) suggests local-to-reg",
@@ -2292,7 +2292,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Willamette University; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: Page not found (404) at http://www.willamette.edu/arts/hfma/index.html/visit/index.html#admission; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(503) 370-6855",
@@ -2386,5 +2386,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

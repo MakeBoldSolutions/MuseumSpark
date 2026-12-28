@@ -42,7 +42,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is described as focusing on preservation of art and history related to Glacier National Park and Montana, suggesting a regional, place-based collection rather than strengths in French Impressionism (scored negligible). Modern/contemporary art may appear through Montana and park-related artists but is not indicated as a major focus. Its small-city location and specialized mission imply a primarily local reputation and a small, focused permanent collection, with moderate historical fram",
@@ -58,7 +58,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(406) 755-5268",
@@ -293,7 +293,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 2,
-      "priority_score": 17,
+      "priority_score": 18,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided evidence contains no collection description for Missoula Art Museum (the Wikipedia summary is for the city, not the museum), so Impressionist, Modern/Contemporary, and historical-context scores cannot be determined. Based on it being a city art museum in Missoula, Montana with limited institutional signals (few nearby museums), it is most plausibly a locally oriented institution with a moderate-sized, non-flagship collection.",
@@ -309,7 +309,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Montana' from open data; MRD: computed city_tier=2 for Montana; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(406) 728-0447",
@@ -978,5 +978,5 @@
       "google_reviews_count": 193
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

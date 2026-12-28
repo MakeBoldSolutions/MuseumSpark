@@ -1857,7 +1857,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Impressionist",
       "historical_context_score": 2,
-      "priority_score": 17,
+      "priority_score": 18,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided evidence contains no collection description for the Kalamazoo Institute of Arts, so strengths in Impressionism, Modern/Contemporary art, and historical interpretation cannot be determined. Based on being a city art museum in a mid-sized Michigan community with no nearby-museum signals provided, it is most plausibly a local/regional institution with a moderate-sized collection rather than a flagship one.",
@@ -1871,7 +1871,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Michigan' from open data; MRD: computed city_tier=3 for Michigan; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(269) 349-7775",
@@ -3577,7 +3577,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 2,
-      "priority_score": 17,
+      "priority_score": 18,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "UICA’s name and mission signal a focus on contemporary art rather than 19th-century Impressionism, so Impressionist strength is scored as negligible. As an institute for contemporary arts in Grand Rapids, it likely presents modern/contemporary work but appears to be a smaller, locally oriented organization, suggesting a small collection tier and primarily local reputation; no evidence is provided for strong permanent-collection historical/chronological context.",
@@ -3593,7 +3593,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: no applicable fields to fill; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(616) 454-7000",
@@ -5430,5 +5430,5 @@
       "google_reviews_count": 97
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

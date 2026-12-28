@@ -3424,7 +3424,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 14,
+      "priority_score": 15,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is described as specializing in American art, with no explicit evidence of significant Impressionist holdings, suggesting at most minor representation. The purpose-built contemporary building and broad American-art focus imply a moderate modern/contemporary presence, but not a flagship collection. As a city museum in Roanoke without signals of broader reach, it reads as primarily local with a moderate-sized collection.",
@@ -3441,7 +3441,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Roanoke; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(540) 342-5760",
@@ -3563,7 +3563,7 @@
       "modern_contemporary_strength": 0,
       "primary_art": "Impressionist",
       "historical_context_score": 1,
-      "priority_score": 20,
+      "priority_score": 21,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes Virginia MOCA as a non-collecting contemporary art museum/community art center, so permanent-collection-based strengths (including Modern/Contemporary depth and historical contextualization through collection galleries) cannot be reliably scored. As a local institution best known for an annual art show and rooted in local art associations, its reputation is primarily local and its permanent collection tier is effectively small/nonexistent.",
@@ -3579,7 +3579,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Virginia Beach; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "is_scoreable": true,
@@ -3759,5 +3759,5 @@
       "google_reviews_count": 181
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

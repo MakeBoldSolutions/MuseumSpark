@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Museums with a stored `reputation` of 3 are scored as Local, not Supra-Local. 81 museums are rescored. The schema now limits `reputation` to 0-3.
+
+---
+
 ## [v0.2.0] - 2026-12-28
 
 ### Added

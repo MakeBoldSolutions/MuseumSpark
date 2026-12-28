@@ -1038,7 +1038,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": null,
-      "priority_score": 19,
+      "priority_score": 20,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Based on the museum name, it is focused on contemporary art, implying at least moderate Modern/Contemporary representation, while Impressionism is likely negligible. The provided Wikipedia evidence is not about the museum’s permanent collection (it covers photographer Mark Sink), so collection tier and reputation are estimated as local/small with low confidence and historical context cannot be determined.",
@@ -1054,7 +1054,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: no results; City extraction: found 'Boulder' from open data; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8400800445",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(970) 482-2787",
@@ -2606,5 +2606,5 @@
       "google_reviews_count": 126
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

@@ -2288,7 +2288,7 @@
       "modern_contemporary_strength": 1,
       "primary_art": "Impressionist",
       "historical_context_score": 3,
-      "priority_score": 20,
+      "priority_score": 21,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The described permanent holdings are the Martin D'Arcy Collection (c. 1150–1800: medieval, Renaissance, and Baroque), with no evidence of Impressionist or modern/contemporary works, so both strengths score as negligible. As a university museum with a defined historical span and cross-cultural/faith framing, it likely provides some interpretive context, but evidence for robust chronological narrative is limited. With ~300 objects and a specialized scope, it reads as a small, primarily local insti",
@@ -2304,7 +2304,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=1 for Chicago; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: non-HTML or empty response; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(312) 915-7600",
@@ -4009,5 +4009,5 @@
       "google_reviews_count": 138
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

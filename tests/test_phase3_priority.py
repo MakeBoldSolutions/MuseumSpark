@@ -130,6 +130,13 @@ class TestComputePriorityScore:
         bd = compute_priority_score(m)
         assert bd.can_score is False
 
+    @pytest.mark.parametrize("value, level, penalty", [
+        (0, "International", 0), (1, "National", 0), (2, "Regional", 2), (3, "Local", 4),
+    ])
+    def test_integer_reputation_uses_the_scale_phase_2_writes(self, value, level, penalty):
+        bd = compute_priority_score(minimal_museum(reputation_level=None, reputation=value))
+        assert (bd.reputation_level, bd.reputation_penalty) == (level, penalty)
+
     def test_missing_collection_cannot_score(self):
         m = minimal_museum(collection_level=None)
         m.pop("collection_tier", None)

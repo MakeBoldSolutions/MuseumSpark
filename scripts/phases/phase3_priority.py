@@ -88,13 +88,12 @@ REPUTATION_PENALTY: dict[str, int] = {
     "Local": 4,
 }
 
-# Legacy integer reputation penalty mapping (backwards compat)
+# Legacy integer reputation penalty mapping. Phases 1.75 and 2 write this 0-3 scale, which has no Supra-Local.
 REPUTATION_PENALTY_INT: dict[int, int] = {
     0: 0,  # International
     1: 0,  # National
     2: 2,  # Regional
-    3: 3,  # Supra-Local
-    4: 4,  # Local
+    3: 4,  # Local
 }
 
 # Collection penalty mapping (MRD v3.1.T Section 5)
@@ -216,7 +215,7 @@ def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     # Fall back to legacy integer reputation field
     rep_int = museum.get("reputation")
     if rep_int is not None and rep_int in REPUTATION_PENALTY_INT:
-        label = {0: "International", 1: "National", 2: "Regional", 3: "Supra-Local", 4: "Local"}.get(rep_int)
+        label = {0: "International", 1: "National", 2: "Regional", 3: "Local"}.get(rep_int)
         return label, REPUTATION_PENALTY_INT[rep_int]
 
     return None, None

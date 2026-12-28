@@ -4191,7 +4191,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 16,
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "MoNA is focused on the Northwest School movement, peaking in the mid-20th century, suggesting a moderate strength in modern 20th-century regional art rather than Impressionism. The evidence points to a specialized, local museum in La Conner with a focused scope, implying a small collection tier and primarily local reputation; interpretive depth is not described, so historical context is scored as moderate.",
@@ -4208,7 +4208,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for La Conner; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(360) 466-4446",
@@ -6278,5 +6278,5 @@
       "google_reviews_count": 69
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

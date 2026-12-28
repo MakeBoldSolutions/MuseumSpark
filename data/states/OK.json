@@ -2029,7 +2029,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Impressionist",
       "historical_context_score": 4,
-      "priority_score": 15,
+      "priority_score": 16,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum describes an encyclopedic collection of 3,500 works spanning 8,000 years and many world cultures, which supports a solid historical/educational framing, though specific interpretive depth is not detailed. No specific evidence is given for notable Impressionist or Modern/Contemporary holdings, so these are scored as minor representation. Its location and signals suggest primarily local reputation, while the broad but likely not deeply concentrated collection supports a moderate collect",
@@ -2045,7 +2045,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Shawnee; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(405) 878-5300",
@@ -2370,5 +2370,5 @@
       "primary_art_focus": "Modern/Contemporary"
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

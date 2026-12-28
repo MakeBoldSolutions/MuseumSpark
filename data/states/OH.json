@@ -2796,7 +2796,7 @@
       "modern_contemporary_strength": 4,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 2,
-      "priority_score": 15,
+      "priority_score": 16,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Based on the museum name and type, it is likely focused on contemporary art, supporting a strong modern/contemporary score, but no direct evidence is provided about a permanent collection. No evidence is given for Impressionist holdings or for the quality of historical/interpretive context. As a contemporary venue in Dayton with no indicated national profile, reputation and collection tier are scored as local/small.",
@@ -2812,7 +2812,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(937) 224-3822",
@@ -5375,5 +5375,5 @@
       "google_reviews_count": 432
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }

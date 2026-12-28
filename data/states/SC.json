@@ -1308,7 +1308,7 @@
       "modern_contemporary_strength": 2,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The Halsey Institute is explicitly described as a contemporary art institute and is non-collecting, so it has no permanent Impressionist holdings and only limited basis for scoring modern/contemporary strength in a collection sense. Its educational programs (publishing, lectures, reference library, outreach) suggest some capacity for interpretive context, though not tied to permanent collection galleries. As a university-affiliated, local Charleston institute without a collection, it rates as lo",
@@ -1325,7 +1325,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Charleston; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(843) 953-4422",
@@ -1609,7 +1609,7 @@
       "modern_contemporary_strength": 1,
       "primary_art": "Impressionist",
       "historical_context_score": 3,
-      "priority_score": 18,
+      "priority_score": 19,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum focuses on sacred art and mainly European Old Master paintings, with additional icons and ancient artifacts, implying little to no Impressionist or Modern/Contemporary emphasis. As a university-based museum in Greenville with a specialized scope, it likely has local reputation and a moderate, focused permanent collection; the mixed historical materials suggest some interpretive context but not necessarily comprehensive chronological coverage.",
@@ -1623,7 +1623,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Greenville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-28T20:33:23Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(864) 770-1331",
@@ -1959,5 +1959,5 @@
       "google_reviews_count": 640
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-28T20:33:23Z"
 }
