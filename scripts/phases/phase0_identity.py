@@ -103,7 +103,6 @@ class IdentityResult:
     opening_hours: Optional[dict] = None  # Structured hours + open_now
     rating: Optional[float] = None  # Google rating (1.0-5.0)
     user_ratings_total: Optional[int] = None  # Number of reviews
-    reviews: Optional[list[dict]] = None  # Up to 5 most helpful reviews
     
     error: Optional[str] = None
     source: str = "google_places"
@@ -145,8 +144,6 @@ class IdentityResult:
             patch["google_rating"] = self.rating
         if self.user_ratings_total is not None:
             patch["google_reviews_count"] = self.user_ratings_total
-        if self.reviews:
-            patch["google_reviews"] = self.reviews
 
         return patch
 
@@ -272,7 +269,6 @@ def resolve_identity_google_places(
                 opening_hours=cached.get("opening_hours"),
                 rating=cached.get("rating"),
                 user_ratings_total=cached.get("user_ratings_total"),
-                reviews=cached.get("reviews"),
                 error=cached.get("error"),
                 source=cached.get("source", "google_places"),
                 resolved_at=cached.get("resolved_at"),
@@ -336,7 +332,7 @@ def resolve_identity_google_places(
                 "opening_hours",            # Structured hours + open_now
                 "rating",                   # Google rating (1-5)
                 "user_ratings_total",       # Number of reviews
-                "reviews",                  # Up to 5 most helpful reviews
+                # Not "reviews": they hold personal data and may not be stored or republished.
             ]
         )
 
@@ -414,9 +410,6 @@ def resolve_identity_google_places(
             result.user_ratings_total = detail_result["user_ratings_total"]
             result.notes.append(f"Total reviews: {result.user_ratings_total}")
         
-        if detail_result.get("reviews"):
-            result.reviews = detail_result["reviews"]
-            result.notes.append(f"Fetched {len(result.reviews)} top reviews")
 
         # Success!
         result.success = True

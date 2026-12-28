@@ -142,69 +142,7 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 70,
-      "google_reviews": [
-        {
-          "author_name": "Carol H",
-          "author_url": "https://www.google.com/maps/contrib/112089377482868959224/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK_8lvAFV-0E5MLMAA9rIlMl2VnTSLauR9RHaiGCEmshCpIJQ=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "10 months ago",
-          "text": "I was visiting a friend in Independence and she took me to visit the Historical Museum & Art Center.  What a delightful experience!\nThe museum is housed in the original town post office; it's a grand old building which has been lovingly preserved, and most of the architectural details are still present.  The main level is primarily an open gallery (which, on the day of our visit, was being prepared for a High Tea fundraiser the next afternoon; it was a treat to see all the lovely place settings at the tables!) with smaller galleries surrounding it (we weren't able to view most of these due to the preparations).  Upstairs are three rooms furnished in the period as, respectively, an upper-class home's dining room; a barber shop; and a shoe shine booth.  The basement is creatively partitioned into roughly twenty \"rooms\" of exhibit spaces, filled with everything from a 1869 log cabin to a general store, a blacksmith's shop, a school room, and other similar reconstructions from Independence's history.  It was fascinating to learn about some of the famous people from Independence, and some of the interesting events that happened there (like the first night game in organized baseball, back in 1930).\nMany thanks to Theresa, our volunteer guide, who was SO welcoming and hospitable and spent some time chatting with us after our tour had finished.  All of the volunteers are so dedicated, and the museum is the showpiece of their devoted work.  Thank you for such a lovely afternoon!",
-          "time": 1746066088,
-          "translated": false
-        },
-        {
-          "author_name": "Wesley Lawrence",
-          "author_url": "https://www.google.com/maps/contrib/116765948226012797993/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUOYWpPhoA6kL_Jqibzcs1y8pxNbRGe84QrY9L0Zmj5cys7CTNd=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Love this place! Came here almost yearly on school field trip, now 20 years later it's still much as I remember it! A must visit if you're in Independence",
-          "time": 1729786004,
-          "translated": false
-        },
-        {
-          "author_name": "Angel Underwood",
-          "author_url": "https://www.google.com/maps/contrib/104570990964425964220/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLwCrA8VbzENmr7thcDrNQNGyVUWtRga3YLLlRyIx092gkyww=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "4 months ago",
-          "text": "When here on a whim with my grandkids. They had a blast with a scavenger hunt through the museum. Lots of need historical items. I would definitely recommend!!!",
-          "time": 1760833812,
-          "translated": false
-        },
-        {
-          "author_name": "Carleen's Creations",
-          "author_url": "https://www.google.com/maps/contrib/111442481141097429348/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWolDvR1joxNcwmI6tLGgGSP_Z8eUr3gW0cjPSnLc2UzfbXwdrw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Wonderful hidden gem. My 4 year old and I had a great time looking at everything. They have done a great job setting up a fun and education space.",
-          "time": 1736017488,
-          "translated": false
-        },
-        {
-          "author_name": "Julie Jones",
-          "author_url": "https://www.google.com/maps/contrib/104848999258110816074/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVMEEO32ePsBR-QtM5DIzwWomjpwU6P07d08GC7hlFXN-0vy-NXEQ=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "I only stopped briefly to purchase post cards, but the staff were friendly.  I will be back when I have time to tour the building.",
-          "time": 1710793952,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 70
     },
     {
       "museum_id": "usa-ks-unknown-marianna-kistler-beach-museum-of-art",
@@ -334,68 +272,6 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 165,
-      "google_reviews": [
-        {
-          "author_name": "T Baker",
-          "author_url": "https://www.google.com/maps/contrib/111691388726778417502/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI6HujvaxOuThRHEJB3CQiiumV7Jj0W33rrbOeVUTuPnZtRWA=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "3 months ago",
-          "text": "Amazing experience at this wonderful museum! The \"Rural America\" exhibition was everything I had hoped it would be, and the entire museum is filled with\nwell-curated works of art. As I traversed through the space, I thought to myself that there is absolutely something for everyone to enjoy here. Special shout outs to Jett at reception who was friendly, fun and helpful, and especially to curator Liz Seaton, who generously shared her time and wealth of knowledge and experience with me. My deepest appreciation.",
-          "time": 1760211268,
-          "translated": false
-        },
-        {
-          "author_name": "Brittany Pittman",
-          "author_url": "https://www.google.com/maps/contrib/108816449396727625240/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUAb3444z8Ddnx8f0ouylnnoCqqGdYOq5_rLTKCMN0abxihquA=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "10 months ago",
-          "text": "Very cool free thing to do if you're visiting. If I was local I would hang out here all the time. They have permanent and rotating exhibits, lots of seating and some cool installation art. They also had events to go along with the featured exhibit, wish I could have gone to those, but time didn't afford. Walkable from K State campus! Def recommend giving it a walk through to kill an hour or so.",
-          "time": 1741809956,
-          "translated": false
-        },
-        {
-          "author_name": "Meghan",
-          "author_url": "https://www.google.com/maps/contrib/100302567296129297208/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJtDExrOkAxnV0HadI1eaK9Roq89Z4yVzuFSnGnv5gdnDU1uQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "We love the beach museum! My children have done some of the classes but it is always lovely to visit and see their permanent and rotating exhibits.",
-          "time": 1764188508,
-          "translated": false
-        },
-        {
-          "author_name": "Miriam Nordstrom",
-          "author_url": "https://www.google.com/maps/contrib/104940761243796209525/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUE_Kw_dkgv32gipk03Qje5xPbgys0YYj5iawUxqcihwKmmu6Dg=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Wonderful museum.  The staff that we met were all extremely nice and helpful.  The art is professionally displayed",
-          "time": 1713204268,
-          "translated": false
-        },
-        {
-          "author_name": "Aubrey Powell",
-          "author_url": "https://www.google.com/maps/contrib/100875645045779028166/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUQ2MImA9RGTTencoDvpI1TuBj51h5ZHOsLwaQNd5Z89SAg1EX5=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 3,
-          "relative_time_description": "5 months ago",
-          "text": "A little small- but a good free Museum! I think some of there bigger collections were kind of “under construction” so it made it feel like we were there during the off season lol!\nJust something cute to go visit if youve got the time",
-          "time": 1754485452,
-          "translated": false
-        }
-      ],
       "is_scoreable": true,
       "content_summary": "In the heart of Kansas State University, the Marianna Kistler Beach Museum of Art offers an art-lover’s reason to linger in Manhattan: a thoughtfully curated, regionally grounded collection paired with serious exhibitions. Expect strong holdings in works on paper and American art, with frequent shows that connect Kansas and the Great Plains to wider modern and contemporary conversations. It’s an approachable museum with scholarly ambition—ideal for visitors who enjoy discovering artists and stories beyond the coastal canon.",
       "content_description": "**The Marianna Kistler Beach Museum of Art** (often simply “Beach Museum of Art”) is Manhattan’s essential stop for travelers who want to understand the cultural imagination of Kansas and the Great Plains through art. As the art museum of Kansas State University, it balances the intimacy of a regional institution with the curiosity and rigor of an academic museum—bringing in changing exhibitions that make surprising links between local history, **American art**, and contemporary practice.\n\nThe museum’s strengths are especially satisfying for visitors who love close looking: expect compelling presentations of works on paper, prints, and drawings, alongside rotating exhibitions that spotlight artists connected to the region and themes central to the Midwest—land, labor, community, and the shifting meanings of “home.” Shows often frame regional material within broader *modern* and *contemporary* currents, making it a rewarding visit even for seasoned museumgoers seeking fresh narratives rather than greatest-hits galleries.\n\nArchitecturally and experientially, the Beach Museum feels purposefully scaled: **clean, gallery-forward spaces** designed for slow viewing, with clear interpretive materials that suit both specialists and first-time visitors. Plan for a focused, immersive visit—ideal as a standalone cultural outing or as a smart addition to a campus day. For art enthusiasts, the pleasure here is the museum’s ability to make the regional feel consequential, and the familiar landscape newly legible through art.",
@@ -563,68 +439,6 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 87,
-      "google_reviews": [
-        {
-          "author_name": "Amber Starling",
-          "author_url": "https://www.google.com/maps/contrib/106468736301991761251/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVpqGQogUn_4-nzb6r5G2iR71BxySA2frTRRVq28a_s4eFJOffD=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "5 months ago",
-          "text": "Beautiful gallery with very friendly staff. The main gallery wasn't open when we went-- it was between exhibits-- but the gallery of regional artists was. They have an excellent variety of media and styles, with art that is both decorative and functional.",
-          "time": 1758727465,
-          "translated": false
-        },
-        {
-          "author_name": "Norma Aveyard",
-          "author_url": "https://www.google.com/maps/contrib/101954407317684209238/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVcYC32A8HaVR6-RnkzbtXuQzf2nvfNWgazGlj6LWISjJZstDIkVA=s128-c0x00000000-cc-rp-mo-ba8",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "See Misty on Sunday afternoon until 2:00 pm",
-          "time": 1768761809,
-          "translated": false
-        },
-        {
-          "author_name": "Cristen Frazier",
-          "author_url": "https://www.google.com/maps/contrib/112230882256178239497/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWDKqVH_EjSBwNx6oxibOdhbOiQiKXI9yMZK2h5Sv4N2Bxknd5r=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Met a friend in Salina for the weekend as it is halfway between our homes. We walked the downtown and noticed all the amazing murals and sculptures. Then, we stumbled into the Art Center. The young lady who helped us and shared info with us was super knowledgeable. She shared interesting info about the exhibits. She shared about how to vote for the art sculptures we had viethein the downtown area.\n\nThe Muse display was so interesting. Watch the YouTube about it if you get a chance.\n\nThey have local artist in the main entrance area and you can get your art on in the space with provided supplies. There is something for everyone.\n\nIf you find yourself in the area, go and enjoy.",
-          "time": 1732642865,
-          "translated": false
-        },
-        {
-          "author_name": "noor elt",
-          "author_url": "https://www.google.com/maps/contrib/106036653821237589268/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW5Ij2_BFlARFnbujUbGFGinyDd6gOEeDErcV0PJmFb3rHk6cdG=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Nice place to visit in Salina ..love this Art gallery..Charming 😍",
-          "time": 1690242952,
-          "translated": false
-        },
-        {
-          "author_name": "Joanna Kerby",
-          "author_url": "https://www.google.com/maps/contrib/100634310569767439880/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKHYz7RB_aMCx2wvnkX_kq00emH66dFdCSTFqz5fRfRaaztzQ=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "My kiddos were lucky enough to take art lessons with Misty. What a wonderful experience! They learned, created, and had a blast. So thankful for The Art Center!",
-          "time": 1733442550,
-          "translated": false
-        }
-      ],
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -756,68 +570,6 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 1653,
-      "google_reviews": [
-        {
-          "author_name": "Deanna Van Besien-Kozacek",
-          "author_url": "https://www.google.com/maps/contrib/113906185835950528560/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUM3DtaA7f-863RLkrxysbeXTAMcqDy2EYfJp_Ff6Rla08fg8zwtQ=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 4,
-          "relative_time_description": "3 months ago",
-          "text": "A great, cute little museum. Permanent collection had some gems, which was a nice surprise. Please visit, support your local museums!! Don't forget the sculpture garden outside, there were some teally nice pieces.",
-          "time": 1759261790,
-          "translated": false
-        },
-        {
-          "author_name": "Kim MLorell",
-          "author_url": "https://www.google.com/maps/contrib/106469349210100676341/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLzDpUXUgO50vEifGe62VOTCHLw6anYMyMOUvslVDBRWFyTzcw=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "Lovely people, gorgeous special exhibit and a nice permanent collection. We enjoyed both the big name artists and the careful selection of local artists. We went early and our bracelet allowed us to go out and reenter later in the day.",
-          "time": 1762004324,
-          "translated": false
-        },
-        {
-          "author_name": "B",
-          "author_url": "https://www.google.com/maps/contrib/101100871134207089347/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIElyMp641yMV9x5MdutlVSz83Uk28rmWp6oCopEY4ubJGb1g=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "5 months ago",
-          "text": "A must-do in Wichita! It’s unbelievable that so much wonderful art is free to access! They had such a great curation of paintings, photography, and sculpture. Such a lovely space to be in on a hot day, as well!",
-          "time": 1755012298,
-          "translated": false
-        },
-        {
-          "author_name": "Matt Rahner",
-          "author_url": "https://www.google.com/maps/contrib/108130232557988057739/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUmvG8dDKZ8TZiXTRAEDJFcTT8CwF0nZKsg6GPUBydMk4j3i-aBHg=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "3 months ago",
-          "text": "Lovely museum with a great selection of American paintings. Beautiful building. We only had an hour and wish we had more time. Lots of galleries, thoughtfully curated.",
-          "time": 1758752633,
-          "translated": false
-        },
-        {
-          "author_name": "Ren",
-          "author_url": "https://www.google.com/maps/contrib/110448472395341875926/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVUAb3HlyjpwNxYH8aLo4fP0KeAUIuW2yCpvAS5tk02tLsdr7S7=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "a month ago",
-          "text": "Love coming here. General admission is free and the exhibits change out every so often so it doesn't get stail.",
-          "time": 1764033483,
-          "translated": false
-        }
-      ],
       "is_scoreable": true,
       "content_summary": "Wichita Art Museum is a rewarding stop for art lovers exploring the American story through painting, sculpture, and works on paper. Known for a strong American collection with an emphasis on 19th- and 20th-century art, it pairs approachable galleries with a calm, park-like setting. Expect a visit that feels both serious and welcoming: thoughtfully installed exhibitions, frequent rotating shows, and a comfortable pace that invites close looking—perfect for travelers who want quality museum time without big-city crowds.",
       "content_description": "**Wichita Art Museum** offers one of the Midwest’s most satisfying deep-dives into **American art**, balancing regional perspective with nationally recognized names. Its core strengths typically center on 19th- and 20th-century painting and sculpture—think the atmospheric pull of *American Impressionism*, the crisp geometry of *Modernism*, and figurative work that tracks shifting ideas of identity and place. Rotating exhibitions and gallery rehanges keep the experience fresh, so even repeat visitors can expect new comparisons: a landscape tradition set against more experimental approaches, or realist technique weighed against abstraction.\n\nArchitecturally, the museum is designed for looking: **clean-lined galleries, generous wall space, and controlled light** create an unhurried rhythm that encourages close study of brushwork, surfaces, and scale. The setting—often described as green and campus-like—adds to the pleasure, giving you a quiet buffer before and after the galleries.\n\nFor travelers, the visitor experience is notably friendly: clear wayfinding, an approachable footprint (easy to cover in a half-day), and a program mix that suits both the focused art historian and the casual enthusiast. Plan to linger with the American collection, then make time for special exhibitions—where the museum’s regional voice often becomes most distinctive—before stepping back outside for a reflective pause that completes the visit.",
@@ -984,69 +736,7 @@
       },
       "open_now": true,
       "google_rating": 4.5,
-      "google_reviews_count": 319,
-      "google_reviews": [
-        {
-          "author_name": "Kimberley Kreicker",
-          "author_url": "https://www.google.com/maps/contrib/111972611000825853665/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUfRfS_ftMerIPC0Xq0dlkRVKrf6oXJ0skfkMVfIwmjtk0BiXIn=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "4 months ago",
-          "text": "Beautiful museum with an ever-changing series of unique exhibits. We 💕 this place! Free admission. Free parking on the lower level of the garage across the street - just tell the reception desk your license plate number!",
-          "time": 1762375279,
-          "translated": false
-        },
-        {
-          "author_name": "Wander America",
-          "author_url": "https://www.google.com/maps/contrib/111548764573165685621/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLJZa4wNOswQ6Omn8s92R7H1fPvae3OO6ZDDHxtpgT_U6fZsw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Great free museum located at the University of Kansas. The first floor was the current showcase Native Fasion, and the upper level was their main collection. I enjoyed learning about the artwork on display. The museum was very well lit, and we could really examine the pieces on display. We one ton Thursday night when they are open to 8pm and the parking lot close to the museum is free after 5pm.",
-          "time": 1729091504,
-          "translated": false
-        },
-        {
-          "author_name": "Arthur Walker",
-          "author_url": "https://www.google.com/maps/contrib/115389825226431745226/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJMji9qAom5O74V3OP62tfsu6kMaHXXDVYEXJxJIlAyq3SjcaE=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "The Spencer Museum of Art offers a rich and engaging cultural experience with a diverse collection of artworks spanning various periods and styles. Exhibits are thoughtfully curated, providing educational and inspiring displays for visitors of all ages. The museum is well maintained, staff are knowledgeable and welcoming, and the atmosphere encourages exploration and appreciation of art. It’s an ideal destination for students, art enthusiasts, and anyone seeking a meaningful cultural outing.",
-          "time": 1768281959,
-          "translated": false
-        },
-        {
-          "author_name": "Harvey Flowers",
-          "author_url": "https://www.google.com/maps/contrib/115199593188777909076/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXTeliekkniI6SjOVSiQHFI4PyK5cCvq_AyTlL-cCbhob2OtmhS=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "This museum has a great permanent display and if you go on Friday the curators can pull works from their archive. I have been coming here since I was a small child and it’s always nice to see what they have in exhibition. Their permanent display has changed since the last time I came and I was pleasantly surprised to see some things I haven’t seen before.",
-          "time": 1680280410,
-          "translated": false
-        },
-        {
-          "author_name": "Heather Brown",
-          "author_url": "https://www.google.com/maps/contrib/109004465834658647860/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVfGPgPWLyXkeDpylpNaMsYgjv9l8qKSQFEOCuWjnTx16crSc8J=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Very nice Art museum and a decent size for a college campus. They have some great permanent collections and the temporary ones are awesome and well thought out. Currently parking is across the street in the visitor parking, but you validate it at the museum easily.",
-          "time": 1711690237,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 319
     },
     {
       "museum_id": "usa-ks-wichita-ulrich-museum-of-art",
@@ -1195,69 +885,7 @@
       },
       "open_now": true,
       "google_rating": 4.5,
-      "google_reviews_count": 157,
-      "google_reviews": [
-        {
-          "author_name": "Jan Bush",
-          "author_url": "https://www.google.com/maps/contrib/106366849727590803708/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUaJPzw5DbSoMD9y4_GTw9zrH9YDH9nEC4FQZq7MD-ldh41mqeaJQ=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "6 months ago",
-          "text": "Last night I participated in Ulrich’s Art Dive. A great time was had by all. After making art together, we enjoyed gallery talks about two of their major exhibits — Abhidnya Ghuge and Justin Favela. Ghuge’s piece was a large, undulating chicken-wired form filled with paper plates that Ghuge dyed and printed with designs.   Favela filled his room with piñatas depicting his life. Afterwards, we went to Kirby’s and discussed life as art students and the art we had just experienced.\nThe next dive is October 30, 2025.\nGo see these shows. They’re incredible. The Ulrich is free and open late on Thursdays. Bring the kids.",
-          "time": 1757086749,
-          "translated": false
-        },
-        {
-          "author_name": "Kynnedy Moore",
-          "author_url": "https://www.google.com/maps/contrib/114805716813235395830/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUsADntWk7L1dhvpcq31O-cVnG6e6Bsg0fCbhSkPDXIEevDfIHAbw=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Despite being an Alum from Wichita State and taking art classes in this building, I’ve only gotten to experience the museum once… 25 minutes before close and I was still blown away by the exhibits!\n\nDefinitely take your time going through to explore the artwork and talent of each artist.",
-          "time": 1714280292,
-          "translated": false
-        },
-        {
-          "author_name": "eva gartnerova",
-          "author_url": "https://www.google.com/maps/contrib/104494589466754751720/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWAFT-bB5MdrIIJY9b2kGdDw-p6GdH0uMHP6IdtdeU20uBIXwxY=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "4 years ago",
-          "text": "Ulrich Museum is a great place for all art lovers and those seeking inspiration. The museum offers great shows, but also diverse and rich programs. It’s free and open to public. Once you are there, make sure you have time to discover their sculpture outdoor collection which will lead you through the whole campus!",
-          "time": 1645312245,
-          "translated": false
-        },
-        {
-          "author_name": "Tracie Jennings",
-          "author_url": "https://www.google.com/maps/contrib/116491171800315206021/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIHgRXykqmRxf91Pu3R9rBVkz1NfEAO8tQDsuyymrtebO1m6w=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Small venue but full of art!! Friendly staff. Located on the beautiful campus of Wichita State.\nThe building is accessible, well lit, and has elevator. The parking can be challenging or short walk. The building has varied exhibits. I will visit again.",
-          "time": 1687320091,
-          "translated": false
-        },
-        {
-          "author_name": "Bowe Wingerd",
-          "author_url": "https://www.google.com/maps/contrib/115935143420890647974/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK-jcix16BlEl3hGqnjDLIpbTQlEk35h_Gs_tRt1GoFA5eYOA=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 3,
-          "relative_time_description": "3 years ago",
-          "text": "Not what I expected.  The Ulrich is a small museum and there's no permanent collection.  There is, however, a good outdoor sculpture collection located throughout the Wichita State University campus.  The outdoor sculpture collection is surprisingly good.  But indoors, the Ulrich is small and the art is underwhelming.",
-          "time": 1666720969,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 157
     }
   ],
   "updated_at": "2026-03-14T20:12:07Z"

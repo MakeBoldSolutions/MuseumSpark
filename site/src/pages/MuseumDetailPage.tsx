@@ -1,17 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { loadAllMuseums, loadStateFile } from '../lib/api'
+import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
 import type { Museum } from '../lib/types'
-
-function deriveStateCodeFromId(museumId: string): string | null {
-  const parts = museumId.split('-')
-  if (parts.length < 2) return null
-  const candidate = parts[1]?.toUpperCase()
-  if (!candidate || candidate.length !== 2) return null
-  if (!/^[A-Z]{2}$/.test(candidate)) return null
-  return candidate
-}
 
 const REPUTATION_MAP: Record<number, string> = {
   0: 'International',
@@ -119,65 +110,44 @@ export default function MuseumDetailPage() {
   const { museumId } = useParams()
   const id = museumId ? decodeURIComponent(museumId) : ''
   const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const [failed, setFailed] = useState(false)
   const [museum, setMuseum] = useState<Museum | null>(null)
-  const [source, setSource] = useState<'state' | 'index' | null>(null)
-
-  const stateCode = useMemo(() => (id ? deriveStateCodeFromId(id) : null), [id])
+  const [attempt, setAttempt] = useState(0)
 
   // Reset state when ID changes
   const [prevId, setPrevId] = useState(id)
   if (id !== prevId) {
     setPrevId(id)
     setLoading(true)
-    setError(null)
+    setFailed(false)
     setMuseum(null)
-    setSource(null)
   }
 
-  // Load data
   useEffect(() => {
     let cancelled = false
 
-    async function run() {
-      if (!id) throw new Error('Missing museum id')
-
-      // Prefer canonical state file.
-      if (stateCode) {
-        try {
-          const sf = await loadStateFile(stateCode)
-          const found = (sf.museums ?? []).find((m) => m.museum_id === id) ?? null
-          if (found) {
-            return { museum: found, source: 'state' as const }
-          }
-        } catch {
-          // Fall through to index.
-        }
-      }
-
-      const idx = await loadAllMuseums()
-      const found = (idx.museums ?? []).find((m) => m.museum_id === id) ?? null
-      if (!found) throw new Error('Museum not found in state file or index')
-      return { museum: found, source: 'index' as const }
-    }
-
-    run()
-      .then((res) => {
-        if (cancelled) return
-        setMuseum(res.museum)
-        setSource(res.source)
-        setLoading(false)
+    loadMuseum(id)
+      .then((found) => {
+        if (!cancelled) setMuseum(found)
       })
       .catch((e: unknown) => {
-        if (cancelled) return
-        setError(e instanceof Error ? e.message : String(e))
-        setLoading(false)
+        console.error(e)
+        if (!cancelled) setFailed(true)
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false)
       })
 
     return () => {
       cancelled = true
     }
-  }, [id, stateCode])
+  }, [id, attempt])
+
+  function retry() {
+    setLoading(true)
+    setFailed(false)
+    setAttempt(attempt + 1)
+  }
 
   if (loading) {
     return (
@@ -187,14 +157,21 @@ export default function MuseumDetailPage() {
     )
   }
 
-  if (error || !museum) {
+  if (!museum) {
     return (
-      <div className="mx-auto max-w-2xl rounded-lg border border-danger/30 bg-danger-tint p-6 text-center">
-        <div className="mb-2 text-xl font-semibold text-danger">Unable to load museum</div>
-        <div className="text-sm text-danger">{error || 'Museum not found'}</div>
-        <div className="mt-6">
-          <Link className="rounded-md bg-panel px-4 py-2 text-sm font-medium text-ink shadow-sm ring-1 ring-line hover:bg-page" to="/">
-            Back to Browse
+      <div className="mx-auto max-w-2xl rounded-lg border border-line bg-panel p-6 text-center">
+        <h1 className="mb-2 text-xl font-semibold text-ink">{failed ? 'This museum could not be loaded' : 'Museum not found'}</h1>
+        <p className="text-sm text-muted">
+          {failed ? 'Check your connection, then try again.' : 'The link may be old or mistyped. Search the list to find the museum.'}
+        </p>
+        <div className="mt-6 flex justify-center gap-3">
+          {failed && (
+            <button type="button" className="rounded-md bg-brand px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-brand-deep" onClick={retry}>
+              Try again
+            </button>
+          )}
+          <Link className="rounded-md bg-panel px-4 py-2 text-sm font-medium text-ink shadow-sm ring-1 ring-line hover:bg-page" to="/browse">
+            Browse museums
           </Link>
         </div>
       </div>
@@ -535,7 +512,6 @@ export default function MuseumDetailPage() {
 
           <Section title="Metadata">
              <Field label="Museum ID" value={museum.museum_id} />
-             <Field label="Source" value={source === 'state' ? `State File (${stateCode})` : 'Master Index'} />
              <Field label="Confidence Score" value={
                museum.confidence ? (
                   <div className="flex items-center gap-1">

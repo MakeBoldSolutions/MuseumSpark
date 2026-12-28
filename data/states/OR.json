@@ -136,69 +136,7 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 84,
-      "google_reviews": [
-        {
-          "author_name": "Cassandra Pairis",
-          "author_url": "https://www.google.com/maps/contrib/103384330616179468124/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUlvxgLiFedh47iynpeTS94bc_mNkMVo1r5JWTymKBZQLpe2jWUvw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Revisited this local favorite after the renovations and I absolutely LOVE it. Great job and all the interactive aspects are great, really gets you involved in the history of Albany. Small admission fee but well worth it. Will be visiting again to see anything that I may have missed on the first round. Great stop for locals and visitors alike, especially fun taking grandparents to hear their own stories and experiences that are brought to memory. Also a really cute kids area which I think is great for those with kiddos.",
-          "time": 1689473346,
-          "translated": false
-        },
-        {
-          "author_name": "Gutzon Borglum",
-          "author_url": "https://www.google.com/maps/contrib/106666955241203475428/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIKi710PC6KOO7TKMij_vV1AmLEzkFcms_HA_vAUisfAJD_1w=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "6 months ago",
-          "text": "What a lovely museum! Very engaging. Tells the story of what makes Albany special. Spent a pleasant hour on a Friday morning. Will definitely go back.",
-          "time": 1755894001,
-          "translated": false
-        },
-        {
-          "author_name": "Jurassic “Wolfe” Parkwars",
-          "author_url": "https://www.google.com/maps/contrib/100718573907218785176/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXFnReAQb-WAtuVCQm2olaGBFyjfhBAkLbaSp8v71_Csf8Z4rs3Cw=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "I was pleasantly surprised by the amount of information in such a small space.  Several interactive exhibits; lots of physical items alongside informational posters; I liked how the information panels were moveable and 3 dimensional.",
-          "time": 1716411477,
-          "translated": false
-        },
-        {
-          "author_name": "Charish Norberg",
-          "author_url": "https://www.google.com/maps/contrib/108534607453395782499/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLG9lkpGPgs-bYYKJrdxrqtUnhzY8DSGUDZXrQmx7hGXVJ1nw=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 4,
-          "relative_time_description": "a year ago",
-          "text": "A lot of stories that makes you want to know if they're real or not had four kids with me and three other adults. So got pulled around too fast to not be able to read everything but what I got to do I wanted to keep going and I do find on going back",
-          "time": 1739517865,
-          "translated": false
-        },
-        {
-          "author_name": "Ky Nordtvedt",
-          "author_url": "https://www.google.com/maps/contrib/118119248158056866208/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLcLyeDwb7GlQ7VUSFNfXUzGXnOAMsvbw2XYL8LXXIhHEqAeQ=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 4,
-          "relative_time_description": "6 years ago",
-          "text": "Small museum, but really cool stuff. Very friendly staff. :)",
-          "time": 1579813691,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 84
     },
     {
       "museum_id": "usa-or-unknown-benton-county-historical-society",
@@ -317,68 +255,6 @@
       "open_now": true,
       "google_rating": 4.4,
       "google_reviews_count": 57,
-      "google_reviews": [
-        {
-          "author_name": "Justin Docken",
-          "author_url": "https://www.google.com/maps/contrib/116659225056310996518/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUB6cD1-_ZTbNGMlkNQUiO3mScWDGkr8iKIhRMg9CA0JJq59HCU=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 1,
-          "relative_time_description": "4 months ago",
-          "text": "The museum had 1 exhibit most Museum's have there normal exhibits and a rotating exhibit.  Feel like they are under using their space.",
-          "time": 1756210986,
-          "translated": false
-        },
-        {
-          "author_name": "Matthew Westra",
-          "author_url": "https://www.google.com/maps/contrib/117137657122678129466/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWoIYrYfZELFd6CSDKPMQkO2J3QDbjosiqcDvcFjVR7jnepPYt7=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 4,
-          "relative_time_description": "9 months ago",
-          "text": "Not much there, but still worth a stop. Free. Currently, there's a traveling exhibit about the history and significance of wine making in Oregon, and a display of local kids' art products.  Jim, the staff person, was interesting and informative.",
-          "time": 1744296984,
-          "translated": false
-        },
-        {
-          "author_name": "Thomas Strasburger",
-          "author_url": "https://www.google.com/maps/contrib/115321394028159503737/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX2JEjNyDxqYiZP54PYaWmY6P1j9mOO0yJ5DPbomAuGBdwcSDo=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "6 months ago",
-          "text": "They have interesting rotating exhibits.\nThe beautiful building itself is worth a visit. Admission is free!",
-          "time": 1752369115,
-          "translated": false
-        },
-        {
-          "author_name": "Sam Black",
-          "author_url": "https://www.google.com/maps/contrib/112693451817992040977/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVgJna4BU3AaLunnUY9I2miyfjhzau4pYVkLSRjSdPCLR1_RdmeGw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Cute little museum with good local history. Art gallery upstairs with a stage was fun with the kid. Beautiful building.",
-          "time": 1685216949,
-          "translated": false
-        },
-        {
-          "author_name": "m h",
-          "author_url": "https://www.google.com/maps/contrib/109505594594408505252/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKK2ba5hsbrrPJSfUT28GypJJmN5VwPFxPIhS6Qvw6svmNzug=s128-c0x00000000-cc-rp-mo",
-          "rating": 5,
-          "relative_time_description": "4 years ago",
-          "text": "Great place to do local research. The staff were very helpful finding historical documents I was looking for. The collection is well organized, so we found what we were looking for, and more, relating to my family's property in the early 1900s, in just a few hours. We found a photograph of the house my great great uncle built, and its location. Their Camperdown elms are still growing on the property, though the house was torn down years ago. Highly recommend.",
-          "time": 1627077627,
-          "translated": false
-        }
-      ],
       "is_scoreable": false,
       "content_summary": "The Benton County Historical Society in Philomath is a captivating destination for history enthusiasts. With its commitment to preserving local heritage, it offers visitors a glimpse into the region's rich past through engaging exhibits and community events. Don't miss your chance to explore the stories that shaped Benton County and resonate with its vibrant culture.",
       "content_description": "**Benton County Historical Society** is a gem of historic preservation that invites visitors to step back in time and explore the unique tapestry of life in Benton County. Located in the charming town of Philomath, this museum is dedicated to the conservation of local history and culture, making it an ideal stop for those eager to connect with the area's past. The museum houses a diverse collection of artifacts, photographs, and documents that illuminate the stories of early settlers, indigenous peoples, and pivotal events that have shaped the community over the decades. Visitors can expect to find curated exhibits that rotate to showcase different aspects of Benton County's history, ensuring that each visit offers a fresh perspective on its heritage.  \n\nThe museum's architecture also contributes to its unique charm. The building itself is a historical landmark, designed to reflect the area's *architectural* heritage while providing a welcoming space for guests. In addition to the captivating exhibits, the Benton County Historical Society hosts a variety of events, including artist talks and receptions. For example, the upcoming display, “In Unexpected Harmony,” promises to be a notable highlight, featuring engaging community programs that celebrate both history and the arts. Whether you're a history buff or a casual visitor, the museum’s dedication to preserving the local narrative is evident in every exhibit, creating a rich visitor experience that is both enlightening and enjoyable.",
@@ -530,69 +406,7 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 432,
-      "google_reviews": [
-        {
-          "author_name": "Baylee Crouse",
-          "author_url": "https://www.google.com/maps/contrib/114459561529012226231/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVKsoEUKL0aDLzROkMa8aeY64pO_WAUs5vrBECBiw9iHjnPJCWX=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "5 months ago",
-          "text": "This was such a neat experience with a super reasonable admission fee! We were visiting from out of town and decided to stop in to kill time, and we left feeling super impressed! Also had a very neat gift shop to check out.",
-          "time": 1759707699,
-          "translated": false
-        },
-        {
-          "author_name": "D E W Adventures",
-          "author_url": "https://www.google.com/maps/contrib/108579603690718859973/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU3QAv5nF3SZ751hY5HxL0fIuBjUe--mV7BlQ4IgSO1gg5hQxld5Q=s128-c0x00000000-cc-rp-mo-ba8",
-          "rating": 4,
-          "relative_time_description": "a year ago",
-          "text": "It's a nice museum with some cool information and displays about Coos Bay history.. it's a bummer that they don't allow video recording and the price is a little high for adults for a small museum.. I was a little disappointed in the lack of information and displays of the Native American tribes that were here for thousands of years before..",
-          "time": 1721408853,
-          "translated": false
-        },
-        {
-          "author_name": "c “cfl” lane",
-          "author_url": "https://www.google.com/maps/contrib/100647360018784601679/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJUKcHCgvD6IB4nT19hjR-B_TmS9Emg9k_rX20B3Sm0ZJJDTG8u=s128-c0x00000000-cc-rp-mo-ba7",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "A really good museum with interesting artifacts and area history. Friendly staff and reasonable entry fee. Nice lil gift shop too.",
-          "time": 1708998092,
-          "translated": false
-        },
-        {
-          "author_name": "Captain Maberu",
-          "author_url": "https://www.google.com/maps/contrib/104032748236331559144/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUrSaCM3HhqhYXaw6EWuoqIrmc5mEUIc_vKCmbIFSLrLJ9k8BBAmQ=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "3 years ago",
-          "text": "The museum had several exhibits with many historical items on display and a room with information and examples of myrtlewood carvings. However, the most interesting part of the museum was the sign out front which told of the story of the lynching of Alonzo Tucker who was killed by a white mob in 1902. The museum also goes further into explaining Oregon’s complicated history with race as the only state accepted into the union with racial exclusion laws in their constitution. I briefly lived in Oregon, but I had never heard of many of the things I read about in the museum. I recommend going for the history lesson.",
-          "time": 1655568063,
-          "translated": false
-        },
-        {
-          "author_name": "Jess",
-          "author_url": "https://www.google.com/maps/contrib/114970579459166678455/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWjoAe9WFz0weq57ysY6hHwVT--0YhZpmFIsYM6_9rz6j19ad7i=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 3,
-          "relative_time_description": "3 years ago",
-          "text": "It looked like a cool museum.  To get in was  22.00 for a family to get in. Maybe next time we will pay to get in. Has a cute little gift shop. The staff was friendly and welcoming",
-          "time": 1654793905,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 432
     },
     {
       "museum_id": "usa-or-unknown-crossroads-carnegie-art-center",
@@ -734,69 +548,7 @@
       },
       "open_now": false,
       "google_rating": 4.6,
-      "google_reviews_count": 14,
-      "google_reviews": [
-        {
-          "author_name": "Rodney",
-          "author_url": "https://www.google.com/maps/contrib/116303128638851277424/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW1Sx7iS2kvarwtpCuBKyS_S_UUmsVGX6Y8lphtJuDi2rNfxL_wVg=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "3 years ago",
-          "text": "Beautiful facility with a current exhibit titled \"Sustainable Feast\" representing a variety of art methods. A very interesting exhibit of high quality. The center itself is quite a a lovely work of art itse. Very worthwhile experience.",
-          "time": 1658270440,
-          "translated": false
-        },
-        {
-          "author_name": "Brian A",
-          "author_url": "https://www.google.com/maps/contrib/108730819858608316585/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJChpyKcH44SbvntP9SNso3zu8PY7qEQXDN8uLbFmx_wk8nWw=s128-c0x00000000-cc-rp-mo",
-          "rating": 1,
-          "relative_time_description": "a year ago",
-          "text": "How do you rank lower than a one-star because Crossroads Carnegie Art Center has earned a negative rating. Specifically, CCAC’s chairman of the board Brian Watt is an imposter. He knows nothing about music and can barely get air through a trumpet yet he is given the opportunity to teach private lessons. A bad teacher is far worse than no teacher. A retired bureaucrat with NO training in music and ZERO musical ability should never instruct any music student. The proof of the pudding is in the eating, so don’t take my word for it, simply ask Mr. Watt to play a tune for you. It should be illegal to place someone like this in front of students. Worst of all, Watt lacks the ability to recognize a talented musician; it’s like asking someone who guzzles Dole Grape Juice all day to judge a fine wine. It’s not his fault (other than lacking the insight to understand how dangerous a bad teacher and that he is the worst representation of a music instructor I’ve ever seen), it is Crossroads’ fault for allowing this to happen. It is a farce. I’ve studied music on a serious basis my whole life, I can recognize bad musicianship right away and I can tell you that it would be far more appropriate to have one of Watt’s students give him lessons. This should never happen (and the school board is equally culpable for hiring Watt to teach music classes. Nobody would condone allowing someone who can’t even add or subtract to teach algebra. Why then, is someone like Watt allowed to teach anyone about music? It really does Crossroads look foolish and incompetent.",
-          "time": 1717953679,
-          "translated": false
-        },
-        {
-          "author_name": "Nathan Forsythe",
-          "author_url": "https://www.google.com/maps/contrib/107132742696657780531/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUgZoYxzNkXzfACvGD7fAWgXZ2asfY0mwjT9ndBnjh20pHWiJ28=s128-c0x00000000-cc-rp-mo-ba7",
-          "rating": 5,
-          "relative_time_description": "4 years ago",
-          "text": "I 💕 going there to admire the exhibits made by the local 🎨, and also the staff are very courteous and knowledgeable, which one of them gave me a card on my 40th 🎉.",
-          "time": 1628235648,
-          "translated": false
-        },
-        {
-          "author_name": "Cassie M.",
-          "author_url": "https://www.google.com/maps/contrib/114136495130549153968/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVu4UrIzmlGOv4HkqarDydESObupyew68D1TwSPFI0OwHzp3By3_w=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "4 years ago",
-          "text": "I am so grateful for this amazing arts facility and the fantastic opportunities it provides for our community!",
-          "time": 1644439801,
-          "translated": false
-        },
-        {
-          "author_name": "Gypsy Burks",
-          "author_url": "https://www.google.com/maps/contrib/102597581411400750158/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXScb7uSVGVZDot74MMNkgb5f3uy31Ihb9OjWDIKdObRlFaNUtQ=s128-c0x00000000-cc-rp-mo",
-          "rating": 5,
-          "relative_time_description": "11 years ago",
-          "text": "great gallery & community art center. lots of nice artisan jewelry & ceramics in the gift shop.",
-          "time": 1415994789,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 14
     },
     {
       "museum_id": "usa-or-unknown-deepwood-museum-gardens",
@@ -926,69 +678,7 @@
       },
       "open_now": false,
       "google_rating": 4.7,
-      "google_reviews_count": 586,
-      "google_reviews": [
-        {
-          "author_name": "Chelsea Vera",
-          "author_url": "https://www.google.com/maps/contrib/112454490094856519663/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVM8FLCE_VOIm9VmstLe9wDpx5CmZw-ugV4YrgmQm8cIK3SlGz9QQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "5 months ago",
-          "text": "We took the free 45 minute tour on Saturday afternoon. We had a small group for the tour. The tour was lovely with so much history of the house, family, Oregon, and Salem. I very much enjoy all of it and highly recommend. I would love to go back for the speciality tours!",
-          "time": 1760376804,
-          "translated": false
-        },
-        {
-          "author_name": "Sara Cravens",
-          "author_url": "https://www.google.com/maps/contrib/106149985217375519046/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUYNQ3mQsLKGcVEBkV7H3Jqf4uGw-Iw_tTu4hI8Mgn-FmwUg6ljAg=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "11 months ago",
-          "text": "Beautiful gardens and lovely nature tails through Bush park. There are some slippery steps during the wet season, but the views are serene, even in the rain. It's also a beautiful venue for private events.",
-          "time": 1742690212,
-          "translated": false
-        },
-        {
-          "author_name": "A.",
-          "author_url": "https://www.google.com/maps/contrib/100482978987227251705/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVdROBfNK9N-1uDWu_JRgBYPaDH9Tk26EuHLvPBuPOdiHWCGQ4iKA=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Lovely curated gardens and grounds. Haven’t taken a tour yet of the house but it seems reasonably well priced. Any time of year is beautiful here, there are tons of flowers and plants that are jam packed in the gardens and we love to walk around when we want a peaceful walk. Highly recommended if you are a botany enthusiast as there is also a small greenhouse conservation building. A nice little place for a pleasantly peaceful stroll😺",
-          "time": 1690564558,
-          "translated": false
-        },
-        {
-          "author_name": "Gabriel Connor",
-          "author_url": "https://www.google.com/maps/contrib/105054167537280407857/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWpwJAqqfwDpLr3xtbAwqkzZjfjSRl-E2YN8S5u8GeMADrlVmSW=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Deepwood Museum and Gardens was a perfect venue for our early August wedding. The variety of gardens offered multiple photo opportunities. Our favorite spot was the Solarium, where we signed our marriage license. The ceremony took place in the Great Room Garden. Despite being a hot summer evening, it was shaded among the trees.\n\nElizabeth was incredibly helpful from the start. Her willingness to meet with us when we had questions and her quick responses were greatly appreciated! The on-site staff were excellent, setting everything up before our arrival and tearing down afterward.\n\nOur only concern was coordinating the rehearsal. We were unable to reserve a rehearsal time in advance due to potential conflicts with other weddings. We managed to secure our one hour rehearsal about a month prior to the wedding. Although we couldn't have dinner on site, it worked out as we enjoyed a meal at a local park instead.\n\nOverall, we couldn't have asked for a better place to get married and celebrate our wedding! It was everything we hoped and we are truly grateful! Thank you!",
-          "time": 1724946962,
-          "translated": false
-        },
-        {
-          "author_name": "shar fagersten",
-          "author_url": "https://www.google.com/maps/contrib/114126002138159297740/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXr0aX31vnAKCh25YsRtPqBPTfJDYCP688AjCtDW59KNBRz8b2LbQ=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "3 years ago",
-          "text": "Gorgeous historic mansion and grounds. Well kept and excellent place to wander around. Many groomed trails around the park. Dogs welcome outside. Free guided tours around the gardens on the hour. Pay for a tour inside the home. Enjoy the flowers, foliage, and ducks!",
-          "time": 1647751264,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 586
     },
     {
       "museum_id": "usa-or-unknown-four-rivers-cultural-center-museums",
@@ -1125,68 +815,6 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 540,
-      "google_reviews": [
-        {
-          "author_name": "Gregg and Regina Bussey",
-          "author_url": "https://www.google.com/maps/contrib/105861601861888414794/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXEVb9vjjsxKlf-5CNNMlIwbUFsnD5jEpwy_zWYOJI3CFG_O-M4ow=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "We visited this wonderful museum while we were in the area for a graduation. I'm glad that we did! The entry fee is well worth it. A great, informational video starts the tour. There is a lot of historical information. The exhibits are fantastic. The Japanese Gardens are worth the donation and the views. I will definitely return if we're back in the area.  -Regina",
-          "time": 1716749659,
-          "translated": false
-        },
-        {
-          "author_name": "Sharon D",
-          "author_url": "https://www.google.com/maps/contrib/115529530302823274087/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocInvcxdNV6KHGm3qSih3lDfR7gGvaxU36jfq9aVMS-bufjUYQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Great place to reminisce, or learn area history. Information is provided on many different cultures. This was thought provoking and stirred many conversations in my group. The garden was a memorable experience. The horticulturalist should be proud of providing this area for our enjoyment.",
-          "time": 1724854958,
-          "translated": false
-        },
-        {
-          "author_name": "Nathan Forsythe",
-          "author_url": "https://www.google.com/maps/contrib/107132742696657780531/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUgZoYxzNkXzfACvGD7fAWgXZ2asfY0mwjT9ndBnjh20pHWiJ28=s128-c0x00000000-cc-rp-mo-ba7",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "This is my second time I've been here, since 2012 nothing has changed. The exhibits gives you a chronological story from the Native Americans, to the miners, and shepherd's; and farmers how they worked hard to transform the desert land into an agricultural land. It also shows you the sad side of how we misplaced the Japanese citizens during WWII. At the end of the exhibit you learn how the emigrants introduced diversity into America with their culture.\n🇦🇹🇨🇿🇧🇪🇬🇧🇩🇪🇲🇭.",
-          "time": 1720472352,
-          "translated": false
-        },
-        {
-          "author_name": "Chris McCammon",
-          "author_url": "https://www.google.com/maps/contrib/113574801266498585637/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUSlnctxNYyyaG97SVP22SCkXCoaRaGt_wFs_MvYWlQWm3gE1uS7A=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Had a great time today at the museum and Japanese garden. Lots of neat things to look at and a variety of different cultures represented.",
-          "time": 1722544529,
-          "translated": false
-        },
-        {
-          "author_name": "Doug Kessler",
-          "author_url": "https://www.google.com/maps/contrib/104640159878799830210/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW3KRbTgZfikGd9wSKsS0KUWU1qu84MVb8WWj3YTok_R40W21XN=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 4,
-          "relative_time_description": "5 months ago",
-          "text": "The classrooms are confusing, even though it's a different building. You should have different numbers on different parts of the building. 105 should not be in the four rivers cultural center area, and in the other part of the building",
-          "time": 1754267613,
-          "translated": false
-        }
-      ],
       "is_scoreable": false,
       "content_summary": "The Four Rivers Cultural Center & Museums in Ontario, Oregon, is a vibrant cultural hub that celebrates the rich heritage of the region. With its engaging exhibits and community events, it offers visitors a unique opportunity to explore local history and diverse artistic expressions that span both the past and present.",
       "content_description": "**Four Rivers Cultural Center & Museums** is a treasure trove of cultural exploration nestled in the heart of Ontario, Oregon. This unique institution not only showcases the heritage of the Four Rivers region—including the Snake River, Malheur River, and the surrounding areas—but also fosters a dynamic space for art and community engagement. The museum features an impressive range of exhibitions that highlight local history, Native American culture, and contemporary arts, providing a comprehensive look at the area's diverse narratives. The upcoming *Unexpected Harmony* Main Gallery exhibit, running from November 20, 2025, to January 10, 2026, promises to be an exciting event for visitors, complemented by an artist talk and a friendly reception that invites community involvement. Visitors can enjoy a fusion of visual art and cultural conversations that breed thought-provoking dialogue and inspiration. Each exhibition invites you to immerse yourself in unique stories and perspectives that are integral to understanding the region’s identity.  A particular highlight is the architecture of the museum itself—a seamless blend of contemporary design and traditional motifs that reflects the vibrant culture of the surrounding landscape. When visiting, you can expect a warm welcome from friendly staff who are eager to guide you through the exhibits and share fascinating insights into the collections. The multicultural events and workshops make it a lively destination for families, artists, and history enthusiasts alike. Explore **Four Rivers Cultural Center & Museums**, and discover a space where art, history, and community unite in unexpected ways.",
@@ -1388,69 +1016,7 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 225,
-      "google_reviews": [
-        {
-          "author_name": "Anna Hill",
-          "author_url": "https://www.google.com/maps/contrib/112046010705892965258/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVE-tZIaRbDUCRPDJ4z-hBz0e3CSIJ7j2CsDyDbbLE2xgCTwVIF=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "We had the unfortunate incident of our vehicle deciding it wasn’t going to take us home and instead wanted to rest on the Warm Springs Rez for the remained of the day and night. Sadness and anger quickly turned to acceptance and openness as we knew our day would be spent waiting for friends to come retrieve us. We were still three hours from home, so we had some time to explore. First we met an amazing woman at the art shop by the casino. Her name is Natalie Kirk and she is one of the kindest, warmest people I’ve met. She is an artist who creates phenomenal baskets and other pieces that are sold there in the shop. She was so friendly and quickly informed us of some activities we could take in while we were waiting. Her shop had so many beautiful items available for purchase from many different indigenous artists. The museum was suggested to visit and we were so glad we did. It is beautifully curated and the people are so kind and thoughtful. I had no idea my trip would take such a delightful turn after taking such an awful one just before. I will 1000% be back!",
-          "time": 1768792747,
-          "translated": false
-        },
-        {
-          "author_name": "Sarah Antoniou",
-          "author_url": "https://www.google.com/maps/contrib/110293901402780564175/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUQzVMeYI9SJzE3p_kuImilPIuKJ0cZqHJPzyR72XAXFnpU_d8r=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "The exhibits were very interactive and unique. They didn't require reading little plaques like other museums, most sections had audio and lights that corresponded to what was on display. It made learning about the tribes' history easy and interesting, even my kids were able to pay attention and got something unforgettable out of it. The art and belongings are amazing, especially the modern art in the rotating gallery. It's a nice drive from both Portland or Bend, so if you visit Oregon it's well worth the stop.",
-          "time": 1738423127,
-          "translated": false
-        },
-        {
-          "author_name": "Lauretta Burman",
-          "author_url": "https://www.google.com/maps/contrib/115011108139244935669/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXe2E6DtXhbJKjuMtUMkM8gpbqhyfHR76K3Q4gJ7zqNlErXdimJ=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "3 months ago",
-          "text": "Wow! Very worthwhile museum telling the stories of resilient, innovative, proud people. Great exhibits, great videos, beautiful artifacts all presented in an easily tracked flow. Friendly staff, gorgeous gift shop. Highly recommended.",
-          "time": 1763916910,
-          "translated": false
-        },
-        {
-          "author_name": "dan junk",
-          "author_url": "https://www.google.com/maps/contrib/116928184176652965818/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXo_Xc-1xjzMCJRb_HFpSwrsrniVlcEQ3WSlbaRZaSqr9lc1HU=s128-c0x00000000-cc-rp-mo",
-          "rating": 5,
-          "relative_time_description": "7 months ago",
-          "text": "nice museum, exceeded my expectations a little. I generally give museums 5 stars if they are worth stopping at, or exceed expectations. A lot of great bead work here. The wedding ceremony exhibit was really well done.\n\nI've been to a lot of museums and I've seen a lot of baskets and watched a lot of videos. I never get tired of little miniatures and dioramas tho. the wickiups were nice. I like maps a lot, would love to see a map of the different tribal territories and settlement areas maybe more visuals on what the food at the salmon ceremonies looked like or how it was prepared.\n\nwould like to see more about how baskets are made, maybe more about the different diets and native plants utilized by the different tribes.",
-          "time": 1753325106,
-          "translated": false
-        },
-        {
-          "author_name": "Solène Gicquel",
-          "author_url": "https://www.google.com/maps/contrib/100457589857087328760/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU68io8fXOkW7sAcElPRsJT8hX7Ng3Afna0A_MjH7RBz-LZPsft=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 2,
-          "relative_time_description": "6 months ago",
-          "text": "I wish I could manage to visit the museum.\nFirst time I came it was close when it was suposed to be open with no warning and no one answering the phone.\nThe second time (labor day WE), there was a sign saying it was close on the parking lot...",
-          "time": 1757263116,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 225
     },
     {
       "museum_id": "usa-or-unknown-oregon-coast-council-for-the-arts",
@@ -1581,53 +1147,7 @@
       },
       "open_now": false,
       "google_rating": 4.8,
-      "google_reviews_count": 4,
-      "google_reviews": [
-        {
-          "author_name": "Marc Maislen",
-          "author_url": "https://www.google.com/maps/contrib/118333962053118802716/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWFJRtvS6i2CoKPtZw2qRBIdaIcjI6RXQgsJX4Tzl5ZYde1UHDu=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "The central hub for the Arts in Newport and the Oregon coast this is a center for theatre, dance, music and youth programming virtually every week of the year.",
-          "time": 1569035862,
-          "translated": false
-        },
-        {
-          "author_name": "David Rauch (Dawud)",
-          "author_url": "https://www.google.com/maps/contrib/109447570404500776656/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXuN4kQVirLJIyMBiJMtwzcfZX_jhUpVg5bXHbPhf03UQxUu38F=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "3 years ago",
-          "text": "Pretty nice location with excellent parking",
-          "time": 1656730154,
-          "translated": false
-        },
-        {
-          "author_name": "Eddy Schroeder",
-          "author_url": "https://www.google.com/maps/contrib/108621996421519206366/reviews",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUuobGdwnWLby1pFaFUobUViW6wCsX7G4D2o_GD2Ba6FADyoDjwcg=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "",
-          "time": 1583683207,
-          "translated": false
-        },
-        {
-          "author_name": "Jamie Reel",
-          "author_url": "https://www.google.com/maps/contrib/102073837228322806991/reviews",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXg2liwKvE8V5XOP_hdnP1VtJIRY8KNR3mcM6ye2ffOx2_RAwJcnA=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "",
-          "time": 1569132947,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 4
     },
     {
       "museum_id": "usa-or-unknown-portland-art-museum",
@@ -1765,68 +1285,6 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 6137,
-      "google_reviews": [
-        {
-          "author_name": "Deedee Chiang",
-          "author_url": "https://www.google.com/maps/contrib/114805156570583669839/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU05pDiPpfld8Gn_ToK6ppwF8XOYYH9OO-yrjUUve61-LNP8lA6Eg=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "Came during the grand opening of their expansion and wow, this place is finally worth it to visit. They've really increased their footprint and the amount of art and exhibits they can hold, and the art is next level and thought provoking.\n\nI loved the immersive experience where you sleep on a bed and stare at the moving art on the ceiling, as well as several new pieces that's held in their expansion arm.\n\nIt's easy to spend 2+ hours here without realizing so keep track of time if you've got other booked activities in the city!",
-          "time": 1764258941,
-          "translated": false
-        },
-        {
-          "author_name": "John Lewis",
-          "author_url": "https://www.google.com/maps/contrib/116979331198100132839/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVPV2h3NUinIyTohIi06GpHJAqjMO0xpwKsV8FIdT78zdujsiFm=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 4,
-          "relative_time_description": "4 weeks ago",
-          "text": "The new and expanded museum is wonderful! I love the flow and energy of the floor plan now. Very user-friendly and there’s little rooftop patios with views and sculptures.\nThe Rothko room is a worthy tribute to Portland’s own. I wish we had more of his works. Exciting to see his early stuff.\nThe best exhibit currently is Native American artist Rick Bartow, his big engaging sculptures, paintings and pastels. The documentary video of Bartow is worth watching while you’re in there.\nThe café disappoints, it reminded me of a mall restaurant, or something at an airport. I really wanted something grand and more exquisite than a red and white themed “Mel’s Diner” kitsch. The gift shop needs postcards!!\nOtherwise, a fine museum, bigger and deservedly better👍🏼",
-          "time": 1766246166,
-          "translated": false
-        },
-        {
-          "author_name": "Lucas Kerper",
-          "author_url": "https://www.google.com/maps/contrib/101371342031470560015/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUr-iH8dWUkqpSP-VPm5-VlgDWg0Cjfq5aSSEhgn90TpFj_Lrz3YQ=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "2 weeks ago",
-          "text": "The art museum is a fantastic trip.  With a lot to see.  Bring clothes that you can both feel artsy in, and be confortable!  There is an imersive installation with music and large couch style beds to lay in while the art video plays on the ceiling.  I only rate that a C+ though, it was so-so.  Honestly some of the footage was seaweed or something but looked gross.  I guess it's art though.  The music wasnt bad.\n\nTo me the best part was all of the scultures and paintings.  They were amazing and sone of them were thousands of years old!  Lots of variety. Each room was different and unique.  There was actually one piece that you were allowed to sit down on.  It was a very interesting bench in the shape of the number eight.\n\nToo much typing about it, go and have an amazing time!",
-          "time": 1767463228,
-          "translated": false
-        },
-        {
-          "author_name": "Yasmeen Ramos",
-          "author_url": "https://www.google.com/maps/contrib/104413311021916166969/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJU3cAUH2fyaYRWsxNy9JrXnGw-ttR2Ztb_543QCv74YSrgPwc=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "I visited the museum after the renovation! It was fantastic very open, many new interactive exhibits and I appreciated the space highlighting work from black artists. I feel like this was an even greater experience because the facility offered free tickets for opening weekend so it was packed. I would go back and purchase a ticket I think it is worth it. Give yourself plenty of time walk through each of the levels!",
-          "time": 1764035861,
-          "translated": false
-        },
-        {
-          "author_name": "michael wal",
-          "author_url": "https://www.google.com/maps/contrib/113802397558559496260/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLGdLRq-XDDE_PSZ3vVyEhJvk0HWgH8zGjHgMUU4LoPuZpwKQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "portland  art museum is a great place to see some great artistic work from various artis.\nThey feature different works. Went in Nov, and at the time they  had american Indian art.Its quite large and you can spend a good time exploring.\nand learning about various art work and artist.\nthey locate near portland college, which is around the corner nice area to take a stroll  and enjoy coffee shops around area.",
-          "time": 1765262502,
-          "translated": false
-        }
-      ],
       "is_scoreable": true,
       "content_summary": "Portland Art Museum is the Pacific Northwest’s essential art stop—an inviting, idea-rich museum where global masterworks meet the region’s creative identity. Come for strong Native American holdings, deep Northwest art, and a lively calendar of exhibitions (like “In Unexpected Harmony”) that keeps the galleries feeling fresh. With a central downtown location and an easy-to-navigate layout, it’s a rewarding visit for both first-timers and repeat travelers looking for focused, high-quality encounters with art.",
       "content_description": "**Portland Art Museum** anchors Portland’s cultural core with a visitor-friendly mix of **major exhibitions** and collection-driven galleries that illuminate both the wider art world and the Pacific Northwest’s distinct visual history. Art lovers will find particular strength in **Native American art**—a crucial lens on the region’s deeper histories—alongside robust presentations of **Northwest and American art**, as well as rotating shows that spotlight modern and contemporary practices. If your trip aligns with a special exhibition, build in extra time: seasonal presentations (such as **“In Unexpected Harmony”** in the Main Gallery) often pair thoughtfully installed works with public programs like talks and receptions that deepen the experience.\n\nArchitecturally, the museum rewards slow looking: **well-scaled galleries**, controlled lighting, and a clear circulation pattern support everything from intimate works on paper to larger, immersive installations. Expect a calm, contemplative rhythm—rooms designed for sustained viewing rather than quick pass-throughs—plus the energy of an active urban museum where new ideas are regularly introduced.\n\nFor travelers, the best approach is to alternate between collection galleries and special exhibitions, pausing for details: brushwork, materials, and curatorial juxtapositions that make *art history* feel immediate. Plan to arrive early to enjoy quieter galleries, then stay later for programs—an especially satisfying way to experience Portland’s art scene as both **heritage and living practice**.",
@@ -1967,68 +1425,6 @@
       "open_now": true,
       "google_rating": 4.5,
       "google_reviews_count": 91,
-      "google_reviews": [
-        {
-          "author_name": "C. Dylan Plummer",
-          "author_url": "https://www.google.com/maps/contrib/111847976386559696795/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU5kHG2pGE887AehyYdO8p_TWtPJzomgb2Z6v-alW0JL3dWNeoyuA=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "6 months ago",
-          "text": "Really friendly student volunteers at this small but excellent student gallery.\n\nIt was surprising that a small student gallery would also have famous works alongside student contributions. They had an original Keith Haring piece.\n\nHard to find if you aren't a Southern Oregon University student,  but it's definitely worth a gander.\n\nAlso, it's free, but I encourage donating.",
-          "time": 1752512262,
-          "translated": false
-        },
-        {
-          "author_name": "Sianna Orr",
-          "author_url": "https://www.google.com/maps/contrib/111116224893125533641/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLi9gwd4IfzwfI9HhQf9fPZICThp6Vz5b0CSXreQBh_fN1m9w=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 3,
-          "relative_time_description": "7 months ago",
-          "text": "It's a decent free activity, especially as a refuge on a warm day. But it's a lot smaller/shorter than expected. It only has three rooms and we got through it in probably 15 minutes. The current exhibit wasn't all that fascinating; we enjoyed the pieces in the lobby much more.",
-          "time": 1749708879,
-          "translated": false
-        },
-        {
-          "author_name": "Newtoxton",
-          "author_url": "https://www.google.com/maps/contrib/103557901174312818058/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXXfmZOEcGyE10i6hvQHhnCj0U9J__FLhmoylLsmd5S89QPAZc=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "10 months ago",
-          "text": "Great creatives here. Love the art there is here. Loads of creative minds here.",
-          "time": 1740882164,
-          "translated": false
-        },
-        {
-          "author_name": "Christian Ives",
-          "author_url": "https://www.google.com/maps/contrib/115891243545731577465/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVgU1vi-uUZYTIXzvHKp6P8cL5dED0J1aIu1l8MxU6ZcCpPzeHI6w=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "7 years ago",
-          "text": "This is such a beautiful Art Museum. The size maybe small, but the architecture definitely gives justice to the art pieces. Plus they have such an incredible selection of contemporary artists.",
-          "time": 1544900282,
-          "translated": false
-        },
-        {
-          "author_name": "John Garloff",
-          "author_url": "https://www.google.com/maps/contrib/101719477267457114413/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW3noyUzhRdYz9JZr-lpKmXNMEVPF6Xtrcbd1uJN9YppZfQwLNrdw=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "What a beautiful art display and in such a perfect facility. We like to walk from our house to the museum and on this day there was a winter storm coming that made things even more exciting 😁",
-          "time": 1677202503,
-          "translated": false
-        }
-      ],
       "is_scoreable": true,
       "content_summary": "Tucked into the cultural heart of Ashland, the Schneider Museum of Art is a rewarding stop for visitors who want to see contemporary and regionally rooted art in a focused, thoughtfully curated setting. Expect rotating exhibitions that spotlight Pacific Northwest voices alongside broader national conversations, plus an intimate gallery experience that pairs beautifully with a day in Southern Oregon. Come for the shows, stay for the campus energy, and time your visit to catch an artist talk or opening reception.",
       "content_description": "Located on the Southern Oregon University campus in Ashland, **Schneider Museum of Art** offers art lovers a concentrated, exhibition-driven museum experience—ideal between theater performances, hikes, and downtown gallery browsing. While the museum’s reputation is **regional**, its programming often reads like a sharp snapshot of contemporary practice, with an emphasis on artists connected to the Pacific Northwest and the wider West. The result is a visit that feels current and human-scaled: you’re not racing through encyclopedic holdings—you’re spending time with ideas, materials, and voices.\n\nThe museum’s strength lies in its **rotating exhibitions** and community-facing events. A season like **“In Unexpected Harmony”** (Main Gallery, November 20, 2025–January 10, 2026) signals what the Schneider does best: thematic shows that invite close looking and fresh connections across media—painting, photography, printmaking, and mixed forms often associated with *contemporary* and *experimental* approaches. For travelers, the openings are particularly memorable: an **artist talk and reception** can turn a quiet museum stop into a direct encounter with artists and curators.\n\nArchitecturally, expect a clean, purposeful museum environment that prioritizes viewing conditions—clear sightlines, controlled light, and galleries that reward slow attention. The visitor experience is relaxed and approachable: you can take in a full exhibition without fatigue, then step back into Ashland’s café-and-theater rhythm. If you’re planning a museum-forward weekend in Southern Oregon, the Schneider is a smart anchor for contemporary art with a distinct regional pulse.",
@@ -2193,69 +1589,7 @@
       },
       "open_now": true,
       "google_rating": 4.5,
-      "google_reviews_count": 273,
-      "google_reviews": [
-        {
-          "author_name": "Thomas Price",
-          "author_url": "https://www.google.com/maps/contrib/101015916174882120861/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU3L_wH2oDA9SzaCUKvvzHdcBatkdLNj7ZijrO8k3cTR9ENybzO_A=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "Make sure you have enough time to get the tour.\n\nSelf-guided is okay, but the tour guides really add value.",
-          "time": 1770161734,
-          "translated": false
-        },
-        {
-          "author_name": "Black Widow",
-          "author_url": "https://www.google.com/maps/contrib/106835259221586396616/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUS0crYTejwUn-RFsZwzBW2NNTdRPNALbeG_naCbMYQro6SDGkl=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "Came for the steampunk tea. What a really cool landmark and history nook for Eugene. The tea was delightful.  Well paired with the different courses. Scones were warm and fresh, with Devonshire cream. Sandwiches were soft and freshly made. I will definitely be returning.",
-          "time": 1740865061,
-          "translated": false
-        },
-        {
-          "author_name": "Kai Dwd",
-          "author_url": "https://www.google.com/maps/contrib/109334135779725075329/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUD9T-AJCe55WAcirrc2ysnyVt7GukLNal7VOvkYyWakZMDLUyz=s128-c0x00000000-cc-rp-mo-ba7",
-          "rating": 4,
-          "relative_time_description": "2 years ago",
-          "text": "Frankly, I didn't feel that the interior was as well managed as the exterior of the building. Of course, the items I used in the past were interesting, and the explanation of the story was good, but it smelled a little uncomfortable, and there were unorganized fixtures piled up everywhere, so it was a cluttered atmosphere. But I think it's an educationally beneficial place. I think it's worth visiting with your children at least once.",
-          "time": 1700373729,
-          "translated": false
-        },
-        {
-          "author_name": "Joyce M",
-          "author_url": "https://www.google.com/maps/contrib/110337159270095918411/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXBnQLJNgmx15pq_kyXCc9KncWYqex_HtwF9Z3v2GCySUxH0yMPxg=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "3 years ago",
-          "text": "Very worth your $5! It was interesting to learn about the families who lived there through the self guided tour book. The house is really lovely, however,  it is a little tacked up with posters on the walls in some rooms advertising current performances, that aren't at the house. I don't know what that's all about, but it ruins the ambiance, imo. There are a lot of interesting pieces throughout the house though, furnishings and decor. There is, unfortunately, a small bug infestation upstairs in a bedroom. Hopefully they get that taken care of. I still give 5 stars though, because I think they are working with a small budget. Please go visit so they have more funds to work with. And they really need to update Google and their website with where to park if you aren't handicapped. There is handicap parking and a ramp in back. And there is an album of pictures you can look at of the upstairs. But you will only be able to access the first floor.",
-          "time": 1669835788,
-          "translated": false
-        },
-        {
-          "author_name": "Theolovetesla",
-          "author_url": "https://www.google.com/maps/contrib/111182527106695198176/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWH8Q-oAEGp3TLfg7lJyBikB1ITOjU1W0Gz4hu9WJU7mMwVvJIk=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "Good price for a 15 minute tour. The lady at the desk was nice and took us on a tour. The history is nice and on a sunny day it's a great place to go.",
-          "time": 1679870464,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 273
     },
     {
       "museum_id": "usa-or-unknown-tam-stslikt-cultural-institute",
@@ -2384,68 +1718,6 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 330,
-      "google_reviews": [
-        {
-          "author_name": "Paul Daniel",
-          "author_url": "https://www.google.com/maps/contrib/113572082845595092482/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIVMpnXQ6Hc90UtL9OEFXV6X9jVvasRcgr9asx5hI0qsVTRzw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "4 months ago",
-          "text": "We were extremely satisfied with this Cultural Institute. Learned things I had only heard stories about. If you get the chance.make sure and stop by. Be advised the Cafe is only open four hours a day.",
-          "time": 1756000400,
-          "translated": false
-        },
-        {
-          "author_name": "Miranda Philippi",
-          "author_url": "https://www.google.com/maps/contrib/112164100029776591886/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV6CQIMDQnP8pqAP2ZvGXPLUSj4ipjETM2-PYWkD-q6OSXo-xX8aQ=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "An incredibly eye opening experience! We left with a completely different view of the history we've been taught compared to reality, so sad, and wished we could apologize to everyone on behalf of all the awful things we did to all the native tribes. Very informative along with stunning displays and pictures. Incredibly clean, well laid out, and the staff is very friendly. We believe everyone should experience this museum to understand the truth of our nation's history.",
-          "time": 1688613964,
-          "translated": false
-        },
-        {
-          "author_name": "Kelsey Hatch",
-          "author_url": "https://www.google.com/maps/contrib/108452564496051104592/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWbTxpjduU0nekWTvvERZOWm_mQk7GrjsOBph7a7OZxrsGgKjNkNQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "a year ago",
-          "text": "It was nice, the building is really big for what you can actually see, the actual museum is quite small so it feels like you’re paying a lot because the museum is small but it was informational and a nice stop.",
-          "time": 1729130722,
-          "translated": false
-        },
-        {
-          "author_name": "Julie Thompson",
-          "author_url": "https://www.google.com/maps/contrib/100627198160538106828/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKRNNXdj037c_NAC_yaF-P_Zzutxv73dSgoH5Yy5-XJ1DJU0Q=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "A lot of history of the Indians and their involvement in our wars. Unfortunately also hiw terrible they were treated. History that is very important",
-          "time": 1762472906,
-          "translated": false
-        },
-        {
-          "author_name": "Gissel Loza",
-          "author_url": "https://www.google.com/maps/contrib/101781936394707785038/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWbbqN-O8bhbxybyWaj04CoXfexbqzQH8qP0OdsfmlXxuW8vw29VA=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "Loved it!! Our guide was amazing. He gave out alot of information. We definately learned new facts about Native Indians.",
-          "time": 1763069160,
-          "translated": false
-        }
-      ],
       "is_scoreable": false,
       "content_summary": "The **Tamástslikt Cultural Institute** in Pendleton offers a profound journey into the heart of Native American culture, art, and history. Visitors will find immersive exhibits and authentic artifacts that tell the stories of the Confederated Tribes of the Umatilla Indian Reservation, making it a must-visit for anyone interested in indigenous heritage.",
       "content_description": "**Tamástslikt Cultural Institute** serves as a vibrant bridge between the past and present, showcasing the rich heritage of the Confederated Tribes of the Umatilla Indian Reservation. This unique museum invites visitors to explore the interconnected narratives of history, culture, and art through a variety of engaging exhibits. Featuring both contemporary and traditional art, the institute provides an authentic view of the vibrant spirit of the Umatilla, Cayuse, and Walla Walla tribes, creating an unforgettable visitor experience. The exhibits are thoughtfully curated to encourage reflection and dialogue about the indigenous experience, making it an educational hub for all ages. In addition to its galleries, the museum hosts an artist talk and reception in the **Unexpected Harmony Main Gallery**, offering a platform for dialogue and appreciation of indigenous artistry on November 20, 2025. This event is a perfect opportunity to engage directly with artists and understand the inspiration behind their work. The rich storytelling of the exhibits, coupled with opportunities for interaction, offers a uniquely immersive experience. The striking architecture of the building itself is inspired by traditional motifs and local landscape, further enhancing the cultural dialogue within its walls. Visitors are not merely spectators but participants in a living narrative that continues to evolve and inspire. Whether you are a traveler passionate about learning, an art aficionado, or simply someone eager to understand the depth of Native American culture, **Tamástslikt Cultural Institute** will leave you with a lasting impression and a deeper appreciation for the stories that shape our collective history.",
@@ -2534,69 +1806,7 @@
       "website_google": "https://fiveoaksmuseum.org/",
       "business_status": "CLOSED_PERMANENTLY",
       "google_rating": 4.2,
-      "google_reviews_count": 13,
-      "google_reviews": [
-        {
-          "author_name": "Stan Atanov",
-          "author_url": "https://www.google.com/maps/contrib/104665543048209709754/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI7RDiQJOq9hAW3dBOSF_PqQjueOOP0pCC1YP8V8t6YYK5W5w=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "9 years ago",
-          "text": "Washington county museum is a wonderful insight into the history of this region: from Kalapuya Land to Hi-Tech Universe; photoes, Home goods, cool puzzles and fun activities for your small ones.",
-          "time": 1489503733,
-          "translated": false
-        },
-        {
-          "author_name": "Angie Dengel",
-          "author_url": "https://www.google.com/maps/contrib/101972746768654392739/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXII4d46mCd0QX0ipr5ezpsVjRT33FuvQW2JMINFZAz-u4v8F00=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "9 years ago",
-          "text": "I took my class here on a field trip to learn about the Silicone Forest and they had a fantastic time. The opening discussion and history lesson was informative and thorough. The exhibits were informative and I left having learned a lot too! I was impressed with the scope of history that their exhibits cover and will definitely go back soon!",
-          "time": 1485362509,
-          "translated": false
-        },
-        {
-          "author_name": "Annette Collins",
-          "author_url": "https://www.google.com/maps/contrib/117718641110812998745/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVNLqXE54y3DW1j0xNhAwyVOnlc5HPee9rEeqy9a8CQj4lNcqxpXg=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 4,
-          "relative_time_description": "9 years ago",
-          "text": "We visited on a quiet Friday morning with our homeschool co-op of about a dozen pre-school thru 3rd grade kids. While the covered wagon and associated dress up and role play accessories were the number one hit, the kids also enjoyed several of the other exhibits such as the silicone wafer display, the polymer sand box, and others. The adults also learned quite a few things. Worth a visit!",
-          "time": 1477087237,
-          "translated": false
-        },
-        {
-          "author_name": "Matt Rouse",
-          "author_url": "https://www.google.com/maps/contrib/118361355036362020087/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWI9rIIGbKVi3svtuxvDdHsPtiGLePu4pEtLYh-k3rKjpVH1gdj=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "9 years ago",
-          "text": "Nice museum, bit of a hidden gem.  2nd floor of the Civic Center, near the fountains and Starbucks.  Nice gift shop they just expanded.  Sometimes they have stuff for kids.  I think it's definitely worth a couple visits.  Lots of local history here.",
-          "time": 1468914906,
-          "translated": false
-        },
-        {
-          "author_name": "Sing PaPa",
-          "author_url": "https://www.google.com/maps/contrib/115318616355430299930/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUxMXW_vgOqNTXBgEy8IWlxCR72wi5N0z3oPL7k4WDf7PzWBOEz=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 4,
-          "relative_time_description": "9 years ago",
-          "text": "Good for kids... watch for Open day when admission is free.",
-          "time": 1466893602,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 13
     },
     {
       "museum_id": "usa-or-unknown-world-of-speed-motorsports-museum",
@@ -2659,68 +1869,6 @@
       "business_status": "CLOSED_PERMANENTLY",
       "google_rating": 4.7,
       "google_reviews_count": 1039,
-      "google_reviews": [
-        {
-          "author_name": "Lincoln Glab",
-          "author_url": "https://www.google.com/maps/contrib/114274495767270534106/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWGUyu_pYLvduD245_krHCmzMzJeFyih4x2GkeoNDFIhhTB1acp=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "Awesome!!! Great exhibits, wonderful open layout. So glad I found this while browsing Google maps. The exhibits and history are great. The staff is helpful and knowledgeable. We are already looking forward to visiting Oregon again amd seeing any new exhibit they may have.",
-          "time": 1559852372,
-          "translated": false
-        },
-        {
-          "author_name": "J* S*",
-          "author_url": "https://www.google.com/maps/contrib/112869780654835703018/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXrbxSPneJSaU1AEIvyxouFlwkOmLe9Vl1F2gqI12UGln7EcYkt=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 4,
-          "relative_time_description": "7 years ago",
-          "text": "Great place to come and appreciate the concept of horse power!\n\nThe fee is minimal, they rotate part of the exhibit in and out for multiple things so, its never the same all year.\n\nThere is interactive exhibits, old to knew examples, pure power and even a huge hydroplane power boat!\n\nThere is a gift shop, a eatery and tons of things to learn.\n\nWe enjoyed our selves very much. Then again, we are Porch fans and love racing so, for us it was a double win!",
-          "time": 1535120193,
-          "translated": false
-        },
-        {
-          "author_name": "Ralph Vandyke",
-          "author_url": "https://www.google.com/maps/contrib/106107969810031768000/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVzrcg3pKnGWnRm67l5GSgRJT-2BnBPxnXKPQmGYNf-6sAFFaCa=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "HIGHLY RECOMMEND!!!!\nVery friendly staff and lots to see.\nBeen there twice, both times very interesting,  exhibits change often.\nThey have a great interactive kids place, and a well stocked gift shop.\nOnly $10.00 for a great experience.",
-          "time": 1579448993,
-          "translated": false
-        },
-        {
-          "author_name": "John Liles",
-          "author_url": "https://www.google.com/maps/contrib/118303920298189411462/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXuBaCChEqQ8eRakZRLYvoCYGYNesKadpfmFENbmMmOWYEH0ZTS=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "7 years ago",
-          "text": "I'm not sure who enjoyed it more... the kiddos or me! Very cool cars.  Amazing collection of other era items.  The staff are rock stars.  I highly recommend you do the car racing simulators.   I only wish my but would've fit in the indy car.  NASCAR was equally fun.  I'm gonna drive the Lotus next time through!  Great family outting.  Worth the money.  They have food available too!",
-          "time": 1531431465,
-          "translated": false
-        },
-        {
-          "author_name": "Julie Alexander",
-          "author_url": "https://www.google.com/maps/contrib/113478807721583201914/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUErFAzxTCyItWXecnAngfuuWALHqtvNHHaMI2CWgiS_JmNvvo=s128-c0x00000000-cc-rp-mo",
-          "rating": 5,
-          "relative_time_description": "7 years ago",
-          "text": "Brought husband here as a surprise for his birthday. He really enjoyed it—spent 2 hours looking at and reading about the cars. He had fun doing a 12-minute race simulator. Establishment is quiet, very clean, modern and full of educational materials.",
-          "time": 1521415066,
-          "translated": false
-        }
-      ],
       "is_scoreable": false,
       "content_summary": "The World of Speed Motorsports Museum in Wilsonville is a thrilling tribute to motorsports culture, featuring an impressive array of vehicles and memorabilia that celebrate the rich history of racing. Whether you're a die-hard racing fan or just curious about the world of speed, this museum offers an exhilarating experience that ignites the passion for automotive enthusiasts of all ages.",
       "content_description": "**World of Speed Motorsports Museum** is not just a museum; it's an immersive journey through the world of racing that excites and educates. Located in Wilsonville, this unique museum is home to a stunning collection of over 100 vehicles, showcasing everything from iconic race cars to classic models. As you explore the exhibits, you'll be transported through racing history, from early automobiles to modern-day machines that have broken records and captured hearts. The museum also highlights the culture surrounding speed, featuring memorabilia that gives context to the evolution of motorsports and its impact on society. Whether it’s through documentaries, informative displays, or captivating artifacts, visitors can delve deep into this exhilarating world of competition and innovation.   \n\nThe architecture of the **World of Speed** both complements and enhances the energy of its exhibits, featuring sleek lines and vibrant designs that echo the theme of motion. The gallery spaces are thoughtfully arranged to allow an unobstructed view of the vehicles while promoting an interactive experience. Travelers can engage with interactive displays and participate in educational programs and events, which makes every visit a new adventure. Upcoming exhibits, such as *Unexpected Harmony,* demonstrate the museum’s commitment to evolving its programming while highlighting the relationship between art and speed. This is where autosport meets creativity—making it a destination where enthusiasts and families alike can experience the thrill of the sport's history in a captivating setting.",
@@ -2893,69 +2041,7 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 67,
-      "google_reviews": [
-        {
-          "author_name": "IndigoPharoah",
-          "author_url": "https://www.google.com/maps/contrib/111192166005990051358/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXUiWmdSDcS3dOGYTLmp_k29OsYwNF_Pci_-Ii7tJyYoMz9z6Jf=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "a month ago",
-          "text": "A beautiful building/gallery offering workshops and classes in a room with the view of the ocean. I took the textile origami (smocking) workshop and it was wonderful.",
-          "time": 1769959406,
-          "translated": false
-        },
-        {
-          "author_name": "Ethan Bear",
-          "author_url": "https://www.google.com/maps/contrib/112071365895702520848/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVI7feVt5lz66ed8MKvFHkhb6q8Fi2B2mrkeaj8BIj5k-55azO3=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "6 months ago",
-          "text": "What a beautiful gallery! Whether you’re a local, or you’re visiting from out of town for the day, there is always something new on at the VAC, and there are always really interesting classes and programs being offered just about any day of the week! I highly recommend combining your time at the beach with a visit to the VAC as the gallery is free to peruse and the staff are all lovely people.",
-          "time": 1756140067,
-          "translated": false
-        },
-        {
-          "author_name": "Anne Gourley",
-          "author_url": "https://www.google.com/maps/contrib/102881227588537797171/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUvU1eVzn5oLFenUQUudD6obOlYYIA8bf2O_7ZnJg6RCAqGYWEEHQ=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "6 years ago",
-          "text": "This is a treasure in Nye Beach. I had never been there and it was really nice. The Docent gave us great information on the artist and we loved his work!",
-          "time": 1564339657,
-          "translated": false
-        },
-        {
-          "author_name": "Matt McCabe",
-          "author_url": "https://www.google.com/maps/contrib/118085865046319783623/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVxk9MezOGpVrbc6xAg_j1AB5F8vdq-Ske8ab1tfgW3_7eAF635wg=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "A lot to see and do. Fun classes!",
-          "time": 1715805170,
-          "translated": false
-        },
-        {
-          "author_name": "Jake Carlsen",
-          "author_url": "https://www.google.com/maps/contrib/109274908756917739292/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVmNoLkNsHWw28JZTG3IqjRf2ZecPoVkpxcjX7UdbtfQ8T-fWy6=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "A fantastic organization that shows off the tremendous amount of artistic talent on the Central Coast. A must stop for people wanting to really get a feel for the culture of Newport.",
-          "time": 1706073600,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 67
     },
     {
       "museum_id": "usa-or-eugene-jordan-schnitzer-museum-of-art-university-of-oregon",
@@ -3089,69 +2175,7 @@
       },
       "open_now": true,
       "google_rating": 4.5,
-      "google_reviews_count": 147,
-      "google_reviews": [
-        {
-          "author_name": "Matt Forrest",
-          "author_url": "https://www.google.com/maps/contrib/107381533192950654795/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKvQKX0Iz3KG49DouC5RFvdkuHWYOwwuq68LVP-Q3NfBr43jdNr=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "For $5, this is a fantastic art museum. Not big, but much more than I expected, with a wide variety of interesting works that really sync with my tastes. Wonderful textiles, sculpture, paintings, mixed media works, etc. Even the little netsuke collection was worth the price of admission, for me. I will definitely be returning to see new exhibitions. (Psst, an aside: I recently visited the Portland Art Museum, which is larger and also features a number of Schnitzer-donated pieces, but I actually like the Eugene collection better!)",
-          "time": 1767998845,
-          "translated": false
-        },
-        {
-          "author_name": "Anna Solodova",
-          "author_url": "https://www.google.com/maps/contrib/114193524865828590121/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUqHPeTJskNSSx9ftoT8UtrH35Hvtp02qxkI_3P_Oc1f_pi4NeP=s128-c0x00000000-cc-rp-mo-ba6",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "A beautiful museum - not big, but there is a lot of interesting expositions. I personally like some modern art sculptures and the Slavic orthodox icons. The inner space with a pool is also a must to visit place - charming during any season! The admission is affordable, and the minor under 18 could visit the place for free!",
-          "time": 1700716797,
-          "translated": false
-        },
-        {
-          "author_name": "A A",
-          "author_url": "https://www.google.com/maps/contrib/117650489291103236564/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX5mX3rKrtIHcdn454UC1Qe05BM7Hh0FybMn6ekuCW7q3eiqp7fFw=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 4,
-          "relative_time_description": "2 years ago",
-          "text": "Stopped by on a Saturday morning.  Very quiet not very many ppl there.  Apparently the first Friday of every month is free so I'm guessing alot of ppl go that day.  It was nice to have the exhibits to ourselves.   Variety of art and cool gift shop for the very small size.  It was nice to sit out on the courtyard to take a small breather and enjoy the cool cement benches.   Since it's on campus of the university we also took a walk around and it was nice to see all the old brick buildings with architecture details such as faces etched into the buildings.",
-          "time": 1696710635,
-          "translated": false
-        },
-        {
-          "author_name": "Daniela C",
-          "author_url": "https://www.google.com/maps/contrib/117380749027330209825/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWEj8S_p-9K65h8TGU3ogQ87dq2646ClYiQIr-Y4MbhwKq4Y85p=s128-c0x00000000-cc-rp-mo-ba2",
-          "rating": 5,
-          "relative_time_description": "4 months ago",
-          "text": "If you are a local, you would want to go to the museum at least once a month, as some of their collections change every time I've been there.\n\nFor a non-local, yes, they do have a permanent collection. That said, it's honestly worthwhile to go.",
-          "time": 1762055226,
-          "translated": false
-        },
-        {
-          "author_name": "Rachel Kyle",
-          "author_url": "https://www.google.com/maps/contrib/101468607534734035099/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVDdPmQ4vBVJHE06nAetoSlqlrROLn6L1XrXSLFjgVeD10PK-S8IA=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "JSM has exhibited amazing artwork from Kandinsky, Rothko, Krasner and more. Upcoming artists, historical artifacts and interactive exhibits. I enjoy every visit.",
-          "time": 1728059281,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 147
     },
     {
       "museum_id": "usa-or-eugene-university-of-oregon-museum-of-natural-and-cultural-history",
@@ -3292,69 +2316,7 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 604,
-      "google_reviews": [
-        {
-          "author_name": "Elena Klepikova",
-          "author_url": "https://www.google.com/maps/contrib/107361238236899712596/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU2nw6LZPtZEjg8_-h8qBeIciefq4ltoM-NOyJLP9_k0ELQS4_w5w=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "5 months ago",
-          "text": "That was an absolute mind changing experience for me to learn so much new stuff about Oregon's past life, formations, animals and see the evidence like 30 mln years ago. I love the videos and all stones and skeletons and maps. Great collection. Thank you!",
-          "time": 1760124705,
-          "translated": false
-        },
-        {
-          "author_name": "Rebecca Fitzpatrick",
-          "author_url": "https://www.google.com/maps/contrib/107680983791373439242/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW9RySBFj5X4cl3nLMae8w02xSHt0RyuDeIvG8FY5CqC4XbFAbm=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a week ago",
-          "text": "Went for my daughter's school field trip. I enjoyed it. We were there longer than the rest of our group. Lots of information and interesting videos to watch.",
-          "time": 1772321070,
-          "translated": false
-        },
-        {
-          "author_name": "Clifford Anderson",
-          "author_url": "https://www.google.com/maps/contrib/100591288695003270729/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-RTHHEvwp8deMfmbmgpjvDK9GJWK9XBpjvc3b7NRGgbVkQJJ-=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "7 months ago",
-          "text": "Dropped in randomly while driving through town. It was a great way to spend the morning. I enjoyed learning about the history of the culture in the area. They had very interesting and unexpected exhibits. Each was unique and very engaging. My favorite thing was learning about the ancient salmon.",
-          "time": 1753597852,
-          "translated": false
-        },
-        {
-          "author_name": "Linda Yellin",
-          "author_url": "https://www.google.com/maps/contrib/117979188398416624968/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWNo3FMrw1GF96vMF9ulMrd0x-BcWEJ2egJntjPhF-wzM0hO5M=s128-c0x00000000-cc-rp-mo-ba3",
-          "rating": 5,
-          "relative_time_description": "a week ago",
-          "text": "Oregon history from prehistoric to native & early settlers with a cultural appreciation for all people. Changing exhibits enhance the experience. Good for children, important for all.",
-          "time": 1772333971,
-          "translated": false
-        },
-        {
-          "author_name": "Savannah Ervin",
-          "author_url": "https://www.google.com/maps/contrib/114174245055402519899/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKRCUZ8QTLxSzA-Ad458n93TtT4bETWUQo4KXar2gJsAemQ_uKU=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "2 months ago",
-          "text": "Fantastic exhibits and very enlightening information about what Oregon used to be hundreds to millions of years ago. The copper sculptures around the building were also breathtaking. Good gift shop with local offerings and one of the best mug selections on the West coast!",
-          "time": 1767629472,
-          "translated": false
-        }
-      ]
+      "google_reviews_count": 604
     },
     {
       "museum_id": "usa-or-willamette-university-hallie-ford-museum-of-art",
@@ -3503,68 +2465,6 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 265,
-      "google_reviews": [
-        {
-          "author_name": "Ciara C.",
-          "author_url": "https://www.google.com/maps/contrib/106838031190802285694/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWXfjBIgn8qTT_twj393dxzMmG_rHUPtmSLsInBry4x_fJqapES=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a week ago",
-          "text": "Free admission Tuesday brought us in and we were pleased by the beautiful collections and what seemed like the biggest, little museum! Two floors with multiple exhibits around each corner kept us entertained and chatting about the mixed mediums for an hour and a half! The artists featured have beautiful stories and eye-opening details in their works; worth taking the time to read the blurbs! Make sure to walk over to the Vietnam War Memorial in the park. It was a touching reminder and we were glad we took the time to appreciate Oregon veterans. There’s a nice study room on the second floor and restrooms on the first floor. Stairs and elevators are available.",
-          "time": 1772576801,
-          "translated": false
-        },
-        {
-          "author_name": "M. Zest",
-          "author_url": "https://www.google.com/maps/contrib/118131612960542273593/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV4bX2MiTW_LSPqDpSL_c6EUbUiHmPn1NIiCt00ateCPpJQBwgzAA=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "3 months ago",
-          "text": "I was in town on a Tuesday and was lucky to have an hour and a half free to truly enjoy every exhibit. The diversity of the art, medium, influence, and sculpture left me very impressed. Inspired.",
-          "time": 1764135822,
-          "translated": false
-        },
-        {
-          "author_name": "Jennifer D Warren",
-          "author_url": "https://www.google.com/maps/contrib/103482401281990649573/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWA4G-TFq0sHoXevQOu2r8mRI4J5wihdsnQ9Cku8Kex0Zqksi0G=s128-c0x00000000-cc-rp-mo-ba5",
-          "rating": 5,
-          "relative_time_description": "2 years ago",
-          "text": "One of the best small art museums I’ve ever visited. We brought our 4 children ages 6-15, and they all found things to enjoy and appreciate.\nWe saw the Singular exhibit featuring neurodivergent artists, and our kids loved looking at the creative pieces up close (safely behind glass of course).\n\nThe historic art area was excellent as well, I loved how they have the Ancient Greek and Roman coins set up so that you can see both sides up close with a magnifying glass.",
-          "time": 1707098366,
-          "translated": false
-        },
-        {
-          "author_name": "Angie",
-          "author_url": "https://www.google.com/maps/contrib/112199886178116479542/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIksORBdN1xkSWxgGUQgCGisQcEKY7WB_dyrGIJwCixj9tFow=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 4,
-          "relative_time_description": "a month ago",
-          "text": "Very cool museum with some very interesting pieces considering it’s a small museum. Very easy to navigate. Teachers and students get in free, so be sure to as about the discounts they have! Would definitely recommend to anyone passing through!",
-          "time": 1769403351,
-          "translated": false
-        },
-        {
-          "author_name": "Merry “Merrycyclist”",
-          "author_url": "https://www.google.com/maps/contrib/101732958818584276208/reviews",
-          "language": "en",
-          "original_language": "en",
-          "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVQ3DwiT-x43oWEZ0IHu3fmnC3hQ2Y1ewW-BH3j3AnLfUaZjVcA=s128-c0x00000000-cc-rp-mo-ba4",
-          "rating": 5,
-          "relative_time_description": "a year ago",
-          "text": "We adore this small museum that features terrific NW artists. This time Brenda Mallory’s constructed artwork was featured. We’ve previously visited to see Lucinda Parker paintings,  Peter Voulkos ceramics, and a magnificent PNW basketry and carving exhibition. Well worth the effort to visit.",
-          "time": 1741138227,
-          "translated": false
-        }
-      ],
       "primary_art_focus": "Modern/Contemporary"
     }
   ],

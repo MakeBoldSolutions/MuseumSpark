@@ -1,4 +1,4 @@
-import type { AllMuseumsIndex, MuseumList, ProgressIndex, StateFile } from "./types";
+import type { AllMuseumsIndex, Museum, MuseumList, ProgressIndex } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -40,7 +40,12 @@ export function loadProgress(): Promise<ProgressIndex> {
   return fetchJson<ProgressIndex>("data/index/progress.json");
 }
 
-export function loadStateFile(stateCode: string): Promise<StateFile> {
-  const code = stateCode.toUpperCase();
-  return fetchJson<StateFile>(`data/states/${code}.json`);
+/** One museum, or null if there is no museum with this ID. Files are made by scripts/sync-data.mjs. */
+export async function loadMuseum(id: string): Promise<Museum | null> {
+  if (!/^[a-z0-9-]+$/.test(id)) return null;
+  const resp = await fetch(assetUrl(`data/museums/${id}.json`));
+  // The dev and preview servers answer a missing file with the app's HTML page instead of a 404.
+  if (resp.status === 404 || resp.headers.get("content-type")?.includes("text/html")) return null;
+  if (!resp.ok) throw new Error(`Museum ${id} could not be loaded (${resp.status})`);
+  return (await resp.json()) as Museum;
 }

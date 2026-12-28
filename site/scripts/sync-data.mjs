@@ -1,4 +1,4 @@
-import { readdir, cp, readFile, rm, stat, writeFile } from 'node:fs/promises'
+import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import url from 'node:url'
@@ -65,6 +65,30 @@ async function writeMuseumList() {
   console.log(`[OK] Museum list -> ${museums.length} museums, ${Math.round((await stat(target)).size / 1024)} KB`)
 }
 
+// One small file per museum, so a museum page does not download its whole state.
+async function writeMuseumFiles() {
+  const statesDir = path.join(destDataDir, 'states')
+  const museumsDir = path.join(destDataDir, 'museums')
+  await mkdir(museumsDir)
+  const written = new Set()
+  for (const name of (await readdir(statesDir)).filter((file) => file.endsWith('.json'))) {
+    const { museums = [] } = JSON.parse(await readFile(path.join(statesDir, name), 'utf8'))
+    for (const museum of museums) {
+      const id = museum.museum_id
+      if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Museum ID cannot be used as a file name: ${id}`)
+      if (written.has(id)) throw new Error(`Museum ID used twice: ${id}`)
+      written.add(id)
+      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify(museum))
+    }
+  }
+  const index = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
+  const missing = index.museums.filter((museum) => !written.has(museum.museum_id)).length
+  if (missing || written.size !== index.museums.length) {
+    throw new Error(`${written.size} museum files, ${index.museums.length} museums in the index, ${missing} without a file`)
+  }
+  console.log(`[OK] Museum files -> ${written.size}`)
+}
+
 async function main() {
   if (!existsSync(srcDataDir)) {
     throw new Error(`Expected data directory at: ${srcDataDir}`)
@@ -91,6 +115,7 @@ async function main() {
 
   await removePrivateFields()
   await writeMuseumList()
+  await writeMuseumFiles()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }
