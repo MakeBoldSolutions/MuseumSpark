@@ -41,6 +41,7 @@ from urllib.parse import urlparse
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 ROSTER_CSV = PROJECT_ROOT / "data" / "index" / "walker-reciprocal.csv"
+FORMER_WEBSITES_CSV = PROJECT_ROOT / "data" / "index" / "former-websites.csv"
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 BUILD_INDEX = PROJECT_ROOT / "scripts" / "builders" / "build-index.py"
 
@@ -214,10 +215,21 @@ def ensure_state_file(state_name: str, state_code: str) -> dict[str, Any]:
     }
 
 
+def read_former_websites() -> dict[str, str]:
+    """Links that the roster still has but that no longer work, with the museum each one was for."""
+    with FORMER_WEBSITES_CSV.open("r", encoding="utf-8-sig", newline="") as f:
+        return {normalize_url(row["website"]): row["museum_id"] for row in csv.DictReader(f)}
+
+
+FORMER_WEBSITES = read_former_websites()
+
+
 def museum_matches(existing: dict[str, Any], row: RosterRow, state_name: str) -> bool:
     existing_url = normalize_url(str(existing.get("website") or ""))
     row_url = normalize_url(row.url)
     if existing_url and existing_url == row_url:
+        return True
+    if row_url in FORMER_WEBSITES and FORMER_WEBSITES[row_url] == existing.get("museum_id"):
         return True
 
     # Fallback: state + name + city match (case-insensitive)

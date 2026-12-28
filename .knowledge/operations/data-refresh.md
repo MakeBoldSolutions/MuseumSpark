@@ -47,6 +47,9 @@ than 20%, or a total falls more than 2% or rises more than 10%.
 - A closure is listed when Wikidata dates it in the last three years. Wikidata can be wrong, so check first.
 - An issue closes by itself when it is settled. If you close the museum list yourself, it returns only when the list changes.
 
+When you correct a website, add the old link to `data/index/former-websites.csv`. The Walker roster still has it, and
+without that line the next roster import could add the museum a second time.
+
 The repository is public, so the issues are too.
 
 ## Setting it up in Portainer

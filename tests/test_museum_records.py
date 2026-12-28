@@ -20,6 +20,15 @@ def test_no_two_museums_are_the_same_place():
     assert [ids for ids in places.values() if len(ids) > 1] == []
 
 
+def test_reading_the_roster_again_adds_no_museum():
+    path = PROJECT_ROOT / "scripts" / "pipeline" / "ingest-walker-reciprocal.py"
+    spec = importlib.util.spec_from_file_location("ingest_walker", path)
+    ingest = importlib.util.module_from_spec(spec)
+    sys.modules["ingest_walker"] = ingest  # its dataclass looks itself up
+    spec.loader.exec_module(ingest)
+    assert ingest.ingest(dry_run=True)[1] == 0
+
+
 def test_roster_rows_with_a_former_name_do_not_add_the_museum_again():
     path = PROJECT_ROOT / "scripts" / "pipeline" / "ingest-walker-reciprocal.py"
     spec = importlib.util.spec_from_file_location("ingest_walker", path)
@@ -30,3 +39,8 @@ def test_roster_rows_with_a_former_name_do_not_add_the_museum_again():
     row = ingest.RosterRow(state="New York", name="Adirondack Museum", city="Blue Mountain", url="http://www.adkmuseum.org/")
     found = [m["museum_id"] for m in MUSEUMS if ingest.museum_matches(m, row, "New York")]
     assert found == ["usa-ny-unknown-adirondack-experience"]
+
+
+def test_websites_are_the_museums_own():
+    """The Walker roster page has some links that its own address was put in front of."""
+    assert [m["museum_id"] for m in MUSEUMS if "walkerart.org/" in m["website"].rstrip("/") and "walker-art-center" not in m["museum_id"]] == []
