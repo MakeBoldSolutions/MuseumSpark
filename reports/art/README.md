@@ -31,6 +31,9 @@ expected to be in our data. If a museum is listed there and we do have it under 
 - An owner is matched only when its name agrees and its place or website does too.
 - Paintings only. Works "after", "attributed to" or from the workshop of an artist are left out, and so are paintings that
   have left a collection.
+- Wikidata calls many drawings and prints paintings. The Metropolitan Museum, the Museum of Modern Art and the National
+  Gallery of Art publish what each object is, so a work is left out when they say it is not a painting. Other museums'
+  counts are Wikidata's own.
 - Artists need paintings in at least three of our museums, except a few that visitors look for, such as Vermeer.
 - Text written by a language model is never a source.
 - Wikidata is incomplete, and it does not say whether a work is on display.

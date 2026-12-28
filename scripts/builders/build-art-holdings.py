@@ -5,6 +5,9 @@ List which museums own paintings by which artists, from Wikidata (CC0).
 A collection in Wikidata is matched to a museum only if its name agrees and its place or website does too. Everything
 else goes to a person. AI-written text is never a source.
 
+Wikidata calls many drawings and prints paintings. Three museums publish what each object is (all CC0), so a work is
+left out when its own museum says it is something else.
+
 Writes:
     data/art/holdings.json    the facts; the site publishes them
     reports/art/review.csv    collections without a museum in our data, most paintings first; "is_museum" is no for
@@ -21,6 +24,7 @@ from __future__ import annotations
 import argparse
 import csv
 import importlib.util
+import io
 import json
 import re
 import sys
@@ -52,6 +56,16 @@ BATCH = 50
 ALWAYS = {
     "Q41264": "Johannes Vermeer", "Q762": "Leonardo da Vinci", "Q5588": "Frida Kahlo", "Q155407": "Jean-Michel Basquiat",
     "Q5669": "Sandro Botticelli", "Q42207": "Caravaggio", "Q5597": "Raphael", "Q130531": "Hieronymus Bosch",
+}
+
+# Museums with an open catalogue: the Wikidata property for its object IDs, the file, and its columns.
+CATALOGUES = {
+    "Q160236": {"property": "P3634", "id": "Object ID", "kinds": ("Classification", "Object Name"),
+                "url": "https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv"},
+    "Q188740": {"property": "P2014", "id": "ObjectID", "kinds": ("Classification",),
+                "url": "https://media.githubusercontent.com/media/MuseumofModernArt/collection/main/Artworks.csv"},
+    "Q214867": {"property": "P4683", "id": "objectid", "kinds": ("classification",),
+                "url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects.csv"},
 }
 
 # --- Downloads ---
@@ -105,6 +119,38 @@ def ask_in_batches(query: str, ids: list[str]) -> list[dict]:
         return [row for rows in pool.map(lambda some: ask(query % " ".join(f"wd:{i}" for i in some)), batches) for row in rows]
 
 
+def is_painting(kinds: str) -> bool:
+    """Whether a catalogue's words describe a painting. "Painted" is not enough: that can be a bronze or a textile."""
+    return bool(re.search(r"\b(painting|miniature)s?\b", kinds, re.IGNORECASE))
+
+
+def other_kinds(catalogue: dict, lines, works: dict[str, str]) -> set[str]:
+    """The works (Wikidata ID to object ID) that the museum says are not paintings. An unknown kind counts as a painting."""
+    csv.field_size_limit(10**8)
+    wanted, kinds = set(works.values()), {}
+    for row in csv.DictReader(lines):
+        if row[catalogue["id"]] in wanted:
+            kinds[row[catalogue["id"]]] = " ".join(row[column] or "" for column in catalogue["kinds"]).strip()
+    if len(kinds) < 0.8 * len(wanted):
+        raise RuntimeError(f"{catalogue['url']} has only {len(kinds)} of {len(wanted)} works. Nothing was changed.")
+    return {work for work, key in works.items() if kinds.get(key) and not is_painting(kinds[key])}
+
+
+def read_catalogue(collection: str) -> set[str]:
+    catalogue = CATALOGUES[collection]
+    rows = ask(f"SELECT ?w ?id WHERE {{ ?w wdt:P195 wd:{collection}; wdt:P31 wd:Q3305213; wdt:{catalogue['property']} ?id }}")
+    if not rows:
+        raise RuntimeError(f"Wikidata returned no works for {collection}. Nothing was changed.")
+    request = urllib.request.Request(catalogue["url"], headers={"User-Agent": "museum-art-builder/1.0"})
+    with urllib.request.urlopen(request, timeout=75) as response:
+        return other_kinds(catalogue, io.TextIOWrapper(response, encoding="utf-8-sig", newline=""), {row["w"]: row["id"] for row in rows})
+
+
+def read_catalogues() -> list[str]:
+    with ThreadPoolExecutor(len(CATALOGUES)) as pool:
+        return sorted(set().union(*pool.map(read_catalogue, CATALOGUES)))
+
+
 def download() -> dict:
     with ThreadPoolExecutor(2) as pool:
         lists = list(pool.map(lambda country: ask(ARTISTS_QUERY % country), ("Q30", "Q16")))
@@ -113,7 +159,7 @@ def download() -> dict:
     artists = sorted({row["a"] for rows in lists for row in rows} | set(ALWAYS))
     works = ask_in_batches(WORKS_QUERY, artists)
     collections = sorted({row["c"] for row in works})
-    return {"retrieved_on": date.today().isoformat(), "works": works, "artists": ask_in_batches(NAMES_QUERY, artists),
+    return {"retrieved_on": date.today().isoformat(), "works": works, "not_paintings": read_catalogues(), "artists": ask_in_batches(NAMES_QUERY, artists),
             "collections": ask_in_batches(COLLECTIONS_QUERY, collections)}
 
 
@@ -196,8 +242,10 @@ def read_decisions(path: Path, known: set[str]) -> dict[str, dict]:
 
 def build(raw: dict, museums: list[dict], decisions: dict[str, dict]) -> tuple[dict, list[dict], dict]:
     known = {row["c"]: read_collection(row) for row in raw["collections"]}
+    not_paintings = set(raw["not_paintings"])
+    paintings = [row for row in raw["works"] if row["w"] not in not_paintings]
     works_in = defaultdict(set)
-    for row in raw["works"]:
+    for row in paintings:
         works_in[row["c"]].add(row["w"])
 
     museums_of, review, covered = {}, [], set()
@@ -220,7 +268,7 @@ def build(raw: dict, museums: list[dict], decisions: dict[str, dict]) -> tuple[d
 
     owned = defaultdict(dict)   # (artist, museum) to its paintings
     shared = defaultdict(set)   # museums that show one collection together
-    for row in raw["works"]:
+    for row in paintings:
         for museum in museums_of.get(row["c"], []):
             owned[row["a"], museum][row["w"]] = (int(row["s"]), row.get("l"))
             if len(museums_of[row["c"]]) > 1:
@@ -284,6 +332,8 @@ def main() -> int:
         partial.replace(cache)
         print(f"[OK] Downloaded {len(raw['works'])} rows from Wikidata")
     raw = json.loads(cache.read_text(encoding="utf-8"))
+    if "not_paintings" not in raw:
+        parser.error("the last download is from an older version of this script; run it with --refresh")
 
     museums = json.loads((ROOT / "data" / "index" / "all-museums.json").read_text(encoding="utf-8"))["museums"]
     facts, review, counts = build(raw, museums, read_decisions(REPORTS / "decisions.csv", {m["museum_id"] for m in museums}))

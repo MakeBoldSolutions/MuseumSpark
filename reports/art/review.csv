@@ -114,8 +114,8 @@ Q7703087,Terra Foundation for American Art,,no,39,,https://www.wikidata.org/wiki
 Q126266122,The American British Art Center,New York City,no,32,,https://www.wikidata.org/wiki/Q126266122
 Q21004295,Rose-Marie and Eijk van Otterloo Collection,Boston,no,30,,https://www.wikidata.org/wiki/Q21004295
 Q654762,Sotheby's,,no,28,usa-ny-new-york-asia-society,https://www.wikidata.org/wiki/Q654762
-Q119142499,Karen B. Cohen Collection,,no,25,,https://www.wikidata.org/wiki/Q119142499
 Q68110244,Henry and Rose Pearlman collection,,no,23,,https://www.wikidata.org/wiki/Q68110244
+Q119142499,Karen B. Cohen Collection,,no,22,,https://www.wikidata.org/wiki/Q119142499
 Q73018209,Hammer Galleries,,no,17,,https://www.wikidata.org/wiki/Q73018209
 Q77718000,Kasser Mochary Art Foundation,,no,17,,https://www.wikidata.org/wiki/Q77718000
 Q113632284,Paul G. Allen Collection,,no,15,,https://www.wikidata.org/wiki/Q113632284
@@ -137,7 +137,6 @@ Q133521678,Q133521678,Joliette,no,5,,https://www.wikidata.org/wiki/Q133521678
 Q110763513,Resnick art collection,,no,5,,https://www.wikidata.org/wiki/Q110763513
 Q75607514,Suida-Manning Collection,,no,5,,https://www.wikidata.org/wiki/Q75607514
 Q62101859,Widener Collection,,no,5,,https://www.wikidata.org/wiki/Q62101859
-Q64532898,drawings in the National Gallery of Art,,no,5,,https://www.wikidata.org/wiki/Q64532898
 Q73520259,Achim Moeller Fine Art,,no,4,,https://www.wikidata.org/wiki/Q73520259
 Q21083428,Bader collection,Milwaukee,no,4,,https://www.wikidata.org/wiki/Q21083428
 Q585521,Biltmore Estate,Asheville,no,4,,https://www.wikidata.org/wiki/Q585521
@@ -177,7 +176,6 @@ Q6771667,Marlborough Fine Art,"London, Manhattan",no,2,,https://www.wikidata.org
 Q308439,National Park Service,,no,2,,https://www.wikidata.org/wiki/Q308439
 Q72081274,"New Milford Historical Society, Connecticut",Connecticut,no,2,,https://www.wikidata.org/wiki/Q72081274
 Q78088174,Newhouse Galleries,,no,2,,https://www.wikidata.org/wiki/Q78088174
-Q64946756,Prints in the National Gallery of Art,,no,2,,https://www.wikidata.org/wiki/Q64946756
 Q56099147,Saidenberg Gallery,,no,2,,https://www.wikidata.org/wiki/Q56099147
 Q62274663,Samuel H. Kress Collection of the National Gallery of Art,"Washington, D.C.",no,2,,https://www.wikidata.org/wiki/Q62274663
 Q137771155,Sarofim Foundation,,no,2,,https://www.wikidata.org/wiki/Q137771155
@@ -189,7 +187,6 @@ Q1755318,University of Wisconsin–Milwaukee,Milwaukee,no,2,,https://www.wikidat
 Q8010584,William H. Seward House,New York,no,2,,https://www.wikidata.org/wiki/Q8010584
 Q300254,AXA Equitable Center,Manhattan,no,1,usa-ny-unknown-paley-center-for-media usa-ny-new-york-museum-of-modern-art usa-ny-new-york-museum-of-arts-and-design,https://www.wikidata.org/wiki/Q300254
 Q4674763,Acquavella Galleries,Manhattan,no,1,usa-ny-new-york-metropolitan-museum-of-art usa-ny-new-york-neue-galerie-new-york usa-ny-new-york-frick-collection,https://www.wikidata.org/wiki/Q4674763
-Q62274675,Ailsa Mellon Bruce Collection,,no,1,,https://www.wikidata.org/wiki/Q62274675
 Q4742987,American Antiquarian Society,Massachusetts,no,1,usa-ma-unknown-worcester-art-museum,https://www.wikidata.org/wiki/Q4742987
 Q136028848,American Friends Musées d’Orsay et de l’Orangerie,,no,1,,https://www.wikidata.org/wiki/Q136028848
 Q1364093,Archdiocese of Baltimore,,no,1,usa-md-baltimore-walters-art-museum usa-md-unknown-maryland-historical-society,https://www.wikidata.org/wiki/Q1364093
@@ -211,7 +208,7 @@ Q5288048,Doe Memorial Library,Berkeley,no,1,usa-ca-unknown-doug-adams-gallery us
 Q5445553,Ferré Foundation,,no,1,,https://www.wikidata.org/wiki/Q5445553
 Q3073214,Flag House & Star-Spangled Banner Museum,Maryland,no,1,usa-md-unknown-reginald-f-lewis-museum-of-maryland-african-american-history,https://www.wikidata.org/wiki/Q3073214
 Q57657856,Friends of American Art Collection,Chicago,no,1,,https://www.wikidata.org/wiki/Q57657856
-Q2748031,Gagosian Gallery,"Paris, Rome, Manhattan, Mayfair, Beverly Hills, St Pancras",no,1,,https://www.wikidata.org/wiki/Q2748031
+Q2748031,Gagosian Gallery,"Rome, Paris, Manhattan, Beverly Hills, Mayfair, St Pancras",no,1,,https://www.wikidata.org/wiki/Q2748031
 Q5543334,George Perkins Marsh Boyhood Home,Woodstock,no,1,usa-vt-unknown-woodstock-history-center,https://www.wikidata.org/wiki/Q5543334
 Q432637,George Washington University,Loudoun County,no,1,usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum,https://www.wikidata.org/wiki/Q432637
 Q333886,Georgetown University,"Washington, D.C.",no,1,usa-dc-unknown-tudor-place-historic-house-and-garden,https://www.wikidata.org/wiki/Q333886
@@ -244,7 +241,7 @@ Q38945047,National Archives at College Park,College Park,no,1,,https://www.wikid
 Q1492249,National Assembly of Quebec,,no,1,,https://www.wikidata.org/wiki/Q1492249
 Q60,New York City,New York,no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-new-york-historical usa-ny-new-york-neue-galerie-new-york,https://www.wikidata.org/wiki/Q60
 Q1065206,New York City Hall,Manhattan,no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-new-york-historical usa-ny-new-york-museum-of-american-finance,https://www.wikidata.org/wiki/Q1065206
-Q219555,New York Public Library,"Manhattan, The Bronx, Staten Island",no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-new-york-historical usa-ny-new-york-neue-galerie-new-york,https://www.wikidata.org/wiki/Q219555
+Q219555,New York Public Library,"The Bronx, Manhattan, Staten Island",no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-new-york-historical usa-ny-new-york-neue-galerie-new-york,https://www.wikidata.org/wiki/Q219555
 Q49210,New York University,"New York City, Manhattan",no,1,usa-ny-unknown-museum-of-the-city-of-new-york usa-ny-new-york-new-york-historical usa-ny-new-york-neue-galerie-new-york,https://www.wikidata.org/wiki/Q49210
 Q309331,Ohio State University,Columbus,no,1,usa-oh-columbus-wexner-center-for-the-arts-ohio-state-university,https://www.wikidata.org/wiki/Q309331
 Q2018559,Old Westbury Gardens,Old Westbury,no,1,,https://www.wikidata.org/wiki/Q2018559
@@ -263,7 +260,6 @@ Q7309853,"Rehs Galleries, Inc.",Manhattan,no,1,usa-ny-new-york-museum-of-modern-
 Q2281281,Rhode Island State House,Providence,no,1,usa-ri-providence-risd-museum-of-art usa-ri-unknown-providence-athenaeum,https://www.wikidata.org/wiki/Q2281281
 Q126936807,Riverdale Drapery Fabrics,New York City,no,1,,https://www.wikidata.org/wiki/Q126936807
 Q7354692,Rock Springs High School,Wyoming,no,1,,https://www.wikidata.org/wiki/Q7354692
-Q62274660,Rosenwald Collection,,no,1,,https://www.wikidata.org/wiki/Q62274660
 Q125999011,Ross L. Peacock Madison Avenue Gallery,New York City,no,1,,https://www.wikidata.org/wiki/Q125999011
 Q72024491,Roy Lichtenstein Foundation,,no,1,,https://www.wikidata.org/wiki/Q72024491
 Q1726892,Russell Sage College,New York,no,1,,https://www.wikidata.org/wiki/Q1726892
@@ -288,15 +284,19 @@ Q66096,United States Senate,,no,1,,https://www.wikidata.org/wiki/Q66096
 Q3050859,United Way,,no,1,,https://www.wikidata.org/wiki/Q3050859
 Q3275637,University of Central Oklahoma,Edmond,no,1,,https://www.wikidata.org/wiki/Q3275637
 Q519427,University of Denver,Denver,no,1,,https://www.wikidata.org/wiki/Q519427
-Q238101,University of Minnesota,"Saint Paul, Minneapolis, Falcon Heights",no,1,usa-mn-minneapolis-weisman-art-museum,https://www.wikidata.org/wiki/Q238101
-Q625103,University of Missouri–St. Louis,"Missouri, St. Louis County, Normandy, Bellerive Acres, Bel-Nor, Cool Valley",no,1,usa-mo-unknown-saint-louis-art-museum,https://www.wikidata.org/wiki/Q625103
+Q238101,University of Minnesota,"Minneapolis, Saint Paul, Falcon Heights",no,1,usa-mn-minneapolis-weisman-art-museum,https://www.wikidata.org/wiki/Q238101
+Q625103,University of Missouri–St. Louis,"Missouri, Cool Valley, Bellerive Acres, Bel-Nor, St. Louis County, Normandy",no,1,usa-mo-unknown-saint-louis-art-museum,https://www.wikidata.org/wiki/Q625103
 Q2092214,University of North Carolina Wilmington,Wilmington,no,1,,https://www.wikidata.org/wiki/Q2092214
 Q149990,University of Rochester,Rochester,no,1,,https://www.wikidata.org/wiki/Q149990
 Q4614,University of Southern California,Los Angeles,no,1,,https://www.wikidata.org/wiki/Q4614
-Q967165,University of York,"Heslington, York",no,1,,https://www.wikidata.org/wiki/Q967165
+Q967165,University of York,"York, Heslington",no,1,,https://www.wikidata.org/wiki/Q967165
 Q7971902,Washington Hebrew Congregation,"Washington, D.C.",no,1,usa-dc-unknown-american-university-museum,https://www.wikidata.org/wiki/Q7971902
 Q1785291,Washington and Lee University,Lexington,no,1,usa-va-unknown-george-c-marshall-museum,https://www.wikidata.org/wiki/Q1785291
 Q126391391,White House Foods,,no,1,,https://www.wikidata.org/wiki/Q126391391
 Q127272907,Winston Art Group,,no,1,,https://www.wikidata.org/wiki/Q127272907
 Q2583293,Yale University Library,New Haven,no,1,usa-ct-unknown-yale-university-art-gallery usa-ct-unknown-yale-center-for-british-art usa-ct-unknown-yale-peabody-museum-of-natural-history,https://www.wikidata.org/wiki/Q2583293
 Q126310740,public art of Syracuse University,Syracuse,no,1,usa-ny-syracuse-syracuse-university-art-museum,https://www.wikidata.org/wiki/Q126310740
+Q62274675,Ailsa Mellon Bruce Collection,,no,0,,https://www.wikidata.org/wiki/Q62274675
+Q64946756,Prints in the National Gallery of Art,,no,0,,https://www.wikidata.org/wiki/Q64946756
+Q62274660,Rosenwald Collection,,no,0,,https://www.wikidata.org/wiki/Q62274660
+Q64532898,drawings in the National Gallery of Art,,no,0,,https://www.wikidata.org/wiki/Q64532898

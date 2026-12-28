@@ -29,8 +29,8 @@ def work(key, artist="A1", where="C1", links=0, title=None):
     return {"w": key, "a": artist, "c": where, "s": str(links), **({"l": title} if title else {})}
 
 
-def build(museums, collections, works, decisions=None, artists=("A1",)):
-    raw = {"retrieved_on": "2026-12-28", "collections": collections, "works": works, "artists": [{"a": a, "l": f"Artist {a}"} for a in artists]}
+def build(museums, collections, works, decisions=None, artists=("A1",), not_paintings=()):
+    raw = {"retrieved_on": "2026-12-28", "collections": collections, "works": works, "not_paintings": list(not_paintings), "artists": [{"a": a, "l": f"Artist {a}"} for a in artists]}
     return art.build(raw, museums, decisions or {})
 
 
@@ -143,3 +143,24 @@ def test_the_published_file():
     assert len(pairs) == len(set(pairs)) and {m for m, _ in pairs} <= known and {a for _, a in pairs} == set(facts["artists"])
     assert all(h["paintings"] > 0 and len(h["notable"]) <= 5 and all(re.fullmatch(r"Q\d+", w["id"]) for w in h["notable"]) for h in facts["holdings"])
     assert art.to_text(facts) == (PROJECT_ROOT / "data" / "art" / "holdings.json").read_text(encoding="utf-8")
+
+
+def test_a_work_its_museum_calls_something_else_is_not_counted():
+    facts, _, counts = build([museum()], [collection()], [work("W1", title="Oil"), work("W2", title="Sketch")], not_paintings=["W2"])
+    assert facts["holdings"][0]["paintings"] == 1 and facts["artists"]["A1"]["paintings"] == 1 and counts["paintings"] == 1
+
+
+@pytest.mark.parametrize("kinds, expected", [
+    ("Paintings Painting", True), ("Painting", True), ("Miniatures Painting, miniature", True), ("Drawings|Paintings Drawing", True),
+    ("Drawings Drawing", False), ("Print", False), ("Textiles-Painted and Printed Textile", False)])
+def test_what_a_catalogue_calls_a_painting(kinds, expected):
+    assert art.is_painting(kinds) is expected
+
+
+def test_only_a_clear_answer_from_the_catalogue_leaves_a_work_out():
+    catalogue = {"id": "id", "kinds": ("kind", "name"), "url": "https://museum.example/objects.csv"}
+    lines = ["id,kind,name", "1,Drawings,Drawing", "2,,Painting", "3,,", "4,Painting,", "9,Print,"]
+    works = {"W1": "1", "W2": "2", "W3": "3", "W4": "4", "W5": "5"}
+    assert art.other_kinds(catalogue, lines, works) == {"W1"}
+    with pytest.raises(RuntimeError, match="Nothing was changed"):
+        art.other_kinds(catalogue, lines[:3], works)
