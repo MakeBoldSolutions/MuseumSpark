@@ -4,6 +4,7 @@
 
 ### Added
 
+- The footer shows the version, when the site was built and when the museum data last changed.
 - "Find art" page: the closest museums that own paintings by an artist, from a town or the visitor's own location. It runs in the browser, and the location is never sent or stored.
 - The data refresh container has a status page: a "Refresh now" button, a check of the GitHub token, what needs a person, what each run changed, the gaps in the dataset and the log.
 - A list of US and Canadian towns from GeoNames (CC BY 4.0), made by `scripts/builders/build-places.py`.

@@ -8,6 +8,7 @@ import RoadmapPage from './pages/RoadmapPage'
 import ScoringMethodologyPage from './pages/ScoringMethodologyPage'
 import DataModelPage from './pages/DataModelPage'
 import DataPipelinePage from './pages/DataPipelinePage'
+import BuildInfo from './components/BuildInfo'
 import MemberProvider from './members/MemberProvider'
 import { AccountPage, FavoritesPage, MembersOnly } from './members/MemberPages'
 import { RequestAccountPage, ResetPasswordPage, SignInPage } from './members/SignInPages'
@@ -144,6 +145,7 @@ function Site() {
           part of <a href="https://makeboldspark.com" className="hover:underline">MakeBoldSpark</a>
           {open && <> · <Link to="/privacy" className="hover:underline">Privacy</Link></>}
         </p>
+        <BuildInfo />
       </footer>
     </div>
   )
