@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2026-12-28T20:33:25Z"
+    "at": "2026-12-28T21:52:22Z"
   },
   "roots": [
     {
@@ -120,6 +120,27 @@
       "title": "API Keys",
       "headings": [
         "API Keys"
+      ]
+    },
+    {
+      "id": "data-refresh",
+      "type": "operations-runbook",
+      "form": "flat-document",
+      "role": "operations-runbook",
+      "path": ".knowledge/operations/data-refresh.md",
+      "title": "Data Refresh",
+      "aliases": [
+        "refresh worker",
+        "portainer"
+      ],
+      "headings": [
+        "Data Refresh",
+        "The rule: free public information only",
+        "What a run does",
+        "Issues it opens",
+        "Setting it up in Portainer",
+        "Updating it",
+        "Not included yet"
       ]
     },
     {
@@ -261,9 +282,9 @@
       "form": "flat-document",
       "role": "research-or-context",
       "path": ".knowledge/reference/planned-api.md",
-      "title": "Planned MuseumSpark API (not built)",
+      "title": "Planned MuseumSpark API (superseded)",
       "headings": [
-        "Planned MuseumSpark API",
+        "Planned MuseumSpark API (superseded)",
         "1. Conventions",
         "1.1 Base URL",
         "1.2 Versioning",
@@ -346,6 +367,11 @@
     {
       "from": "planned-api",
       "to": "system-architecture",
+      "rel": "references"
+    },
+    {
+      "from": "system-architecture",
+      "to": "data-refresh",
       "rel": "references"
     },
     {

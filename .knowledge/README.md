@@ -19,6 +19,7 @@ What is true about MuseumSpark now. When documents disagree, follow the order in
 | [Planner spreadsheet sync](operations/planner-metadata-sync.md) | Loading the product owner's scores |
 | [API keys](operations/api-keys.md) | Keys the pipeline needs |
 | [Site deployment](operations/site-deployment.md) | Publishing the site |
+| [Data refresh](operations/data-refresh.md) | The weekly refresh container, and the free data it may use |
 | [CSV export](guides/csv-export.md) | Downloading museums from the site |
 | [Planned API](reference/planned-api.md) | The first back end plan, superseded by ApiSpark |
 | [Repo story, April 2026](guides/repo-story/repo-story-2026-04-28.md) | A dated snapshot of the project's history |

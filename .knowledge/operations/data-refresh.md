@@ -1,0 +1,83 @@
+---
+id: data-refresh
+type: operations-runbook
+title: Data Refresh
+source_of_truth:
+  - docker/refresh_worker.py
+  - scripts/refresh/job.py
+  - docker-compose.yml
+aliases:
+  - refresh worker
+  - portainer
+---
+
+# Data Refresh
+
+A container refreshes the free data once a week and publishes it when nothing looks wrong. It is one worker without a
+web page or open port. The site stays on GitHub Pages.
+
+## The rule: free public information only
+
+The refresh updates data only from free public information: Wikidata and the open catalogues of the Metropolitan Museum,
+the Museum of Modern Art and the National Gallery of Art, all CC0. It never uses Google data, paid services or language
+models. It asks museum websites whether the page is still there and copies nothing from them. A new source needs a license that
+allows this use, and a line here.
+
+## What a run does
+
+1. Gets the latest `main` and runs `scripts/refresh/job.py` from it.
+2. Refreshes `data/art/holdings.json` and `reports/art/review.csv`. These are the only files it can commit.
+3. Checks the museum records and runs the Python tests.
+4. Commits a normal change to `main`, which publishes the site. Without a change there is no commit.
+5. Looks for museums that a person should check. It never changes, adds or removes a museum record.
+
+A change is held when a test fails, a museum loses all its paintings, a museum changes by at least 10 paintings and more
+than 20%, or a total falls more than 2% or rises more than 10%.
+
+## Issues it opens
+
+| Issue | What to do |
+|---|---|
+| Changes held for review | Compare the branch `data-refresh-review` with `main`. Merge it if the changes are right |
+| Museums to look at | Correct the record, or add a line to `reports/refresh/ignore.csv` (`kind` is `closed`, `renamed` or `website`) |
+| Runs are failing | Three runs failed in a row. Read the container's log |
+
+- A website is listed when its address no longer exists, or its page is gone while the front page works, in two runs in a
+  row. Other failures are ignored, because many museums block programs.
+- A closure is listed when Wikidata dates it in the last three years. Wikidata can be wrong, so check first.
+- An issue closes by itself when it is settled. If you close the museum list yourself, it returns only when the list changes.
+
+The repository is public, so the issues are too.
+
+## Setting it up in Portainer
+
+1. On GitHub, make a fine-grained personal access token for this repository only, with **Contents** and **Issues** set to
+   read and write.
+2. In Portainer: Stacks, Add stack, Repository. Use this repository, `refs/heads/main` and `docker-compose.yml`.
+3. Add the stack variables `GITHUB_TOKEN` and `REFRESH_DRY_RUN=true`, and deploy. The first run starts at once.
+4. Read the container's log. It says what it would publish, and ends with "Run finished".
+5. Remove `REFRESH_DRY_RUN` and update the stack. A dry run counts as a run, so the first real one is a week later. To
+   start one now, open the container's console and run `python refresh_worker.py --once`.
+
+`docker-compose.secrets.yml` reads the token from a file instead, which keeps it out of Portainer.
+
+| Variable | Default | |
+|---|---|---|
+| `REFRESH_INTERVAL` | `7d` | Time between runs |
+| `REFRESH_RETRY` | `1h` | Wait after a failed run; doubles each time, up to a day |
+| `REFRESH_TIMEOUT` | `30m` | Longest time a run can take |
+| `REFRESH_DRY_RUN` | `false` | `true` publishes nothing |
+
+## Updating it
+
+Changes to `scripts/` need nothing: each run uses the latest `main`. After a change to `docker/`, the compose file or
+`scripts/requirements.txt`, choose "Pull and redeploy" in Portainer. The workflow `refresh-image.yml` builds the image and
+makes a dry run when those files change.
+
+The volume `refresh-state` remembers the last run, failing websites and issue numbers. It can be deleted. The next run
+then starts again, and open issues may be opened a second time.
+
+## Not included yet
+
+Addresses and positions. `build-location-data.py` can compare them, but its main source is OpenStreetMap. That needs
+credit on the site and a decision first.

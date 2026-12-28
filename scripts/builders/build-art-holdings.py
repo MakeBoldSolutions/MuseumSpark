@@ -342,7 +342,7 @@ def main() -> int:
     HOLDINGS.write_text(to_text(facts), encoding="utf-8", newline="\n")
     REPORTS.mkdir(parents=True, exist_ok=True)
     with (REPORTS / "review.csv").open("w", encoding="utf-8-sig", newline="") as file:
-        writer = csv.DictWriter(file, ["collection", "name", "place", "is_museum", "paintings", "nearby_museums", "link"])
+        writer = csv.DictWriter(file, ["collection", "name", "place", "is_museum", "paintings", "nearby_museums", "link"], lineterminator="\n")
         writer.writeheader()
         writer.writerows(review)
     share = 100 * counts["decided_paintings"] / max(1, counts["paintings"])

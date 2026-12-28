@@ -1,0 +1,44 @@
+name: Refresh image
+
+# Builds the data refresh container and makes one real run that publishes nothing.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docker/**'
+      - 'docker-compose*.yml'
+      - 'scripts/refresh/**'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/refresh-image.yml'
+  pull_request:
+    paths:
+      - 'docker/**'
+      - 'docker-compose*.yml'
+      - 'scripts/refresh/**'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/refresh-image.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      REFRESH_DRY_RUN: 'true'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Check the compose files
+        run: |
+          mkdir -p secrets && printf x > secrets/github_token
+          docker compose -f docker-compose.yml -f docker-compose.secrets.yml config --quiet
+
+      - name: Build
+        run: docker compose build
+
+      - name: One run that publishes nothing
+        run: docker compose run --rm refresh python refresh_worker.py --once

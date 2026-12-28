@@ -16,12 +16,14 @@ links:
     - dataset-design
     - enrichment-pipeline
     - site-deployment
+    - data-refresh
     - planned-api
 ---
 
 # MuseumSpark System Architecture
 
 MuseumSpark is a static site over a JSON dataset. There is no server, database or sign-in.
+A container on the owner's home server refreshes the free data once a week. See [Data Refresh](../operations/data-refresh.md).
 Accounts and favorites use ApiSpark, in the MakeBoldSpark.com repository, and are off until the build sets `VITE_ACCOUNTS`.
 
 ```mermaid

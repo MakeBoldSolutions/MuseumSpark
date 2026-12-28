@@ -1,0 +1,48 @@
+# The scheduled data refresh for MuseumSpark. The site itself is on GitHub Pages; this has no web page and no ports.
+# How to set it up: .knowledge/operations/data-refresh.md
+
+name: museumspark-refresh
+
+services:
+  refresh:
+    build:
+      context: .
+      dockerfile: docker/refresh.Dockerfile
+    image: museumspark-refresh:local
+    pull_policy: build   # Built here, never published
+    init: true
+    restart: unless-stopped
+    environment:
+      # A fine-grained token for this repository only: Contents and Issues, read and write
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      GITHUB_TOKEN_FILE: ${GITHUB_TOKEN_FILE:-}
+      REFRESH_INTERVAL: ${REFRESH_INTERVAL:-7d}
+      REFRESH_RETRY: ${REFRESH_RETRY:-1h}
+      REFRESH_TIMEOUT: ${REFRESH_TIMEOUT:-30m}
+      # true publishes nothing and writes to the log what it would do
+      REFRESH_DRY_RUN: ${REFRESH_DRY_RUN:-false}
+    volumes:
+      - refresh-state:/state
+    healthcheck:
+      test: ["CMD", "python", "refresh_worker.py", "--healthcheck"]
+      interval: 60s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    cpus: 1.0
+    pids_limit: 256
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  refresh-state:

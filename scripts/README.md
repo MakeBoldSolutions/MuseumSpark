@@ -22,6 +22,8 @@ another museum, add a row and run it again. It never changes a museum that is al
 `sources/` holds the product owner's spreadsheets. Phase 1.9 reads them; see
 [planner-metadata-sync.md](../.knowledge/operations/planner-metadata-sync.md).
 
+`refresh/job.py` is the weekly refresh. A container runs it; see [data-refresh.md](../.knowledge/operations/data-refresh.md).
+
 ## Validation
 
 | Script | Checks |

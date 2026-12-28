@@ -179,3 +179,6 @@ temp_*.json
 
 # DevSpark - personal overrides (never commit)
 .devspark.work/*/commands/
+
+# Tokens for the data refresh container
+secrets/
