@@ -1,5 +1,5 @@
 import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
-import type { AllMuseumsIndex, Museum, MuseumList, ProgressIndex } from "./types";
+import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, ProgressIndex } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -42,6 +42,16 @@ export function loadHoldings(artistId: string): Promise<ArtistHoldings> {
 /** US and Canadian towns, to search from. */
 export async function loadPlaces(): Promise<Place[]> {
   return readPlaces(await fetchJson<PlacesFile>("data/places/places.json"));
+}
+
+/** The reciprocal membership programs. */
+export function loadPrograms(): Promise<ProgramsFile> {
+  return fetchJson<ProgramsFile>("data/programs/programs.json");
+}
+
+/** Every place in any program, for the directory. */
+export function loadDirectory(): Promise<DirectoryEntry[]> {
+  return fetchJson<DirectoryEntry[]>("data/programs/directory.json");
 }
 
 /** The full index, over 14 MB. Use loadMuseumList for lists. */

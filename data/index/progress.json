@@ -1,30 +1,30 @@
 {
-  "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
-  "generated_at": "2026-12-28T22:39:49+00:00",
-  "total_museums": 1302,
+  "generated_from": "C:/GitHub/MakeBoldSolutions/MuseumSpark/data/index/all-museums.json",
+  "generated_at": "2026-12-29T23:36:43+00:00",
+  "total_museums": 1499,
   "full": 32,
-  "placeholder": 1270,
-  "full_pct": 2.46,
+  "placeholder": 1467,
+  "full_pct": 2.13,
   "by_state": {
     "ALABAMA": {
-      "total": 12,
+      "total": 13,
       "full": 3,
-      "placeholder": 9
+      "placeholder": 10
     },
     "ALASKA": {
-      "total": 5,
+      "total": 7,
       "full": 1,
-      "placeholder": 4
+      "placeholder": 6
     },
     "ARIZONA": {
-      "total": 15,
+      "total": 16,
       "full": 0,
-      "placeholder": 15
+      "placeholder": 16
     },
     "ARKANSAS": {
-      "total": 5,
+      "total": 6,
       "full": 0,
-      "placeholder": 5
+      "placeholder": 6
     },
     "BERMUDA": {
       "total": 2,
@@ -37,9 +37,9 @@
       "placeholder": 1
     },
     "CALIFORNIA": {
-      "total": 180,
+      "total": 195,
       "full": 26,
-      "placeholder": 154
+      "placeholder": 169
     },
     "CANADA": {
       "total": 49,
@@ -47,24 +47,24 @@
       "placeholder": 49
     },
     "COLORADO": {
-      "total": 19,
+      "total": 25,
       "full": 2,
-      "placeholder": 17
+      "placeholder": 23
     },
     "CONNECTICUT": {
-      "total": 24,
+      "total": 31,
       "full": 0,
-      "placeholder": 24
+      "placeholder": 31
     },
     "DELAWARE": {
-      "total": 8,
+      "total": 9,
       "full": 0,
-      "placeholder": 8
+      "placeholder": 9
     },
     "DISTRICT OF COLUMBIA": {
-      "total": 19,
+      "total": 21,
       "full": 0,
-      "placeholder": 19
+      "placeholder": 21
     },
     "EL SALVADOR": {
       "total": 1,
@@ -72,14 +72,14 @@
       "placeholder": 1
     },
     "FLORIDA": {
-      "total": 87,
+      "total": 95,
       "full": 0,
-      "placeholder": 87
+      "placeholder": 95
     },
     "GEORGIA": {
-      "total": 29,
+      "total": 35,
       "full": 0,
-      "placeholder": 29
+      "placeholder": 35
     },
     "HAWAII": {
       "total": 4,
@@ -87,24 +87,24 @@
       "placeholder": 4
     },
     "IDAHO": {
-      "total": 2,
+      "total": 3,
       "full": 0,
-      "placeholder": 2
+      "placeholder": 3
     },
     "ILLINOIS": {
-      "total": 30,
+      "total": 35,
       "full": 0,
-      "placeholder": 30
+      "placeholder": 35
     },
     "INDIANA": {
-      "total": 20,
+      "total": 23,
       "full": 0,
-      "placeholder": 20
+      "placeholder": 23
     },
     "IOWA": {
-      "total": 16,
+      "total": 17,
       "full": 0,
-      "placeholder": 16
+      "placeholder": 17
     },
     "KANSAS": {
       "total": 6,
@@ -112,29 +112,29 @@
       "placeholder": 6
     },
     "KENTUCKY": {
-      "total": 10,
+      "total": 17,
       "full": 0,
-      "placeholder": 10
+      "placeholder": 17
     },
     "LOUISIANA": {
-      "total": 23,
+      "total": 24,
       "full": 0,
-      "placeholder": 23
+      "placeholder": 24
     },
     "MAINE": {
-      "total": 14,
+      "total": 20,
       "full": 0,
-      "placeholder": 14
+      "placeholder": 20
     },
     "MARYLAND": {
-      "total": 18,
+      "total": 21,
       "full": 0,
-      "placeholder": 18
+      "placeholder": 21
     },
     "MASSACHUSETTS": {
-      "total": 63,
+      "total": 75,
       "full": 0,
-      "placeholder": 63
+      "placeholder": 75
     },
     "MEXICO": {
       "total": 1,
@@ -142,14 +142,14 @@
       "placeholder": 1
     },
     "MICHIGAN": {
-      "total": 38,
+      "total": 43,
       "full": 0,
-      "placeholder": 38
+      "placeholder": 43
     },
     "MINNESOTA": {
-      "total": 12,
+      "total": 16,
       "full": 0,
-      "placeholder": 12
+      "placeholder": 16
     },
     "MISSISSIPPI": {
       "total": 9,
@@ -157,69 +157,69 @@
       "placeholder": 9
     },
     "MISSOURI": {
-      "total": 16,
+      "total": 18,
       "full": 0,
-      "placeholder": 16
+      "placeholder": 18
     },
     "MONTANA": {
-      "total": 7,
-      "full": 0,
-      "placeholder": 7
-    },
-    "NEBRASKA": {
-      "total": 7,
-      "full": 0,
-      "placeholder": 7
-    },
-    "NEVADA": {
-      "total": 4,
-      "full": 0,
-      "placeholder": 4
-    },
-    "NEW HAMPSHIRE": {
       "total": 9,
       "full": 0,
       "placeholder": 9
     },
+    "NEBRASKA": {
+      "total": 8,
+      "full": 0,
+      "placeholder": 8
+    },
+    "NEVADA": {
+      "total": 5,
+      "full": 0,
+      "placeholder": 5
+    },
+    "NEW HAMPSHIRE": {
+      "total": 12,
+      "full": 0,
+      "placeholder": 12
+    },
     "NEW JERSEY": {
-      "total": 22,
-      "full": 0,
-      "placeholder": 22
-    },
-    "NEW MEXICO": {
-      "total": 30,
-      "full": 0,
-      "placeholder": 30
-    },
-    "NEW YORK": {
-      "total": 102,
-      "full": 0,
-      "placeholder": 102
-    },
-    "NORTH CAROLINA": {
       "total": 24,
       "full": 0,
       "placeholder": 24
     },
-    "NORTH DAKOTA": {
-      "total": 1,
+    "NEW MEXICO": {
+      "total": 32,
       "full": 0,
-      "placeholder": 1
+      "placeholder": 32
+    },
+    "NEW YORK": {
+      "total": 128,
+      "full": 0,
+      "placeholder": 128
+    },
+    "NORTH CAROLINA": {
+      "total": 25,
+      "full": 0,
+      "placeholder": 25
+    },
+    "NORTH DAKOTA": {
+      "total": 2,
+      "full": 0,
+      "placeholder": 2
     },
     "OHIO": {
-      "total": 39,
+      "total": 53,
       "full": 0,
-      "placeholder": 39
+      "placeholder": 53
     },
     "OKLAHOMA": {
-      "total": 18,
+      "total": 21,
       "full": 0,
-      "placeholder": 18
+      "placeholder": 21
     },
     "OREGON": {
-      "total": 18,
+      "total": 19,
       "full": 0,
-      "placeholder": 18
+      "placeholder": 19
     },
     "PANAMA": {
       "total": 1,
@@ -227,19 +227,19 @@
       "placeholder": 1
     },
     "PENNSYLVANIA": {
-      "total": 59,
+      "total": 65,
       "full": 0,
-      "placeholder": 59
+      "placeholder": 65
     },
     "RHODE ISLAND": {
-      "total": 6,
+      "total": 9,
       "full": 0,
-      "placeholder": 6
+      "placeholder": 9
     },
     "SOUTH CAROLINA": {
-      "total": 14,
+      "total": 15,
       "full": 0,
-      "placeholder": 14
+      "placeholder": 15
     },
     "SOUTH DAKOTA": {
       "total": 6,
@@ -252,14 +252,14 @@
       "placeholder": 12
     },
     "TEXAS": {
-      "total": 61,
+      "total": 71,
       "full": 0,
-      "placeholder": 61
+      "placeholder": 71
     },
     "UTAH": {
-      "total": 5,
+      "total": 6,
       "full": 0,
-      "placeholder": 5
+      "placeholder": 6
     },
     "VERMONT": {
       "total": 15,
@@ -267,29 +267,29 @@
       "placeholder": 15
     },
     "VIRGINIA": {
-      "total": 28,
+      "total": 31,
       "full": 0,
-      "placeholder": 28
+      "placeholder": 31
     },
     "WASHINGTON": {
-      "total": 47,
+      "total": 52,
       "full": 0,
-      "placeholder": 47
+      "placeholder": 52
     },
     "WEST VIRGINIA": {
-      "total": 3,
+      "total": 4,
       "full": 0,
-      "placeholder": 3
+      "placeholder": 4
     },
     "WISCONSIN": {
-      "total": 18,
+      "total": 27,
       "full": 0,
-      "placeholder": 18
+      "placeholder": 27
     },
     "WYOMING": {
-      "total": 8,
+      "total": 9,
       "full": 0,
-      "placeholder": 8
+      "placeholder": 9
     }
   },
   "definition": {

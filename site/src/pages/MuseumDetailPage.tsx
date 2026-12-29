@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import MuseumText from '../components/MuseumText'
 import MuseumArtists from '../components/MuseumArtists'
+import MuseumPrograms from '../components/MuseumPrograms'
 import FavoriteButton from '../members/FavoriteButton'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
@@ -497,6 +498,10 @@ export default function MuseumDetailPage() {
                 value={museum.reservation_required === true ? 'Required' : museum.reservation_required === false ? 'Not Required' : null} 
               />
             </div>
+          </Section>
+
+          <Section title="Reciprocal Membership">
+            <MuseumPrograms membership={museum.membership} />
           </Section>
 
           <Section title="Location">

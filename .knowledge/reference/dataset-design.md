@@ -187,6 +187,11 @@ These fields are primarily used for visual art museums; non-art museums have the
 
 MuseumSpark includes all Walker Reciprocal museums in the dataset. Museums without sufficient scoring inputs have `priority_score: null` and sort after scored records.
 
+### Reciprocal memberships (not in the record)
+
+Which programs a museum is in is not a record field. It is in `data/programs/memberships.json`, by museum ID, and the weekly refresh
+writes it. See [the guide](../../reports/programs/README.md) for its parts.
+
 ### PAS Model
 
 **Collection-Based PAS (Primary Art Strength)**

@@ -24,16 +24,24 @@ the Museum of Modern Art and the National Gallery of Art, all CC0. It never uses
 models. It asks museum websites whether the page is still there and copies nothing from them. A new source needs a license that
 allows this use, and a line here.
 
+**One exception: the lists of the reciprocal membership programs.** NARM, ROAM, MARP and the Walker Art Center publish who takes
+part, without a license. The refresh reads these public lists and keeps facts only: name, place, phone, website and limits. It copies
+no descriptions, pictures or logos, and the site links to each list. A list whose server asks programs to stay away is kept by hand.
+See [the guide to the lists](../../reports/programs/README.md).
+
 ## What a run does
 
 1. Gets the latest `main` and runs `scripts/refresh/job.py` from it.
-2. Refreshes `data/art/holdings.json` and `reports/art/review.csv`. These are the only files it can commit.
-3. Checks the museum records and runs the Python tests.
-4. Commits a normal change to `main`, which publishes the site. Without a change there is no commit.
-5. Looks for museums that a person should check. It never changes, adds or removes a museum record.
+2. Reads the membership programs' lists again and refreshes `data/programs/rosters.json`, `data/programs/memberships.json` and
+   `reports/programs/review.csv`. When no museum changed, it saves the new check date only once every 28 days.
+3. Refreshes `data/art/holdings.json` and `reports/art/review.csv`. These five files are the only ones it can commit.
+4. Checks the museum records and runs the Python tests.
+5. Commits a normal change to `main`, which publishes the site. Without a change there is no commit.
+6. Looks for museums that a person should check. It never changes, adds or removes a museum record.
 
 A change is held when a test fails, a museum loses all its paintings, a museum changes by at least 10 paintings and more
-than 20%, or a total falls more than 2% or rises more than 10%.
+than 20%, or a total falls more than 2% or rises more than 10%. It is also held when more than 5% of a program's museums leave at
+once, more than 15% join, or its list gets more than 5% shorter.
 
 ## Issues it opens
 

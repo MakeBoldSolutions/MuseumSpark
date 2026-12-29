@@ -1,49 +1,55 @@
 {
-  "generated_from": "C:/NUGET/MuseumSpark/data/index/all-museums.json",
-  "total_museums": 1302,
+  "generated_from": "C:/GitHub/MakeBoldSolutions/MuseumSpark/data/index/all-museums.json",
+  "total_museums": 1499,
   "full": 57,
-  "placeholder": 1245,
-  "full_pct": 4.38,
+  "placeholder": 1442,
+  "full_pct": 3.8,
   "missing_overall": {
+    "collection_tier": 1164,
+    "reputation": 1109,
+    "confidence": 1107,
     "status": 1086,
-    "collection_tier": 967,
-    "reputation": 912,
-    "confidence": 910,
-    "primary_domain": 442,
-    "notes": 300,
+    "primary_domain": 526,
+    "notes": 497,
+    "time_estimate": 237,
     "museum_type": 51,
-    "time_estimate": 40,
     "street_address": 4,
     "postal_code": 4
   },
   "missing_by_state": {
     "ALABAMA": {
-      "reputation": 7,
-      "collection_tier": 7,
-      "confidence": 7,
-      "primary_domain": 4
+      "reputation": 8,
+      "collection_tier": 8,
+      "confidence": 8,
+      "primary_domain": 4,
+      "notes": 1,
+      "time_estimate": 1
     },
     "ALASKA": {
-      "reputation": 4,
-      "collection_tier": 4,
-      "confidence": 4
+      "reputation": 6,
+      "collection_tier": 6,
+      "confidence": 6,
+      "notes": 2,
+      "time_estimate": 2,
+      "primary_domain": 1
     },
     "ARIZONA": {
       "status": 15,
-      "reputation": 9,
-      "collection_tier": 9,
-      "confidence": 9,
-      "primary_domain": 4,
-      "notes": 3,
-      "time_estimate": 2
+      "reputation": 10,
+      "collection_tier": 10,
+      "confidence": 10,
+      "primary_domain": 5,
+      "notes": 4,
+      "time_estimate": 3
     },
     "ARKANSAS": {
       "status": 5,
+      "reputation": 2,
+      "collection_tier": 2,
+      "notes": 2,
+      "confidence": 2,
       "primary_domain": 1,
-      "reputation": 1,
-      "collection_tier": 1,
-      "notes": 1,
-      "confidence": 1
+      "time_estimate": 1
     },
     "BERMUDA": {
       "museum_type": 2,
@@ -65,13 +71,13 @@
       "confidence": 1
     },
     "CALIFORNIA": {
-      "collection_tier": 135,
-      "confidence": 130,
-      "reputation": 129,
-      "primary_domain": 66,
-      "status": 3,
-      "notes": 2,
-      "time_estimate": 2
+      "collection_tier": 150,
+      "confidence": 145,
+      "reputation": 144,
+      "primary_domain": 73,
+      "notes": 17,
+      "time_estimate": 17,
+      "status": 3
     },
     "CANADA": {
       "reputation": 49,
@@ -84,37 +90,41 @@
       "time_estimate": 4
     },
     "COLORADO": {
-      "reputation": 10,
-      "collection_tier": 10,
-      "confidence": 9,
-      "primary_domain": 6
+      "reputation": 16,
+      "collection_tier": 16,
+      "confidence": 15,
+      "primary_domain": 10,
+      "notes": 6,
+      "time_estimate": 6
     },
     "CONNECTICUT": {
+      "collection_tier": 25,
       "status": 24,
-      "collection_tier": 18,
-      "reputation": 17,
-      "confidence": 17,
-      "primary_domain": 10,
-      "notes": 2
+      "reputation": 24,
+      "confidence": 24,
+      "primary_domain": 11,
+      "notes": 9,
+      "time_estimate": 7
     },
     "DELAWARE": {
       "status": 8,
-      "reputation": 5,
-      "collection_tier": 5,
-      "confidence": 5,
+      "reputation": 6,
+      "collection_tier": 6,
+      "confidence": 6,
       "primary_domain": 2,
+      "notes": 2,
       "street_address": 1,
       "postal_code": 1,
-      "notes": 1
+      "time_estimate": 1
     },
     "DISTRICT OF COLUMBIA": {
       "status": 19,
-      "reputation": 15,
-      "collection_tier": 15,
-      "confidence": 15,
+      "reputation": 17,
+      "collection_tier": 17,
+      "confidence": 17,
       "primary_domain": 7,
-      "notes": 5,
-      "time_estimate": 5
+      "notes": 7,
+      "time_estimate": 7
     },
     "EL SALVADOR": {
       "museum_type": 1,
@@ -127,22 +137,23 @@
     },
     "FLORIDA": {
       "status": 87,
-      "collection_tier": 63,
-      "confidence": 58,
-      "reputation": 57,
-      "primary_domain": 22,
-      "notes": 21
+      "collection_tier": 71,
+      "confidence": 66,
+      "reputation": 65,
+      "primary_domain": 29,
+      "notes": 29,
+      "time_estimate": 8
     },
     "GEORGIA": {
+      "collection_tier": 31,
       "status": 29,
-      "collection_tier": 25,
-      "reputation": 23,
-      "confidence": 22,
-      "primary_domain": 7,
-      "notes": 7,
+      "reputation": 29,
+      "confidence": 28,
+      "notes": 13,
+      "primary_domain": 11,
+      "time_estimate": 7,
       "street_address": 1,
-      "postal_code": 1,
-      "time_estimate": 1
+      "postal_code": 1
     },
     "HAWAII": {
       "status": 4,
@@ -153,32 +164,40 @@
       "time_estimate": 1
     },
     "IDAHO": {
-      "status": 2
+      "status": 2,
+      "primary_domain": 1,
+      "reputation": 1,
+      "collection_tier": 1,
+      "notes": 1,
+      "confidence": 1,
+      "time_estimate": 1
     },
     "ILLINOIS": {
       "status": 30,
-      "collection_tier": 22,
-      "reputation": 20,
-      "confidence": 20,
-      "primary_domain": 12,
-      "notes": 6
+      "collection_tier": 27,
+      "reputation": 25,
+      "confidence": 25,
+      "primary_domain": 16,
+      "notes": 11,
+      "time_estimate": 5
     },
     "INDIANA": {
       "status": 20,
-      "collection_tier": 13,
-      "reputation": 12,
-      "confidence": 12,
-      "notes": 8,
-      "primary_domain": 5,
-      "time_estimate": 3
+      "collection_tier": 16,
+      "reputation": 15,
+      "confidence": 15,
+      "notes": 11,
+      "time_estimate": 6,
+      "primary_domain": 5
     },
     "IOWA": {
       "status": 16,
-      "collection_tier": 12,
-      "reputation": 10,
-      "confidence": 10,
-      "primary_domain": 5,
-      "notes": 5
+      "collection_tier": 13,
+      "reputation": 11,
+      "confidence": 11,
+      "primary_domain": 6,
+      "notes": 6,
+      "time_estimate": 1
     },
     "KANSAS": {
       "status": 6,
@@ -187,47 +206,49 @@
       "confidence": 1
     },
     "KENTUCKY": {
+      "collection_tier": 14,
+      "reputation": 13,
+      "confidence": 13,
       "status": 10,
-      "collection_tier": 7,
-      "reputation": 6,
-      "confidence": 6,
-      "primary_domain": 4,
-      "notes": 2
+      "notes": 9,
+      "time_estimate": 7,
+      "primary_domain": 6
     },
     "LOUISIANA": {
       "status": 23,
-      "collection_tier": 19,
-      "reputation": 18,
-      "confidence": 18,
+      "collection_tier": 20,
+      "reputation": 19,
+      "confidence": 19,
+      "notes": 9,
       "primary_domain": 8,
-      "notes": 8
+      "time_estimate": 1
     },
     "MAINE": {
+      "reputation": 16,
+      "collection_tier": 16,
+      "confidence": 16,
       "status": 14,
-      "reputation": 10,
-      "collection_tier": 10,
-      "confidence": 10,
-      "primary_domain": 4,
-      "notes": 4,
-      "time_estimate": 1
+      "notes": 10,
+      "time_estimate": 7,
+      "primary_domain": 6
     },
     "MARYLAND": {
       "status": 18,
-      "reputation": 13,
-      "collection_tier": 13,
-      "confidence": 13,
-      "primary_domain": 6,
-      "notes": 6,
-      "time_estimate": 1
+      "reputation": 16,
+      "collection_tier": 16,
+      "confidence": 16,
+      "notes": 9,
+      "primary_domain": 7,
+      "time_estimate": 4
     },
     "MASSACHUSETTS": {
       "status": 63,
-      "collection_tier": 44,
-      "reputation": 43,
-      "confidence": 43,
-      "primary_domain": 29,
-      "notes": 17,
-      "time_estimate": 1
+      "collection_tier": 56,
+      "reputation": 55,
+      "confidence": 55,
+      "primary_domain": 33,
+      "notes": 29,
+      "time_estimate": 13
     },
     "MEXICO": {
       "museum_type": 1,
@@ -240,20 +261,21 @@
     },
     "MICHIGAN": {
       "status": 38,
-      "collection_tier": 25,
-      "reputation": 21,
-      "confidence": 21,
-      "primary_domain": 10,
-      "notes": 3
+      "collection_tier": 30,
+      "reputation": 26,
+      "confidence": 26,
+      "primary_domain": 12,
+      "notes": 8,
+      "time_estimate": 5
     },
     "MINNESOTA": {
       "status": 12,
-      "collection_tier": 8,
-      "reputation": 7,
-      "confidence": 7,
-      "notes": 2,
-      "primary_domain": 1,
-      "time_estimate": 1
+      "collection_tier": 12,
+      "reputation": 11,
+      "confidence": 11,
+      "notes": 6,
+      "time_estimate": 5,
+      "primary_domain": 3
     },
     "MISSISSIPPI": {
       "status": 9,
@@ -265,106 +287,121 @@
     },
     "MISSOURI": {
       "status": 16,
-      "collection_tier": 12,
-      "reputation": 11,
-      "confidence": 11,
-      "primary_domain": 6,
-      "notes": 5
+      "collection_tier": 14,
+      "reputation": 13,
+      "confidence": 13,
+      "notes": 7,
+      "primary_domain": 7,
+      "time_estimate": 2
     },
     "MONTANA": {
       "status": 7,
-      "reputation": 2,
-      "collection_tier": 2,
-      "confidence": 2,
+      "reputation": 4,
+      "collection_tier": 4,
+      "confidence": 4,
+      "notes": 2,
+      "time_estimate": 2,
       "primary_domain": 1
     },
     "NEBRASKA": {
       "status": 7,
-      "collection_tier": 4,
-      "reputation": 3,
-      "confidence": 3,
-      "primary_domain": 2,
-      "notes": 1
+      "collection_tier": 5,
+      "reputation": 4,
+      "confidence": 4,
+      "primary_domain": 3,
+      "notes": 2,
+      "time_estimate": 1
     },
     "NEVADA": {
       "status": 4,
-      "reputation": 3,
-      "collection_tier": 3,
-      "confidence": 3,
+      "reputation": 4,
+      "collection_tier": 4,
+      "confidence": 4,
       "primary_domain": 2,
-      "notes": 1
+      "notes": 2,
+      "time_estimate": 1
     },
     "NEW HAMPSHIRE": {
+      "reputation": 11,
+      "collection_tier": 11,
+      "confidence": 11,
       "status": 9,
-      "reputation": 8,
-      "collection_tier": 8,
-      "confidence": 8,
-      "primary_domain": 4,
-      "notes": 4,
-      "time_estimate": 1
+      "notes": 7,
+      "primary_domain": 6,
+      "time_estimate": 4
     },
     "NEW JERSEY": {
       "status": 22,
-      "collection_tier": 18,
-      "reputation": 17,
-      "confidence": 17,
-      "primary_domain": 8,
-      "notes": 7
+      "collection_tier": 20,
+      "reputation": 19,
+      "confidence": 19,
+      "primary_domain": 9,
+      "notes": 9,
+      "time_estimate": 2
     },
     "NEW MEXICO": {
       "status": 29,
-      "collection_tier": 24,
-      "reputation": 23,
-      "confidence": 23,
-      "notes": 13,
-      "primary_domain": 8,
+      "collection_tier": 26,
+      "reputation": 25,
+      "confidence": 25,
+      "notes": 15,
+      "primary_domain": 10,
+      "time_estimate": 3,
       "street_address": 1,
-      "postal_code": 1,
-      "time_estimate": 1
+      "postal_code": 1
     },
     "NEW YORK": {
+      "collection_tier": 106,
+      "reputation": 104,
+      "confidence": 104,
       "status": 102,
-      "collection_tier": 80,
-      "reputation": 78,
-      "confidence": 78,
-      "primary_domain": 47,
-      "notes": 31,
-      "time_estimate": 12
+      "notes": 57,
+      "primary_domain": 55,
+      "time_estimate": 38
     },
     "NORTH CAROLINA": {
       "status": 24,
-      "collection_tier": 13,
-      "reputation": 12,
-      "confidence": 12,
+      "collection_tier": 14,
+      "reputation": 13,
+      "confidence": 13,
       "primary_domain": 8,
-      "notes": 6
+      "notes": 7,
+      "time_estimate": 1
     },
     "NORTH DAKOTA": {
-      "status": 1
+      "status": 1,
+      "reputation": 1,
+      "collection_tier": 1,
+      "notes": 1,
+      "confidence": 1,
+      "time_estimate": 1
     },
     "OHIO": {
+      "collection_tier": 42,
       "status": 39,
-      "collection_tier": 28,
-      "reputation": 24,
-      "confidence": 23,
-      "primary_domain": 8,
-      "notes": 6
+      "reputation": 38,
+      "confidence": 37,
+      "notes": 20,
+      "primary_domain": 15,
+      "time_estimate": 14
     },
     "OKLAHOMA": {
       "status": 17,
-      "reputation": 13,
-      "collection_tier": 13,
-      "confidence": 13,
-      "primary_domain": 6,
-      "notes": 3
+      "reputation": 16,
+      "collection_tier": 16,
+      "confidence": 16,
+      "primary_domain": 7,
+      "notes": 6,
+      "time_estimate": 3
     },
     "OREGON": {
       "status": 18,
-      "reputation": 15,
-      "collection_tier": 15,
-      "confidence": 14,
+      "reputation": 16,
+      "collection_tier": 16,
+      "confidence": 15,
       "primary_domain": 6,
-      "notes": 3
+      "notes": 4,
+      "time_estimate": 1
     },
     "PANAMA": {
       "museum_type": 1,
@@ -377,26 +414,30 @@
     },
     "PENNSYLVANIA": {
       "status": 59,
-      "collection_tier": 48,
-      "reputation": 46,
-      "confidence": 46,
-      "primary_domain": 30,
-      "notes": 7
+      "collection_tier": 54,
+      "reputation": 52,
+      "confidence": 52,
+      "primary_domain": 34,
+      "notes": 13,
+      "time_estimate": 6
     },
     "RHODE ISLAND": {
+      "collection_tier": 8,
+      "reputation": 7,
+      "confidence": 7,
       "status": 6,
-      "collection_tier": 5,
-      "reputation": 4,
-      "confidence": 4,
-      "primary_domain": 2
+      "primary_domain": 4,
+      "notes": 3,
+      "time_estimate": 3
     },
     "SOUTH CAROLINA": {
       "status": 14,
-      "collection_tier": 11,
-      "reputation": 10,
-      "confidence": 10,
-      "primary_domain": 2,
-      "notes": 1
+      "collection_tier": 12,
+      "reputation": 11,
+      "confidence": 11,
+      "primary_domain": 3,
+      "notes": 2,
+      "time_estimate": 1
     },
     "SOUTH DAKOTA": {
       "status": 6,
@@ -417,20 +458,20 @@
     },
     "TEXAS": {
       "status": 61,
-      "collection_tier": 41,
-      "reputation": 39,
-      "confidence": 39,
-      "primary_domain": 20,
-      "notes": 11,
-      "time_estimate": 1
+      "collection_tier": 51,
+      "reputation": 49,
+      "confidence": 49,
+      "primary_domain": 22,
+      "notes": 21,
+      "time_estimate": 11
     },
     "UTAH": {
       "status": 5,
-      "reputation": 4,
-      "collection_tier": 4,
-      "confidence": 4,
-      "notes": 3,
-      "time_estimate": 1
+      "reputation": 5,
+      "collection_tier": 5,
+      "confidence": 5,
+      "notes": 4,
+      "time_estimate": 2
     },
     "VERMONT": {
       "status": 15,
@@ -442,43 +483,47 @@
     },
     "VIRGINIA": {
       "status": 28,
-      "collection_tier": 23,
-      "reputation": 22,
-      "confidence": 22,
-      "notes": 12,
-      "primary_domain": 10
+      "collection_tier": 26,
+      "reputation": 25,
+      "confidence": 25,
+      "notes": 15,
+      "primary_domain": 11,
+      "time_estimate": 3
     },
     "WASHINGTON": {
       "status": 47,
-      "collection_tier": 39,
-      "reputation": 34,
-      "confidence": 34,
-      "notes": 13,
-      "primary_domain": 12,
-      "time_estimate": 1
+      "collection_tier": 44,
+      "reputation": 39,
+      "confidence": 39,
+      "notes": 18,
+      "primary_domain": 14,
+      "time_estimate": 6
     },
     "WEST VIRGINIA": {
       "status": 3,
-      "reputation": 2,
-      "collection_tier": 2,
-      "confidence": 2,
-      "notes": 1
+      "reputation": 3,
+      "collection_tier": 3,
+      "confidence": 3,
+      "notes": 2,
+      "time_estimate": 1
     },
     "WISCONSIN": {
+      "collection_tier": 20,
+      "reputation": 19,
+      "confidence": 19,
       "status": 18,
-      "collection_tier": 11,
-      "reputation": 10,
-      "confidence": 10,
-      "primary_domain": 6,
-      "notes": 3
+      "notes": 12,
+      "primary_domain": 11,
+      "time_estimate": 9
     },
     "WYOMING": {
       "status": 8,
-      "reputation": 6,
-      "collection_tier": 6,
-      "confidence": 6,
+      "reputation": 7,
+      "collection_tier": 7,
+      "confidence": 7,
       "primary_domain": 3,
-      "notes": 2
+      "notes": 3,
+      "time_estimate": 1
     }
   },
   "examples_by_field": {
@@ -504,6 +549,16 @@
         "state_province": "ALASKA"
       },
       {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-homer-pratt-museum",
+        "museum_name": "Pratt Museum",
+        "state_province": "ALASKA"
+      },
+      {
         "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
         "museum_name": "Alabama Contemporary Art Center",
         "state_province": "ALABAMA"
@@ -521,16 +576,6 @@
       {
         "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
         "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
-        "museum_name": "Vulcan Park and Museum",
         "state_province": "ALABAMA"
       }
     ],
@@ -556,6 +601,16 @@
         "state_province": "ALASKA"
       },
       {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-homer-pratt-museum",
+        "museum_name": "Pratt Museum",
+        "state_province": "ALASKA"
+      },
+      {
         "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
         "museum_name": "Alabama Contemporary Art Center",
         "state_province": "ALABAMA"
@@ -573,16 +628,6 @@
       {
         "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
         "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
-        "museum_name": "Vulcan Park and Museum",
         "state_province": "ALABAMA"
       }
     ],
@@ -608,6 +653,16 @@
         "state_province": "ALASKA"
       },
       {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-homer-pratt-museum",
+        "museum_name": "Pratt Museum",
+        "state_province": "ALASKA"
+      },
+      {
         "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
         "museum_name": "Alabama Contemporary Art Center",
         "state_province": "ALABAMA"
@@ -626,19 +681,14 @@
         "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
         "museum_name": "Jemison Carnegie Heritage Hall Museum and Arts Center",
         "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-jule-collins-smith-museum-at-auburn-university",
-        "museum_name": "Jule Collins Smith Museum at Auburn University",
-        "state_province": "ALABAMA"
-      },
-      {
-        "museum_id": "usa-al-unknown-vulcan-park-and-museum",
-        "museum_name": "Vulcan Park and Museum",
-        "state_province": "ALABAMA"
       }
     ],
     "primary_domain": [
+      {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
+      },
       {
         "museum_id": "usa-al-unknown-birmingham-civil-rights-institute",
         "museum_name": "Birmingham Civil Rights Institute",
@@ -683,10 +733,109 @@
         "museum_id": "usa-az-phoenix-heard-museum",
         "museum_name": "Heard Museum",
         "state_province": "ARIZONA"
+      }
+    ],
+    "notes": [
+      {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
       },
       {
-        "museum_id": "usa-ca-unknown-aerospace-museum-of-california",
-        "museum_name": "Aerospace Museum of California",
+        "museum_id": "usa-ak-homer-pratt-museum",
+        "museum_name": "Pratt Museum",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-al-birmingham-sloss-furnaces-national-historic-landmark",
+        "museum_name": "Sloss Furnaces National Historic Landmark",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-ar-unknown-the-momentary",
+        "museum_name": "The Momentary",
+        "state_province": "ARKANSAS"
+      },
+      {
+        "museum_id": "usa-ar-springdale-shiloh-museum-of-ozark-history",
+        "museum_name": "Shiloh Museum of Ozark History",
+        "state_province": "ARKANSAS"
+      },
+      {
+        "museum_id": "usa-az-unknown-flagstaff-arts-council",
+        "museum_name": "Flagstaff Arts Council",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-az-tucson-university-of-arizona-museum-of-art",
+        "museum_name": "University of Arizona Museum of Art",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-az-tempe-arizona-state-university-art-museum",
+        "museum_name": "Arizona State University Art Museum",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-az-prescott-sharlot-hall-museum",
+        "museum_name": "Sharlot Hall Museum",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-ca-pasadena-norton-simon-museum",
+        "museum_name": "Norton Simon Museum",
+        "state_province": "CALIFORNIA"
+      }
+    ],
+    "time_estimate": [
+      {
+        "museum_id": "usa-ak-unalaska-museum-of-the-aleutians",
+        "museum_name": "Museum of the Aleutians",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-ak-homer-pratt-museum",
+        "museum_name": "Pratt Museum",
+        "state_province": "ALASKA"
+      },
+      {
+        "museum_id": "usa-al-birmingham-sloss-furnaces-national-historic-landmark",
+        "museum_name": "Sloss Furnaces National Historic Landmark",
+        "state_province": "ALABAMA"
+      },
+      {
+        "museum_id": "usa-ar-springdale-shiloh-museum-of-ozark-history",
+        "museum_name": "Shiloh Museum of Ozark History",
+        "state_province": "ARKANSAS"
+      },
+      {
+        "museum_id": "usa-az-tucson-university-of-arizona-museum-of-art",
+        "museum_name": "University of Arizona Museum of Art",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-az-tempe-arizona-state-university-art-museum",
+        "museum_name": "Arizona State University Art Museum",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-az-prescott-sharlot-hall-museum",
+        "museum_name": "Sharlot Hall Museum",
+        "state_province": "ARIZONA"
+      },
+      {
+        "museum_id": "usa-ca-pasadena-norton-simon-museum",
+        "museum_name": "Norton Simon Museum",
+        "state_province": "CALIFORNIA"
+      },
+      {
+        "museum_id": "usa-ca-san-marino-the-huntington-library-art-museum-and-botanical-gardens",
+        "museum_name": "The Huntington Library, Art Museum, and Botanical Gardens",
+        "state_province": "CALIFORNIA"
+      },
+      {
+        "museum_id": "usa-ca-angels-camp-angels-camp-museum",
+        "museum_name": "Angels Camp Museum",
         "state_province": "CALIFORNIA"
       }
     ],
@@ -740,110 +889,6 @@
         "museum_id": "usa-az-unknown-scottsdale-museum-of-contemporary-art",
         "museum_name": "Scottsdale Museum of Contemporary Art",
         "state_province": "ARIZONA"
-      }
-    ],
-    "notes": [
-      {
-        "museum_id": "usa-ar-unknown-the-momentary",
-        "museum_name": "The Momentary",
-        "state_province": "ARKANSAS"
-      },
-      {
-        "museum_id": "usa-az-unknown-flagstaff-arts-council",
-        "museum_name": "Flagstaff Arts Council",
-        "state_province": "ARIZONA"
-      },
-      {
-        "museum_id": "usa-az-tucson-university-of-arizona-museum-of-art",
-        "museum_name": "University of Arizona Museum of Art",
-        "state_province": "ARIZONA"
-      },
-      {
-        "museum_id": "usa-az-tempe-arizona-state-university-art-museum",
-        "museum_name": "Arizona State University Art Museum",
-        "state_province": "ARIZONA"
-      },
-      {
-        "museum_id": "usa-ca-pasadena-norton-simon-museum",
-        "museum_name": "Norton Simon Museum",
-        "state_province": "CALIFORNIA"
-      },
-      {
-        "museum_id": "usa-ca-san-marino-the-huntington-library-art-museum-and-botanical-gardens",
-        "museum_name": "The Huntington Library, Art Museum, and Botanical Gardens",
-        "state_province": "CALIFORNIA"
-      },
-      {
-        "museum_id": "usa-ct-unknown-america-s-first-law-school",
-        "museum_name": "America’s First Law School",
-        "state_province": "CONNECTICUT"
-      },
-      {
-        "museum_id": "usa-ct-west-hartford-noah-webster-house-west-hartford-historical-society",
-        "museum_name": "Noah Webster House & West Hartford Historical Society",
-        "state_province": "CONNECTICUT"
-      },
-      {
-        "museum_id": "usa-dc-washington-national-gallery-of-art",
-        "museum_name": "National Gallery of Art",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-national-museum-of-asian-art",
-        "museum_name": "National Museum of Asian Art",
-        "state_province": "DISTRICT OF COLUMBIA"
-      }
-    ],
-    "time_estimate": [
-      {
-        "museum_id": "usa-az-tucson-university-of-arizona-museum-of-art",
-        "museum_name": "University of Arizona Museum of Art",
-        "state_province": "ARIZONA"
-      },
-      {
-        "museum_id": "usa-az-tempe-arizona-state-university-art-museum",
-        "museum_name": "Arizona State University Art Museum",
-        "state_province": "ARIZONA"
-      },
-      {
-        "museum_id": "usa-ca-pasadena-norton-simon-museum",
-        "museum_name": "Norton Simon Museum",
-        "state_province": "CALIFORNIA"
-      },
-      {
-        "museum_id": "usa-ca-san-marino-the-huntington-library-art-museum-and-botanical-gardens",
-        "museum_name": "The Huntington Library, Art Museum, and Botanical Gardens",
-        "state_province": "CALIFORNIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-national-gallery-of-art",
-        "museum_name": "National Gallery of Art",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-national-museum-of-asian-art",
-        "museum_name": "National Museum of Asian Art",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-hirshhorn-museum-and-sculpture-garden",
-        "museum_name": "Hirshhorn Museum and Sculpture Garden",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-dumbarton-oaks",
-        "museum_name": "Dumbarton Oaks",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-dc-washington-national-museum-of-women-in-the-arts",
-        "museum_name": "National Museum of Women in the Arts",
-        "state_province": "DISTRICT OF COLUMBIA"
-      },
-      {
-        "museum_id": "usa-ga-savannah-scad-museum-of-art",
-        "museum_name": "SCAD Museum of Art",
-        "state_province": "GEORGIA"
       }
     ],
     "street_address": [

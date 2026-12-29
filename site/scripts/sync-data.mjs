@@ -65,12 +65,61 @@ async function removePrivateFields() {
   console.log(`[OK] Private fields removed from ${files.length} files`)
 }
 
+// Which reciprocal programs a museum is in. The museum page gets the limits, lists only the names.
+async function readMemberships() {
+  const { programs, walker, others, museums, changes = [] } = JSON.parse(await readFile(path.join(srcDataDir, 'programs', 'memberships.json'), 'utf8'))
+  const facts = Object.fromEntries(Object.entries(programs).map(([id, { name, url, list_date, read_on }]) => [id, { name, url, list_date, read_on }]))
+  const ofMuseum = (id) => museums[id] && {
+    programs: Object.entries(museums[id].programs).map(([program, limits]) => ({ id: program, ...facts[program], limits })),
+    walker: Boolean(museums[id].walker),
+  }
+  return { programs, walker, others, museums, changes, ofMuseum }
+}
+
+// For the pages about the programs: the numbers, and one list of every place in any of them.
+async function writePrograms() {
+  const { programs, walker, others, museums, changes } = await readMemberships()
+  const { states } = JSON.parse(await readFile(path.join(destDataDir, 'places', 'places.json'), 'utf8'))
+  const placeName = (code) => ({ DC: 'District of Columbia', PR: 'Puerto Rico' })[code] ?? states[code]?.name ?? code
+  const index = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
+  const records = new Map(index.museums.map((museum) => [museum.museum_id, museum]))
+  const places = [
+    ...Object.entries(museums).map(([id, { programs, walker }]) => {
+      const { museum_name: name, city, state_province: place } = records.get(id)
+      return { id, name, city, place, programs, ...(walker && { walker }) }
+    }),
+    ...others.map(({ name, city, state, country, programs }) => ({ name, city, place: placeName(state ?? country), programs })),
+  ].sort((a, b) => a.place.localeCompare(b.place) || a.name.localeCompare(b.name))
+  const inAny = Object.values(museums).filter((museum) => Object.keys(museum.programs).length > 0).length
+  if (!inAny) throw new Error('No museum is in a program, run build-memberships.py again')
+
+  const directory = path.join(destDataDir, 'programs')
+  await writeFile(path.join(directory, 'programs.json'), JSON.stringify({
+    programs: Object.entries(programs).map(([id, facts]) => {
+      const members = places.filter((entry) => entry.programs[id])
+      return {
+        id, ...facts,
+        only: members.filter((entry) => Object.keys(entry.programs).length === 1).length,
+        near_limit: members.filter((entry) => entry.programs[id].miles).length,
+      }
+    }),
+    walker, museums: inAny, places: places.filter((entry) => Object.keys(entry.programs).length).length,
+    changes: changes.map((change) => ({ ...change, place: placeName(change.place) })),
+  }))
+  await writeFile(path.join(directory, 'directory.json'), JSON.stringify(places))
+  console.log(`[OK] Programs -> ${inAny} museums, ${others.length} other places`)
+}
+
 async function writeMuseumList() {
+  const { museums: memberships } = await readMemberships()
   const enriched = path.join(destDataDir, 'index', 'all-museums-enriched.json')
   const source = existsSync(enriched) ? enriched : path.join(destDataDir, 'index', 'all-museums.json')
   const index = JSON.parse(await readFile(source, 'utf8'))
   const museums = index.museums.map((museum) =>
-    Object.fromEntries(listFields.filter((field) => museum[field] != null).map((field) => [field, museum[field]])),
+    ({
+      ...Object.fromEntries(listFields.filter((field) => museum[field] != null).map((field) => [field, museum[field]])),
+      programs: Object.keys(memberships[museum.museum_id]?.programs ?? {}),
+    }),
   )
   if (museums.length === 0) throw new Error(`No museums in ${source}`)
   const target = path.join(destDataDir, 'index', 'museum-list.json')
@@ -137,6 +186,7 @@ async function writeMuseumFiles() {
   await mkdir(museumsDir)
   const written = new Set()
   const art = await readArt()
+  const memberships = await readMemberships()
   for (const name of (await readdir(statesDir)).filter((file) => file.endsWith('.json'))) {
     const { museums = [] } = JSON.parse(await readFile(path.join(statesDir, name), 'utf8'))
     for (const museum of museums) {
@@ -144,11 +194,13 @@ async function writeMuseumFiles() {
       if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Museum ID cannot be used as a file name: ${id}`)
       if (written.has(id)) throw new Error(`Museum ID used twice: ${id}`)
       written.add(id)
-      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify(art.has(id) ? { ...museum, art: art.get(id) } : museum))
+      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify({ ...museum, art: art.get(id), membership: memberships.ofMuseum(id) }))
     }
   }
   const unknown = [...art.keys()].filter((id) => !written.has(id))
   if (unknown.length) throw new Error(`Art facts for unknown museums, run build-art-holdings.py again: ${unknown.join(', ')}`)
+  const strangers = Object.keys(memberships.museums).filter((id) => !written.has(id))
+  if (strangers.length) throw new Error(`Memberships of unknown museums, run build-memberships.py again: ${strangers.join(', ')}`)
   const index = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
   const missing = index.museums.filter((museum) => !written.has(museum.museum_id)).length
   if (missing || written.size !== index.museums.length) {
@@ -168,8 +220,8 @@ async function main() {
   }
 
   // Copy the repo's data/ into site/public/data so Vite serves it.
-  // Not published: archives, API response caches, the pipeline's per-museum working folders (states/XX/m_*) and its backups.
-  const isWorkingFile = (name) => name === 'cache' || name === 'archive' || name.startsWith('m_') || name.includes('.backup')
+  // Not published: the programs' lists as they were read (the site needs only what follows from them), archives, API response caches, the pipeline's per-museum working folders (states/XX/m_*) and its backups.
+  const isWorkingFile = (name) => name === 'cache' || name === 'archive' || name.startsWith('m_') || name.includes('.backup') || name.endsWith('rosters.json') || name.endsWith('rosters.csv')
   await cp(srcDataDir, destDataDir, { recursive: true, filter: (source) => !isWorkingFile(path.basename(source)) })
 
   // Quick sanity check for key artifacts.
@@ -186,6 +238,7 @@ async function main() {
   await writeMuseumList()
   await writeMuseumFiles()
   await writeArtistFiles()
+  await writePrograms()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

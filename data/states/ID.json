@@ -1,7 +1,7 @@
 {
   "state": "Idaho",
   "state_code": "ID",
-  "last_updated": "2026-01-16T20:07:00.564255+00:00Z",
+  "last_updated": "2026-12-29T23:28:37Z",
   "museums": [
     {
       "museum_id": "usa-id-unknown-boise-art-museum",
@@ -304,7 +304,61 @@
       "open_now": true,
       "google_rating": 4.5,
       "google_reviews_count": 166
+    },
+    {
+      "museum_id": "usa-id-boise-basque-museum-cultural-center",
+      "country": "USA",
+      "state_province": "Idaho",
+      "city": "Boise",
+      "museum_name": "Basque Museum & Cultural Center",
+      "alternate_names": null,
+      "website": "https://basquemuseum.eus/",
+      "status": "active",
+      "last_updated": "2026-12-29",
+      "street_address": "611 W Grove St",
+      "address_line2": null,
+      "postal_code": "83702",
+      "latitude": 43.61363,
+      "longitude": -116.20246,
+      "place_id": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-29",
+      "museum_type": "General Museum",
+      "primary_domain": null,
+      "topics": null,
+      "audience_focus": null,
+      "open_hours_url": null,
+      "open_hour_notes": null,
+      "tickets_url": null,
+      "reservation_required": null,
+      "accessibility_url": null,
+      "reputation": null,
+      "collection_tier": null,
+      "time_needed": null,
+      "estimated_visit_minutes": null,
+      "best_season": null,
+      "nearby_museum_count": null,
+      "visit_priority_notes": null,
+      "parking_notes": null,
+      "public_transit_notes": null,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": null,
+      "score_last_verified": null,
+      "data_sources": [
+        "https://www.imls.gov/"
+      ],
+      "confidence": null,
+      "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "notes": null
     }
   ],
-  "updated_at": "2026-03-14T20:12:07Z"
+  "updated_at": "2026-12-29T23:28:37Z"
 }

@@ -4,6 +4,11 @@
 
 ### Added
 
+- Museum pages show which reciprocal programs a museum is in (NARM, ROAM, Mod/Co, MARP, AMRN), what a card gets you and the limits. "Find art" and Browse can show only the museums in a program.
+- "Memberships" page: how reciprocal programs work, what each one offers, and how to find the best places for what you want to see.
+- A directory of every place in the five programs, with the limits, how the list is made and kept current, and who joined or left.
+- The weekly refresh reads the NARM, ROAM, MARP and Walker lists again. Unusual changes wait for a person.
+- 197 museums that are in a program and were missing, the Walker Art Center among them.
 - The footer shows the version, when the site was built and when the museum data last changed.
 - "Find art" page: the closest museums that own paintings by an artist, from a town or the visitor's own location. It runs in the browser, and the location is never sent or stored.
 - The data refresh container has a status page: a "Refresh now" button, a check of the GitHub token, what needs a person, what each run changed, the gaps in the dataset and the log.
@@ -18,6 +23,7 @@
 
 ### Fixed
 
+- The Heritage Museum of Montgomery County (Texas) links to its own website, no longer to The Heritage Society in Houston.
 - Milton Historical Society (Georgia) no longer shows the address, phone, hours and position of the museum of the same name in Milton, Delaware. Winterthur and the Cape Ann Museum have a position.
 - Museums with a stored `reputation` of 3 are scored as Local, not Supra-Local. 81 museums are rescored. The schema now limits `reputation` to 0-3.
 

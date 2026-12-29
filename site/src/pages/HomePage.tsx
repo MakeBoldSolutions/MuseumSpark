@@ -61,9 +61,12 @@ export default function HomePage() {
       {/* Quick Stats or Callout */}
       <section className="rounded-xl border border-line bg-panel p-8 text-center shadow-sm">
         <p className="mb-4 text-lg font-medium text-ink">
-          Currently tracking museums across the United States.
+          One museum membership can open the door to more than a thousand others.
         </p>
-        <div className="flex justify-center gap-4">
+        <div className="flex flex-wrap justify-center gap-4">
+          <Link to="/memberships" className="text-sm font-medium text-brand hover:underline">
+            How Reciprocal Memberships Work →
+          </Link>
           <Link to="/progress" className="text-sm font-medium text-brand hover:underline">
             View Data Progress →
           </Link>

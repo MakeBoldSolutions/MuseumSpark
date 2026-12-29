@@ -9,8 +9,39 @@ export type MuseumArt = {
   artists: { id: string; name: string; paintings: number; notable: { id: string; title: string }[] }[];
 };
 
+/** What a program's list says about one museum. Made by scripts/builders/build-memberships.py. */
+export type ProgramLimits = {
+  /** Events, special exhibitions and ticketed programs may cost extra. */
+  events?: boolean;
+  /** Not for members of a museum within this distance. */
+  miles?: number;
+  /** A part of the museum, or an event, that is not included. */
+  except?: string;
+  /** Not for members of museums that limit this one's members. */
+  mutual?: boolean;
+  note?: string;
+};
+export type Membership = {
+  programs: { id: string; name: string; url: string; list_date: string; read_on?: string; limits: ProgramLimits }[];
+  /** On the Walker Art Center's combined list. */
+  walker: boolean;
+};
+/** data/programs/programs.json, made by scripts/sync-data.mjs. */
+export type ProgramsFile = {
+  programs: { id: string; name: string; url: string; list_date: string; read_on?: string; listed: number; museums: number; only: number; near_limit: number }[];
+  walker: { url: string; read_on: string; listed: number; museums: number };
+  /** With a page on this site. */
+  museums: number;
+  /** All, also without a page. */
+  places: number;
+  changes: { date: string; program: string; what: "joined" | "left"; name: string; city: string; place: string }[];
+};
+/** data/programs/directory.json: every place on any program's list. Without an ID it has no page here. */
+export type DirectoryEntry = { id?: string; name: string; city: string; place: string; programs: Record<string, ProgramLimits>; walker?: boolean };
+
 export type Museum = {
   art?: MuseumArt;
+  membership?: Membership;
 
   // Identification
   museum_id: string;
@@ -201,7 +232,7 @@ export type MuseumListItem = Pick<
   | "overall_quality_score" | "priority_score" | "nearby_museum_count" | "impressionist_strength"
   | "modern_contemporary_strength" | "historical_context_score" | "must_see_candidate" | "is_scoreable"
   | "website" | "street_address" | "postal_code" | "latitude" | "longitude" | "phone" | "status"
->;
+> & { programs?: string[] };
 
 export type MuseumList = {
   generated_at?: string;

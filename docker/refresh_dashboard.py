@@ -100,18 +100,20 @@ def attention(latest: dict, token: dict, repository: str, now: float) -> str:
     for kind, title in KINDS.items():
         if found := latest.get("museums", {}).get(kind):
             parts.append(f"<h3>{title} ({len(found)})</h3>" + bullets([f"{museum(f)}: {escape(f['text'])} ({link(f['link'], 'source')})" for f in found]))
+    if problems := latest.get("programs", {}).get("problems"):
+        parts.append("<h3>Membership lists</h3>" + bullets([escape(p) for p in problems]))
     if not parts:
         return "<p>Nothing.</p>" if latest else "<p>Known after the first finished run.</p>"
     return "".join(parts)
 
 
 def changed(run: dict) -> str:
-    """The museums whose number of paintings a run changed."""
+    """The museums whose number of paintings or membership programs a run changed."""
     if not run.get("changed"):
         return ""
-    items = [f"{museum(c)}: {c['before']} → {c['after']}" for c in run["changes"]]
+    items = [f"{museum(c)}: " + (escape(c["text"]) if "text" in c else f"{c['before']} → {c['after']}") for c in run["changes"]]
     more = f"<p>And {run['changed'] - len(items)} more.</p>" if run["changed"] > len(items) else ""
-    return f"<details><summary>{run['changed']} museum{'' if run['changed'] == 1 else 's'} changed</summary>{bullets(items)}{more}</details>"
+    return f"<details><summary>{run['changed']} change{'' if run['changed'] == 1 else 's'}</summary>{bullets(items)}{more}</details>"
 
 
 def inventory_part(inventory: dict | None) -> str:
@@ -124,6 +126,17 @@ def inventory_part(inventory: dict | None) -> str:
     gaps = "".join(f"<details><summary>{escape(gap['what'])}: {count(len(gap['museums']))}</summary>{bullets([museum(m) for m in gap['museums']])}</details>"
                    if gap["museums"] else f"<p>{escape(gap['what'])}: 0</p>" for gap in inventory["gaps"])
     return "<dl>" + "".join(f"<dt>{name}</dt><dd>{value}</dd>" for name, value in rows) + f"</dl><h3>Gaps</h3>{gaps}"
+
+
+def programs_part(programs: dict | None) -> str:
+    """The reciprocal membership programs, and when each list was read."""
+    if not programs or not programs.get("lists"):
+        return "<p>Known after the first finished run.</p>"
+    rows = "".join(f"<tr><td>{escape(p['name'])}</td><td>{count(p['museums'])} of {count(p['listed'])}</td><td>{escape(p['list_date'] or 'no date')}</td>"
+                   f"<td>{escape(p['read_on'] or 'kept by hand')}</td></tr>" for p in programs["lists"])
+    unread = bullets([escape(p) for p in programs["unread"]]) if programs.get("unread") else ""
+    return ('<div class="scroll"><table><tr><th>List</th><th>Museums we have</th><th>Date of the list</th><th>Last read</th></tr>'
+            f"{rows}</table></div><p>{count(programs['unlisted'])} places on the lists have no record here. They are in reports/programs/review.csv.</p>{unread}")
 
 
 def document(title: str, refresh: str, body: str) -> str:
@@ -179,6 +192,7 @@ def page(worker, form_token: str) -> str:
 {f"<p><small>Found {duration(now - latest['at'])} ago, in the last finished run.</small></p>" if latest else ''}{attention(latest, token, repository, now)}
 {f'<h3>Issues on GitHub</h3><ul>{issues}</ul>' if issues else ''}
 <h2>Last runs</h2>{f'<div class="scroll"><table><tr><th>When</th><th>Result</th><th>Took</th><th>Details</th></tr>{rows}</table></div>' if rows else '<p>None yet.</p>'}
+<h2>Membership programs</h2>{programs_part(latest.get('programs'))}
 <h2>Inventory</h2>{inventory_part(latest.get('inventory'))}""")
 
 

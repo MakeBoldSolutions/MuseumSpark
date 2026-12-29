@@ -43,7 +43,9 @@ flowchart LR
 - `data/states/{state}.json` holds the canonical museum records.
 - `data/schema/museum.schema.json` defines a valid record.
 - `data/index/` is derived. Rebuild it with the scripts in `scripts/builders/`; never edit it by hand.
-  The exception is `walker-reciprocal.csv`, the seed roster.
+  The exceptions are `walker-reciprocal.csv`, the seed roster, and `added-museums.csv`.
+- `data/art/holdings.json` and `data/programs/memberships.json` hold facts by museum ID, apart from the records. The weekly
+  refresh writes them. `sync-data.mjs` adds them to each museum's file.
 
 ## Pipeline
 
@@ -57,10 +59,13 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - `/search` finds museums by artist and distance. It downloads a list of artists, one file for the chosen artist and,
   when needed, the towns in `data/places/places.json`: at most 150 KB compressed together. The visitor's own position stays in
   memory and must never reach an address, a request or storage; a test checks this.
+- `/memberships` explains the reciprocal programs. `/memberships/directory` lists every place in them, how the list is made, and who
+  joined or left. They read `data/programs/programs.json` and `directory.json`, which the sync script makes.
 - `site/scripts/sync-data.mjs` runs before every dev start and build. It copies `data/` into
   `site/public/data`, writes a small `museum-list.json` for browsing, and writes one file per museum.
 
 **Anything placed under `data/` is published** unless `sync-data.mjs` excludes it. It skips names equal to
-`cache` or `archive`, names starting with `m_`, and names containing `.backup`. It also removes Google
+`cache` or `archive`, names starting with `m_`, names containing `.backup`, and the raw
+program lists (`rosters.json`, `fixed-rosters.csv`). It also removes Google
 reviews, ratings and maintainers' notes, and stops the build if any remain. Keep unpublished inputs out of
 `data/`; the product owner's spreadsheets live in `scripts/sources/` for this reason.

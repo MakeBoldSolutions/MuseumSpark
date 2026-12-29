@@ -1,7 +1,7 @@
 {
   "state": "North Carolina",
   "state_code": "NC",
-  "last_updated": "2026-12-28T22:30:00Z",
+  "last_updated": "2026-12-29T23:28:37Z",
   "museums": [
     {
       "museum_id": "usa-nc-unknown-asheville-art-museum",
@@ -3072,7 +3072,62 @@
       "google_rating": 4.6,
       "google_reviews_count": 813,
       "primary_art_focus": "Modern/Contemporary"
+    },
+    {
+      "museum_id": "usa-nc-charlotte-charlotte-museum-of-history",
+      "country": "USA",
+      "state_province": "North Carolina",
+      "city": "Charlotte",
+      "museum_name": "Charlotte Museum of History",
+      "alternate_names": null,
+      "website": "https://www.charlottemuseum.org/",
+      "status": "active",
+      "last_updated": "2026-12-29",
+      "street_address": "3500 Shamrock Dr",
+      "address_line2": null,
+      "postal_code": "28215",
+      "latitude": 35.23453,
+      "longitude": -80.766,
+      "place_id": null,
+      "address_source": "manual",
+      "address_last_verified": "2026-12-29",
+      "museum_type": "Historic Preservation",
+      "primary_domain": "History",
+      "topics": null,
+      "audience_focus": null,
+      "open_hours_url": null,
+      "open_hour_notes": null,
+      "tickets_url": null,
+      "reservation_required": null,
+      "accessibility_url": null,
+      "reputation": null,
+      "collection_tier": null,
+      "time_needed": null,
+      "estimated_visit_minutes": null,
+      "best_season": null,
+      "nearby_museum_count": null,
+      "visit_priority_notes": null,
+      "parking_notes": null,
+      "public_transit_notes": null,
+      "impressionist_strength": null,
+      "modern_contemporary_strength": null,
+      "primary_art": null,
+      "historical_context_score": null,
+      "priority_score": null,
+      "scoring_version": null,
+      "scored_by": null,
+      "score_notes": null,
+      "score_last_verified": null,
+      "data_sources": [
+        "https://www.wikidata.org/wiki/Q85845634",
+        "https://www.imls.gov/"
+      ],
+      "confidence": null,
+      "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "notes": null
     }
   ],
-  "updated_at": "2026-12-28T22:30:00Z"
+  "updated_at": "2026-12-29T23:28:37Z"
 }

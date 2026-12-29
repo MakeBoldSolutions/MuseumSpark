@@ -75,6 +75,19 @@ def test_a_normal_change_goes_to_main(worker, remote):
     assert git(remote, "show", f"main:{HOLDINGS}") == "new" and worker.github.issues == {}
 
 
+def test_membership_lists_are_published_and_held_like_the_art_facts(worker, remote):
+    programs = {"changed": True, "concerns": [], "changes": [{"museum_id": "m", "name": "M", "text": "joined NARM"}], "summary": "5 museums", "problems": []}
+    def run_job():
+        (worker.repo / "data/programs/memberships.json").write_text("new\n")
+        return {"art": {"changed": False, "concerns": [], "summary": "1 artist"}, "museums": NOTHING, "programs": programs}
+    worker.run_job = run_job
+    programs["concerns"] = ["NARM: 300 of 900 museums left"]
+    assert worker.run() == "held" and git(remote, "show", "main:data/programs/memberships.json") == "old"
+    programs["concerns"], programs["problems"] = [], ["The ROAM list was last read on 2026-11-01"]
+    assert worker.run() == "published" and git(remote, "show", "main:data/programs/memberships.json") == "new"
+    assert "ROAM list was last read" in [i for i in worker.github.issues.values() if i["title"] == refresh.LOOK][0]["body"]
+
+
 def test_no_change_makes_no_commit(worker, remote):
     before = git(remote, "rev-parse", "main")
     job(worker)

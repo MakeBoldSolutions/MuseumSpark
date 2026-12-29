@@ -1,7 +1,7 @@
 # Museum Data
 
 The MuseumSpark dataset. **Everything in this folder is published with the site**, except `cache/`, `archive/`,
-folders starting with `m_`, and backups.
+folders starting with `m_`, backups, and the raw lists of the membership programs.
 
 | Path | What it holds | Edit by hand? |
 |---|---|---|
@@ -9,6 +9,9 @@ folders starting with `m_`, and backups.
 | `schema/museum.schema.json` | What a valid record is: fields, types and allowed values | Only with a schema change |
 | `index/walker-reciprocal.csv` | The Walker Art Reciprocal roster that seeds the dataset | Yes |
 | `index/*.json` | Lists and reports built from the state files | No, rebuild them |
+| `index/added-museums.csv` | Museums that are not on the Walker roster | Yes |
+| `programs/memberships.json` | Which reciprocal programs a museum is in, with limits. See [its guide](../reports/programs/README.md) | No, rebuild it |
+| `programs/fixed-rosters.csv` | The Mod/Co and AMRN lists | Yes |
 | `museums.csv` | IRS 990 museum list that phase 1.8 reads | No |
 | `cache/`, `runs/` | Working files the pipeline makes. Not in Git | No |
 

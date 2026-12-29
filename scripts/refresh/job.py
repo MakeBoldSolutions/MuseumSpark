@@ -2,15 +2,17 @@
 """
 One data refresh. It changes files in this checkout and writes a report; it never uses git or GitHub.
 
-Only free public information is used: Wikidata and the open catalogues of three museums (all CC0). Museum websites are
-only asked whether the page is still there; nothing is copied from them.
+Only free public information is used: Wikidata and the open catalogues of three museums (all CC0), and the public lists of
+the reciprocal membership programs, of which only the facts are kept. Museum websites are only asked whether the page is
+still there; nothing is copied from them.
 
 1. Downloads the art facts again, checks that they did not change more than a normal week would, and runs the tests.
-2. Lists museums a person should look at: web addresses that are gone, closures and new names in Wikidata.
+2. With --programs: reads the membership programs' lists again, with the same kind of check.
+3. Lists museums a person should look at: web addresses that are gone, closures and new names in Wikidata.
    It never changes a museum record.
 
 Usage:
-    python scripts/refresh/job.py --state DIR --report FILE     # --state remembers earlier runs
+    python scripts/refresh/job.py --state DIR --report FILE [--programs]     # --state remembers earlier runs
 """
 from __future__ import annotations
 
@@ -32,6 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HOLDINGS = ROOT / "data" / "art" / "holdings.json"
 MUSEUMS = ROOT / "data" / "index" / "all-museums.json"
+MEMBERSHIPS = ROOT / "data" / "programs" / "memberships.json"
 PROGRESS = ROOT / "data" / "index" / "progress.json"
 IGNORED = ROOT / "reports" / "refresh" / "ignore.csv"
 
@@ -42,6 +45,8 @@ _spec.loader.exec_module(art)
 # More than this is not a normal week, so a person looks first.
 TOTAL_FALL, TOTAL_RISE = 0.02, 0.10
 MUSEUM_CHANGE, MUSEUM_PAINTINGS = 0.20, 10
+LIST_FALL, LIST_RISE = 0.05, 0.15   # Membership programs publish a new list each quarter.
+LIST_AGE = timedelta(days=28)       # Publish the date of the check at least this often, and report a list we cannot read.
 RUNS_BEFORE_REPORT = 2     # A website has to fail in this many runs in a row.
 OFFLINE_SHARE = 0.20       # More failures than this means our own connection is the problem.
 CLOSED_WITHIN = timedelta(days=3 * 365)
@@ -139,6 +144,67 @@ def refresh_art() -> dict:
             "changed": without_date(old) != without_date(new), "concerns": concerns,
             "summary": f"{len(new['artists'])} artists and {sum(after.values())} paintings in {len(after)} museums "
                        f"(was {len(old['artists'])}, {sum(before.values())} and {len(before)})"}
+
+
+# --- Membership programs ---
+
+def members(facts: dict) -> dict[str, set[str]]:
+    """Program to its museums, with the Walker's page as one more."""
+    found = {program: {key for key, m in facts["museums"].items() if program in m["programs"]} for program in facts["programs"]}
+    return {**found, "Walker": {key for key, m in facts["museums"].items() if m.get("walker")}}
+
+
+def unusual_lists(old: dict, new: dict) -> list[str]:
+    before, after, concerns = members(old), members(new), []
+    listed = lambda facts, program: (facts["walker"] if program == "Walker" else facts["programs"].get(program, {})).get("listed", 0)
+    for program, was in before.items():
+        now = after.get(program, set())
+        if len(was - now) > max(3, LIST_FALL * len(was)):
+            concerns.append(f"{program}: {len(was - now)} of {len(was)} museums left")
+        elif len(now - was) > max(5, LIST_RISE * len(was)):
+            concerns.append(f"{program}: {len(now - was)} museums joined, {len(was)} before")
+        elif listed(new, program) < (1 - LIST_FALL) * listed(old, program):
+            concerns.append(f"{program}: {listed(old, program)} names on the list before, {listed(new, program)} now")
+    return concerns
+
+
+def list_changes(old: dict, new: dict, names: dict[str, str]) -> list[dict]:
+    before, after = members(old), members(new)
+    return [{"museum_id": key, "name": names.get(key, key), "text": text}
+            for program in after for keys, text in ((after[program] - before.get(program, set()), f"joined {program}"),
+                                                    (before.get(program, set()) - after[program], f"left {program}")) for key in sorted(keys)]
+
+
+def without_check_dates(facts: dict) -> dict:
+    drop = lambda part: {key: value for key, value in part.items() if key != "read_on"}
+    return {**facts, "programs": {key: drop(p) for key, p in facts["programs"].items()}, "walker": drop(facts["walker"])}
+
+
+def check_dates(facts: dict) -> dict[str, date]:
+    parts = {**facts["programs"], "Walker": facts["walker"]}
+    return {name: date.fromisoformat(part["read_on"]) for name, part in parts.items() if part.get("read_on")}
+
+
+def refresh_programs(state: Path, today: date) -> dict:
+    """Never raises for a list that cannot be read: the art facts must not wait for another website."""
+    old, note = read(MEMBERSHIPS), state / "program-problems.json"
+    note.unlink(missing_ok=True)
+    built = run("scripts/builders/build-memberships.py", "--refresh", "--problems", str(note))
+    print(built.stdout.strip(), flush=True)
+    if built.returncode:
+        print(built.stderr[-1500:], flush=True)
+        return {"changed": False, "concerns": [], "changes": [], "problems": ["The membership lists could not be processed; the log says why"],
+                "summary": "The membership lists were not updated", "lists": [], "unlisted": None}
+    new = read(MEMBERSHIPS)
+    dates, names = check_dates(new), {m["museum_id"]: m["museum_name"] for m in read(MUSEUMS)["museums"]}
+    old_dates = check_dates(old)
+    changed = without_check_dates(old) != without_check_dates(new) or any(when - old_dates.get(name, when) >= LIST_AGE for name, when in dates.items())
+    late = [f"The {name} list was last read on {when}" for name, when in dates.items() if today - when >= LIST_AGE]
+    count = {name: len(keys) for name, keys in members(new).items()}
+    return {"changed": changed, "concerns": unusual_lists(old, new), "changes": list_changes(old, new, names), "problems": late, "unread": read(note, []),
+            "lists": [{"name": name, "museums": count[name], "listed": part["listed"], "list_date": part.get("list_date", ""), "read_on": part.get("read_on", "")}
+                      for name, part in {**new["programs"], "Walker": new["walker"]}.items()],
+            "unlisted": len(new["others"]), "summary": f"{len(new['museums'])} museums in membership programs (was {len(old['museums'])})"}
 
 
 # --- Museums to look at ---
@@ -242,9 +308,11 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--programs", action="store_true", help="also read the membership programs' lists; the worker has to know these files")
     args = parser.parse_args()
     args.state.mkdir(parents=True, exist_ok=True)
-    report = {"art": refresh_art(), "museums": check_museums(args.state)}
+    programs = {"programs": refresh_programs(args.state, date.today())} if args.programs else {}   # First, so that the tests see it
+    report = {**programs, "art": refresh_art(), "museums": check_museums(args.state)}
     write(args.report, report)
     print(f"[OK] {report['art']['summary']}")
     print("[OK] To look at: " + ", ".join(f"{len(found)} {kind}" for kind, found in report["museums"].items()))

@@ -94,3 +94,27 @@ def test_the_inventory_counts_gaps_but_not_for_closed_museums():
     found = job.inventory(facts(whole=7), [whole, bare, bare | {"museum_id": "shut", "status": "closed"}], 1)
     assert (found["museums"], found["closed"], found["with_art"], found["paintings"]) == (3, 1, 1, 7)
     assert [[m["museum_id"] for m in gap["museums"]] for gap in found["gaps"]] == [["bare"]] * 4
+
+
+def lists(**programs):
+    """Programs to their museums."""
+    keys = {k for found in programs.values() for k in found}
+    return {"programs": {p: {"listed": len(found), "read_on": "2026-12-01"} for p, found in programs.items()}, "walker": {"listed": 0, "read_on": "2026-12-01"},
+            "others": [], "museums": {k: {"programs": {p: {} for p, found in programs.items() if k in found}} for k in keys}}
+
+
+def test_a_few_museums_joining_and_leaving_is_normal():
+    old, new = lists(NARM=[f"m{n}" for n in range(100)]), lists(NARM=[f"m{n}" for n in range(2, 104)])
+    assert job.unusual_lists(old, new) == []
+    assert [c["text"] for c in job.list_changes(old, new, {})] == ["joined NARM"] * 4 + ["left NARM"] * 2
+
+
+@pytest.mark.parametrize("size, expected", [(90, "NARM: 10 of 100 museums left"), (130, "NARM: 30 museums joined, 100 before"), (0, "NARM: 100 of 100 museums left")])
+def test_a_list_that_changes_a_lot_waits_for_a_person(size, expected):
+    assert expected in job.unusual_lists(lists(NARM=[f"m{n}" for n in range(100)]), lists(NARM=[f"m{n}" for n in range(size)]))
+
+
+def test_reading_the_same_lists_again_is_not_a_change():
+    old, new = lists(NARM=["m"]), lists(NARM=["m"])
+    new["programs"]["NARM"]["read_on"] = new["walker"]["read_on"] = "2026-12-08"
+    assert job.without_check_dates(old) == job.without_check_dates(new)

@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { loadMuseumList } from '../lib/api'
+import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
 import type { MuseumListItem } from '../lib/types'
+import ProgramBadges from '../components/ProgramBadges'
 import { useMembers } from '../members/context'
 import FavoriteButton from '../members/FavoriteButton'
 
@@ -43,6 +45,9 @@ export default function BrowsePage() {
   const [q, setQ] = useState('')
   const [stateFilter, setStateFilter] = useState<string>('')
   const [domainFilter, setDomainFilter] = useState<string>('')
+  const [params, setParams] = useSearchParams()
+  const programFilter = params.get('program') ?? ''   // In the address, so that other pages can link to it
+  const setProgramFilter = (program: string) => setParams(program ? { program } : {}, { replace: true })
   const [showScoredOnly, setShowScoredOnly] = useState(false)
   const [sortKey, setSortKey] = useState<SortKey>('overall_quality_score')
   const [sortDesc, setSortDesc] = useState(true)
@@ -100,13 +105,15 @@ export default function BrowsePage() {
       if (stateFilter && String(m.state_province).toLowerCase() !== stateFilter.toLowerCase()) continue
       if (domainFilter && String(m.primary_domain ?? '').toLowerCase() !== domainFilter.toLowerCase()) continue
       
+      if (!inProgram(m, programFilter)) continue
+
       // Scoring filters
       if (showScoredOnly && (!m.is_scoreable || (!m.impressionist_strength && !m.modern_contemporary_strength))) continue
 
       out.push(m)
     }
     return out
-  }, [museums, q, stateFilter, domainFilter, showScoredOnly])
+  }, [museums, q, stateFilter, domainFilter, programFilter, showScoredOnly])
 
   const sorted = useMemo(() => {
     const arr = [...filtered]
@@ -155,7 +162,7 @@ export default function BrowsePage() {
   // Reset to page 1 when filters change - this is intentional UX behavior
   useEffect(() => {
     setPage(1) // eslint-disable-line react-hooks/set-state-in-effect
-  }, [q, stateFilter, domainFilter, showScoredOnly])
+  }, [q, stateFilter, domainFilter, programFilter, showScoredOnly])
 
   const handleDownloadCSV = () => {
     // Define the columns we want to export
@@ -165,6 +172,7 @@ export default function BrowsePage() {
       { key: 'museum_name', header: 'Museum Name' },
       { key: 'museum_type', header: 'Type' },
       { key: 'primary_domain', header: 'Domain' },
+      { key: 'programs', header: 'Reciprocal Programs' },
       { key: 'time_needed', header: 'Time Needed' },
       { key: 'reputation', header: 'Reputation', format: (val: number | null | undefined) => val !== null && val !== undefined ? REPUTATION_MAP[val] : '' },
       { key: 'collection_based_strength', header: 'Collection Strength', format: (val: number | null | undefined) => val !== null && val !== undefined ? COLLECTION_STRENGTH_MAP[val] : '' },
@@ -187,7 +195,7 @@ export default function BrowsePage() {
     // Escape CSV values
     const escapeCSV = (value: unknown): string => {
       if (value === null || value === undefined) return ''
-      const str = String(value)
+      const str = Array.isArray(value) ? value.join('; ') : String(value)
       // Escape double quotes and wrap in quotes if contains comma, quote, or newline
       if (str.includes(',') || str.includes('"') || str.includes('\n')) {
         return `"${str.replace(/"/g, '""')}"`
@@ -217,6 +225,7 @@ export default function BrowsePage() {
     let filename = `museums-${timestamp}`
     if (stateFilter) filename += `-${stateFilter}`
     if (domainFilter) filename += `-${domainFilter}`
+    if (programFilter) filename += `-${programFilter.replace(/\W/g, '')}`
     if (showScoredOnly) filename += '-scored'
     filename += '.csv'
     
@@ -304,6 +313,20 @@ export default function BrowsePage() {
             </select>
           </div>
 
+          <div>
+            <label htmlFor="program-filter" className="block text-sm font-medium text-ink mb-2">Reciprocal membership</label>
+            <select
+              id="program-filter"
+              className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"
+              value={programFilter}
+              onChange={(e) => setProgramFilter(e.target.value)}
+            >
+              {PROGRAM_OPTIONS.map(([value, label]) => (
+                <option key={value} value={value}>{label}</option>
+              ))}
+            </select>
+          </div>
+
           <div className="flex items-end">
             <label className="flex items-center gap-2 cursor-pointer">
               <input
@@ -387,6 +410,7 @@ export default function BrowsePage() {
                     {museum.museum_name}
                     {museum.must_see_candidate && <span className="ml-1 text-brand" title="Must-See Candidate">★</span>}
                   </Link>
+                  <ProgramBadges programs={museum.programs} />
                 </td>
                 <td className="px-4 py-3 text-muted">{museum.museum_type || '—'}</td>
                 <td className="px-4 py-3 text-muted">{museum.time_needed || '—'}</td>

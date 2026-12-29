@@ -50,6 +50,7 @@ def test_an_id_spells_accented_letters_plainly():
 
 def test_none_of_them_is_on_the_walker_roster():
     with (DATA_DIR / "index" / "walker-reciprocal.csv").open(encoding="utf-8-sig", newline="") as f:
-        roster = {row["NAME"].casefold() for row in csv.DictReader(f)}
+        roster = {(row["STATE"], row["NAME"].casefold()) for row in csv.DictReader(f)}
     for row in ROWS:
-        assert not roster & {row["name"].casefold(), *row["alternate_names"].casefold().split("|")}
+        state = adder.STATE_NAMES.get(row["state_code"], row["country"])   # Two states can have a museum with the same name
+        assert not roster & {(state, name) for name in (row["name"].casefold(), *row["alternate_names"].casefold().split("|"))}

@@ -5,14 +5,16 @@ import {
   findArtists, findPlaces, formatDistance, KM_PER_MILE, search, STRONG_PAINTINGS, STRONG_SHARE,
   type Artist, type ArtistHoldings, type Place, type Point, type Result, type Unit,
 } from '../lib/search'
+import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
 import type { MuseumListItem } from '../lib/types'
+import ProgramBadges from '../components/ProgramBadges'
 import FavoriteButton from '../members/FavoriteButton'
 import { useMembers } from '../members/context'
 import Combobox from './Combobox'
 
 const DISTANCES = [10, 25, 50, 100, 250, 500]
 const PER_PAGE = 25
-type Name = 'artist' | 'near' | 'strong' | 'within' | 'unit' | 'state' | 'type' | 'name'
+type Name = 'artist' | 'near' | 'strong' | 'within' | 'unit' | 'state' | 'type' | 'name' | 'program'
 
 const wikidata = (id: string) => `https://www.wikidata.org/wiki/${id}`
 const fieldClass = 'w-full rounded-md border border-line bg-panel px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20'
@@ -54,7 +56,7 @@ export default function SearchPage() {
   const unit: Unit = get('unit') === 'km' ? 'km' : 'mi'
   const within = DISTANCES.includes(Number(get('within'))) ? Number(get('within')) : null
   const strongOnly = get('strong') === '1'
-  const [state, type, name] = [get('state'), get('type'), get('name')]
+  const [state, type, name, program] = [get('state'), get('type'), get('name'), get('program')]
 
   useEffect(() => {
     Promise.all([loadMuseumList(), loadArtists()]).then(([list, found]) => {
@@ -99,9 +101,10 @@ export default function SearchPage() {
       keep: (m) =>
         (!state || m.state_province === state) &&
         (!type || m.primary_domain === type) &&
+        inProgram(m, program) &&
         (!text || [m.museum_name, m.city, ...(m.alternate_names ?? [])].some((s) => s?.toLowerCase().includes(text))),
     })
-  }, [museums, owned, from, strongOnly, within, unit, state, type, name])
+  }, [museums, owned, from, strongOnly, within, unit, state, type, name, program])
 
   const locate = () => {
     if (!('geolocation' in navigator)) {
@@ -201,6 +204,13 @@ export default function SearchPage() {
           <Select label="Type" value={type} onChange={(value) => change({ type: value })} options={[['', 'All'], ...facets.types.map((s): [string, string] => [s, s])]} />
         </div>
 
+        <div>
+          <Select label="Reciprocal membership" value={program} onChange={(value) => change({ program: value })} options={PROGRAM_OPTIONS} />
+          <p className="mt-1 text-xs text-muted">
+            Shows only museums on the program’s list. The Walker Art Center offers all five with its Travelers membership. <Link to="/memberships" className="text-brand hover:underline">How this works</Link>
+          </p>
+        </div>
+
         <div className="grid items-start gap-5 md:grid-cols-2">
           <label className="block text-sm font-medium text-ink">
             <span className="mb-2 block">Museum name or city</span>
@@ -248,6 +258,7 @@ export default function SearchPage() {
                     {from && <span className="text-sm font-medium text-ink">{distance(result)}</span>}
                   </div>
                   <p className="text-sm text-muted">{result.museum.city}, {result.museum.state_province}</p>
+                  <ProgramBadges programs={result.museum.programs} />
                   {owned && <Owned result={result} holdings={owned} />}
                 </div>
               </li>

@@ -5,7 +5,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Dataset](https://img.shields.io/badge/Museums-1,302_Tracked-purple)
+![Dataset](https://img.shields.io/badge/Museums-1,499_Tracked-purple)
 ![Scored](https://img.shields.io/badge/Priority_Scores-250-orange)
 
 **Live Site**: [https://museum.makeboldspark.com/](https://museum.makeboldspark.com/)
@@ -22,6 +22,7 @@ Rather than a simple directory, MuseumSpark provides:
 
 - **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
+- **Reciprocal Memberships**: See which of five programs (NARM, ROAM, Mod/Co, MARP, AMRN) each museum is in, checked weekly
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
 - **Personalized Experience**: Save favorites with a free account and see them on any device. Visited museums and trips are planned
 
@@ -35,7 +36,7 @@ Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you d
 ## ✨ Current Features
 
 ### 🔍 Comprehensive Museum Browser
-- **1,302 museums**: 1,263 from the Walker Art Reciprocal Program and 39 more with notable painting collections
+- **1,499 museums**: 1,263 from the Walker Art Reciprocal Program and 236 more that are in another program or have notable paintings
 - Find the closest museums that own paintings by an artist, from a town or your own location
 - Browse by state/province, search by name, filter by attributes
 - Detailed museum pages with contact info, hours, and enrichment data
@@ -202,7 +203,7 @@ MuseumSpark/
 ## 📊 Dataset Overview
 
 ### Current Status (December 28, 2026)
-- **Museums**: 1,302, in 52 state and region files
+- **Museums**: 1,499, in 52 state and region files
 - **With a priority score**: 250
 - **Complete records**: 32 (2.5%)
 

@@ -12,6 +12,8 @@ import BuildInfo from './components/BuildInfo'
 import MemberProvider from './members/MemberProvider'
 import { AccountPage, FavoritesPage, MembersOnly } from './members/MemberPages'
 import { RequestAccountPage, ResetPasswordPage, SignInPage } from './members/SignInPages'
+import MembershipsPage from './pages/MembershipsPage'
+import DirectoryPage from './pages/DirectoryPage'
 import PrivacyPage from './members/PrivacyPage'
 import { useMembers } from './members/context'
 
@@ -45,6 +47,9 @@ function Nav() {
           </NavLink>
           <NavLink to="/browse" className={navLinkClass}>
             Browse
+          </NavLink>
+          <NavLink to="/memberships" className={navLinkClass}>
+            Memberships
           </NavLink>
           <NavLink to="/roadmap" className={navLinkClass}>
             Roadmap
@@ -106,6 +111,8 @@ function Site() {
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowsePage />} />
           <Route path="/search" element={<SearchPage />} />
+          <Route path="/memberships" element={<MembershipsPage />} />
+          <Route path="/memberships/directory" element={<DirectoryPage />} />
           <Route path="/roadmap" element={<RoadmapPage />} />
           <Route path="/roadmap/scoring" element={<ScoringMethodologyPage />} />
           <Route path="/roadmap/data-model" element={<DataModelPage />} />

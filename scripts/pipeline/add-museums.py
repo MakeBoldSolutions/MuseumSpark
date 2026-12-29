@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Add the museums in data/index/added-museums.csv to the state files.
 
-These museums are not on the Walker roster. They are here because they own paintings that people look for.
+These museums are not on the Walker roster. They are here because they own paintings that people look for, or because
+a reciprocal membership program lists them. data/programs/memberships.json says which programs.
 The script only adds. It leaves a museum alone when its state file already has that museum's ID, website, or
 name and city, so later edits to a record are kept.
 
@@ -61,8 +62,8 @@ def build_record(row: dict[str, str], today: str) -> dict[str, Any]:
         address_source="manual",
         address_last_verified=today,
         museum_type=row["museum_type"],
-        primary_domain=row["primary_domain"],
-        data_sources=list(dict.fromkeys([f"https://www.wikidata.org/wiki/{row['wikidata']}", row["position_source"]])),
+        primary_domain=row["primary_domain"] or None,
+        data_sources=list(dict.fromkeys([*([f"https://www.wikidata.org/wiki/{row['wikidata']}"] if row["wikidata"] else []), row["position_source"]])),
         row_notes_internal="Added from added-museums.csv; not on the Walker roster.",
         notes=row["notes"] or None,
     )

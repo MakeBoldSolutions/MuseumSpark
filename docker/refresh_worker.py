@@ -7,7 +7,7 @@ Each run gets the latest main, runs scripts/refresh/job.py from it, and then:
 - puts unusual changes on the branch data-refresh-review and opens a GitHub issue
 - keeps one GitHub issue with the museums a person should look at
 
-It can commit two files only (PUBLISHED). Anything else the job changes stops the run. refresh_dashboard.py shows the
+It can commit only the files in PUBLISHED. Anything else the job changes stops the run. refresh_dashboard.py shows the
 status on a web page and can ask for a run now.
 
 Usage:
@@ -34,7 +34,8 @@ from collections import deque
 from dataclasses import dataclass
 from pathlib import Path
 
-PUBLISHED = ("data/art/holdings.json", "reports/art/review.csv")
+PUBLISHED = ("data/art/holdings.json", "reports/art/review.csv",
+             "data/programs/rosters.json", "data/programs/memberships.json", "reports/programs/review.csv")
 REVIEW_BRANCH = "data-refresh-review"
 HELD, LOOK, FAILING = "Data refresh: changes held for review", "Data refresh: museums to look at", "Data refresh: runs are failing"
 KINDS = {"closed": "May have closed", "renamed": "May have a new name", "website": "Website problems"}
@@ -201,7 +202,7 @@ class Worker:
     def commit(self, summary: str) -> None:
         self.git("add", "--", *PUBLISHED)
         self.git("-c", "user.name=MuseumSpark data refresh", "-c", "user.email=data-refresh@users.noreply.github.com", "-c", "commit.gpgsign=false",
-                 "commit", "-q", "-m", f"data: refresh the art facts from Wikidata\n\n{summary}\nMade by the data refresh worker.")
+                 "commit", "-q", "-m", f"data: refresh the art facts and membership programs\n\n{summary}\nMade by the data refresh worker.")
 
     # --- One run ---
 
@@ -209,7 +210,7 @@ class Worker:
         report = self.settings.state / "report.json"
         report.unlink(missing_ok=True)
         env = {k: v for k, v in os.environ.items() if k not in ("GITHUB_TOKEN", "GITHUB_TOKEN_FILE")} | {"PYTHONDONTWRITEBYTECODE": "1", "PYTHONIOENCODING": "utf-8", "PYTHONUNBUFFERED": "1"}
-        job = subprocess.Popen([sys.executable, "scripts/refresh/job.py", "--state", str(self.settings.state / "job"), "--report", str(report)],
+        job = subprocess.Popen([sys.executable, "scripts/refresh/job.py", "--state", str(self.settings.state / "job"), "--report", str(report), "--programs"],
                                cwd=self.repo, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
 
         def pass_on() -> None:
@@ -238,32 +239,35 @@ class Worker:
         self.latest()
         report = self.run_job()
         facts = report["art"]
-        self.summary, self.changes = facts["summary"], facts.get("changes", [])
+        programs = report.get("programs") or {"changed": False, "concerns": [], "changes": [], "summary": "", "problems": []}
+        concerns = [*facts["concerns"], *programs["concerns"]]
+        self.summary = ". ".join(filter(None, (facts["summary"], programs["summary"])))
+        self.changes = [*programs["changes"], *facts.get("changes", [])]
         touched = [line[3:].strip('"') for line in self.git("status", "--porcelain", "--untracked-files=all").splitlines()]
         if extra := sorted(set(touched) - set(PUBLISHED)):
             raise RuntimeError(f"The job changed files it should not: {', '.join(extra[:5])}")
 
         result = "unchanged"
-        if facts["concerns"]:
+        if concerns:
             result = "held"
             link = ""
             if touched:
-                self.commit(facts["summary"])
+                self.commit(self.summary)
                 self.push(f"+HEAD:refs/heads/{REVIEW_BRANCH}")
                 link = (f"\n\n[See the changes](https://github.com/{self.settings.repository}/compare/main...{REVIEW_BRANCH}). If they are right, "
                         f"merge the branch `{REVIEW_BRANCH}`; the next run then continues from there.")
             self.tell(HELD, "The latest refresh was not published, because it is unusual:\n\n"
-                      + "\n".join(f"- {plain(c)}" for c in facts["concerns"][:50]) + link)
+                      + "\n".join(f"- {plain(c)}" for c in concerns[:50]) + link)
         else:
-            if facts["changed"]:
-                self.commit(facts["summary"])
+            if facts["changed"] or programs["changed"]:
+                self.commit(self.summary)
                 self.push("HEAD:refs/heads/main")
                 result = "published"
             self.tell(HELD, None)
-        self.write("latest.json", {"at": time.time(), "result": result, "concerns": facts["concerns"], "on_branch": bool(touched),
-                                   "museums": report["museums"], "inventory": facts.get("inventory")})
-        self.tell(LOOK, self.look_text(report["museums"]))
-        self.say(f"Run finished: {result}. {facts['summary']}")
+        self.write("latest.json", {"at": time.time(), "result": result, "concerns": concerns, "on_branch": bool(touched),
+                                   "museums": report["museums"], "inventory": facts.get("inventory"), "programs": programs})
+        self.tell(LOOK, self.look_text(report["museums"], programs["problems"]))
+        self.say(f"Run finished: {result}. {self.summary}")
         return result
 
     def push(self, target: str) -> None:
@@ -273,9 +277,11 @@ class Worker:
             self.git("push", "-q", "origin", target, publish=True)
 
     @staticmethod
-    def look_text(museums: dict) -> str | None:
+    def look_text(museums: dict, problems: list[str] = ()) -> str | None:
         parts = [f"## {title}\n\n" + "\n".join(f"- {plain(f['name'])} (`{plain(f['museum_id'])}`): {plain(f['text'])}. <{f['link'].replace('>', '')}>" for f in museums[kind])
                  for kind, title in KINDS.items() if museums.get(kind)]
+        if problems:
+            parts.append("## Membership lists\n\n" + "\n".join(f"- {plain(p)}" for p in problems))
         if not parts:
             return None
         return ("The refresh changed none of these museums. Correct the record, or add a line to `reports/refresh/ignore.csv` "

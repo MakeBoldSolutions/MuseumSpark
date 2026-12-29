@@ -148,8 +148,15 @@ def test_shows_what_needs_a_person_and_the_inventory(worker, ask):
     assert "1,302, of which 4 closed" in text and "No position: 1" in text and "/museums/usa-z" in text
 
 
+def test_shows_when_each_membership_list_was_read(worker, ask):
+    listed = {"name": "NARM", "museums": 1157, "listed": 1580, "list_date": "Winter 2026-2027", "read_on": "2026-12-29"}
+    worker.write("latest.json", {**LATEST, "programs": {"lists": [listed, {**listed, "name": "AMRN", "read_on": ""}], "unlisted": 525, "problems": ["The ROAM list was last read on <b>"], "unread": []}})
+    text = ask()[1]
+    assert "1,157 of 1,580" in text and "Winter 2026-2027" in text and "kept by hand" in text and "525 places" in text and "last read on &lt;b&gt;" in text
+
+
 def test_before_the_first_run_it_says_what_is_not_known(ask):
-    assert ask()[1].count("Known after the first finished run") == 2
+    assert ask()[1].count("Known after the first finished run") == 3
 
 
 def test_shows_what_a_run_changed(worker, ask):
@@ -159,7 +166,7 @@ def test_shows_what_a_run_changed(worker, ask):
     worker.run = run
     worker.attempt()
     text = ask()[1]
-    assert "60 museums changed" in text and "Museum 0</a>: 3 → 5" in text and "And 10 more" in text
+    assert "60 changes" in text and "Museum 0</a>: 3 → 5" in text and "And 10 more" in text
 
 
 @pytest.mark.parametrize("token, expected", [
