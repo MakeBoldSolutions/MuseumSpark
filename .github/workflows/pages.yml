@@ -51,6 +51,8 @@ jobs:
         run: npm run build
         env:
           NODE_ENV: production
+          # Opens accounts and favorites. Remove it to close them; what members saved stays in ApiSpark.
+          VITE_ACCOUNTS: 'on'
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

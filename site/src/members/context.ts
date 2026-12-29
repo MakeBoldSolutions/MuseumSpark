@@ -2,8 +2,8 @@ import { createContext, useContext } from 'react'
 import type { Favorite, Member } from './api'
 
 /**
- * Whether this build has accounts. Set VITE_ACCOUNTS=on in .github/workflows/pages.yml to open them, once ApiSpark
- * serves them. Without it the site has no sign-in, no save buttons and sends ApiSpark nothing.
+ * Whether this build has accounts. .github/workflows/pages.yml opens them with VITE_ACCOUNTS=on. Without it the site
+ * has no sign-in, no save buttons and sends ApiSpark nothing.
  */
 export const ACCOUNTS_OPEN = import.meta.env.VITE_ACCOUNTS === 'on'
 

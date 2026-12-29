@@ -17,7 +17,7 @@ The authoritative seed roster is stored in `data/index/walker-reciprocal.csv` (e
 
 ## Current Project Status
 
-The static site is live at <https://museum.makeboldspark.com/>, and the enrichment pipeline and tests are in place. The API, accounts and trip planning are designed but not built.
+The static site is live at <https://museum.makeboldspark.com/>, and the enrichment pipeline and tests are in place. Accounts and favorites are open and use ApiSpark, in the MakeBoldSpark.com repository. Visited museums and trips are specified but not built.
 
 ## Development Workflow
 

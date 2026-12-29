@@ -23,7 +23,7 @@ Rather than a simple directory, MuseumSpark provides:
 - **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
-- **Personalized Experience**: (Coming Phase 4) Save favorites, track visits, generate custom itineraries with AI assistance
+- **Personalized Experience**: Save favorites with a free account and see them on any device. Visited museums and trips are planned
 
 Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you discover the right museums for your interests and time constraints.
 
@@ -62,7 +62,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 | 1 | Public data for every museum, a weekly refresh, and the static site with search by artist and distance | In progress |
 | 2 | Scoring art museums with language models | First pass done; 250 museums have a priority score |
 | 3 | Data audit and review of the scores | Planned |
-| 4 | Accounts, favorites and trip planning, with ApiSpark as the back end | Accounts and favorites built, not open yet |
+| 4 | Accounts, favorites and trip planning, with ApiSpark as the back end | Accounts and favorites are open; visited museums and trips are next |
 
 The [roadmap page](https://museum.makeboldspark.com/roadmap) has the details. Changes in each version are in the [changelog](CHANGELOG.md).
 

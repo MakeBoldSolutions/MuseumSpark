@@ -30,12 +30,16 @@ npm run preview
 - The site is served from its own domain, so `base` in `site/vite.config.ts` is `/`. The domain is set in
   `site/public/CNAME`.
 - The site runs no script from another site and never inserts museum text as HTML, because either could act as a
-  signed-in member once accounts exist. A test and a lint rule check this. That is why the Make Bold Spark family bar is
+  signed-in member. A test and a lint rule check this. That is why the Make Bold Spark family bar is
   not used here; the footer links to it instead.
 - In the repository settings, the Pages source must be "GitHub Actions".
-- Accounts and favorites are off unless the build step in `pages.yml` sets `VITE_ACCOUNTS: 'on'`. Turn them on only when
-  <https://makeboldspark.com/api/members/museumspark/auth/user> answers 401. Before that it answers 404 or 503. To close
-  accounts again, remove the setting and push; what members saved stays in ApiSpark.
+- Accounts and favorites are on because the build step in `pages.yml` sets `VITE_ACCOUNTS: 'on'`. To close them, remove
+  the setting and push; what members saved stays in ApiSpark. When nobody is signed in,
+  <https://makeboldspark.com/api/members/museumspark/auth/user> answers 401. If it answers 404 or 503, ApiSpark is not
+  serving accounts.
+- An administrator approves each account in the ApiSpark CMS under MuseumSpark, and creates password reset codes there.
+  No email is sent, so look for new requests regularly.
+- A museum that is new on the site cannot be saved until an administrator imports the museums into ApiSpark.
 - To work on accounts, run ApiSpark with `MuseumSpark__Enabled=true`, `ConnectionStrings__MuseumSpark` and
   `MuseumSpark__DevelopmentOrigins__0=http://localhost:5173`. Then start the site with `VITE_ACCOUNTS=on`, an empty
   `VITE_API_BASE_URL` and `API_PROXY` set to ApiSpark's address.

@@ -22,9 +22,10 @@ links:
 
 # MuseumSpark System Architecture
 
-MuseumSpark is a static site over a JSON dataset. There is no server, database or sign-in.
+MuseumSpark is a static site over a JSON dataset. Browsing and search need no server.
 A container on the owner's home server refreshes the free data once a week. See [Data Refresh](../operations/data-refresh.md).
-Accounts and favorites use ApiSpark, in the MakeBoldSpark.com repository, and are off until the build sets `VITE_ACCOUNTS`.
+Accounts and favorites use ApiSpark, in the MakeBoldSpark.com repository. They are on because `pages.yml` sets
+`VITE_ACCOUNTS`. The site sends ApiSpark nothing until a visitor signs in or asks for an account.
 
 ```mermaid
 flowchart LR

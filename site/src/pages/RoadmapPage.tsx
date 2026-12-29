@@ -61,7 +61,7 @@ export default function RoadmapPage() {
         </p>
         <ul className="list-inside list-disc space-y-2 text-sm text-muted">
           <li><strong>Backend API:</strong> The shared Make Bold Spark API stores accounts and what members save. Browsing works without it.</li>
-          <li><strong>Accounts and Favorites:</strong> Built and tested, not open yet.</li>
+          <li><strong>Accounts and Favorites:</strong> Open. Ask for an account, and an administrator approves it.</li>
           <li><strong>Visited Museums and Trips:</strong> Planned next: mark museums as visited and collect them in trips.</li>
           <li><strong>Trip Planning:</strong> Later: museums along a route and day plans.</li>
           <li><strong>Search by Meaning:</strong> Later: questions such as "a quiet house with gardens".</li>

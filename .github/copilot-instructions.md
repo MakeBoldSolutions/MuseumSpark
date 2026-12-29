@@ -1,7 +1,8 @@
 # GitHub Copilot Instructions for MuseumSpark
 
 MuseumSpark helps Walker Art Reciprocal Program members choose which museums to visit. It is a static React site
-over a JSON dataset, filled in and scored by a Python pipeline. There is no server or sign-in.
+over a JSON dataset, filled in and scored by a Python pipeline. Accounts and
+favorites use ApiSpark, in another repository; everything else works without a server.
 
 ## Read first
 
