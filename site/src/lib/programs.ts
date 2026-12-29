@@ -7,7 +7,7 @@ export const PROGRAM_GUIDE: Record<string, { kind: string; /** Who runs it and h
     run: 'The NARM Association. It began in Florida in the 1980s with a small group of museums, was run by volunteers, and became a company in 2013.',
     gets: 'Free or member admission, member discounts in the shop and on concert and lecture tickets',
     people: 'Usually two people, or a family as the museum you visit defines it. Guests need their own card.',
-    know: 'Many museums turn away members of another museum within 15 miles.',
+    know: 'About one museum in twenty turns away members of a museum nearby, usually within 15 miles.',
   },
   ROAM: {
     kind: 'Art, history and culture, in North America and a few places abroad',

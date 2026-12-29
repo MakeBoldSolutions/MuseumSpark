@@ -102,7 +102,7 @@ export default function MembershipsPage() {
       <Part id="visit" title="Before you go">
         <ul className="list-disc space-y-2 pl-6">
           <li><strong>Check your card.</strong> You need the mark of a program that the museum is in. If your card has not arrived, ask your museum for an email with your name, level and end date.</li>
-          <li><strong>Look at the limits.</strong> The distance is measured from <em>your own museum</em>. A museum far from home is rarely a problem; one in your own city often is.</li>
+          <li><strong>Look at the limits.</strong> The distance is measured from <em>your own museum</em>. A museum far from home is rarely a problem; one in your own city can be.</li>
           <li><strong>Call or look at the museum’s website.</strong> Ask how to book a free ticket online, how many people are included, and whether special exhibitions cost extra.</li>
           <li><strong>Bring the card and a photo ID.</strong></li>
         </ul>
