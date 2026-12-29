@@ -2,7 +2,7 @@
 
 `scripts/builders/build-memberships.py` reads the programs' lists and matches them to our museums. The result is
 `data/programs/memberships.json`. The site shows it on museum pages, in the filters, and on `/memberships` and
-`/memberships/directory`.
+the pages under it.
 
 | File | What it has |
 |---|---|

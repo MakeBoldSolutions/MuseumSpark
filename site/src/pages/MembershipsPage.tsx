@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { External, Part } from '../components/PageParts'
 import { loadPrograms } from '../lib/api'
 import { PROGRAM_GUIDE } from '../lib/programs'
 import type { ProgramsFile } from '../lib/types'
@@ -111,7 +112,8 @@ export default function MembershipsPage() {
       <Part id="more" title="See every place, and how the list is made">
         <p>
           The <Link to="/memberships/directory" className="font-medium text-brand hover:underline">full directory</Link> puts all five programs in one list
-          {data && ` of ${number(data.places)} places`}, including those without a page here yet. It also shows where the list comes from, how it is checked, and who joined or left.
+          {data && ` of ${number(data.places)} places`}, including those without a page here yet.
+          See also <Link to="/memberships/how-the-list-is-made" className="font-medium text-brand hover:underline">where the list comes from, and who joined or left</Link>.
         </p>
       </Part>
 
@@ -123,15 +125,6 @@ export default function MembershipsPage() {
         <p>MuseumSpark is independent. It is not part of these programs or the Walker Art Center, and a list can be wrong. The museum decides.</p>
       </footer>
     </div>
-  )
-}
-
-function Part({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  return (
-    <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-32">
-      <h2 id={`${id}-title`} className="mb-4 text-2xl font-semibold text-ink">{title}</h2>
-      <div className="space-y-4 text-ink">{children}</div>
-    </section>
   )
 }
 
@@ -147,8 +140,4 @@ function Idea({ title, to, action, children }: { title: string; to: string; acti
       <Link to={to} className="mt-3 inline-block text-sm font-medium text-brand hover:underline">{action} →</Link>
     </li>
   )
-}
-
-function External({ href, children }: { href: string; children: ReactNode }) {
-  return <a href={href} target="_blank" rel="noreferrer" className="text-brand hover:underline">{children}</a>
 }

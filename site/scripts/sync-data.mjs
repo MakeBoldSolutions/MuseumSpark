@@ -110,6 +110,29 @@ async function writePrograms() {
   console.log(`[OK] Programs -> ${inAny} museums, ${others.length} other places`)
 }
 
+// What the site knows about its museums, for the page about what works and what comes next.
+async function writeCoverage() {
+  const museumsDir = path.join(destDataDir, 'museums')
+  const { others } = await readMemberships()
+  const empty = () => ({ museums: 0, website: 0, position: 0, membership: 0, description: 0, hours: 0, art_museums: 0, art_scored: 0 })
+  const total = empty()
+  const places = {}
+  for (const name of await readdir(museumsDir)) {
+    const museum = JSON.parse(await readFile(path.join(museumsDir, name), 'utf8'))
+    const isArt = museum.primary_domain === 'Art'
+    const has = {
+      museums: true, website: museum.website, position: museum.latitude != null && museum.longitude != null,
+      membership: museum.membership?.programs.length, description: museum.content_description || museum.content_summary,
+      hours: museum.open_hours_url, art_museums: isArt, art_scored: isArt && museum.priority_score != null,
+    }
+    for (const counts of [total, (places[museum.state_province] ??= empty())]) {
+      for (const key of Object.keys(counts)) counts[key] += has[key] ? 1 : 0
+    }
+  }
+  await writeFile(path.join(destDataDir, 'index', 'coverage.json'), JSON.stringify({ total, places, without_page: others.length }))
+  console.log(`[OK] Coverage -> ${total.description} of ${total.museums} museums have a description`)
+}
+
 async function writeMuseumList() {
   const { museums: memberships } = await readMemberships()
   const enriched = path.join(destDataDir, 'index', 'all-museums-enriched.json')
@@ -239,6 +262,7 @@ async function main() {
   await writeMuseumFiles()
   await writeArtistFiles()
   await writePrograms()
+  await writeCoverage()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

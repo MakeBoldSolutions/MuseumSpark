@@ -247,18 +247,10 @@ export type StateFile = {
   museums: Museum[];
 };
 
-export type ProgressIndex = {
-  generated_from: string;
-  generated_at: string;
-  total_museums: number;
-  full: number;
-  placeholder: number;
-  full_pct: number;
-  by_state: Record<
-    string,
-    { total: number; full: number; placeholder: number }
-  >;
-};
+/** How many museums have something. Made by scripts/sync-data.mjs. */
+export type Coverage = Record<"museums" | "website" | "position" | "membership" | "description" | "hours" | "art_museums" | "art_scored", number>;
+/** data/index/coverage.json */
+export type CoverageFile = { total: Coverage; places: Record<string, Coverage>; without_page: number };
 
 /** Outcome tiers in priority order (highest to lowest travel gravity) */
 export const OUTCOME_TIERS = [

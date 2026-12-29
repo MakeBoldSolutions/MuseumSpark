@@ -58,14 +58,13 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 
 ## 🗺️ Development Roadmap
 
-| Phase | Focus | Status |
-|---|---|---|
-| 1 | Public data for every museum, a weekly refresh, and the static site with search by artist and distance | In progress |
-| 2 | Scoring art museums with language models | First pass done; 250 museums have a priority score |
-| 3 | Data audit and review of the scores | Planned |
-| 4 | Accounts, favorites and trip planning, with ApiSpark as the back end | Accounts and favorites are open; visited museums and trips are next |
+| When | What |
+|---|---|
+| Now | Fill gaps in hours and descriptions, score more art museums, add the places in membership programs that have no page |
+| Next | Visited museums, trips, and a review of the scores by people who know art |
+| Later | Trip planner, search by meaning, more kinds of museums, visitor notes |
 
-The [roadmap page](https://museum.makeboldspark.com/roadmap) has the details. Changes in each version are in the [changelog](CHANGELOG.md).
+[Progress and plans](https://museum.makeboldspark.com/roadmap) has current numbers. Changes in each version are in the [changelog](CHANGELOG.md).
 
 ---
 

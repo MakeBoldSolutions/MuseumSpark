@@ -59,8 +59,10 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - `/search` finds museums by artist and distance. It downloads a list of artists, one file for the chosen artist and,
   when needed, the towns in `data/places/places.json`: at most 150 KB compressed together. The visitor's own position stays in
   memory and must never reach an address, a request or storage; a test checks this.
-- `/memberships` explains the reciprocal programs. `/memberships/directory` lists every place in them, how the list is made, and who
-  joined or left. They read `data/programs/programs.json` and `directory.json`, which the sync script makes.
+- `site/src/components/Navigation.tsx` lists the sections of the top bar and their pages. Add a new page there.
+- `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.
+- `/memberships` explains the reciprocal programs, `/memberships/directory` lists every place in them, and
+  `/memberships/how-the-list-is-made` has the sources and who joined or left. They read `data/programs/programs.json` and `directory.json`, which the sync script makes.
 - `site/scripts/sync-data.mjs` runs before every dev start and build. It copies `data/` into
   `site/public/data`, writes a small `museum-list.json` for browsing, and writes one file per museum.
 

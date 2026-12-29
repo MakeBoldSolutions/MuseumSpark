@@ -1,9 +1,6 @@
-import RoadmapNav from '../RoadmapNav'
-
 export default function DataPipelinePage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
-      <RoadmapNav />
       {/* Header */}
       <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Data Pipeline Documentation</h1>
@@ -700,33 +697,6 @@ Priority Score =
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Future Enhancements */}
-      <div className="rounded-lg bg-soft p-6">
-        <h2 className="mb-4 text-xl font-bold text-ink">Planned Enhancements</h2>
-        <ul className="space-y-2 text-sm text-ink">
-          <li className="flex items-start gap-2">
-            <span className="text-brand">▪</span>
-            <span><strong>Ensemble Scoring:</strong> Use multiple LLM models with disagreement flagging for human review</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-brand">▪</span>
-            <span><strong>Continuous Updates:</strong> Automated monthly pipeline runs to catch museum changes</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-brand">▪</span>
-            <span><strong>Crowdsourced Validation:</strong> Allow users to flag outdated info or suggest corrections</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-brand">▪</span>
-            <span><strong>Expand Domains:</strong> Extend LLM scoring to Science and History museums</span>
-          </li>
-          <li className="flex items-start gap-2">
-            <span className="text-brand">▪</span>
-            <span><strong>International Expansion:</strong> Add European and Asian museums</span>
-          </li>
-        </ul>
       </div>
 
       {/* Version Info */}

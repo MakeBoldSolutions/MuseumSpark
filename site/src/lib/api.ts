@@ -1,5 +1,5 @@
 import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
-import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, ProgressIndex } from "./types";
+import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -62,8 +62,8 @@ export function loadAllMuseums(): Promise<AllMuseumsIndex> {
   ).catch(() => fetchJson<AllMuseumsIndex>("data/index/all-museums.json"));
 }
 
-export function loadProgress(): Promise<ProgressIndex> {
-  return fetchJson<ProgressIndex>("data/index/progress.json");
+export function loadCoverage(): Promise<CoverageFile> {
+  return fetchJson<CoverageFile>("data/index/coverage.json");
 }
 
 /** One museum, or null if there is no museum with this ID. Files are made by scripts/sync-data.mjs. */

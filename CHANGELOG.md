@@ -4,6 +4,7 @@
 
 ### Added
 
+- An About page: what the site is, and how far to trust it.
 - Museum pages show which reciprocal programs a museum is in (NARM, ROAM, Mod/Co, MARP, AMRN), what a card gets you and the limits. "Find art" and Browse can show only the museums in a program.
 - "Memberships" page: how reciprocal programs work, what each one offers, and how to find the best places for what you want to see.
 - A directory of every place in the five programs, with the limits, how the list is made and kept current, and who joined or left.
@@ -15,6 +16,11 @@
 - A list of US and Canadian towns from GeoNames (CC BY 4.0), made by `scripts/builders/build-places.py`.
 - Museum pages list the artists whose paintings the museum owns, with the number of paintings and links to the source. The facts come from Wikidata through `scripts/builders/build-art-holdings.py`.
 - Accounts and favorites are open: ask for an account, sign in, reset a password, manage the account, see favorites, and a privacy notice. Hearts in the list and on museum pages save a museum. An administrator approves each account.
+
+### Changed
+
+- The top bar has three sections: Explore, Memberships and About. The pages of a section are tabs under it. Favorites and the account stay in the top bar.
+- Roadmap and Progress are one page, "Progress and plans": now, next, later, what works, and how many museums have each kind of detail. It no longer counts internal fields, which made 2% of the museums look finished. `/progress` leads there.
 
 ### Security
 

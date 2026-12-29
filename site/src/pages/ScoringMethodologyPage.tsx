@@ -1,9 +1,6 @@
-import RoadmapNav from '../components/RoadmapNav'
-
 export default function ScoringMethodologyPage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
-      <RoadmapNav />
       {/* Header */}
       <div className="rounded-xl bg-gradient-to-br from-brand to-brand-deep p-8 text-white shadow-xl">
         <h1 className="text-4xl font-bold">Scoring Methodology</h1>

@@ -67,11 +67,8 @@ export default function HomePage() {
           <Link to="/memberships" className="text-sm font-medium text-brand hover:underline">
             How Reciprocal Memberships Work →
           </Link>
-          <Link to="/progress" className="text-sm font-medium text-brand hover:underline">
-            View Data Progress →
-          </Link>
           <Link to="/roadmap" className="text-sm font-medium text-brand hover:underline">
-            See the Roadmap →
+            What Works and What Comes Next →
           </Link>
         </div>
       </section>

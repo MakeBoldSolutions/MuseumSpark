@@ -35,11 +35,17 @@ test('the guide explains the programs with current numbers', async () => {
 test('the directory has every place with its limits, and says when only the Walker lists it', async () => {
   start('/memberships/directory')
   expect(await screen.findByText('3 places')).toBeTruthy()
+  expect(screen.getByText(/2 places in five reciprocal programs/)).toBeTruthy()
   expect(screen.getByText(/Not for members of a museum within 15 miles/)).toBeTruthy()
   expect(screen.getByText(/no page here yet/)).toBeTruthy()
   expect(screen.getByText(/Only on the Walker’s list/)).toBeTruthy()
-  expect(screen.getByText(/joined NARM/)).toBeTruthy()
   await userEvent.selectOptions(screen.getByLabelText('Program'), 'ROAM')
   expect(screen.getByText('1 place')).toBeTruthy()
   expect(screen.getByRole('link', { name: 'Pratt Museum' }).getAttribute('href')).toBe('/museums/pratt')
+})
+
+test('the page about the list shows its sources and who joined', async () => {
+  start('/memberships/how-the-list-is-made')
+  expect(await screen.findByText(/joined NARM/)).toBeTruthy()
+  expect(screen.getAllByRole('row').length).toBe(6)
 })
