@@ -44,6 +44,8 @@ npm run preview
   `localhost`, so there they say that it cannot be reached. To see them, start with
   `__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=preview.makeboldspark.com npx vite preview --host 127.0.0.1` and open that name on
   port 5173 in Chrome started with `--host-resolver-rules="MAP preview.makeboldspark.com 127.0.0.1"`.
+- `art.makeboldspark.com` redirects to `/art-institute`. The build copies `index.html` to `art-institute.html`, so that GitHub
+  Pages answers that address with 200. Other addresses of the app answer 404 first and then open (`404.html`).
 - Saved artworks and the chat need ApiSpark's `/api/members/museumspark/art` routes. Without them members see no hearts on
   artworks and "The chat is not available right now."
 - To work on accounts, run ApiSpark with `MuseumSpark__Enabled=true`, `ConnectionStrings__MuseumSpark` and
