@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:36:41Z",
+  "generated_at": "2026-12-30T00:44:45Z",
   "total_museums": 1499,
   "museums": [
     {
@@ -12379,8 +12379,11 @@
       "country": "USA",
       "state_province": "California",
       "city": "Santa Rosa",
-      "museum_name": "Museums of Sonoma County",
-      "alternate_names": null,
+      "museum_name": "Museum of Sonoma County",
+      "alternate_names": [
+        "Museums of Sonoma County",
+        "Sonoma County Museum"
+      ],
       "website": "http://www.sonomacountymuseum.org/",
       "status": "active",
       "last_updated": "2026-01-16",
@@ -12433,7 +12436,7 @@
       "open_hour_notes": "Monday: Closed\nTuesday: Closed\nWednesday: 11:00 AM – 5:00 PM\nThursday: 11:00 AM – 5:00 PM\nFriday: 11:00 AM – 5:00 PM\nSaturday: 11:00 AM – 5:00 PM\nSunday: 11:00 AM – 5:00 PM",
       "is_scoreable": false,
       "content_summary": "An art and history museum in downtown Santa Rosa, with regional history in a 1910 post office, a contemporary art gallery and a sculpture garden.",
-      "content_description": "The **Museums of Sonoma County** show regional history and contemporary art on one campus in downtown Santa Rosa. It has two buildings, several galleries and a sculpture garden. The exhibitions change through the year.\n\nThe main building is the city’s 1910 post office, which is on the National Register of Historic Places. In 1979 it was moved two blocks to save it from demolition, and the museum opened in it in 1985. The contemporary art gallery next door opened in 2015. The museum is a Smithsonian Affiliate. It is closed on some weekdays, so check its hours before you visit.",
+      "content_description": "The **Museum of Sonoma County** shows regional history and contemporary art on one campus in downtown Santa Rosa. It has two buildings, several galleries and a sculpture garden. The exhibitions change through the year.\n\nThe main building is the city’s 1910 post office, which is on the National Register of Historic Places. In 1979 it was moved two blocks to save it from demolition, and the museum opened in it in 1985. The contemporary art gallery next door opened in 2015. The museum is a Smithsonian Affiliate. It is closed on some weekdays, so check its hours before you visit.",
       "content_highlights": [
         "Changing exhibitions of regional history and contemporary art",
         "The 1910 post office, moved two blocks in 1979",

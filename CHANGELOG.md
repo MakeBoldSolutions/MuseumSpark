@@ -33,7 +33,7 @@
 ### Fixed
 
 - A shared or reloaded address with choices in it, such as a search for Monet near Pittsburgh, opens with those choices again.
-- The Museums of Sonoma County and the Customs House Museum (Clarksville) are no longer described as children's museums. The Walker Art Center has a description. All three texts come from the museums' own websites and Wikipedia.
+- The Museum of Sonoma County (renamed from "Museums of Sonoma County") and the Customs House Museum (Clarksville) are no longer described as children's museums. The Walker Art Center has a description. All three texts come from the museums' own websites and Wikipedia.
 - The Heritage Museum of Montgomery County (Texas) links to its own website, no longer to The Heritage Society in Houston.
 - Milton Historical Society (Georgia) no longer shows the address, phone, hours and position of the museum of the same name in Milton, Delaware. Winterthur and the Cape Ann Museum have a position.
 - Museums with a stored `reputation` of 3 are scored as Local, not Supra-Local. 81 museums are rescored. The schema now limits `reputation` to 0-3.
