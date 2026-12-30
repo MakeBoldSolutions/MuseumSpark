@@ -4,6 +4,8 @@
 
 ### Added
 
+- "My ranking": start with our pick, choose a style or move sliders, and the list follows. Sliders for kinds of art, realistic or abstract, art or history, hidden gem or famous, small or large, your painters and distance. Each museum says why it is where it is and what we do not know. A ranking can be saved in the browser or shared as a link.
+- Birth years, movements and citizenship of the painters, from Wikidata. Museums without a score, such as the Met and MoMA, can be ranked on their paintings.
 - An About page: what the site is, and how far to trust it.
 - Museum pages show which reciprocal programs a museum is in (NARM, ROAM, Mod/Co, MARP, AMRN), what a card gets you and the limits. "Find art" and Browse can show only the museums in a program.
 - "Memberships" page: how reciprocal programs work, what each one offers, and how to find the best places for what you want to see.

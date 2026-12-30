@@ -1,4 +1,5 @@
 import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises'
+import { buildRanking } from './ranking-signals.mjs'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import url from 'node:url'
@@ -133,6 +134,15 @@ async function writeCoverage() {
   console.log(`[OK] Coverage -> ${total.description} of ${total.museums} museums have a description`)
 }
 
+// What a visitor can weigh on the ranking page. The rules are in ranking-signals.mjs.
+async function writeRanking() {
+  const museumsDir = path.join(destDataDir, 'museums')
+  const museums = await Promise.all((await readdir(museumsDir)).map(async (name) => JSON.parse(await readFile(path.join(museumsDir, name), 'utf8'))))
+  const ranking = buildRanking(museums, JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8')))
+  await writeFile(path.join(destDataDir, 'index', 'ranking.json'), JSON.stringify(ranking))
+  console.log(`[OK] Ranking -> ${Object.keys(ranking.museums).length} museums; ${ranking.signals.map(({ id, known, facts, typical }) => `${id} ${known} (${facts} facts, typical ${typical})`).join(', ')}`)
+}
+
 async function writeMuseumList() {
   const { museums: memberships } = await readMemberships()
   const enriched = path.join(destDataDir, 'index', 'all-museums-enriched.json')
@@ -263,6 +273,7 @@ async function main() {
   await writeArtistFiles()
   await writePrograms()
   await writeCoverage()
+  await writeRanking()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

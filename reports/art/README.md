@@ -35,6 +35,8 @@ expected to be in our data. If a museum is listed there and we do have it under 
   Gallery of Art publish what each object is, so a work is left out when they say it is not a painting. Other museums'
   counts are Wikidata's own.
 - Artists need paintings in at least three of our museums, except a few that visitors look for, such as Vermeer.
+- `born`, `movements`, `countries` and `woman` of a painter are Wikidata's. The site decides what they mean for a museum, in
+  `site/scripts/ranking-signals.mjs`.
 - Text written by a language model is never a source.
 - Wikidata is incomplete, and it does not say whether a work is on display.
 

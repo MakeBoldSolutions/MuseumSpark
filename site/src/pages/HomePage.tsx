@@ -64,6 +64,9 @@ export default function HomePage() {
           One museum membership can open the door to more than a thousand others.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
+          <Link to="/rank" className="text-sm font-medium text-brand hover:underline">
+            Rank Museums Your Way →
+          </Link>
           <Link to="/memberships" className="text-sm font-medium text-brand hover:underline">
             How Reciprocal Memberships Work →
           </Link>

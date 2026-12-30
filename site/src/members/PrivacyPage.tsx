@@ -12,6 +12,7 @@ export default function PrivacyPage() {
           <li>Your name, your email address and a scrambled form of your password.</li>
           <li>The museums you save, and when you saved them.</li>
           <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
+          <li>If you save a ranking, it stays in your browser. We do not receive it.</li>
           <li>Technical logs of requests. They leave out who you are and which museums you save.</li>
         </ul>
       </Section>

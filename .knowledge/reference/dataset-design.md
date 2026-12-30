@@ -192,6 +192,16 @@ MuseumSpark includes all Walker Reciprocal museums in the dataset. Museums witho
 Which programs a museum is in is not a record field. It is in `data/programs/memberships.json`, by museum ID, and the weekly refresh
 writes it. See [the guide](../../reports/programs/README.md) for its parts.
 
+### Visitors' own rankings
+
+"Our pick" is the priority score below. The ranking page also makes a visitor's own order, from levels that are not record fields:
+
+- Each level goes from 0 to 5, higher is better. It is a stored score, or it follows from the number of paintings in
+  `data/art/holdings.json`; the higher one counts. Painting counts are facts, stored scores are mostly AI estimates.
+- A spectrum, such as realistic or abstract, has no better end. It follows from the painters' movements or citizenship, the museum's
+  type, or an existing level.
+- The result is the weighted average, from 0 to 100. What is not known counts as a low level and is named on the page.
+
 ### PAS Model
 
 **Collection-Based PAS (Primary Art Strength)**

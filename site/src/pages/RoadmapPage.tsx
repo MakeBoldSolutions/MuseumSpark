@@ -62,6 +62,7 @@ export default function RoadmapPage() {
       <Part id="works" title="What works today">
         <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
           <Done to="/search" title="Find art near you">Museums by painter and distance</Done>
+          <Done to="/rank" title="Rank museums your way">Sliders for the art and places you like</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>

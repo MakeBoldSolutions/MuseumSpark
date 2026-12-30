@@ -1,4 +1,5 @@
 import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
+import type { RankingFile } from "./ranking";
 import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile } from "./types";
 
 function assetUrl(pathname: string): string {
@@ -37,6 +38,11 @@ export async function loadArtists(): Promise<Artist[]> {
 /** The museums that own paintings by one artist. */
 export function loadHoldings(artistId: string): Promise<ArtistHoldings> {
   return fetchJson<ArtistHoldings>(`data/art/artists/${encodeURIComponent(artistId)}.json`);
+}
+
+/** What the ranking page can weigh, and the levels of each museum. */
+export function loadRanking(): Promise<RankingFile> {
+  return fetchJson<RankingFile>("data/index/ranking.json");
 }
 
 /** US and Canadian towns, to search from. */

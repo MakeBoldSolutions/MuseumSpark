@@ -164,3 +164,12 @@ def test_only_a_clear_answer_from_the_catalogue_leaves_a_work_out():
     assert art.other_kinds(catalogue, lines, works) == {"W1"}
     with pytest.raises(RuntimeError, match="Nothing was changed"):
         art.other_kinds(catalogue, lines[:3], works)
+
+
+def test_a_painter_keeps_only_what_is_known_about_their_life(monkeypatch):
+    assert art.life({"a": "A1", "born": "1841", "movements": "Q40415|Q1", "countries": "", "woman": "Q6581072"}) == {
+        "born": 1841, "movements": ["Q1", "Q40415"], "woman": True}
+    assert art.life({"a": "A1"}) == {}
+    monkeypatch.setattr(art, "ask_in_batches", lambda query, ids: [{"a": i} for i in ids])
+    with pytest.raises(RuntimeError, match="too few birth years"):
+        art.read_lives(["A1", "A2"])

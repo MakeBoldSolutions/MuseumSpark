@@ -1,9 +1,9 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { loadArtists, loadHoldings, loadMuseumList, loadPlaces } from '../lib/api'
+import { loadArtists, loadHoldings, loadMuseumList } from '../lib/api'
 import {
-  findArtists, findPlaces, formatDistance, KM_PER_MILE, search, STRONG_PAINTINGS, STRONG_SHARE,
-  type Artist, type ArtistHoldings, type Place, type Point, type Result, type Unit,
+  findArtists, formatDistance, KM_PER_MILE, search, STRONG_PAINTINGS, STRONG_SHARE,
+  type Artist, type ArtistHoldings, type Result, type Unit,
 } from '../lib/search'
 import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
 import type { MuseumListItem } from '../lib/types'
@@ -11,6 +11,7 @@ import ProgramBadges from '../components/ProgramBadges'
 import FavoriteButton from '../members/FavoriteButton'
 import { useMembers } from '../members/context'
 import Combobox from './Combobox'
+import { usePlace } from './usePlace'
 
 const DISTANCES = [10, 25, 50, 100, 250, 500]
 const PER_PAGE = 25
@@ -22,23 +23,15 @@ const paintings = (count: number) => `${count} ${count === 1 ? 'painting' : 'pai
 
 /**
  * Find museums by artist and distance. The choices are in the page's address, so that a search can be shared.
- * The visitor's own position is only in this component's memory: never in the address, in storage or in a request.
  */
 export default function SearchPage() {
   const { open } = useMembers()
   const [params, setParams] = useSearchParams()
   const [museums, setMuseums] = useState<MuseumListItem[] | null>(null)
   const [artists, setArtists] = useState<Artist[] | null>(null)
-  const [places, setPlaces] = useState<Place[] | null>(null)
   const [holdings, setHoldings] = useState<ArtistHoldings | null>(null)
   const [failed, setFailed] = useState(false)
-  const [here, setHere] = useState<Point | null>(null)
-  const [locating, setLocating] = useState<'' | 'asking' | 'refused' | 'failed'>('')
-  const [placeOpened, setPlaceOpened] = useState(false)
   const [shown, setShown] = useState({ key: '', count: PER_PAGE })
-  const placeRef = useRef<HTMLInputElement>(null)
-  // Counts location requests, so that a late answer does not replace a town chosen in the meantime.
-  const asked = useRef(0)
 
   const get = (name: Name) => params.get(name) ?? ''
   const change = (changes: Partial<Record<Name, string>>) =>
@@ -65,12 +58,6 @@ export default function SearchPage() {
     }).catch(() => setFailed(true))
   }, [])
 
-  // The towns are the largest file, so they are loaded when the field is used or the address names a town.
-  const needPlaces = placeOpened || Boolean(near)
-  useEffect(() => {
-    if (needPlaces) loadPlaces().then(setPlaces).catch(() => setFailed(true))
-  }, [needPlaces])
-
   const artist = artists?.find((a) => a.id === artistId) ?? null
   const artistKnown = artist?.id
   useEffect(() => {
@@ -81,8 +68,8 @@ export default function SearchPage() {
   }, [artistKnown])
   const owned = artist && holdings?.id === artist.id ? holdings : null
 
-  const town = near ? places?.find((p) => p.label.toLowerCase() === near.toLowerCase()) ?? null : null
-  const from: Point | null = here ?? town
+  const place = usePlace(near, (town) => change({ near: town }))
+  const { from } = place
 
   const facets = useMemo(() => {
     const values = (pick: (m: MuseumListItem) => string | null | undefined) =>
@@ -106,45 +93,16 @@ export default function SearchPage() {
     })
   }, [museums, owned, from, strongOnly, within, unit, state, type, name, program])
 
-  const locate = () => {
-    if (!('geolocation' in navigator)) {
-      setLocating('failed')
-      return
-    }
-    const request = ++asked.current
-    setLocating('asking')
-    navigator.geolocation.getCurrentPosition(
-      ({ coords }) => {
-        if (request !== asked.current) return
-        setHere({ lat: coords.latitude, lon: coords.longitude })
-        setLocating('')
-        change({ near: '' })
-      },
-      (error) => {
-        if (request !== asked.current) return
-        setLocating(error.code === 1 ? 'refused' : 'failed')
-        placeRef.current?.focus()
-      },
-      { maximumAge: 600_000, timeout: 15_000 },
-    )
-  }
-  const choosePlace = (place: Place | null) => {
-    asked.current++
-    setHere(null)
-    setLocating((before) => (before === 'refused' ? before : ''))
-    change({ near: place?.label ?? '' })
-  }
-
   // An artist or town that was in the address but is not in the lists. Nothing is shown as if it matched.
   const unknown =
     artistId && artists && !artist ? 'The artist in this address is not in our list. Choose another one.'
-    : near && places && !town ? `We do not know the place "${near}". Choose another one.`
-    : ''
-  const loading = !failed && !unknown && (!museums || Boolean(artist && !owned) || Boolean(near && !here && !places))
+    : place.unknown
+  const broken = failed || place.failed
+  const loading = !broken && !unknown && (!museums || Boolean(artist && !owned) || place.loading)
 
-  const key = `${params}|${here?.lat},${here?.lon}`
+  const key = `${params}|${from?.lat},${from?.lon}`
   const count = shown.key === key ? shown.count : PER_PAGE
-  const placeName = here ? 'your location' : town?.label
+  const placeName = place.name
   const distance = (result: Result) => (result.miles == null ? 'distance unknown' : formatDistance(result.miles, unit))
   const what = (result: Result) => (owned ? ` and has ${paintings(result.paintings)} by ${owned.name}` : '')
   const museumLink = (m: MuseumListItem) => <Link to={`/museums/${m.museum_id}`} className="font-medium text-brand hover:underline">{m.museum_name}</Link>
@@ -170,30 +128,7 @@ export default function SearchPage() {
             onChoose={(a) => change({ artist: a?.id })}
             nothing={(text) => `We do not know of a museum here that owns a painting by "${text}". Our list has ${artists?.length ?? 0} painters.`}
           />
-          <div>
-            <Combobox
-              label="Near"
-              placeholder="City or town"
-              inputRef={placeRef}
-              chosen={here ? 'Your location' : town?.label ?? ''}
-              loading={!places}
-              onOpen={() => setPlaceOpened(true)}
-              find={(text) => findPlaces(places ?? [], text)}
-              show={(p) => ({ key: p.label, label: p.label })}
-              onChoose={choosePlace}
-              nothing={(text) => `We found no town called "${text}" in the US or Canada. Try a larger one nearby.`}
-            />
-            {locating !== 'refused' && (
-              <button type="button" onClick={locate} disabled={locating === 'asking'} className="mt-2 text-sm font-medium text-brand hover:underline disabled:opacity-60">
-                {locating === 'asking' ? 'Finding your location…' : 'Use my location'}
-              </button>
-            )}
-            <p role="status" className="mt-1 text-xs text-muted">
-              {locating === 'refused' ? 'Your browser did not share your location. Type a town instead.'
-                : locating === 'failed' ? 'Your location could not be found. Type a town instead.'
-                : 'Your location stays in your browser. We do not receive or store it.'}
-            </p>
-          </div>
+          {place.field}
         </div>
 
         <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-4">
@@ -229,7 +164,7 @@ export default function SearchPage() {
       </form>
 
       <div role="status" className="space-y-2 text-ink">
-        {failed ? <p className="text-danger">The search data could not be loaded. Check your connection and reload the page.</p>
+        {broken ? <p className="text-danger">The search data could not be loaded. Check your connection and reload the page.</p>
           : unknown ? <p>{unknown}</p>
           : loading ? <p className="text-muted">Loading…</p>
           : !found ? <p className="text-muted">Choose an artist or a place to start. You can also <Link to="/browse" className="text-brand hover:underline">browse all museums</Link>.</p>
@@ -246,7 +181,7 @@ export default function SearchPage() {
           )}
       </div>
 
-      {!failed && !unknown && !loading && found && found.results.length > 0 && (
+      {!broken && !unknown && !loading && found && found.results.length > 0 && (
         <>
           <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
             {found.results.slice(0, count).map((result) => (

@@ -29,7 +29,7 @@ test('three sections, and the pages of the current one', async () => {
 
 test('a museum page belongs to Explore', () => {
   start('/museums/usa-oh-x')
-  expect(names(screen.getByRole('navigation', { name: 'Explore pages' }))).toEqual(['Find art', 'All museums'])
+  expect(names(screen.getByRole('navigation', { name: 'Explore pages' }))).toEqual(['Find art', 'My ranking', 'All museums'])
 })
 
 test('the old progress address shows the plan with current numbers', async () => {

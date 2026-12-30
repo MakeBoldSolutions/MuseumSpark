@@ -1,6 +1,7 @@
 import { Link, Navigate, Route, Routes } from 'react-router-dom'
 import BrowsePage from './pages/BrowsePageNew'
 import SearchPage from './search/SearchPage'
+import RankingPage from './ranking/RankingPage'
 import MuseumDetailPage from './pages/MuseumDetailPage'
 import AboutPage from './pages/AboutPage'
 import ListMethodPage from './pages/ListMethodPage'
@@ -52,6 +53,7 @@ function Site() {
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowsePage />} />
           <Route path="/search" element={<SearchPage />} />
+          <Route path="/rank" element={<RankingPage />} />
           <Route path="/memberships" element={<MembershipsPage />} />
           <Route path="/memberships/directory" element={<DirectoryPage />} />
           <Route path="/memberships/how-the-list-is-made" element={<ListMethodPage />} />

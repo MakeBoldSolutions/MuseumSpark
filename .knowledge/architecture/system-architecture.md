@@ -60,6 +60,9 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
   when needed, the towns in `data/places/places.json`: at most 150 KB compressed together. The visitor's own position stays in
   memory and must never reach an address, a request or storage; a test checks this.
 - `site/src/components/Navigation.tsx` lists the sections of the top bar and their pages. Add a new page there.
+- `/rank` lets visitors weigh what matters to them. `site/scripts/ranking-signals.mjs` turns records and paintings into levels from 0 to 5
+  (`data/index/ranking.json`, made on every build), and `site/src/lib/ranking.ts` ranks in the browser. **To add a slider, add a signal
+  to `ranking-signals.mjs`**; the page reads the list. A signal known for fewer than 100 museums stays hidden until the data is there.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.
 - `/memberships` explains the reciprocal programs, `/memberships/directory` lists every place in them, and
   `/memberships/how-the-list-is-made` has the sources and who joined or left. They read `data/programs/programs.json` and `directory.json`, which the sync script makes.

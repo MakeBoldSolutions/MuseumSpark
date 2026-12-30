@@ -84,6 +84,13 @@ NAMES_QUERY = """SELECT ?a ?l (GROUP_CONCAT(DISTINCT ?o; separator="|") AS ?othe
 OPTIONAL { ?a rdfs:label ?en FILTER(LANG(?en) = "en") } OPTIONAL { ?a rdfs:label ?mul FILTER(LANG(?mul) = "mul") }
 BIND(COALESCE(?en, ?mul) AS ?l) OPTIONAL { ?a skos:altLabel ?o FILTER(LANG(?o) = "en") } } GROUP BY ?a ?l"""
 
+# Facts about the painters for the sliders of the ranking page: birth, movements, citizenships, and whether it is a woman.
+# What they mean for a museum is decided in site/scripts/ranking-signals.mjs.
+LIVES_QUERY = """SELECT ?a (MIN(YEAR(?b)) AS ?born) (GROUP_CONCAT(DISTINCT ?m; separator="|") AS ?movements)
+(GROUP_CONCAT(DISTINCT ?n; separator="|") AS ?countries) (SAMPLE(?g) AS ?woman) WHERE { VALUES ?a { %s } OPTIONAL { ?a wdt:P569 ?b }
+OPTIONAL { ?a wdt:P135 ?mm BIND(STRAFTER(STR(?mm), "/entity/") AS ?m) } OPTIONAL { ?a wdt:P27 ?nn BIND(STRAFTER(STR(?nn), "/entity/") AS ?n) }
+OPTIONAL { VALUES ?g { wd:Q6581072 wd:Q1052281 } ?a wdt:P21 ?g } } GROUP BY ?a"""
+
 COLLECTIONS_QUERY = """SELECT ?c ?land (SAMPLE(?en) AS ?l) (GROUP_CONCAT(DISTINCT ?o; separator="|") AS ?others)
 (SAMPLE(?p) AS ?point) (GROUP_CONCAT(DISTINCT STR(?u); separator="|") AS ?sites) (GROUP_CONCAT(DISTINCT ?t; separator="|") AS ?towns)
 (SAMPLE(?is) AS ?museum) WHERE { VALUES ?c { %s } VALUES ?land { wd:Q30 wd:Q16 } ?c wdt:P17 ?land. BIND(EXISTS { ?c wdt:P31/wdt:P279* wd:Q33506 } AS ?is)
@@ -151,6 +158,20 @@ def read_catalogues() -> list[str]:
         return sorted(set().union(*pool.map(read_catalogue, CATALOGUES)))
 
 
+def read_lives(artists: list[str]) -> list[dict]:
+    lives = ask_in_batches(LIVES_QUERY, artists)
+    if sum("born" in row for row in lives) < 0.8 * len(artists):
+        raise RuntimeError("Wikidata returned too few birth years. Nothing was changed.")
+    return lives
+
+
+def life(row: dict) -> dict:
+    """What the ranking needs to know about a painter. Nothing is written when it is not known."""
+    facts = {"born": int(row["born"]) if row.get("born") else None, "movements": sorted(split(row.get("movements"))),
+             "countries": sorted(split(row.get("countries"))), "woman": bool(row.get("woman"))}
+    return {key: value for key, value in facts.items() if value}
+
+
 def download() -> dict:
     with ThreadPoolExecutor(2) as pool:
         lists = list(pool.map(lambda country: ask(ARTISTS_QUERY % country), ("Q30", "Q16")))
@@ -160,6 +181,7 @@ def download() -> dict:
     works = ask_in_batches(WORKS_QUERY, artists)
     collections = sorted({row["c"] for row in works})
     return {"retrieved_on": date.today().isoformat(), "works": works, "not_paintings": read_catalogues(), "artists": ask_in_batches(NAMES_QUERY, artists),
+            "lives": read_lives(artists),
             "collections": ask_in_batches(COLLECTIONS_QUERY, collections)}
 
 
@@ -275,6 +297,7 @@ def build(raw: dict, museums: list[dict], decisions: dict[str, dict]) -> tuple[d
                 shared[row["a"], museum] |= set(museums_of[row["c"]]) - {museum}
 
     names = {row["a"]: row for row in raw["artists"] if row.get("l")}
+    lives = {row["a"]: life(row) for row in raw.get("lives", [])}   # Older downloads do not have them
     museums_with, paintings_by = defaultdict(set), defaultdict(set)
     for (artist, museum), works in owned.items():
         museums_with[artist].add(museum)
@@ -298,7 +321,7 @@ def build(raw: dict, museums: list[dict], decisions: dict[str, dict]) -> tuple[d
     facts = {
         "source": "Wikidata", "source_url": "https://www.wikidata.org/", "license": "CC0-1.0", "retrieved_on": raw["retrieved_on"],
         "artists": {a: {"name": names[a]["l"], "other_names": sorted(set(split(names[a].get("others"))) - {names[a]["l"]}),
-                        "museums": len(museums_with[a]), "paintings": len(paintings_by[a])}
+                        "museums": len(museums_with[a]), "paintings": len(paintings_by[a]), **lives.get(a, {})}
                     for a in sorted(kept, key=lambda a: (-len(museums_with[a]), names[a]["l"]))},
         "holdings": holdings,
     }
