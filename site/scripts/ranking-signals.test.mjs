@@ -35,3 +35,11 @@ test('the higher of a score and the paintings counts, and rare data makes no sli
   expect(levels.m3.fame).toEqual([0.5])
   expect(signals.map(({ id }) => id)).not.toContain('history')
 })
+
+test('a mood places a museum among the others, and stays unknown without a description', () => {
+  const moods = new Map(museums.map(({ museum_id }, i) => [museum_id, { family: i / 1000 }]))
+  const { signals, museums: levels } = buildRanking([...museums, { museum_id: 'unknown' }], art, moods)
+  expect([levels.m0.family, levels[`m${fewestMuseums - 1}`].family, levels.unknown]).toEqual([[0], [5], undefined])
+  expect(signals.find(({ id }) => id === 'family')).toMatchObject({ mood: true, known: fewestMuseums, facts: 0 })
+  expect(signals.map(({ id }) => id)).not.toContain('lively')
+})

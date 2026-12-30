@@ -50,3 +50,9 @@ test('an address keeps the rules, and nonsense is left out', () => {
   expect(readRules(new URLSearchParams(writeRules(mine).toString()), file.signals)).toEqual(mine)
   expect(readRules(new URLSearchParams('w.modern=-2&w.fame=9&w.other=1&within=7&artists=x,Q1'), file.signals)).toEqual(rules({ artists: ['Q1'] }))
 })
+
+test('a mood is worded as a guess, and names an end only when it is clear', () => {
+  const mood = { ...signal, group: 'mood' as const, id: 'lively', label: 'Calm or lively', ends: ['Calm', 'Lively'] as [string, string], mood: true, typical: [1, 4] as [number, number] }
+  const words = rank(list, { signals: [mood], museums: { a: { lively: [4.5] }, b: { lively: [3.8] } } }, rules({ weights: { lively: 1 } })).map(({ reasons }) => reasons[0].text)
+  expect(words).toEqual(['By its description: lively', 'By its description: between calm and lively'])
+})

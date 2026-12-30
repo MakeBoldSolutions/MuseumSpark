@@ -1,4 +1,5 @@
 import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises'
+import { alikeTo, currentMoods } from './moods.mjs'
 import { buildRanking } from './ranking-signals.mjs'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
@@ -134,11 +135,13 @@ async function writeCoverage() {
   console.log(`[OK] Coverage -> ${total.description} of ${total.museums} museums have a description`)
 }
 
+const readMoods = async (museums) => currentMoods(JSON.parse(await readFile(path.join(destDataDir, 'moods', 'moods.json'), 'utf8')), museums)
+
 // What a visitor can weigh on the ranking page. The rules are in ranking-signals.mjs.
 async function writeRanking() {
   const museumsDir = path.join(destDataDir, 'museums')
   const museums = await Promise.all((await readdir(museumsDir)).map(async (name) => JSON.parse(await readFile(path.join(museumsDir, name), 'utf8'))))
-  const ranking = buildRanking(museums, JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8')))
+  const ranking = buildRanking(museums, JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8')), await readMoods(museums))
   await writeFile(path.join(destDataDir, 'index', 'ranking.json'), JSON.stringify(ranking))
   console.log(`[OK] Ranking -> ${Object.keys(ranking.museums).length} museums; ${ranking.signals.map(({ id, known, facts, typical }) => `${id} ${known} (${facts} facts, typical ${typical})`).join(', ')}`)
 }
@@ -220,14 +223,17 @@ async function writeMuseumFiles() {
   const written = new Set()
   const art = await readArt()
   const memberships = await readMemberships()
-  for (const name of (await readdir(statesDir)).filter((file) => file.endsWith('.json'))) {
-    const { museums = [] } = JSON.parse(await readFile(path.join(statesDir, name), 'utf8'))
+  const stateFiles = (await readdir(statesDir)).filter((file) => file.endsWith('.json'))
+  const states = await Promise.all(stateFiles.map(async (name) => JSON.parse(await readFile(path.join(statesDir, name), 'utf8')).museums ?? []))
+  const records = new Map(states.flat().map((museum) => [museum.museum_id, museum]))
+  const moods = await readMoods(states.flat())
+  for (const museums of states) {
     for (const museum of museums) {
       const id = museum.museum_id
       if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Museum ID cannot be used as a file name: ${id}`)
       if (written.has(id)) throw new Error(`Museum ID used twice: ${id}`)
       written.add(id)
-      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify({ ...museum, art: art.get(id), membership: memberships.ofMuseum(id) }))
+      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify({ ...museum, art: art.get(id), membership: memberships.ofMuseum(id), alike: alikeTo(id, moods, records) }))
     }
   }
   const unknown = [...art.keys()].filter((id) => !written.has(id))
@@ -239,7 +245,7 @@ async function writeMuseumFiles() {
   if (missing || written.size !== index.museums.length) {
     throw new Error(`${written.size} museum files, ${index.museums.length} museums in the index, ${missing} without a file`)
   }
-  console.log(`[OK] Museum files -> ${written.size}, ${art.size} with art facts`)
+  console.log(`[OK] Museum files -> ${written.size}, ${art.size} with art facts, ${moods.size} with a mood`)
 }
 
 async function main() {

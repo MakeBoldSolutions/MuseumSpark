@@ -11,6 +11,7 @@ folders starting with `m_`, backups, and the raw lists of the membership program
 | `index/*.json` | Lists and reports built from the state files | No, rebuild them |
 | `index/added-museums.csv` | Museums that are not on the Walker roster | Yes |
 | `programs/memberships.json` | Which reciprocal programs a museum is in, with limits. See [its guide](../reports/programs/README.md) | No, rebuild it |
+| `moods/moods.json` | How a description sounds (calm or lively, and so on) and which museums are alike. Guesses, not facts | No, run `build-moods.py` |
 | `programs/fixed-rosters.csv` | The Mod/Co and AMRN lists | Yes |
 | `museums.csv` | IRS 990 museum list that phase 1.8 reads | No |
 | `cache/`, `runs/` | Working files the pipeline makes. Not in Git | No |

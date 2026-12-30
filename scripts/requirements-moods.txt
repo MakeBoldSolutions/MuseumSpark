@@ -1,0 +1,3 @@
+# Only for scripts/builders/build-moods.py, which a person runs. The weekly refresh does not need it.
+# The model runs on this computer: no key, no cost, and no text is sent anywhere.
+fastembed>=0.10.0

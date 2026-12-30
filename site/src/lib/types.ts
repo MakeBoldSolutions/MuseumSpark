@@ -42,6 +42,8 @@ export type DirectoryEntry = { id?: string; name: string; city: string; place: s
 export type Museum = {
   art?: MuseumArt;
   membership?: Membership;
+  /** Museums with a similar description, the most similar first. Made by scripts/builders/build-moods.py. */
+  alike?: { id: string; name: string; city: string; place: string }[];
 
   // Identification
   museum_id: string;

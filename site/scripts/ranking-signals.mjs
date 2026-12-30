@@ -7,6 +7,9 @@
  * incomplete: owning many is evidence, owning none that we know of is not. So no paintings means "not known", never 0.
  *
  * A spectrum has a name for each end (`ends`). Neither end is better: the visitor pulls the slider to the one they like.
+ *
+ * A mood is a spectrum that a small language model on our own computer read from the descriptions, so it is a guess. The page
+ * keeps moods apart from the rest.
  */
 
 /** A signal with fewer museums than this is left out until the data is there. */
@@ -98,6 +101,9 @@ export const signals = [
   },
   { id: 'city', group: 'place', label: 'Quiet town or big city', ends: ['Quiet town', 'Big city'], hint: 'Where the museum is', score: (m) => [null, 5, 2.5, 0][m.city_tier] },
   { id: 'history', group: 'place', label: 'Tells its story well', hint: 'History and setting', score: (m) => first(m.historical_context_score, m.planner_historical_context) },
+  { id: 'family', group: 'mood', label: 'For adults or for families', ends: ['For adults', 'For families'], hint: 'In-depth, or hands-on for children', mood: true },
+  { id: 'lively', group: 'mood', label: 'Calm or lively', ends: ['Calm', 'Lively'], hint: 'Quiet looking, or lots going on', mood: true },
+  { id: 'outdoors', group: 'mood', label: 'Indoors or outdoors', ends: ['Indoors', 'Outdoors'], hint: 'Galleries, or gardens and grounds', mood: true },
   { id: 'exhibitions', group: 'place', label: 'Exhibitions', hint: 'Known for the shows it makes', score: (m) => first(m.eca_score, m.planner_exhibition_advantage) },
 ]
 
@@ -125,13 +131,14 @@ function readPaintings({ artists, holdings }) {
   return owned
 }
 
-/** Spreads shares evenly from 0 to 5 by comparing the museums, because nearly all lean the same way. */
-function spread(known) {
+/** Spreads values evenly from 0 to 5 by comparing the museums: nearly all shares lean the same way, and moods have no unit. */
+function spread(known, share) {
   const sorted = [...known.values()].sort((a, b) => a - b)
-  return new Map([...known].map(([museum, share]) => {
-    const below = sorted.findIndex((value) => value >= share)
-    const same = sorted.findLastIndex((value) => value === share) - below
-    return [museum, [round((5 * (below + same / 2)) / Math.max(1, sorted.length - 1)), Math.round(share * 100)]]
+  return new Map([...known].map(([museum, value]) => {
+    const below = sorted.findIndex((other) => other >= value)
+    const same = sorted.findLastIndex((other) => other === value) - below
+    const level = round((5 * (below + same / 2)) / Math.max(1, sorted.length - 1))
+    return [museum, share ? [level, Math.round(value * 100)] : [level]]
   }))
 }
 
@@ -140,14 +147,19 @@ function spread(known) {
  * paintings, or the percentage of them at the high end of a spectrum.
  * "typical" is the level that stands in for what is not known: a low one, and for a spectrum also one for the other end.
  */
-export function buildRanking(museums, art) {
+export function buildRanking(museums, art, moods = new Map()) {
   const owned = readPaintings(art)
   const levels = {}
   const used = []
-  for (const { id, group, label, hint, ends, score, paintings, steps, share } of signals) {
+  for (const { id, group, label, hint, ends, score, paintings, steps, share, mood } of signals) {
     let known = new Map()
     for (const museum of museums) {
       const counts = owned.get(museum.museum_id)
+      if (mood) {
+        const value = moods.get(museum.museum_id)?.[id]
+        if (value != null) known.set(museum.museum_id, value)
+        continue
+      }
       if (share) {
         const [sum, of] = counts?.shares[id] ?? [0, 0]
         if (of >= fewestPaintings) known.set(museum.museum_id, sum / of)
@@ -159,10 +171,10 @@ export function buildRanking(museums, art) {
       known.set(museum.museum_id, counted != null && counted >= (scored ?? 0) ? [round(counted), counts[paintings]] : [scored])
     }
     if (known.size < fewestMuseums) continue
-    if (share) known = spread(known)
+    if (share || mood) known = spread(known, share)
     const sorted = [...known.values()].map(([level]) => level).sort((a, b) => a - b)
     used.push({
-      id, group, label, hint, ...(ends && { ends }), ...(share && { share: true }), known: known.size,
+      id, group, label, hint, ...(ends && { ends }), ...(share && { share: true }), ...(mood && { mood }), known: known.size,
       facts: [...known.values()].filter((entry) => entry.length > 1).length,
       typical: [sorted[Math.floor(sorted.length / 4)], sorted[Math.floor((sorted.length * 3) / 4)]],
     })

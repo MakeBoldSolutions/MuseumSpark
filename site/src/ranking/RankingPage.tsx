@@ -18,7 +18,7 @@ import PreferenceSlider from './PreferenceSlider'
 const PER_PAGE = 25
 const SAVED = 'museumspark.ranking'
 const MAX_PAINTERS = 5
-const GROUPS: [Signal['group'], string][] = [['art', 'The art you love'], ['taste', 'Your taste'], ['place', 'The kind of place']]
+const GROUPS: [Signal['group'], string][] = [['art', 'The art you love'], ['taste', 'Your taste'], ['place', 'The kind of place'], ['mood', 'The mood']]
 const number = (value: number) => value.toLocaleString('en-US')
 
 /** Storage can be full or switched off. The page works without it. */
@@ -145,6 +145,7 @@ export default function RankingPage() {
               const signals = file.signals.filter((signal) => signal.group === group)
               return signals.length > 0 && (
                 <Group key={group} title={title} open={index < 2 || signals.some(({ id }) => rules.weights[id])}>
+                  {group === 'mood' && <p className="text-xs text-muted">A computer’s guess from our descriptions, most of them written by AI. These are not facts.</p>}
                   {signals.map(({ id, label, hint, ends, known }) => (
                     <PreferenceSlider key={id} label={label} ends={ends} value={rules.weights[id] ?? 0} onChange={(value) => setWeight(id, value)}
                       hint={`${hint}. Known for ${number(known)} museums`} />
@@ -220,6 +221,7 @@ export default function RankingPage() {
               <div className="mt-3 space-y-2">
                 <p>Every museum has a level from 0 to 5 for each slider. Your score, from 0 to 100, is their average, and what you find more important counts more. It all happens in your browser.</p>
                 <p>Painters, birth years, movements and citizenship are facts from Wikidata, and the number of paintings is what we know a museum owns. The list is not complete. Other levels were written with the help of AI, and people have not checked them all.</p>
+                <p>The mood sliders work differently. A small language model compared the words of each description with examples, such as a quiet place and a busy one. A museum’s mood is a guess, and a dull or wrong description gives a wrong mood.</p>
                 <p>When we do not know something, the museum gets a low level for it, and we say so. <Link to="/roadmap/scoring" className="text-brand hover:underline">How our pick is made</Link></p>
               </div>
             </details>

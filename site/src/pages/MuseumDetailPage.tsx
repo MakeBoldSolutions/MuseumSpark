@@ -365,6 +365,20 @@ export default function MuseumDetailPage() {
             </Section>
           )}
 
+          {museum.alike && museum.alike.length > 0 && (
+            <Section title="More Like This">
+              <ul className="grid gap-3 sm:grid-cols-2">
+                {museum.alike.map(({ id, name, city, place }) => (
+                  <li key={id}>
+                    <Link to={`/museums/${id}`} className="font-medium text-brand hover:underline">{name}</Link>
+                    <span className="block text-sm text-muted">{city}, {place}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-xs text-muted">A computer compared our descriptions. Most of them were written by AI.</p>
+            </Section>
+          )}
+
           {hasPlannerData && (
             <Section title="Planner Assessment">
               <div className="grid gap-6 md:grid-cols-2">

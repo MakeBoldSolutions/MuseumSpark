@@ -200,6 +200,8 @@ writes it. See [the guide](../../reports/programs/README.md) for its parts.
   `data/art/holdings.json`; the higher one counts. Painting counts are facts, stored scores are mostly AI estimates.
 - A spectrum, such as realistic or abstract, has no better end. It follows from the painters' movements or citizenship, the museum's
   type, or an existing level.
+- A mood (adults or families, calm or lively, indoors or outdoors) is a guess from the wording of the description, in
+  `data/moods/moods.json`. It says where a museum stands among the others, not how much of something it has. The site labels it.
 - The result is the weighted average, from 0 to 100. What is not known counts as a low level and is named on the page.
 
 ### PAS Model

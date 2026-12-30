@@ -10,13 +10,15 @@ import type { MuseumListItem } from './types'
 
 export type Signal = {
   id: string
-  group: 'art' | 'taste' | 'place'
+  group: 'art' | 'taste' | 'place' | 'mood'
   label: string
   hint: string
   /** The names of both ends, when neither is better. The slider then goes both ways. */
   ends?: [low: string, high: string]
   /** The fact is a percentage of the paintings, not a number of them. */
   share?: boolean
+  /** A guess from the description, not a fact or a score. */
+  mood?: boolean
   known: number
   facts: number
   typical: [low: number, high: number]
@@ -50,6 +52,8 @@ export const STYLES: { name: string; weights: Weights; program?: string }[] = [
   { name: 'History lover', weights: { field: 3, history: 3 } },
   { name: 'Hidden gems', weights: { fame: -3, history: 2, city: -1 } },
   { name: 'Women artists', weights: { women: 3 } },
+  { name: 'Family day out', weights: { family: 3, lively: 1 } },
+  { name: 'Gardens and fresh air', weights: { outdoors: 3 } },
   { name: 'Best use of my card', weights: { size: 2, impressionist: 1, modern: 1, older: 1 }, program: 'any' },
 ]
 
@@ -99,10 +103,14 @@ export type Ranked = {
 const WORDS = ['little', 'some', 'some', 'good', 'very strong', 'outstanding']
 const paintings = (count: number) => `${count.toLocaleString('en-US')} ${count === 1 ? 'painting' : 'paintings'}`
 
-function describe({ label, ends, share, id }: Signal, [level, fact]: [number, number?], towardsLow: boolean): string {
+function describe({ label, ends, share, mood, id }: Signal, [level, fact]: [number, number?], towardsLow: boolean): string {
   if (share && ends && fact != null) return towardsLow ? `${ends[0]}: ${100 - fact}% of paintings` : `${ends[1]}: ${fact}% of paintings`
   if (fact != null) return `${id === 'size' ? 'Collection' : label}: ${paintings(fact)}`
-  if (ends) return level < 2 ? ends[0] : level > 3 ? ends[1] : `Between ${ends[0].toLowerCase()} and ${ends[1].toLowerCase()}`
+  if (ends) {
+    // A guess names an end only for the clearest fifth of the museums on each side.
+    const words = level < (mood ? 1 : 2) ? ends[0] : level > (mood ? 4 : 3) ? ends[1] : `Between ${ends[0].toLowerCase()} and ${ends[1].toLowerCase()}`
+    return mood ? `By its description: ${words.toLowerCase()}` : words
+  }
   return `${label}: ${WORDS[Math.round(level)]}`
 }
 
