@@ -184,7 +184,9 @@ export default function MuseumDetailPage() {
 
   const isFull = isFullRecord(museum)
   const isArt = museum.primary_domain === 'Art' || museum.museum_type?.toLowerCase().includes('art')
-  const hasScores = museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
+  const proven = museum.art_from_paintings ?? {}
+  const atLeast = (value: number | null | undefined, least: number | undefined) => Math.max(value ?? 0, least ?? 0)
+  const hasScores = museum.art_from_paintings || museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
   const hasContent = museum.content_summary || museum.content_description || museum.content_highlights
   const hasPlannerData = museum.planner_priority_score || museum.planner_outcome_tier || museum.planner_notes
 
@@ -321,9 +323,11 @@ export default function MuseumDetailPage() {
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
                    <h3 className="mb-3 text-sm font-semibold text-ink">Collection Strengths (0-5)</h3>
-                   <RatingBar label="Impressionist" value={museum.impressionist_strength} />
-                   <RatingBar label="Modern & Contemporary" value={museum.modern_contemporary_strength} />
+                   <RatingBar label="Impressionist" value={atLeast(museum.impressionist_strength, proven.impressionist_strength)} />
+                   <RatingBar label="Modern & Contemporary" value={atLeast(museum.modern_contemporary_strength, proven.modern_contemporary_strength)} />
+                   <RatingBar label="Historical Art" value={atLeast(museum.hat_strength, proven.hat_strength)} />
                    <RatingBar label="Collection-Based Strength" value={museum.collection_based_strength} />
+                   {museum.art_from_paintings && <p className="text-xs text-muted">Known paintings can raise these levels. We do not know of every painting.</p>}
                 </div>
                 <div>
                   <h3 className="mb-3 text-sm font-semibold text-ink">Context & Authority</h3>

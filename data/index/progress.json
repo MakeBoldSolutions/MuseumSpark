@@ -1,10 +1,10 @@
 {
   "generated_from": "C:/GitHub/MakeBoldSolutions/MuseumSpark/data/index/all-museums.json",
-  "generated_at": "2026-12-30T00:44:46+00:00",
+  "generated_at": "2026-12-30T01:06:03+00:00",
   "total_museums": 1499,
-  "full": 32,
-  "placeholder": 1467,
-  "full_pct": 2.13,
+  "full": 33,
+  "placeholder": 1466,
+  "full_pct": 2.2,
   "by_state": {
     "ALABAMA": {
       "total": 13,
@@ -38,8 +38,8 @@
     },
     "CALIFORNIA": {
       "total": 195,
-      "full": 26,
-      "placeholder": 169
+      "full": 27,
+      "placeholder": 168
     },
     "CANADA": {
       "total": 49,

@@ -1046,7 +1046,12 @@
       "hat_strength": 4,
       "eca_score": 4,
       "reputation_level": "National",
-      "collection_level": "Flagship"
+      "collection_level": "Flagship",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-dc-unknown-phillips-collection",
@@ -1205,7 +1210,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 2197
+      "google_reviews_count": 2197,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-dc-unknown-smithsonian-american-art-museum-and-renwick-gallery",
@@ -1246,7 +1256,7 @@
       "modern_contemporary_strength": 3,
       "primary_art": "Modern/Contemporary",
       "historical_context_score": 4,
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence points to a strong Smithsonian-level American art institution, with the Renwick Gallery specifically focused on American craft and decorative arts spanning the 19th–21st centuries, supporting moderate modern/contemporary strength and good interpretive context. Impressionism is not indicated as a focus and, given the craft/decorative emphasis, is likely minor. As part of the Smithsonian in Washington, D.C., the museum has international reputation and a strong permanent-collection tier.",
@@ -1262,7 +1272,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted city 'Washington' from JSON-LD; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(202) 633-7970",
@@ -1281,8 +1291,8 @@
       "content_source": "openai",
       "overall_quality_score": 14,
       "collection_based_strength": 1,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://americanart.si.edu/visit/renwick",
       "business_status": "OPERATIONAL",
@@ -1373,7 +1383,12 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 5243,
-      "primary_art_focus": "Modern/Contemporary"
+      "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-dc-unknown-the-george-washington-university-museum-and-the-textile-museum",
@@ -2001,7 +2016,12 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-dc-washington-national-museum-of-asian-art",
@@ -2116,7 +2136,10 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      }
     },
     {
       "museum_id": "usa-dc-washington-dumbarton-oaks",
@@ -2173,7 +2196,10 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-dc-washington-national-museum-of-women-in-the-arts",
@@ -2342,5 +2368,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

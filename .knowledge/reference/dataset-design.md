@@ -204,6 +204,18 @@ writes it. See [the guide](../../reports/programs/README.md) for its parts.
   `data/moods/moods.json`. It says where a museum stands among the others, not how much of something it has. The site labels it.
 - The result is the weighted average, from 0 to 100. What is not known counts as a low level and is named on the page.
 
+### Known paintings
+
+Phase 3 counts the paintings in `data/art/holdings.json` and writes `art_from_paintings`: the least each art strength can be.
+
+| Strength | 2 | 3 | 4 |
+|---|---|---|---|
+| Impressionist, Historical Art Traditions | 10 paintings | 50 | 150 |
+| Modern/Contemporary | 10 | 75 | 300 |
+
+It only raises a strength, because the list of paintings is not complete. A planner score stays as it is. Paintings never give a 5,
+which would make a museum Must-See, and they do not make a first priority score.
+
 ### PAS Model
 
 **Collection-Based PAS (Primary Art Strength)**

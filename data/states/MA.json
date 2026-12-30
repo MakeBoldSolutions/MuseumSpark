@@ -931,7 +931,11 @@
       "primary_art_focus": "Impressionist",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "High Priority"
+      "outcome_tier": "High Priority",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-ma-unknown-concord-museum",
@@ -1956,7 +1960,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 10613,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ma-unknown-larz-anderson-auto-museum",
@@ -3990,7 +3998,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 357
+      "google_reviews_count": 357,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ma-unknown-springfield-museums",
@@ -4192,8 +4205,7 @@
         "https://www.icaboston.org",
         "museums_csv",
         "google_places_api",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
@@ -4295,7 +4307,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 15,
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 3,
       "collection_based_strength": 2,
       "primary_art_focus": "Modern/Contemporary",
@@ -4825,7 +4836,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 1480
+      "google_reviews_count": 1480,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-ma-acton-discovery-museums",
@@ -5418,7 +5434,7 @@
       "modern_contemporary_strength": 4,
       "primary_art": "Impressionist",
       "historical_context_score": 4,
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes MFA Boston as one of the most comprehensive collections in the Americas with over 450,000 works, supporting a flagship (encyclopedic) collection tier and strong historical-context presentation. While the provided evidence does not specify particular Impressionist or Modern/Contemporary holdings, an encyclopedic MFA-scale collection in a major US city reasonably implies strong representation across these core areas. Reputation is scored as national, consistent with the prior a",
@@ -5429,13 +5445,12 @@
         "openstreetmap",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q49133; Wikidata: inferred reputation=1 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Boston; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(617) 267-9300",
@@ -5453,19 +5468,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 19,
-      "planner_priority_score": 12,
-      "planner_outcome_tier": "Regionally Important",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 4,
-      "planner_exhibition_advantage": 3,
-      "planner_collection_pas": 4,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Moderate",
-      "planner_notes": "An art museum with permanent collections of fine art alongside temporary exhibitions. The institution emphasizes public access, education, and cultural programming. It operates as a municipal museum serving the Montgomery area.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 4,
       "collection_based_pas": 4,
       "effective_pas": 4,
@@ -5549,7 +5551,12 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 19318,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-ma-boston-college-mcmullen-museum-of-art",
@@ -5939,7 +5946,12 @@
       "website_google": "https://harvardartmuseums.org/tag/Busch-Reisinger%20Museum",
       "business_status": "OPERATIONAL",
       "google_rating": 4.4,
-      "google_reviews_count": 16
+      "google_reviews_count": 16,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-ma-clinton-museum-of-russian-icons",
@@ -7757,7 +7769,10 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 3261,
-      "primary_art_focus": "Modern/Contemporary"
+      "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      }
     },
     {
       "museum_id": "usa-ma-williamstown-williams-college-museum-of-art",
@@ -8617,5 +8632,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

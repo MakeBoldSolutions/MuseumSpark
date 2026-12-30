@@ -852,7 +852,12 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 7022
+      "google_reviews_count": 7022,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-oh-unknown-cleveland-museum-of-art",
@@ -891,9 +896,9 @@
       "public_transit_notes": null,
       "impressionist_strength": 3,
       "modern_contemporary_strength": 3,
-      "primary_art": "Impressionist",
+      "primary_art": "Historical Art Traditions",
       "historical_context_score": 4,
-      "priority_score": 6,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes CMA as internationally renowned with a large, diverse permanent collection of 61,000+ works from around the world, supporting a flagship overall collection tier and international reputation. The evidence does not specifically cite Impressionist or Modern/Contemporary strengths, so those are scored as moderate based on broad encyclopedic scope rather than documented emphasis. Its global, wide-ranging holdings and scale suggest generally strong interpretive/chronological contex",
@@ -909,7 +914,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Cleveland' from open data; MRD: computed city_tier=1 for Cleveland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(216) 421-7350",
@@ -928,8 +933,8 @@
       "content_source": "openai",
       "overall_quality_score": 15,
       "collection_based_strength": 4,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://www.clevelandart.org/",
       "business_status": "OPERATIONAL",
@@ -1010,7 +1015,12 @@
       "open_now": true,
       "google_rating": 4.9,
       "google_reviews_count": 13302,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-oh-unknown-columbus-historical-society",
@@ -1283,7 +1293,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 4271
+      "google_reviews_count": 4271,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-oh-unknown-dayton-art-institute",
@@ -1429,7 +1444,10 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2395,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-oh-unknown-dunham-tavern-museum",
@@ -3321,7 +3339,12 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 5618,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-oh-unknown-westcott-house",
@@ -4527,7 +4550,10 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 1000
+      "google_reviews_count": 1000,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-oh-cleveland-museum-of-contemporary-art",
@@ -4566,9 +4592,7 @@
       "public_transit_notes": null,
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
-      "primary_art": "Modern/Contemporary",
       "historical_context_score": null,
-      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": null,
       "score_notes": "Calculated from the museum planner spreadsheet. An earlier score was removed because it described the Cleveland Museum of Art.",
@@ -4581,13 +4605,12 @@
         "http://www.mocacleveland.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q6940816; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Cleveland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(216) 421-8671",
@@ -4605,23 +4628,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": null,
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": null,
-      "collection_based_pas": 3,
-      "effective_pas": 4,
-      "outcome_tier": "High Priority",
       "website_google": "http://www.mocacleveland.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -4991,7 +4998,12 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 256,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-oh-oxford-miami-university-art-museum",
@@ -5043,7 +5055,6 @@
         "http://www.miamioh.edu/artmuseum",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 2,
@@ -5064,7 +5075,6 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 2,
       "collection_based_strength": 3,
       "website_google": "https://miamioh.edu/cca/art-museum/",
@@ -6137,5 +6147,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:38Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

@@ -1523,7 +1523,12 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 1201
+      "google_reviews_count": 1201,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ct-unknown-new-england-air-museum",
@@ -1842,9 +1847,9 @@
       "public_transit_notes": null,
       "impressionist_strength": 2,
       "modern_contemporary_strength": 3,
-      "primary_art": "Modern/Contemporary",
+      "primary_art": "Historical Art Traditions",
       "historical_context_score": 5,
-      "priority_score": 7,
+      "priority_score": 5,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is described as the largest and most comprehensive collection of British art outside the UK, spanning from the Elizabethan period onward, supporting a strong collection tier and high historical-context score. As a British-art specialist, Impressionism is likely present only incidentally (minor), while 20th-century British modern/contemporary art is plausibly represented at a moderate level within its chronological scope. Its standing as a major Yale museum with a uniquely comprehensiv",
@@ -1860,7 +1865,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'New Haven' from open data; MRD: computed city_tier=2 for New Haven; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "is_scoreable": true,
@@ -1878,8 +1883,8 @@
       "content_source": "openai",
       "overall_quality_score": 13,
       "collection_based_strength": 4,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "Must-See",
       "phone": "(203) 432-2800",
       "website_google": "http://britishart.yale.edu/",
@@ -1962,7 +1967,11 @@
       "google_rating": 4.7,
       "google_reviews_count": 636,
       "primary_art_focus": "Modern/Contemporary",
-      "must_see_candidate": true
+      "must_see_candidate": true,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-ct-unknown-yale-peabody-museum-of-natural-history",
@@ -2272,7 +2281,12 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 3138
+      "google_reviews_count": 3138,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-ct-greenwich-bruce-museum",
@@ -2874,7 +2888,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 2151
+      "google_reviews_count": 2151,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-ct-ridgefield-aldrich-contemporary-art-museum",
@@ -3793,5 +3812,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

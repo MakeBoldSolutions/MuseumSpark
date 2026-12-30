@@ -596,7 +596,12 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2294,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-ri-bristol-coggeshall-farm-museum",
@@ -764,5 +769,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:38Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

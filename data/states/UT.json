@@ -513,7 +513,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 970
+      "google_reviews_count": 970,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ut-provo-brigham-young-university-museum-of-art",
@@ -628,5 +631,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:38Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

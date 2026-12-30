@@ -13,6 +13,7 @@ from scripts.phases.phase3_priority import (
     ScoreBreakdown,
     assign_outcome_tier,
     compute_priority_score,
+    strengths_from_paintings,
 )
 
 
@@ -279,3 +280,33 @@ class TestAssignOutcomeTier:
             m, bd = self._scored(**cfg)
             tier = assign_outcome_tier(m, bd)
             assert tier in valid_tiers, f"Unknown tier '{tier}' for {cfg}"
+
+
+# ---------------------------------------------------------------------------
+# Known paintings
+# ---------------------------------------------------------------------------
+
+class TestKnownPaintings:
+    ART = {
+        "artists": {"monet": {"born": 1840, "movements": ["Q40415"]}, "homer": {"born": 1836}, "titian": {"born": 1488}, "miro": {"born": 1893}, "unknown": {}},
+        "holdings": [
+            {"museum_id": "big", "artist": "titian", "paintings": 900}, {"museum_id": "big", "artist": "monet", "paintings": 49},
+            {"museum_id": "big", "artist": "miro", "paintings": 9}, {"museum_id": "small", "artist": "monet", "paintings": 3},
+            {"museum_id": "unclear", "artist": "homer", "paintings": 80}, {"museum_id": "unclear", "artist": "unknown", "paintings": 80},
+        ],
+    }
+
+    def test_enough_paintings_prove_a_strength_but_never_a_five(self):
+        assert strengths_from_paintings(self.ART) == {"big": {"impressionist_strength": 2, "hat_strength": 4}}
+
+    def test_paintings_alone_do_not_make_a_first_score(self):
+        museum = minimal_museum(impressionist_strength=None, modern_contemporary_strength=None, hat_strength=None,
+                                art_from_paintings={"hat_strength": 4})
+        assert not compute_priority_score(museum).can_score
+        assert compute_priority_score({**museum, "modern_contemporary_strength": 1}).collection_based_pas == 4
+
+    @pytest.mark.parametrize("stored, planner, expected", [(None, None, 3), (1, None, 3), (5, None, 5), (None, 1, 1)])
+    def test_raises_but_never_lowers_and_a_person_decides(self, stored, planner, expected):
+        museum = minimal_museum(impressionist_strength=stored, planner_impressionist_strength=planner, modern_contemporary_strength=0,
+                                hat_strength=0, art_from_paintings={"impressionist_strength": 3})
+        assert compute_priority_score(museum).collection_based_pas == expected

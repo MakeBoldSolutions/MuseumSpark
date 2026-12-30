@@ -327,6 +327,16 @@
           "maximum": 5,
           "description": "Modern/Contemporary collection strength (same 0-5 scale as impressionist_strength)"
         },
+        "art_from_paintings": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "impressionist_strength": { "type": "integer", "minimum": 2, "maximum": 4 },
+            "modern_contemporary_strength": { "type": "integer", "minimum": 2, "maximum": 4 },
+            "hat_strength": { "type": "integer", "minimum": 2, "maximum": 4 }
+          },
+          "description": "The least the art strengths can be, from the known paintings in data/art/holdings.json. Phase 3 writes it"
+        },
         "hat_strength": {
           "type": ["integer", "null"],
           "minimum": 0,

@@ -781,7 +781,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 4512
+      "google_reviews_count": 4512,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-pa-unknown-carnegie-museums-of-pittsburgh",
@@ -3324,7 +3329,7 @@
       "public_transit_notes": null,
       "impressionist_strength": 3,
       "modern_contemporary_strength": 4,
-      "primary_art": "Modern/Contemporary",
+      "primary_art": "Impressionist",
       "historical_context_score": 4,
       "priority_score": 4,
       "scoring_version": "v3.1.T",
@@ -3342,7 +3347,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Philadelphia' from open data; MRD: computed city_tier=1 for Philadelphia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(215) 763-8100",
@@ -3434,7 +3439,12 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 22809
+      "google_reviews_count": 22809,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-pa-unknown-philadelphia-s-magic-gardens",
@@ -6950,9 +6960,9 @@
       "public_transit_notes": null,
       "impressionist_strength": 2,
       "modern_contemporary_strength": 3,
-      "primary_art": "Modern/Contemporary",
+      "primary_art": "Historical Art Traditions",
       "historical_context_score": 4,
-      "priority_score": 8,
+      "priority_score": 6,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence describes PAFA as internationally known for 19th- and 20th-century American paintings, sculpture, and works on paper, supporting a strong overall collection and moderate modern/20th-century strength. Impressionism is not cited as a focus, so it is scored as minor. As a long-running museum and art school with substantial archives for American art history, it likely provides strong historical framing and interpretation.",
@@ -6968,7 +6978,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=1 for Philadelphia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(215) 972-7600",
@@ -6987,8 +6997,8 @@
       "content_source": "openai",
       "overall_quality_score": 13,
       "collection_based_strength": 2,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://www.pafa.org/",
       "business_status": "OPERATIONAL",
@@ -7049,7 +7059,12 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 380,
-      "primary_art_focus": "Modern/Contemporary"
+      "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-pa-philadelphia-rosenbach-museum-library",
@@ -8432,5 +8447,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:38Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

@@ -6333,7 +6333,12 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 2835
+      "google_reviews_count": 2835,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ny-centerpoint-suffolk-county-vanderbilt-museum-and-planetarium",
@@ -8400,9 +8405,9 @@
       "public_transit_notes": null,
       "impressionist_strength": 1,
       "modern_contemporary_strength": 1,
-      "primary_art": "Impressionist",
+      "primary_art": "Historical Art Traditions",
       "historical_context_score": 4,
-      "priority_score": 10,
+      "priority_score": 8,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes the Frick as a 14th- to 19th-century European collection, with no indication of Impressionist or modern/contemporary holdings, so those strengths are scored negligible. As a well-known Upper East Side New York museum with a focused but high-quality collection of Old Master and 19th-century European art and an associated research library, it rates strong for historical context and overall collection tier, with international-level reputation.",
@@ -8419,7 +8424,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=1 for New York; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(212) 288-0700",
@@ -8518,10 +8523,13 @@
       "overall_quality_score": 8,
       "eca_score": 2,
       "collection_based_strength": 4,
-      "collection_based_pas": 1,
-      "effective_pas": 2,
+      "collection_based_pas": 3,
+      "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-ny-new-york-helen-frankenthaler-foundation",
@@ -10008,7 +10016,11 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 5,
       "effective_pas": 5,
-      "outcome_tier": "Must-See"
+      "outcome_tier": "Must-See",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 4
+      }
     },
     {
       "museum_id": "usa-ny-ogdensburg-frederic-remington-art-museum",
@@ -10706,7 +10718,12 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 1532,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ny-saratoga-springs-tang-teaching-museum-at-skidmore-college",
@@ -11729,7 +11746,12 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-ny-new-york-museum-of-modern-art",
@@ -11786,7 +11808,11 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4
+      }
     },
     {
       "museum_id": "usa-ny-new-york-new-york-historical",
@@ -11900,7 +11926,11 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-ny-new-york-cooper-hewitt-smithsonian-design-museum",
@@ -13765,5 +13795,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

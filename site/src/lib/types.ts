@@ -137,6 +137,9 @@ export type Museum = {
   historical_context_score?: 0 | 1 | 2 | 3 | 4 | 5 | null;
   /** Exhibitions & Curatorial Authority: programmatic influence beyond permanent holdings */
   eca_score?: 0 | 1 | 2 | 3 | 4 | 5 | null;
+  /** The least the strengths can be, from the paintings we know of. Phase 3 writes it. */
+  art_from_paintings?: Partial<Record<"impressionist_strength" | "modern_contemporary_strength" | "hat_strength", number>>;
+
   /** Overall depth/authority across all art categories */
   collection_based_strength?: 0 | 1 | 2 | 3 | 4 | 5 | null;
 

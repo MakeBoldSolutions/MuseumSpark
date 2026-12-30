@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:44:46.035758+00:00",
+  "generated_at": "2026-12-30T01:06:03.149542+00:00",
   "total_museums": 1499,
   "scored_museums": 24,
   "states_with_scores": [
@@ -63,7 +63,7 @@
       "confidence": 2,
       "row_notes_internal": "Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Anchorage",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "primary_art": null,
       "priority_score": 10,
       "scoring_version": "v3.1.T",
@@ -684,6 +684,11 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "All Day",
       "impressionist_strength": 2,
@@ -2605,6 +2610,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 15322,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -3352,6 +3362,11 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -4198,6 +4213,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -4490,6 +4508,11 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 20600,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "All Day",
       "impressionist_strength": 3,
@@ -4552,8 +4575,8 @@
       "confidence": 3,
       "row_notes_internal": "Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=1 for Los Angeles; Official site: fetched homepage",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
-      "primary_art": "Impressionist",
+      "updated_at": "2026-12-30T01:05:13Z",
+      "primary_art": "Historical Art Traditions",
       "priority_score": 5,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
@@ -4579,7 +4602,7 @@
       "overall_quality_score": 21,
       "collection_based_strength": 4,
       "primary_art_focus": "Impressionist",
-      "collection_based_pas": 3,
+      "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://www.getty.edu/",
@@ -4662,6 +4685,10 @@
       "google_rating": 4.8,
       "google_reviews_count": 36130,
       "eca_score": 4,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "All Day",
       "impressionist_strength": 3,
@@ -4831,6 +4858,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 16248,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "All Day",
       "impressionist_strength": 1,
@@ -5002,6 +5032,11 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 2705,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -8801,6 +8836,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 617,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -10356,8 +10396,8 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Modern/Contemporary",
-      "priority_score": null,
-      "scoring_version": "phase2_v3_mrd2026",
+      "priority_score": 26,
+      "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided Wikipedia evidence is generic (a list-of-museums page) and does not describe the Highland Art Center’s permanent collection, so collection-strength and interpretive-context scores cannot be determined. Based on limited institutional signals (no nearby museums; non-major location) and lack of evidence for major holdings, it is most reasonable to rate reputation as local and collection scope as likely small.",
       "score_last_verified": "2026-03-14",
@@ -10374,7 +10414,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted city 'Weaverville' from page text; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8409503555",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:10:46Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(530) 623-5111",
@@ -10464,12 +10504,15 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 30,
+      "collection_based_pas": 0,
+      "effective_pas": 0,
+      "outcome_tier": "Background",
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 0,
       "modern_contemporary_strength": 0,
       "historical_context_score": 0,
-      "is_scored": false
+      "is_scored": true
     },
     {
       "museum_id": "usa-ca-unknown-international-house-davis",
@@ -18103,6 +18146,10 @@
       "open_now": true,
       "google_rating": 4.5,
       "google_reviews_count": 686,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -26789,6 +26836,9 @@
       "eca_score": 2,
       "reputation_level": "Regional",
       "collection_level": "Strong",
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 0,
@@ -27470,6 +27520,11 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 9405,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -29484,6 +29539,11 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -29543,6 +29603,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -31242,7 +31305,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Impressionist",
-      "priority_score": 16,
+      "priority_score": 14,
       "scoring_version": "v2_tour_planning",
       "scored_by": "assistant",
       "score_notes": "Evidence provided does not document Denver Art Museum permanent-collection strengths; the only relevant claim is a vague note of “diverse exhibitions, including Impressionist works,” which is insufficient for higher collection scores and does not establish permanent holdings. With no concrete collection details or programmatic record, Impressionist strength and overall collection-based strength are kept at Limited, and ECA is scored Minimal due to lack of evidence beyond generic programming lang",
@@ -31260,7 +31323,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Denver' from open data; MRD: computed city_tier=1 for Denver; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: matched 1 result; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8400800365; CSV: financial data available (income: 40083926, revenue: 5907991)",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "The Denver Art Museum is an art museum known for its diverse exhibitions, including Impressionist works. It offers a variety of programs and events to engage visitors with art.",
       "city_tier": 1,
       "phone": "(720) 865-5000",
@@ -31279,9 +31342,9 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "primary_art_focus": "Impressionist",
-      "collection_based_pas": 1,
-      "effective_pas": 1,
-      "outcome_tier": "Background",
+      "collection_based_pas": 2,
+      "effective_pas": 2,
+      "outcome_tier": "Consider",
       "website_google": "https://www.denverartmuseum.org/en",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -31363,6 +31426,11 @@
       "google_reviews_count": 16029,
       "eca_score": 1,
       "collection_based_strength": 1,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -32700,8 +32768,6 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 14,
       "scoring_version": "v2_tour_planning",
       "scored_by": null,
       "score_notes": "Calculated from the museum planner spreadsheet. An earlier score was removed because it described the Denver Art Museum.",
@@ -32716,13 +32782,12 @@
         "google_places_api",
         "identity",
         "state_record_subset",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q16895577; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: computed city_tier=1 for Denver; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Inferred primary_domain=Art from name/type; Wikidata: matched Q16895577; Wikidata: no applicable fields to fill; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(303) 298-7554",
@@ -32740,22 +32805,6 @@
       "content_generated_at": "2026-01-25T01:30:27Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
-      "collection_based_pas": 3,
-      "effective_pas": 4,
-      "outcome_tier": "High Priority",
       "website_google": "https://mcadenver.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -32841,6 +32890,7 @@
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
       "historical_context_score": null,
+      "primary_art": null,
       "is_scored": true,
       "tour_planning_scores": {
         "contemporary_score": 8,
@@ -35678,6 +35728,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 1201,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -36000,8 +36055,8 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 7,
+      "primary_art": "Historical Art Traditions",
+      "priority_score": 5,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum is described as the largest and most comprehensive collection of British art outside the UK, spanning from the Elizabethan period onward, supporting a strong collection tier and high historical-context score. As a British-art specialist, Impressionism is likely present only incidentally (minor), while 20th-century British modern/contemporary art is plausibly represented at a moderate level within its chronological scope. Its standing as a major Yale museum with a uniquely comprehensiv",
@@ -36017,7 +36072,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'New Haven' from open data; MRD: computed city_tier=2 for New Haven; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "is_scoreable": true,
@@ -36035,8 +36090,8 @@
       "content_source": "openai",
       "overall_quality_score": 13,
       "collection_based_strength": 4,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "Must-See",
       "phone": "(203) 432-2800",
       "website_google": "http://britishart.yale.edu/",
@@ -36120,6 +36175,10 @@
       "google_reviews_count": 636,
       "primary_art_focus": "Modern/Contemporary",
       "must_see_candidate": true,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -36432,6 +36491,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 3138,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -37038,6 +37102,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2151,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -39025,6 +39094,11 @@
       "eca_score": 4,
       "reputation_level": "National",
       "collection_level": "Flagship",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -39185,6 +39259,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2197,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      },
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -39226,7 +39305,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Modern/Contemporary",
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence points to a strong Smithsonian-level American art institution, with the Renwick Gallery specifically focused on American craft and decorative arts spanning the 19th–21st centuries, supporting moderate modern/contemporary strength and good interpretive context. Impressionism is not indicated as a focus and, given the craft/decorative emphasis, is likely minor. As part of the Smithsonian in Washington, D.C., the museum has international reputation and a strong permanent-collection tier.",
@@ -39242,7 +39321,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted city 'Washington' from JSON-LD; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(202) 633-7970",
@@ -39261,8 +39340,8 @@
       "content_source": "openai",
       "overall_quality_score": 14,
       "collection_based_strength": 1,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://americanart.si.edu/visit/renwick",
       "business_status": "OPERATIONAL",
@@ -39354,6 +39433,11 @@
       "google_rating": 4.7,
       "google_reviews_count": 5243,
       "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -39987,6 +40071,11 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -40106,6 +40195,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -40165,6 +40257,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -45258,6 +45353,9 @@
       "open_now": true,
       "google_rating": 4.5,
       "google_reviews_count": 1266,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -49594,7 +49692,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Modern/Contemporary",
-      "priority_score": 14,
+      "priority_score": 12,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "As a dedicated Museum of Contemporary Art, its permanent-collection emphasis can be inferred to be primarily 20th–21st century, supporting a strong modern/contemporary score, while Impressionism is likely negligible. The provided evidence does not describe gallery organization or interpretive approach, so historical context is scored low. Prior assessment and city context suggest a regional reputation and a moderate (non-encyclopedic) collection scope.",
@@ -49606,13 +49704,12 @@
         "official_website",
         "http://mocajacksonville.unf.edu",
         "museums_csv",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q3329582; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Jacksonville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "9046201214",
@@ -49630,19 +49727,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 14,
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 1,
       "collection_based_strength": 2,
       "primary_art_focus": "Modern/Contemporary",
@@ -51416,7 +51500,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Modern/Contemporary",
-      "priority_score": 13,
+      "priority_score": 11,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "As a dedicated Museum of Contemporary Art and explicitly described as a collecting museum, MOCA North Miami is inferred to have strong Modern/Contemporary holdings but negligible Impressionist material. The evidence provides no detail on permanent-collection interpretation, so historical context is set to a mid-range default for a contemporary-focused institution. Given its modest size (23,000 sq ft) and local/regional positioning, the collection is assessed as moderate in tier with regional rep",
@@ -51428,13 +51512,12 @@
         "http://www.mocanomi.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for North Miami; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "3058936211",
@@ -51452,24 +51535,11 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 14,
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 2,
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "High Priority",
+      "outcome_tier": "Regionally Important",
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -52157,8 +52227,6 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 21,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The provided Wikipedia summary is unrelated to the museum (it describes Cabimas, Venezuela), and no evidence is given about the Visual Arts Center's permanent collection or interpretive approach. Based on the limited institutional signals (small-city context, no nearby museums indicated), the museum is scored as primarily local in reputation.",
@@ -52170,13 +52238,12 @@
         "http://www.visualartcenter.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 1,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=3 for Punta Gorda; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "is_scoreable": true,
@@ -52192,26 +52259,9 @@
       "content_generated_at": "2026-01-25T01:49:20Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "planner_priority_score": 20,
-      "planner_outcome_tier": "Consider",
-      "planner_consider_label": "Community-Run Cultural Space",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 1,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 2,
-      "planner_collection_pas": 1,
-      "planner_effective_pas": 2,
-      "planner_reputation_level": "Local",
-      "planner_collection_level": "Small",
-      "planner_notes": "An exhibition-focused visual arts center housed in a historic Carnegie library building. The center presents rotating exhibitions by contemporary artists and regional practitioners. It emphasizes community access and does not maintain a permanent collection.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 0,
       "collection_based_strength": 1,
       "primary_art_focus": "Modern/Contemporary",
-      "collection_based_pas": 1,
-      "effective_pas": 2,
-      "outcome_tier": "Consider",
       "phone": "(941) 639-8810",
       "website_google": "http://www.visualartcenter.org/",
       "business_status": "OPERATIONAL",
@@ -52297,7 +52347,8 @@
       "impressionist_strength": 0,
       "modern_contemporary_strength": 1,
       "historical_context_score": 1,
-      "is_scored": true
+      "primary_art": "Modern/Contemporary",
+      "is_scored": false
     },
     {
       "museum_id": "usa-fl-quincy-gadsden-arts-center",
@@ -52767,6 +52818,10 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 9418,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -53131,8 +53186,8 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Historical Art Traditions",
-      "priority_score": 11,
+      "primary_art": "Impressionist",
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence provided is minimal beyond the institution being an art museum; without collection details, strengths in Impressionism and Modern/Contemporary are estimated as minor. As a general 'Museum of Fine Arts' it likely offers some historical framing and a modestly broad permanent collection, but its location and limited evidence suggest primarily local reputation and a moderate-tier collection.",
@@ -53144,13 +53199,12 @@
         "http://www.fine-arts.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for St. Petersburg; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(727) 896-2667",
@@ -53168,23 +53222,10 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 7,
-      "planner_priority_score": 12,
-      "planner_outcome_tier": "Regionally Important",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 4,
-      "planner_exhibition_advantage": 3,
-      "planner_collection_pas": 4,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Moderate",
-      "planner_notes": "An art museum with permanent collections of fine art alongside temporary exhibitions. The institution emphasizes public access, education, and cultural programming. It operates as a municipal museum serving the Montgomery area.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 2,
-      "collection_based_pas": 4,
-      "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
+      "collection_based_pas": 2,
+      "effective_pas": 2,
+      "outcome_tier": "Consider",
       "website_google": "https://mfastpete.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -53602,7 +53643,6 @@
         "official_website",
         "http://www.fmopa.org",
         "museums_csv",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": null,
@@ -53624,7 +53664,6 @@
       "content_generated_at": "2026-01-25T01:50:44Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "phone": "(813) 221-2222",
       "website_google": "https://fmopa.org/",
       "business_status": "OPERATIONAL",
@@ -54177,6 +54216,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 3001,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -57009,6 +57051,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 690,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -57299,6 +57346,10 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 5757,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -58888,6 +58939,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -59718,6 +59772,10 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -60032,6 +60090,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 538,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -61928,6 +61989,9 @@
       "open_now": true,
       "google_rating": 4.5,
       "google_reviews_count": 90,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -62771,6 +62835,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 37467,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -64585,6 +64654,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 318,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -64859,7 +64931,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Modern/Contemporary",
-      "priority_score": 11,
+      "priority_score": 5,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The MCA Chicago is explicitly a post-World War II contemporary art museum with thousands of objects and named holdings spanning late surrealism through pop, minimalism, conceptual art, and contemporary media, supporting a flagship modern/contemporary score. No evidence indicates Impressionist holdings. Gallery-style presentation with frequently curated exhibitions suggests some context but not necessarily a comprehensive chronological narrative; reputation is supported as a major national-level ",
@@ -64872,13 +64944,12 @@
         "http://www.mcachicago.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q118142; Wikidata: inferred reputation=1 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Chicago; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(312) 280-2660",
@@ -64896,19 +64967,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 19,
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 4,
       "collection_based_strength": 4,
       "primary_art_focus": "Modern/Contemporary",
@@ -69136,6 +69194,9 @@
       "google_rating": 4.7,
       "google_reviews_count": 194,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -71036,6 +71097,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2041,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -76588,6 +76652,10 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -77621,6 +77689,10 @@
       "google_rating": 4.7,
       "google_reviews_count": 10613,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -79670,6 +79742,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 357,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -79873,8 +79950,7 @@
         "https://www.icaboston.org",
         "museums_csv",
         "google_places_api",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
@@ -79976,7 +80052,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 15,
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 3,
       "collection_based_strength": 2,
       "primary_art_focus": "Modern/Contemporary",
@@ -80511,6 +80586,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 1480,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -81108,7 +81188,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Impressionist",
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes MFA Boston as one of the most comprehensive collections in the Americas with over 450,000 works, supporting a flagship (encyclopedic) collection tier and strong historical-context presentation. While the provided evidence does not specify particular Impressionist or Modern/Contemporary holdings, an encyclopedic MFA-scale collection in a major US city reasonably implies strong representation across these core areas. Reputation is scored as national, consistent with the prior a",
@@ -81119,13 +81199,12 @@
         "openstreetmap",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q49133; Wikidata: inferred reputation=1 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Boston; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(617) 267-9300",
@@ -81143,19 +81222,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 19,
-      "planner_priority_score": 12,
-      "planner_outcome_tier": "Regionally Important",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 4,
-      "planner_exhibition_advantage": 3,
-      "planner_collection_pas": 4,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Moderate",
-      "planner_notes": "An art museum with permanent collections of fine art alongside temporary exhibitions. The institution emphasizes public access, education, and cultural programming. It operates as a municipal museum serving the Montgomery area.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 4,
       "collection_based_pas": 4,
       "effective_pas": 4,
@@ -81240,6 +81306,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 19318,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -81633,6 +81704,11 @@
       "business_status": "OPERATIONAL",
       "google_rating": 4.4,
       "google_reviews_count": 16,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -83467,6 +83543,9 @@
       "google_rating": 4.8,
       "google_reviews_count": 3261,
       "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -84501,6 +84580,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2843,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -86784,6 +86868,10 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -87791,6 +87879,9 @@
       "google_rating": 4.6,
       "google_reviews_count": 2185,
       "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -90095,6 +90186,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 13567,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -95694,6 +95790,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 10126,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -97915,6 +98016,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 8924,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -98599,6 +98705,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 15055,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -98830,6 +98941,10 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 219,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 3,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -103064,6 +103179,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 471,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -104088,6 +104206,9 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 11091,
+      "art_from_paintings": {
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -105939,6 +106060,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 2853,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -106988,6 +107112,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 1360,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -107175,6 +107302,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -108667,6 +108797,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 1527,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -121561,6 +121696,11 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 2835,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -123646,7 +123786,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": null,
-      "priority_score": 10,
+      "priority_score": 8,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes the Frick as a 14th- to 19th-century European collection, with no indication of Impressionist or modern/contemporary holdings, so those strengths are scored negligible. As a well-known Upper East Side New York museum with a focused but high-quality collection of Old Master and 19th-century European art and an associated research library, it rates strong for historical context and overall collection tier, with international-level reputation.",
@@ -123663,7 +123803,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=1 for New York; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(212) 288-0700",
@@ -123762,10 +123902,13 @@
       "overall_quality_score": 8,
       "eca_score": 2,
       "collection_based_strength": 4,
-      "collection_based_pas": 1,
-      "effective_pas": 2,
+      "collection_based_pas": 3,
+      "effective_pas": 3,
       "outcome_tier": "High Priority",
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "hat_strength": 3
+      },
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -125264,6 +125407,10 @@
       "collection_based_pas": 5,
       "effective_pas": 5,
       "outcome_tier": "Must-See",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -125967,6 +126114,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 1532,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -126998,6 +127150,11 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -127057,6 +127214,10 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -127175,6 +127336,10 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -129963,6 +130128,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 7022,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -130003,8 +130173,8 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Impressionist",
-      "priority_score": 6,
+      "primary_art": "Historical Art Traditions",
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Wikipedia describes CMA as internationally renowned with a large, diverse permanent collection of 61,000+ works from around the world, supporting a flagship overall collection tier and international reputation. The evidence does not specifically cite Impressionist or Modern/Contemporary strengths, so those are scored as moderate based on broad encyclopedic scope rather than documented emphasis. Its global, wide-ranging holdings and scale suggest generally strong interpretive/chronological contex",
@@ -130020,7 +130190,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Cleveland' from open data; MRD: computed city_tier=1 for Cleveland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(216) 421-7350",
@@ -130039,8 +130209,8 @@
       "content_source": "openai",
       "overall_quality_score": 15,
       "collection_based_strength": 4,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://www.clevelandart.org/",
       "business_status": "OPERATIONAL",
@@ -130122,6 +130292,11 @@
       "google_rating": 4.9,
       "google_reviews_count": 13302,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -130397,6 +130572,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 4271,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -130544,6 +130724,9 @@
       "google_rating": 4.7,
       "google_reviews_count": 2395,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -132450,6 +132633,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 5618,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -133665,6 +133853,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 1000,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -133705,8 +133896,6 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": null,
       "score_notes": "Calculated from the museum planner spreadsheet. An earlier score was removed because it described the Cleveland Museum of Art.",
@@ -133719,13 +133908,12 @@
         "http://www.mocacleveland.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q6940816; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Cleveland; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(216) 421-8671",
@@ -133743,23 +133931,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": null,
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": null,
-      "collection_based_pas": 3,
-      "effective_pas": 4,
-      "outcome_tier": "High Priority",
       "website_google": "http://www.mocacleveland.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -133825,7 +133997,8 @@
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
       "historical_context_score": null,
-      "is_scored": true
+      "primary_art": null,
+      "is_scored": false
     },
     {
       "museum_id": "usa-oh-columbus-wexner-center-for-the-arts-ohio-state-university",
@@ -134132,6 +134305,11 @@
       "google_rating": 4.7,
       "google_reviews_count": 256,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -134184,7 +134362,6 @@
         "http://www.miamioh.edu/artmuseum",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 2,
@@ -134205,7 +134382,6 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "eca_score": 2,
       "collection_based_strength": 3,
       "website_google": "https://miamioh.edu/cca/art-museum/",
@@ -137308,6 +137484,9 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 509,
+      "art_from_paintings": {
+        "impressionist_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -138316,7 +138495,6 @@
         "walker_reciprocal",
         "official_website",
         "http://www.crossroads-arts.org",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": null,
@@ -138337,7 +138515,6 @@
       "content_generated_at": "2026-01-25T03:18:21Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "phone": "(541) 523-5369",
       "website_google": "http://www.crossroads-arts.org/",
       "business_status": "OPERATIONAL",
@@ -139158,6 +139335,11 @@
       "content_generated_at": "2026-01-25T03:19:30Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -139785,8 +139967,6 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 20,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The evidence provides no description of the museum’s permanent collection or holdings, so collection-strength and interpretive-context scores cannot be determined. Given the generic name, small-city setting, and lack of signals indicating major collections, this is most likely a local arts center with a small or limited permanent collection and primarily local reputation.",
@@ -139795,13 +139975,12 @@
         "walker_reciprocal",
         "openstreetmap",
         "museums_csv",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: matched 1 result; MRD: computed city_tier=2 for Corvallis; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "is_scoreable": true,
@@ -139815,31 +139994,15 @@
       "content_generated_at": "2026-01-25T03:20:16Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "planner_priority_score": 20,
-      "planner_outcome_tier": "Consider",
-      "planner_consider_label": "Community-Run Cultural Space",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 1,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 2,
-      "planner_collection_pas": 1,
-      "planner_effective_pas": 2,
-      "planner_reputation_level": "Local",
-      "planner_collection_level": "Small",
-      "planner_notes": "An exhibition-focused visual arts center housed in a historic Carnegie library building. The center presents rotating exhibitions by contemporary artists and regional practitioners. It emphasizes community access and does not maintain a permanent collection.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 2,
-      "collection_based_pas": 1,
-      "effective_pas": 2,
-      "outcome_tier": "Consider",
       "phone": "5417541551",
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
       "historical_context_score": 2,
-      "is_scored": true
+      "primary_art": null,
+      "is_scored": false
     },
     {
       "museum_id": "usa-or-eugene-jordan-schnitzer-museum-of-art-university-of-oregon",
@@ -141102,6 +141265,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 4512,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 2
+      },
       "primary_domain": null,
       "time_needed": "Half day",
       "impressionist_strength": 5,
@@ -143665,7 +143833,7 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
+      "primary_art": "Impressionist",
       "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
@@ -143682,7 +143850,7 @@
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Philadelphia' from open data; MRD: computed city_tier=1 for Philadelphia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(215) 763-8100",
@@ -143775,6 +143943,11 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 22809,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -147317,8 +147490,8 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Modern/Contemporary",
-      "priority_score": 8,
+      "primary_art": "Historical Art Traditions",
+      "priority_score": 6,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence describes PAFA as internationally known for 19th- and 20th-century American paintings, sculpture, and works on paper, supporting a strong overall collection and moderate modern/20th-century strength. Impressionism is not cited as a focus, so it is scored as minor. As a long-running museum and art school with substantial archives for American art history, it likely provides strong historical framing and interpretation.",
@@ -147334,7 +147507,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=1 for Philadelphia; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Official site: extracted full address from page text; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(215) 972-7600",
@@ -147353,8 +147526,8 @@
       "content_source": "openai",
       "overall_quality_score": 13,
       "collection_based_strength": 2,
-      "collection_based_pas": 3,
-      "effective_pas": 3,
+      "collection_based_pas": 4,
+      "effective_pas": 4,
       "outcome_tier": "High Priority",
       "website_google": "https://www.pafa.org/",
       "business_status": "OPERATIONAL",
@@ -147416,6 +147589,11 @@
       "google_rating": 4.6,
       "google_reviews_count": 380,
       "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -149416,6 +149594,11 @@
       "google_rating": 4.7,
       "google_reviews_count": 2294,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -150862,6 +151045,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 863,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -151205,8 +151391,8 @@
       "visit_priority_notes": null,
       "parking_notes": null,
       "public_transit_notes": null,
-      "primary_art": "Impressionist",
-      "priority_score": 19,
+      "primary_art": "Historical Art Traditions",
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum focuses on sacred art and mainly European Old Master paintings, with additional icons and ancient artifacts, implying little to no Impressionist or Modern/Contemporary emphasis. As a university-based museum in Greenville with a specialized scope, it likely has local reputation and a moderate, focused permanent collection; the mixed historical materials suggest some interpretive context but not necessarily comprehensive chronological coverage.",
@@ -151220,7 +151406,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Greenville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-12-28T20:33:23Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(864) 770-1331",
@@ -151245,9 +151431,12 @@
       "google_rating": 4.4,
       "google_reviews_count": 43,
       "primary_art_focus": "Impressionist",
-      "collection_based_pas": 1,
-      "effective_pas": 1,
+      "collection_based_pas": 2,
+      "effective_pas": 2,
       "outcome_tier": "Consider",
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 1,
@@ -153793,6 +153982,9 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 833,
+      "art_from_paintings": {
+        "impressionist_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -155601,6 +155793,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 12660,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -155743,6 +155940,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 1645,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -160488,6 +160688,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 3512,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -161575,6 +161778,10 @@
       "hat_strength": 5,
       "reputation_level": "National",
       "collection_level": "Strong",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -162054,7 +162261,7 @@
       "parking_notes": null,
       "public_transit_notes": null,
       "primary_art": "Impressionist",
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The MFAH is described as a very large, broadly encyclopedic museum (nearly 80,000 works spanning 5,000 years and six continents), supporting a strong overall collection tier and solid historical framing. While the evidence does not name specific Impressionist or Modern/Contemporary holdings, an institution of this scale and profile typically maintains substantial representation in both areas rather than minor coverage. Visitor volume and prior assessment support a national-level reputation.",
@@ -162067,13 +162274,12 @@
         "http://www.mfah.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q1565911; Wikidata: inferred reputation=1 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Houston; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: Access forbidden (403) for http://www.mfah.org; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "is_scoreable": true,
@@ -162090,19 +162296,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 18,
-      "planner_priority_score": 12,
-      "planner_outcome_tier": "Regionally Important",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 4,
-      "planner_exhibition_advantage": 3,
-      "planner_collection_pas": 4,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Moderate",
-      "planner_notes": "An art museum with permanent collections of fine art alongside temporary exhibitions. The institution emphasizes public access, education, and cultural programming. It operates as a municipal museum serving the Montgomery area.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 4,
       "collection_based_pas": 4,
       "effective_pas": 4,
@@ -162178,6 +162371,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 11777,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 4,
@@ -162774,6 +162972,10 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 3613,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -162830,6 +163032,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -163910,6 +164115,9 @@
       "open_now": true,
       "google_rating": 4.6,
       "google_reviews_count": 970,
+      "art_from_paintings": {
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -164726,6 +164934,9 @@
       "content_generated_at": "2026-01-25T03:44:53Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -166991,6 +167202,10 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 3036,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -167300,6 +167515,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 10111,
       "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 3,
@@ -176208,6 +176428,11 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -178234,6 +178459,11 @@
       "google_rating": 4.8,
       "google_reviews_count": 8443,
       "primary_art_focus": "Modern/Contemporary",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": 2,
@@ -185491,6 +185721,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 18704,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -186685,6 +186920,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 10324,
+      "art_from_paintings": {
+        "impressionist_strength": 4,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 4
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -187430,6 +187670,11 @@
       "open_now": true,
       "google_rating": 4.7,
       "google_reviews_count": 16932,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": "Half day",
       "impressionist_strength": null,
@@ -188366,6 +188611,11 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": null,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 4,
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,
@@ -188484,6 +188734,9 @@
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
       "notes": "Closed while its building is rebuilt. The museum expects to reopen in 2027.",
+      "art_from_paintings": {
+        "hat_strength": 3
+      },
       "primary_domain": "Art",
       "time_needed": null,
       "impressionist_strength": null,

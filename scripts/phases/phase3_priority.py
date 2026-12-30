@@ -35,6 +35,10 @@ Priority Score Formula (MRD v3.1.T Section 5):
           + Dual-Strength Bonus
         )
 
+Known paintings:
+    data/art/holdings.json says who painted what a museum owns. It is not complete, so it can raise an art strength, never
+    lower it. A strength that a person set stays. Paintings alone never give a 5, because a 5 makes a museum Must-See.
+
 Outcome Tier Assignment (MRD v3.1.T Section 6):
     Must-See       — Collection-Based PAS = 5, OR Historical Context = 5
     High Priority  — Priority Score <= 9; OR Flagship + PAS=4; OR ECA>=4; OR HC=4+Nat/Int rep
@@ -76,6 +80,23 @@ from typing import Any, Optional
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 RUNS_DIR = PROJECT_ROOT / "data" / "runs"
+HOLDINGS_FILE = PROJECT_ROOT / "data" / "art" / "holdings.json"
+
+# Known paintings needed for a strength of 2, 3 and 4. Fewer say too little. "Modern" needs more, because every painter born
+# from 1869 on counts, also those who painted in older styles.
+PAINTINGS_NEEDED = {
+    "impressionist_strength": (10, 50, 150),
+    "modern_contemporary_strength": (10, 75, 300),
+    "hat_strength": (10, 50, 150),
+}
+# The person's score for the same thing
+PLANNER_FIELD = {
+    "impressionist_strength": "planner_impressionist_strength",
+    "modern_contemporary_strength": "planner_modern_contemporary_strength",
+    "hat_strength": "planner_traditional_strength",
+}
+# Wikidata: Impressionism, Post- and Neo-Impressionism, pointillism. site/scripts/ranking-signals.mjs has the same rules.
+IMPRESSIONISM = {"Q40415", "Q166713", "Q150091", "Q200034", "Q24191572"}
 
 SCORING_VERSION = "v3.1.T"
 
@@ -194,6 +215,42 @@ def now_utc_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 
 
+def strength_of_painter(painter: dict) -> Optional[str]:
+    """Which strength a painter counts for, or None when that is not clear."""
+    born = painter.get("born")
+    if not born:
+        return None
+    if born < 1800:
+        return "hat_strength"
+    if born >= 1869:
+        return "modern_contemporary_strength"
+    return "impressionist_strength" if IMPRESSIONISM & set(painter.get("movements") or []) else None
+
+
+def strengths_from_paintings(art: dict) -> dict[str, dict[str, int]]:
+    """The least each museum's art strengths can be, by museum ID."""
+    counts: dict[str, dict[str, int]] = {}
+    for holding in art["holdings"]:
+        strength = strength_of_painter(art["artists"][holding["artist"]])
+        if strength:
+            museum = counts.setdefault(holding["museum_id"], {})
+            museum[strength] = museum.get(strength, 0) + holding["paintings"]
+    found = {}
+    for museum_id, museum in counts.items():
+        levels = {name: 1 + sum(museum.get(name, 0) >= needed for needed in steps) for name, steps in PAINTINGS_NEEDED.items()}
+        if known := {name: level for name, level in levels.items() if level > 1}:
+            found[museum_id] = known
+    return found
+
+
+def raise_to_paintings(museum: dict, name: str, strength: Optional[int]) -> Optional[int]:
+    """The strength, or what the known paintings prove when that is more."""
+    proven = (museum.get("art_from_paintings") or {}).get(name)
+    if proven is None or museum.get(PLANNER_FIELD[name]) is not None:
+        return strength
+    return max(proven, strength or 0)
+
+
 def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[int]]:
     """Resolve reputation level and penalty from museum record.
 
@@ -279,6 +336,11 @@ def compute_priority_score(museum: dict) -> ScoreBreakdown:
     breakdown.hat_strength = first_set(museum, "hat_strength", "planner_traditional_strength")
     breakdown.historical_context_score = first_set(museum, "historical_context_score", "planner_historical_context")
     breakdown.eca_score = first_set(museum, "eca_score", "planner_exhibition_advantage")
+
+    # Paintings improve a score, but do not make the first one: with nothing else to go on it would be far too low.
+    if any(getattr(breakdown, name) is not None for name in PAINTINGS_NEEDED):
+        for name in PAINTINGS_NEEDED:
+            setattr(breakdown, name, raise_to_paintings(museum, name, getattr(breakdown, name)))
 
     imp = breakdown.impressionist_strength
     mod = breakdown.modern_contemporary_strength
@@ -424,6 +486,7 @@ def process_state(
     *,
     force: bool = False,
     dry_run: bool = False,
+    paintings: Optional[dict[str, dict[str, int]]] = None,
 ) -> Phase3Stats:
     """Process all museums in a state for priority scoring.
 
@@ -431,6 +494,7 @@ def process_state(
         state_code: Two-letter state code
         force: Force recalculation even if already scored
         dry_run: If True, don't write changes
+        paintings: What strengths_from_paintings() found
 
     Returns:
         Phase3Stats with processing statistics
@@ -456,7 +520,13 @@ def process_state(
         stats.total_processed += 1
 
         # Only score art museums
-        if not museum.get("is_scoreable", False):
+        proven = (paintings or {}).get(museum_id) if museum.get("primary_domain") == "Art" or museum.get("is_scoreable") else None
+        if not dry_run and proven != museum.get("art_from_paintings"):
+            changes_made = True
+        museum.pop("art_from_paintings", None)
+        if proven:
+            museum["art_from_paintings"] = proven
+        if not museum.get("is_scoreable", False) and not proven:
             stats.skipped_not_art += 1
             continue
 
@@ -472,6 +542,12 @@ def process_state(
 
         if not breakdown.can_score:
             stats.skipped_missing_fields += 1
+            # A score from before some of its facts were taken away no longer holds
+            if not dry_run and museum.get("priority_score") is not None:
+                for key in ("collection_based_pas", "effective_pas", "priority_score", "outcome_tier", "primary_art"):
+                    museum.pop(key, None)
+                museum["updated_at"] = now_utc_iso()
+                changes_made = True
             missing = ", ".join(breakdown.missing_fields)
             print(f"  [{idx}/{total}] {museum_id} - CANNOT SCORE (missing: {missing})")
             continue
@@ -490,7 +566,10 @@ def process_state(
         print(f"           rep={breakdown.reputation_level}(+{breakdown.reputation_penalty}) coll={breakdown.collection_level}(+{breakdown.collection_penalty}) dual={breakdown.dual_strength_bonus}")
         print(f"           => PRIORITY {breakdown.priority_score} | TIER: {outcome_tier}")
 
-        if not dry_run:
+        new = {"collection_based_pas": breakdown.collection_based_pas, "effective_pas": breakdown.effective_pas,
+               "priority_score": breakdown.priority_score, "outcome_tier": outcome_tier, "scoring_version": SCORING_VERSION,
+               **({"primary_art": primary_art} if primary_art else {})}
+        if not dry_run and any(museum.get(key) != value for key, value in new.items()):
             # Apply scores to museum record
             museum["collection_based_pas"] = breakdown.collection_based_pas
             museum["effective_pas"] = breakdown.effective_pas
@@ -563,12 +642,14 @@ def main() -> int:
 
     # Process each state
     total_stats = Phase3Stats()
+    paintings = strengths_from_paintings(load_json(HOLDINGS_FILE)) if HOLDINGS_FILE.exists() else {}
 
     for state_code in state_codes:
         stats = process_state(
             state_code=state_code,
             force=args.force,
             dry_run=args.dry_run,
+            paintings=paintings,
         )
 
         total_stats.total_processed += stats.total_processed

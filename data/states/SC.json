@@ -1267,7 +1267,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 863
+      "google_reviews_count": 863,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-sc-charleston-halsey-institute-of-contemporary-art",
@@ -1607,9 +1610,9 @@
       "public_transit_notes": null,
       "impressionist_strength": 1,
       "modern_contemporary_strength": 1,
-      "primary_art": "Impressionist",
+      "primary_art": "Historical Art Traditions",
       "historical_context_score": 3,
-      "priority_score": 19,
+      "priority_score": 17,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The museum focuses on sacred art and mainly European Old Master paintings, with additional icons and ancient artifacts, implying little to no Impressionist or Modern/Contemporary emphasis. As a university-based museum in Greenville with a specialized scope, it likely has local reputation and a moderate, focused permanent collection; the mixed historical materials suggest some interpretive context but not necessarily comprehensive chronological coverage.",
@@ -1623,7 +1626,7 @@
       "confidence": 4,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=2 for Greenville; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-12-28T20:33:23Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(864) 770-1331",
@@ -1648,9 +1651,12 @@
       "google_rating": 4.4,
       "google_reviews_count": 43,
       "primary_art_focus": "Impressionist",
-      "collection_based_pas": 1,
-      "effective_pas": 1,
-      "outcome_tier": "Consider"
+      "collection_based_pas": 2,
+      "effective_pas": 2,
+      "outcome_tier": "Consider",
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-sc-greenville-upcountry-history-museum",
@@ -2014,5 +2020,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:38Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

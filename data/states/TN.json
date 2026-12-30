@@ -1372,7 +1372,10 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 833
+      "google_reviews_count": 833,
+      "art_from_paintings": {
+        "impressionist_strength": 2
+      }
     },
     {
       "museum_id": "usa-tn-nashville-frist-center-for-the-visual-arts",
@@ -1728,5 +1731,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-28T21:37:27Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

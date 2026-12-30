@@ -659,7 +659,7 @@
       "modern_contemporary_strength": null,
       "primary_art": "Impressionist",
       "historical_context_score": null,
-      "priority_score": 16,
+      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "Evidence provided does not document Denver Art Museum permanent-collection strengths; the only relevant claim is a vague note of “diverse exhibitions, including Impressionist works,” which is insufficient for higher collection scores and does not establish permanent holdings. With no concrete collection details or programmatic record, Impressionist strength and overall collection-based strength are kept at Limited, and ECA is scored Minimal due to lack of evidence beyond generic programming lang",
@@ -677,7 +677,7 @@
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Denver' from open data; MRD: computed city_tier=1 for Denver; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type; Wikidata: no search results; Nominatim: matched 1 result; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database; CSV: IRS Museum ID 8400800365; CSV: financial data available (income: 40083926, revenue: 5907991)",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "The Denver Art Museum is an art museum known for its diverse exhibitions, including Impressionist works. It offers a variety of programs and events to engage visitors with art.",
       "city_tier": 1,
       "phone": "(720) 865-5000",
@@ -696,9 +696,9 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "primary_art_focus": "Impressionist",
-      "collection_based_pas": 1,
-      "effective_pas": 1,
-      "outcome_tier": "Background",
+      "collection_based_pas": 2,
+      "effective_pas": 2,
+      "outcome_tier": "Consider",
       "website_google": "https://www.denverartmuseum.org/en",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -779,7 +779,12 @@
       "google_rating": 4.7,
       "google_reviews_count": 16029,
       "eca_score": 1,
-      "collection_based_strength": 1
+      "collection_based_strength": 1,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2,
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-co-unknown-denver-firefighters-museum",
@@ -1781,9 +1786,7 @@
       "public_transit_notes": null,
       "impressionist_strength": null,
       "modern_contemporary_strength": null,
-      "primary_art": "Modern/Contemporary",
       "historical_context_score": null,
-      "priority_score": 14,
       "scoring_version": "v3.1.T",
       "scored_by": null,
       "score_notes": "Calculated from the museum planner spreadsheet. An earlier score was removed because it described the Denver Art Museum.",
@@ -1798,13 +1801,12 @@
         "google_places_api",
         "identity",
         "state_record_subset",
-        "llm_scoring",
-        "museum_planner_spreadsheet"
+        "llm_scoring"
       ],
       "confidence": 2,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q16895577; Wikidata: inferred reputation=2 from sitelinks; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: computed city_tier=1 for Denver; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Inferred primary_domain=Art from name/type; Wikidata: matched Q16895577; Wikidata: no applicable fields to fill; Nominatim: matched 1 result; Nominatim: no applicable fields to fill; MRD: normalized time_needed 'Half day (2-4 hours)' -> 'Half day'; CSV: coordinates from IRS 990 database",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(303) 298-7554",
@@ -1822,22 +1824,6 @@
       "content_generated_at": "2026-01-25T01:30:27Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "planner_priority_score": 14,
-      "planner_outcome_tier": "High Priority",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 0,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 0,
-      "planner_exhibition_advantage": 4,
-      "planner_collection_pas": 3,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Small",
-      "planner_notes": "Exhibition-focused contemporary art institution emphasizing rotating shows, experimental practice, and community engagement with limited permanent holdings.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
-      "collection_based_pas": 3,
-      "effective_pas": 4,
-      "outcome_tier": "High Priority",
       "website_google": "https://mcadenver.org/",
       "business_status": "OPERATIONAL",
       "opening_hours_structured": {
@@ -2934,5 +2920,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

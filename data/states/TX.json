@@ -1441,7 +1441,12 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 12660
+      "google_reviews_count": 12660,
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-tx-unknown-el-paso-museum-of-art",
@@ -1582,7 +1587,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 1645
+      "google_reviews_count": 1645,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-tx-unknown-el-paso-museum-of-history",
@@ -6294,7 +6302,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 3512
+      "google_reviews_count": 3512,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-tx-austin-contemporary-austin",
@@ -7374,7 +7385,11 @@
       "google_reviews_count": 5604,
       "hat_strength": 5,
       "reputation_level": "National",
-      "collection_level": "Strong"
+      "collection_level": "Strong",
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-tx-houston-contemporary-arts-museum",
@@ -7850,7 +7865,7 @@
       "modern_contemporary_strength": 4,
       "primary_art": "Impressionist",
       "historical_context_score": 4,
-      "priority_score": 8,
+      "priority_score": 4,
       "scoring_version": "v3.1.T",
       "scored_by": "assistant",
       "score_notes": "The MFAH is described as a very large, broadly encyclopedic museum (nearly 80,000 works spanning 5,000 years and six continents), supporting a strong overall collection tier and solid historical framing. While the evidence does not name specific Impressionist or Modern/Contemporary holdings, an institution of this scale and profile typically maintains substantial representation in both areas rather than minor coverage. Visitor volume and prior assessment support a national-level reputation.",
@@ -7863,13 +7878,12 @@
         "http://www.mfah.org",
         "museums_csv",
         "llm_scoring",
-        "museum_planner_spreadsheet",
         "google_places_api"
       ],
       "confidence": 3,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: matched Q1565911; Wikidata: inferred reputation=1 from sitelinks; Nominatim: matched 1 result; MRD: computed city_tier=1 for Houston; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: Access forbidden (403) for http://www.mfah.org; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T20:12:07Z",
+      "updated_at": "2026-12-30T01:05:13Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "is_scoreable": true,
@@ -7886,19 +7900,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "overall_quality_score": 18,
-      "planner_priority_score": 12,
-      "planner_outcome_tier": "Regionally Important",
-      "planner_historical_context": 2,
-      "planner_impressionist_strength": 2,
-      "planner_modern_contemporary_strength": 3,
-      "planner_traditional_strength": 4,
-      "planner_exhibition_advantage": 3,
-      "planner_collection_pas": 4,
-      "planner_effective_pas": 4,
-      "planner_reputation_level": "Regional",
-      "planner_collection_level": "Moderate",
-      "planner_notes": "An art museum with permanent collections of fine art alongside temporary exhibitions. The institution emphasizes public access, education, and cultural programming. It operates as a municipal museum serving the Montgomery area.",
-      "planner_data_updated_at": "2026-01-24T21:52:22Z",
       "collection_based_strength": 4,
       "collection_based_pas": 4,
       "effective_pas": 4,
@@ -7973,7 +7974,12 @@
       "open_now": true,
       "google_rating": 4.8,
       "google_reviews_count": 11777,
-      "primary_art_focus": "Impressionist"
+      "primary_art_focus": "Impressionist",
+      "art_from_paintings": {
+        "impressionist_strength": 3,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 4
+      }
     },
     {
       "museum_id": "usa-tx-kerrville-kerr-arts-and-cultural-center",
@@ -8565,7 +8571,11 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 3613
+      "google_reviews_count": 3613,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 2
+      }
     },
     {
       "museum_id": "usa-tx-dallas-meadows-museum",
@@ -8620,7 +8630,10 @@
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-28",
       "updated_at": "2026-12-28",
-      "notes": null
+      "notes": null,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-tx-san-antonio-artpace-san-antonio",
@@ -9166,5 +9179,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:36:41Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

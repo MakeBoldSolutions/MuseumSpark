@@ -312,7 +312,10 @@
       },
       "open_now": true,
       "google_rating": 4.6,
-      "google_reviews_count": 538
+      "google_reviews_count": 538,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      }
     },
     {
       "museum_id": "usa-ia-unknown-dubuque-museum-of-art",
@@ -2195,7 +2198,10 @@
       },
       "open_now": true,
       "google_rating": 4.5,
-      "google_reviews_count": 90
+      "google_reviews_count": 90,
+      "art_from_paintings": {
+        "modern_contemporary_strength": 2
+      }
     },
     {
       "museum_id": "usa-ia-spencer-arts-on-grand",
@@ -2378,5 +2384,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

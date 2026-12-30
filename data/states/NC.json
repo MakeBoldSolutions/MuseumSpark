@@ -1539,7 +1539,10 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 471
+      "google_reviews_count": 471,
+      "art_from_paintings": {
+        "hat_strength": 2
+      }
     },
     {
       "museum_id": "usa-nc-charlotte-bechtler-museum-of-modern-art",
@@ -2556,7 +2559,10 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 11091
+      "google_reviews_count": 11091,
+      "art_from_paintings": {
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-nc-salisbury-waterworks-visual-arts-center",
@@ -3129,5 +3135,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }

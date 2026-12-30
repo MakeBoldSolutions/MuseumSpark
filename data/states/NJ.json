@@ -1314,7 +1314,12 @@
       },
       "open_now": true,
       "google_rating": 4.8,
-      "google_reviews_count": 1527
+      "google_reviews_count": 1527,
+      "art_from_paintings": {
+        "impressionist_strength": 2,
+        "modern_contemporary_strength": 3,
+        "hat_strength": 3
+      }
     },
     {
       "museum_id": "usa-nj-unknown-the-montclair-history-center",
@@ -2981,5 +2986,5 @@
       "notes": null
     }
   ],
-  "updated_at": "2026-12-29T23:28:37Z"
+  "updated_at": "2026-12-30T01:05:13Z"
 }
