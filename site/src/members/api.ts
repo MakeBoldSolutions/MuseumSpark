@@ -7,6 +7,11 @@ export type Member = { id: string; email: string; firstName: string; lastName: s
 /** `listed` is false when MuseumSpark no longer has the museum; the name is then the one it had when it was saved. */
 export type Favorite = { museum_id: string; museum_name: string; listed: boolean; saved_at: string }
 
+/** An artwork of the Art Institute of Chicago, with its title and artist when it was saved. */
+export type FavoriteArtwork = { artwork_id: number; title: string; artist: string | null; saved_at: string }
+
+export type ChatMessage = { role: 'user' | 'assistant'; content: string }
+
 export type AccountRequest = { email: string; password: string; firstName: string; lastName: string; acceptPrivacy: boolean }
 
 /** A refusal or failure. The message can be shown to the visitor. */
@@ -54,4 +59,8 @@ export const memberApi = {
   favorites: () => read<Favorite[]>('/favorites'),
   addFavorite: (museumId: string) => send(favorite(museumId), 'PUT'),
   removeFavorite: (museumId: string) => send(favorite(museumId), 'DELETE'),
+  artworks: () => read<FavoriteArtwork[]>('/art/favorites'),
+  addArtwork: (id: number) => send(`/art/favorites/${id}`, 'PUT'),
+  removeArtwork: (id: number) => send(`/art/favorites/${id}`, 'DELETE'),
+  askAboutArtwork: (id: number, guide: string, messages: ChatMessage[]) => read<{ reply: string }>(`/art/${id}/chat`, 'POST', { guide, messages }),
 }

@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Link, Navigate, useLocation } from 'react-router-dom'
 import { memberApi } from './api'
 import { signInPath, useMembers } from './context'
-import FavoriteButton from './FavoriteButton'
+import FavoriteButton, { ArtworkFavoriteButton } from './FavoriteButton'
 import { Card, MemberForm, PASSWORD_RULE, TextField } from './forms'
 
 /** Shows a page only to a signed-in member. */
@@ -23,10 +23,11 @@ export function MembersOnly({ children }: { children: ReactNode }) {
 }
 
 export function FavoritesPage() {
-  const { favorites } = useMembers()
+  const { favorites, artworks } = useMembers()
   return (
     <div className="space-y-6">
       <h1 className="text-3xl font-bold text-ink">Favorites</h1>
+      {artworks && artworks.length > 0 && <h2 className="text-xl font-semibold text-ink">Museums</h2>}
       {favorites.length === 0 ? (
         <p className="text-ink">Nothing saved yet. <Link to="/browse" className="text-brand underline">Browse museums</Link> and choose ♡ to save one.</p>
       ) : (
@@ -42,6 +43,22 @@ export function FavoritesPage() {
             </li>
           ))}
         </ul>
+      )}
+      {artworks && artworks.length > 0 && (
+        <>
+          <h2 className="text-xl font-semibold text-ink">Artworks at the Art Institute of Chicago</h2>
+          <ul className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
+            {artworks.map(({ artwork_id: id, title, artist }) => (
+              <li key={id} className="flex items-center justify-between gap-4 px-4 py-3">
+                <span className="min-w-0">
+                  <Link to={`/art-institute/${id}`} className="font-medium text-brand hover:underline">{title}</Link>
+                  {artist && <span className="block text-sm text-muted">{artist}</span>}
+                </span>
+                <ArtworkFavoriteButton artwork={{ id, title, artist_title: artist }} compact />
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </div>
   )

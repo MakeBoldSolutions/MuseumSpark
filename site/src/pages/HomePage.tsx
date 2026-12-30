@@ -67,6 +67,9 @@ export default function HomePage() {
           <Link to="/rank" className="text-sm font-medium text-brand hover:underline">
             Rank Museums Your Way →
           </Link>
+          <Link to="/art-institute" className="text-sm font-medium text-brand hover:underline">
+            See the Art Institute’s Collection →
+          </Link>
           <Link to="/memberships" className="text-sm font-medium text-brand hover:underline">
             How Reciprocal Memberships Work →
           </Link>

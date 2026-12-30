@@ -19,6 +19,8 @@ import MembershipsPage from './pages/MembershipsPage'
 import DirectoryPage from './pages/DirectoryPage'
 import PrivacyPage from './members/PrivacyPage'
 import { useMembers } from './members/context'
+import { CollectionPage, PicksPage } from './artic/CollectionPages'
+import ArtworkPage from './artic/ArtworkPage'
 
 /** What happened to something the visitor did, wherever they are on the site. */
 function Notice() {
@@ -64,6 +66,9 @@ function Site() {
           <Route path="/roadmap/pipeline" element={<DataPipelinePage />} />
           <Route path="/progress" element={<Navigate to="/roadmap" replace />} />
           <Route path="/museums/:museumId" element={<MuseumDetailPage />} />
+          <Route path="/art-institute" element={<CollectionPage />} />
+          <Route path="/art-institute/picks/:slug" element={<PicksPage />} />
+          <Route path="/art-institute/:artworkId" element={<ArtworkPage />} />
           {open && (
             <>
               <Route path="/sign-in" element={<SignInPage />} />

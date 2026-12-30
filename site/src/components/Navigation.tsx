@@ -1,11 +1,11 @@
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useMembers } from '../members/context'
 
-type Section = { label: string; pages: [to: string, label: string][]; also?: string }
+type Section = { label: string; pages: [to: string, label: string][]; also?: string[] }
 
 /** The site in three parts. The first page of a section is where its link goes. */
 const SECTIONS: Section[] = [
-  { label: 'Explore', pages: [['/search', 'Find art'], ['/rank', 'My ranking'], ['/browse', 'All museums']], also: '/museums/' },
+  { label: 'Explore', pages: [['/search', 'Find art'], ['/rank', 'My ranking'], ['/browse', 'All museums'], ['/art-institute', 'Art Institute']], also: ['/museums/', '/art-institute/'] },
   {
     label: 'Memberships',
     pages: [['/memberships', 'How it works'], ['/memberships/directory', 'Directory'], ['/memberships/how-the-list-is-made', 'About the list']],
@@ -29,7 +29,7 @@ const accountLink = ({ isActive }: { isActive: boolean }) => linkClass(isActive)
 export default function Navigation() {
   const { open, status } = useMembers()
   const pathname = useLocation().pathname.replace(/(.)\/+$/, '$1')
-  const current = SECTIONS.find(({ pages, also }) => pages.some(([to]) => to === pathname) || (also && pathname.startsWith(also)))
+  const current = SECTIONS.find(({ pages, also }) => pages.some(([to]) => to === pathname) || also?.some((start) => pathname.startsWith(start)))
 
   return (
     <>

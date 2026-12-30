@@ -40,6 +40,12 @@ npm run preview
 - An administrator approves each account in the ApiSpark CMS under MuseumSpark, and creates password reset codes there.
   No email is sent, so look for new requests regularly.
 - A museum that is new on the site cannot be saved until an administrator imports the museums into ApiSpark.
+- The Art Institute pages (`site/src/artic`) read <https://api.artic.edu> from the browser. The museum refuses pages on
+  `localhost`, so there they say that it cannot be reached. To see them, start with
+  `__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=preview.makeboldspark.com npx vite preview --host 127.0.0.1` and open that name on
+  port 5173 in Chrome started with `--host-resolver-rules="MAP preview.makeboldspark.com 127.0.0.1"`.
+- Saved artworks and the chat need ApiSpark's `/api/members/museumspark/art` routes. Without them members see no hearts on
+  artworks and "The chat is not available right now."
 - To work on accounts, run ApiSpark with `MuseumSpark__Enabled=true`, `ConnectionStrings__MuseumSpark` and
   `MuseumSpark__DevelopmentOrigins__0=http://localhost:5173`. Then start the site with `VITE_ACCOUNTS=on`, an empty
   `VITE_API_BASE_URL` and `API_PROXY` set to ApiSpark's address.

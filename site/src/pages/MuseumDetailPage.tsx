@@ -7,6 +7,7 @@ import FavoriteButton from '../members/FavoriteButton'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
 import type { Museum } from '../lib/types'
+import { ART_INSTITUTE } from '../artic/api'
 
 const REPUTATION_MAP: Record<number, string> = {
   0: 'International',
@@ -261,6 +262,13 @@ export default function MuseumDetailPage() {
         {/* Left Column: 2/3 width */}
         <div className="space-y-6 lg:col-span-2">
           
+          {museum.museum_id === ART_INSTITUTE && (
+            <Section title="See the Collection">
+              <p className="text-ink">Search this museum’s artworks here, see what is on view now, and save the ones you want to visit.</p>
+              <Link to="/art-institute" className="mt-3 inline-block rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep">Explore the collection</Link>
+            </Section>
+          )}
+
           {/* LLM-Generated Content Summary */}
           {museum.content_summary && (
             <Section title="About This Museum">

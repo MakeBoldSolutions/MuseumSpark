@@ -10,10 +10,11 @@ export default function PrivacyPage() {
       <Section title="What we keep">
         <ul className="list-disc space-y-2 pl-6">
           <li>Your name, your email address and a scrambled form of your password.</li>
-          <li>The museums you save, and when you saved them.</li>
+          <li>The museums and artworks you save, and when you saved them.</li>
+          <li>We do not keep what you ask about an artwork, or the answers.</li>
           <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
           <li>If you save a ranking, it stays in your browser. We do not receive it.</li>
-          <li>Technical logs of requests. They leave out who you are and which museums you save.</li>
+          <li>Technical logs of requests. They leave out who you are and which museums you save or ask about.</li>
         </ul>
       </Section>
       <Section title="Who can see it">
@@ -27,6 +28,11 @@ export default function PrivacyPage() {
         <p>
           GitHub and Cloudflare deliver this site and Google provides its fonts. They see your internet address. Accounts are
           kept on a server hosted on Microsoft Azure.
+        </p>
+        <p className="mt-3">
+          The Art Institute of Chicago provides the pictures and facts on its collection pages, so it sees your internet
+          address and what you look at there. If you ask about an artwork, OpenAI receives your questions to write the
+          answers. We do not tell it who you are.
         </p>
       </Section>
       <Section title="Deleting">

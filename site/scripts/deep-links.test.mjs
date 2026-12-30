@@ -15,4 +15,5 @@ function open(address) {
 test.each([
   '/about', '/memberships#programs', '/browse?program=Mod%2FCo', '/search?artist=Q296&near=Pittsburgh%2C+PA&strong=1',
   '/rank?w.abstract=3&w.fame=-1&near=Houston%2C+TX#ranking',
+  '/art-institute/27992', '/art-institute?artist=Georges+Seurat&onview=1&page=2',
 ])('%s survives the redirect', (address) => expect(open(address)).toBe(address))

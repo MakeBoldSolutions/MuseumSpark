@@ -1,5 +1,5 @@
 import { createContext, useContext } from 'react'
-import type { Favorite, Member } from './api'
+import type { Favorite, FavoriteArtwork, Member } from './api'
 
 /**
  * Whether this build has accounts. .github/workflows/pages.yml opens them with VITE_ACCOUNTS=on. Without it the site
@@ -13,6 +13,8 @@ export type MemberState = {
   status: 'signed-out' | 'checking' | 'signed-in' | 'unavailable'
   member: Member | null
   favorites: Favorite[]
+  /** Saved artworks. Null when the server cannot give them: then they cannot be saved or asked about either. */
+  artworks: FavoriteArtwork[] | null
   notice: string | null
   setNotice: (notice: string | null) => void
   signIn: (email: string, password: string) => Promise<void>
@@ -24,6 +26,7 @@ export type MemberState = {
   forget: () => void
   reload: () => Promise<void>
   setFavorite: (museum: { museum_id: string; museum_name: string }, saved: boolean) => Promise<void>
+  setArtwork: (artwork: { id: number; title: string; artist_title: string | null }, saved: boolean) => Promise<void>
 }
 
 export const MemberContext = createContext<MemberState | null>(null)

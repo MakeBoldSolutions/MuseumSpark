@@ -4,6 +4,7 @@
 
 ### Added
 
+- The collection of the Art Institute of Chicago, which was the ArtSpark site: search it, see what is on view, save artworks and ask AI about them with a MuseumSpark account.
 - "My ranking": start with our pick, choose a style or move sliders, and the list follows. Sliders for kinds of art, realistic or abstract, art or history, hidden gem or famous, small or large, your painters and distance. Each museum says why it is where it is and what we do not know. A ranking can be saved in the browser or shared as a link.
 - The scores of the newer planner spreadsheet, for museums from Alabama to Kentucky. A planner score now comes before one by a language model. More than 100 museums have a priority score for the first time.
 - Mood sliders in "My ranking": for adults or families, calm or lively, indoors or outdoors, and "More like this" on museum pages. A small open model reads them from the descriptions on our own computer (`scripts/builders/build-moods.py`); the site says that they are guesses.
