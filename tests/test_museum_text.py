@@ -37,7 +37,6 @@ def test_zero_strength_is_a_score_not_a_missing_value():
         "impressionist_strength": 0,
         "modern_contemporary_strength": 0,
         "hat_strength": 0,
-        "planner_modern_contemporary_strength": 4,
         "historical_context_score": 2,
         "eca_score": 3,
         "reputation_level": "Regional",

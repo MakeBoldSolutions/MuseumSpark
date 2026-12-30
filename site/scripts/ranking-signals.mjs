@@ -76,15 +76,15 @@ function artOrHistory({ primary_domain: domain, museum_type: type }) {
 export const signals = [
   {
     id: 'impressionist', group: 'art', label: 'Impressionist art', hint: 'Monet, Renoir, Van Gogh and others of their time',
-    score: (m) => first(m.impressionist_strength, m.planner_impressionist_strength), paintings: 'impressionist',
+    score: (m) => first(m.planner_impressionist_strength, m.impressionist_strength), paintings: 'impressionist',
   },
   {
     id: 'modern', group: 'art', label: 'Modern art', hint: 'Painters born from 1869 on, up to today',
-    score: (m) => first(m.modern_contemporary_strength, m.planner_modern_contemporary_strength), paintings: 'modern',
+    score: (m) => first(m.planner_modern_contemporary_strength, m.modern_contemporary_strength), paintings: 'modern',
   },
   {
     id: 'older', group: 'art', label: 'Older art', hint: 'Painters born before 1800, and older traditions',
-    score: (m) => first(m.hat_strength, m.planner_traditional_strength), paintings: 'older',
+    score: (m) => first(m.planner_traditional_strength, m.hat_strength), paintings: 'older',
   },
   { id: 'women', group: 'art', label: 'Art by women', hint: 'Cassatt, O’Keeffe, Morisot and others', paintings: 'women' },
   { id: 'abstract', group: 'taste', label: 'Realistic or abstract', ends: ['Realistic', 'Abstract'], hint: 'From the movements of its painters', share: abstractionOf },
@@ -92,19 +92,19 @@ export const signals = [
   { id: 'field', group: 'place', label: 'Art or history', ends: ['Art', 'History'], hint: 'The kind of museum', score: artOrHistory },
   {
     id: 'fame', group: 'place', label: 'Hidden gem or famous', ends: ['Hidden gem', 'Famous'], hint: 'Known locally, or around the world',
-    score: (m) => first(named({ International: 5, National: 4, Regional: 2.5, 'Supra-Local': 1.5, Local: 0.5 }, m.reputation_level, m.planner_reputation_level), [5, 4, 2.5, 0.5][m.reputation]),
+    score: (m) => first(named({ International: 5, National: 4, Regional: 2.5, 'Supra-Local': 1.5, Local: 0.5 }, m.planner_reputation_level, m.reputation_level), [5, 4, 2.5, 0.5][m.reputation]),
   },
   {
     id: 'size', group: 'place', label: 'Small or large', ends: ['Small', 'Large'], hint: 'The collection, not the building',
-    score: (m) => first(named({ Flagship: 5, Strong: 4, Moderate: 2.5, Small: 1 }, m.collection_level, m.planner_collection_level), [5, 4, 2.5, 1][m.collection_tier]),
+    score: (m) => first(named({ Flagship: 5, Strong: 4, Moderate: 2.5, Small: 1 }, m.planner_collection_level, m.collection_level), [5, 4, 2.5, 1][m.collection_tier]),
     paintings: 'all', steps: wholeCollection,
   },
   { id: 'city', group: 'place', label: 'Quiet town or big city', ends: ['Quiet town', 'Big city'], hint: 'Where the museum is', score: (m) => [null, 5, 2.5, 0][m.city_tier] },
-  { id: 'history', group: 'place', label: 'Tells its story well', hint: 'History and setting', score: (m) => first(m.historical_context_score, m.planner_historical_context) },
+  { id: 'history', group: 'place', label: 'Tells its story well', hint: 'History and setting', score: (m) => first(m.planner_historical_context, m.historical_context_score) },
   { id: 'family', group: 'mood', label: 'For adults or for families', ends: ['For adults', 'For families'], hint: 'In-depth, or hands-on for children', mood: true },
   { id: 'lively', group: 'mood', label: 'Calm or lively', ends: ['Calm', 'Lively'], hint: 'Quiet looking, or lots going on', mood: true },
   { id: 'outdoors', group: 'mood', label: 'Indoors or outdoors', ends: ['Indoors', 'Outdoors'], hint: 'Galleries, or gardens and grounds', mood: true },
-  { id: 'exhibitions', group: 'place', label: 'Exhibitions', hint: 'Known for the shows it makes', score: (m) => first(m.eca_score, m.planner_exhibition_advantage) },
+  { id: 'exhibitions', group: 'place', label: 'Exhibitions', hint: 'Known for the shows it makes', score: (m) => first(m.planner_exhibition_advantage, m.eca_score) },
 ]
 
 const round = (value) => Math.round(value * 100) / 100

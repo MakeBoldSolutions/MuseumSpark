@@ -5,7 +5,7 @@ This module enriches museums with product owner metadata from the museum_planner
 spreadsheet. This includes manually curated scores, notes, and planning metadata that
 the product owner maintains over time.
 
-Data Source: scripts/sources/museum_planner_MASTER_*.xlsx
+Data Source: scripts/sources/ (LATEST_SPREADSHEET), and planner-matches.csv for rows that a person matched
 
 Fields Provided:
     - planner_priority_score: Product owner's priority score
@@ -50,6 +50,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -81,6 +82,9 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 RUNS_DIR = PROJECT_ROOT / "data" / "runs"
 DOC_SOURCE_DIR = PROJECT_ROOT / "scripts" / "sources"
+LATEST_SPREADSHEET = "KY_v3.1.T_Row472_rows463_472_complete.xlsx"
+MATCHES_FILE = DOC_SOURCE_DIR / "planner-matches.csv"
+STATE_CODES = {"KANSAS": "KS", "KENTUCKY": "KY"}   # The sheet has these two in full
 
 # Configure stdout for UTF-8 on Windows
 if sys.platform == "win32":
@@ -157,19 +161,17 @@ def normalize_name_for_matching(name: str) -> str:
 
 
 def find_latest_spreadsheet() -> Optional[Path]:
-    """Find the most recent museum_planner_MASTER spreadsheet."""
-    if not DOC_SOURCE_DIR.exists():
-        return None
-    
-    # Look for museum_planner_MASTER*.xlsx files
-    candidates = list(DOC_SOURCE_DIR.glob("museum_planner_MASTER*.xlsx"))
-    
-    if not candidates:
-        return None
-    
-    # Sort by modification time, return most recent
-    candidates.sort(key=lambda p: p.stat().st_mtime, reverse=True)
-    return candidates[0]
+    """The spreadsheet to read. Named here, because file times mean nothing after a Git checkout."""
+    path = DOC_SOURCE_DIR / LATEST_SPREADSHEET
+    return path if path.exists() else None
+
+
+def load_decisions(path: Path = MATCHES_FILE) -> dict[tuple[str, str], str]:
+    """Rows that a person matched, by place and name. Without a museum ID the row is not used."""
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8", newline="") as file:
+        return {(row["place"], row["museum_name"]): row["museum_id"] for row in csv.DictReader(file)}
 
 
 def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], PlannerMetadata]:
@@ -193,10 +195,13 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], Pl
         "Priority Score": "priority_score",
         "Outcome Tier": "outcome_tier",
         "Consider Label": "consider_label",
+        "Additional Labels": "consider_label",
         "Historical Context": "historical_context",
         "Impressionist Strength": "impressionist_strength",
+        "Post-Impressionist Strength": "impressionist_strength",
         "Modern/ Contemporary Strength": "modern_contemporary_strength",
         "Traditional / Pre‑Modern Art Strength": "traditional_strength",
+        "Historical Art Traditions": "traditional_strength",
         "Exhibition-Centric Advantage (ECA)": "exhibition_advantage",
         "Collection-Based PAS": "collection_pas",
         "Effective PAS": "effective_pas",
@@ -219,6 +224,7 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], Pl
     
     # Build metadata dictionary
     metadata_by_name: dict[tuple[str, str], PlannerMetadata] = {}
+    decisions = load_decisions()
     
     for idx, row in df.iterrows():
         museum_name = row.get(actual_columns["museum_name"])
@@ -230,6 +236,8 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], Pl
         
         # Extract metadata
         place = [part.strip() for part in str(row.get(actual_columns.get("place"), "")).split(",")]
+        if len(place) > 1:
+            place[1] = STATE_CODES.get(place[1].upper(), place[1])
         if len(place) < 2 or len(place[1]) != 2:
             print(f"WARNING: No state for {museum_name}, not used")
             continue
@@ -256,7 +264,13 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], Pl
             else:
                 setattr(metadata, field_name, str(value).strip())
         
-        metadata_by_name[metadata.state, normalized_name] = metadata
+        decision = decisions.get((str(row.get(actual_columns["place"])), str(museum_name)))
+        if decision == "":
+            continue
+        # "Heard Museum, Phoenix" is the Heard Museum in Phoenix
+        in_city = " " + normalize_name_for_matching(metadata.city)
+        key = ("", decision) if decision else (metadata.state, normalized_name.removesuffix(in_city) if "," in str(museum_name) else normalized_name)
+        metadata_by_name[key] = metadata
     
     print(f"Loaded metadata for {len(metadata_by_name)} museums from spreadsheet")
     
@@ -274,26 +288,19 @@ def match_museum(museum: dict, planner_data: dict[tuple[str, str], PlannerMetada
     Returns:
         PlannerMetadata if match found, None otherwise
     """
+    if decided := planner_data.get(("", museum.get("museum_id") or "")):
+        return decided
+    city = normalize_name_for_matching(museum.get("city") or "")
     # The spreadsheet can still have a former name
     names = [museum.get("museum_name"), *(museum.get("alternate_names") or [])]
     normalized_names = [normalize_name_for_matching(name) for name in names if name]
 
     for normalized_name in normalized_names:
-        if (state_code, normalized_name) in planner_data:
-            return planner_data[state_code, normalized_name]
+        found = planner_data.get((state_code, normalized_name))
+        if found and normalize_name_for_matching(found.city) == city:
+            return found
 
-    # Try partial match (for cases where spreadsheet has slightly different name). Not for former names:
-    # one like "University Art Museum" is part of many others. And only in the same city.
-    city = normalize_name_for_matching(museum.get("city") or "")
-    normalized_name = normalize_name_for_matching(museum.get("museum_name") or "")
-    for (state, planner_name), metadata in planner_data.items():
-        if state != state_code or normalize_name_for_matching(metadata.city) != city:
-            continue
-        # If either name is a substring of the other (and both > 10 chars to avoid false positives)
-        if len(normalized_name) > 10 and len(planner_name) > 10:
-            if planner_name in normalized_name or normalized_name in planner_name:
-                return metadata
-
+    # A name that only looks similar is not enough. A person adds it to planner-matches.csv.
     return None
 
 
@@ -333,6 +340,8 @@ def update_museum_with_planner_data(
         value = getattr(metadata, metadata_field)
         
         if value is None:
+            if museum.pop(museum_field, None) is not None:
+                fields_updated += 1
             continue
         
         # Update if different from current value

@@ -30,6 +30,16 @@ This phase syncs that spreadsheet data into the museum records, making it availa
 - Collection strength visualization
 - Product owner review and validation
 
+## Which spreadsheet, and how rows are matched
+
+`LATEST_SPREADSHEET` in the script names the file to read. Museums that it does not have keep what an earlier spreadsheet said.
+
+A row needs the same name, city and state as our record. `scripts/sources/planner-matches.csv` has the rows that a person matched, or
+left out because they are only a part of a museum or are not in our data. Add a line there when a row does not match by itself.
+
+The spreadsheet's own Priority Score does not always follow its formula, so it is only stored as `planner_priority_score`. Phase 3
+calculates the score that the site uses. In Phase 3 a planner score comes before one by a language model.
+
 ## Fields Added
 
 All fields are prefixed with `planner_` to distinguish them from automated enrichment:

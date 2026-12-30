@@ -310,3 +310,10 @@ class TestKnownPaintings:
         museum = minimal_museum(impressionist_strength=stored, planner_impressionist_strength=planner, modern_contemporary_strength=0,
                                 hat_strength=0, art_from_paintings={"impressionist_strength": 3})
         assert compute_priority_score(museum).collection_based_pas == expected
+
+
+def test_a_persons_score_comes_before_the_language_models():
+    museum = minimal_museum(impressionist_strength=5, planner_impressionist_strength=0, modern_contemporary_strength=5, planner_modern_contemporary_strength=2,
+                            hat_strength=None, reputation_level="International", planner_reputation_level="Local")
+    found = compute_priority_score(museum)
+    assert (found.collection_based_pas, found.reputation_level) == (2, "Local")

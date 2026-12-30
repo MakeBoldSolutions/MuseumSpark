@@ -259,15 +259,15 @@ def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     Returns:
         (reputation_label, penalty) or (None, None) if unresolvable
     """
-    # Prefer string reputation_level (v3.1.T)
-    rep_level = museum.get("reputation_level")
-    if rep_level and rep_level in REPUTATION_PENALTY:
-        return rep_level, REPUTATION_PENALTY[rep_level]
-
-    # Also check planner_reputation_level
+    # A person's judgement comes first
     planner_rep = museum.get("planner_reputation_level")
     if planner_rep and planner_rep in REPUTATION_PENALTY:
         return planner_rep, REPUTATION_PENALTY[planner_rep]
+
+    # Then the string reputation_level (v3.1.T)
+    rep_level = museum.get("reputation_level")
+    if rep_level and rep_level in REPUTATION_PENALTY:
+        return rep_level, REPUTATION_PENALTY[rep_level]
 
     # Fall back to legacy integer reputation field
     rep_int = museum.get("reputation")
@@ -286,15 +286,15 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     Returns:
         (collection_label, penalty) or (None, None) if unresolvable
     """
-    # Prefer string collection_level (v3.1.T)
-    coll_level = museum.get("collection_level")
-    if coll_level and coll_level in COLLECTION_PENALTY:
-        return coll_level, COLLECTION_PENALTY[coll_level]
-
-    # Also check planner_collection_level
+    # A person's judgement comes first
     planner_coll = museum.get("planner_collection_level")
     if planner_coll and planner_coll in COLLECTION_PENALTY:
         return planner_coll, COLLECTION_PENALTY[planner_coll]
+
+    # Then the string collection_level (v3.1.T)
+    coll_level = museum.get("collection_level")
+    if coll_level and coll_level in COLLECTION_PENALTY:
+        return coll_level, COLLECTION_PENALTY[coll_level]
 
     # Fall back to legacy integer collection_tier field
     coll_int = museum.get("collection_tier")
@@ -330,12 +330,12 @@ def compute_priority_score(museum: dict) -> ScoreBreakdown:
     museum_id = museum.get("museum_id", "")
     breakdown = ScoreBreakdown(museum_id=museum_id)
 
-    # Gather art strength inputs
-    breakdown.impressionist_strength = first_set(museum, "impressionist_strength", "planner_impressionist_strength")
-    breakdown.modern_contemporary_strength = first_set(museum, "modern_contemporary_strength", "planner_modern_contemporary_strength")
-    breakdown.hat_strength = first_set(museum, "hat_strength", "planner_traditional_strength")
-    breakdown.historical_context_score = first_set(museum, "historical_context_score", "planner_historical_context")
-    breakdown.eca_score = first_set(museum, "eca_score", "planner_exhibition_advantage")
+    # Gather art strength inputs. A person's score comes before one by a language model.
+    breakdown.impressionist_strength = first_set(museum, "planner_impressionist_strength", "impressionist_strength")
+    breakdown.modern_contemporary_strength = first_set(museum, "planner_modern_contemporary_strength", "modern_contemporary_strength")
+    breakdown.hat_strength = first_set(museum, "planner_traditional_strength", "hat_strength")
+    breakdown.historical_context_score = first_set(museum, "planner_historical_context", "historical_context_score")
+    breakdown.eca_score = first_set(museum, "planner_exhibition_advantage", "eca_score")
 
     # Paintings improve a score, but do not make the first one: with nothing else to go on it would be far too low.
     if any(getattr(breakdown, name) is not None for name in PAINTINGS_NEEDED):
@@ -526,7 +526,8 @@ def process_state(
         museum.pop("art_from_paintings", None)
         if proven:
             museum["art_from_paintings"] = proven
-        if not museum.get("is_scoreable", False) and not proven:
+        judged = museum.get("primary_domain") == "Art" and museum.get("planner_priority_score") is not None
+        if not museum.get("is_scoreable", False) and not proven and not judged:
             stats.skipped_not_art += 1
             continue
 

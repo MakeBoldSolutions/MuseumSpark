@@ -42,19 +42,20 @@
       "modern_contemporary_strength": null,
       "primary_art": null,
       "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
+      "priority_score": 22,
+      "scoring_version": "v3.1.T",
       "scored_by": null,
       "score_notes": null,
       "score_last_verified": null,
       "data_sources": [
         "walker_reciprocal",
-        "google_places_api"
+        "google_places_api",
+        "museum_planner_spreadsheet"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; MRD: computed city_tier=3 for Unknown; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:54:44Z",
+      "updated_at": "2026-12-30T01:10:36Z",
       "notes": null,
       "city_tier": 3,
       "phone": "(808) 322-3362",
@@ -129,7 +130,23 @@
       ],
       "content_generated_at": "2026-01-25T01:55:17Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai"
+      "content_source": "openai",
+      "planner_priority_score": 22,
+      "planner_outcome_tier": "Background",
+      "planner_historical_context": 0,
+      "planner_impressionist_strength": 0,
+      "planner_modern_contemporary_strength": 0,
+      "planner_traditional_strength": 0,
+      "planner_exhibition_advantage": 2,
+      "planner_collection_pas": 0,
+      "planner_effective_pas": 2,
+      "planner_reputation_level": "Local",
+      "planner_collection_level": "Small",
+      "planner_notes": "Offers studio-based instruction across media and mounts changing gallery shows throughout the year. Programming is oriented around participation and local artists rather than a permanent collection.",
+      "planner_data_updated_at": "2026-12-30T01:10:35Z",
+      "collection_based_pas": 0,
+      "effective_pas": 2,
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-hi-unknown-hawaiian-mission-houses-historic-site-and-archives",
@@ -177,12 +194,13 @@
       "score_last_verified": null,
       "data_sources": [
         "walker_reciprocal",
-        "google_places_api"
+        "google_places_api",
+        "museum_planner_spreadsheet"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Honolulu' from open data; MRD: computed city_tier=1 for Honolulu; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: blocked by robots.txt; Inferred primary_domain=History from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:54:45Z",
+      "updated_at": "2026-12-30T01:10:35Z",
       "notes": null,
       "city_tier": 1,
       "is_scoreable": false,
@@ -267,7 +285,20 @@
       },
       "open_now": false,
       "google_rating": 4.8,
-      "google_reviews_count": 65
+      "google_reviews_count": 65,
+      "planner_priority_score": 12,
+      "planner_outcome_tier": "Regionally Important",
+      "planner_historical_context": 4,
+      "planner_impressionist_strength": 0,
+      "planner_modern_contemporary_strength": 0,
+      "planner_traditional_strength": 0,
+      "planner_exhibition_advantage": 2,
+      "planner_collection_pas": 0,
+      "planner_effective_pas": 2,
+      "planner_reputation_level": "Regional",
+      "planner_collection_level": "Strong",
+      "planner_notes": "The visit combines guided interpretation in multiple preserved houses with access to a research-facing archive and collections. Exhibits emphasize daily life, education, and material culture from the mission period using artifacts and original documents.",
+      "planner_data_updated_at": "2026-12-30T01:10:35Z"
     },
     {
       "museum_id": "usa-hi-unknown-volcano-art-center",
@@ -308,8 +339,8 @@
       "modern_contemporary_strength": null,
       "primary_art": null,
       "historical_context_score": null,
-      "priority_score": null,
-      "scoring_version": null,
+      "priority_score": 18,
+      "scoring_version": "v3.1.T",
       "scored_by": null,
       "score_notes": null,
       "score_last_verified": null,
@@ -318,12 +349,13 @@
         "official_website",
         "http://www.volcanoartcenter.org",
         "museums_csv",
-        "google_places_api"
+        "google_places_api",
+        "museum_planner_spreadsheet"
       ],
       "confidence": null,
       "row_notes_internal": "Seeded from walker-reciprocal roster; needs enrichment.; Wikidata: no search results; Nominatim: no results; City extraction: found 'Hawaii County' from open data; MRD: computed city_tier=2 for Hawaii County; MRD: inferred time_needed='Half day (2-4 hours)' from museum_type; Official site: fetched homepage; Inferred primary_domain=Art from name/type",
       "created_at": "2026-01-15",
-      "updated_at": "2026-03-14T19:54:46Z",
+      "updated_at": "2026-12-30T01:10:36Z",
       "notes": "CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "is_scoreable": false,
@@ -428,7 +460,24 @@
       },
       "open_now": true,
       "google_rating": 4.7,
-      "google_reviews_count": 173
+      "google_reviews_count": 173,
+      "planner_priority_score": 18,
+      "planner_outcome_tier": "Consider",
+      "planner_consider_label": "Quirky / Memorable",
+      "planner_historical_context": 1,
+      "planner_impressionist_strength": 0,
+      "planner_modern_contemporary_strength": 0,
+      "planner_traditional_strength": 0,
+      "planner_exhibition_advantage": 3,
+      "planner_collection_pas": 0,
+      "planner_effective_pas": 3,
+      "planner_reputation_level": "Supra-Local",
+      "planner_collection_level": "Small",
+      "planner_notes": "Exhibitions change regularly and are supported by events, classes, and community programming. The setting near Hawaiʻi Volcanoes National Park makes it an easy add-on to other activities in the area.",
+      "planner_data_updated_at": "2026-12-30T01:10:35Z",
+      "collection_based_pas": 0,
+      "effective_pas": 3,
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-hi-honolulu-honolulu-museum-of-art",
@@ -492,5 +541,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-30T01:05:13Z"
+  "updated_at": "2026-12-30T01:10:36Z"
 }
