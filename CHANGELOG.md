@@ -33,6 +33,8 @@
 ### Fixed
 
 - A shared or reloaded address with choices in it, such as a search for Monet near Pittsburgh, opens with those choices again.
+- The AI scoring step keeps the scores for historical art, reputation and collection level that it asks for; it lost them before. The model no longer sees earlier scores.
+- The step that reads the planner spreadsheet matches the state and city too, not only the name. Many cities have a "Museum of Fine Arts".
 - The Museum of Sonoma County (renamed from "Museums of Sonoma County") and the Customs House Museum (Clarksville) are no longer described as children's museums. The Walker Art Center has a description. All three texts come from the museums' own websites and Wikipedia.
 - The Heritage Museum of Montgomery County (Texas) links to its own website, no longer to The Heritage Society in Houston.
 - Milton Historical Society (Georgia) no longer shows the address, phone, hours and position of the museum of the same name in Milton, Delaware. Winterthur and the Cape Ann Museum have a position.

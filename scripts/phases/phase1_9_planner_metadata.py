@@ -90,6 +90,8 @@ if sys.platform == "win32":
 @dataclass
 class PlannerMetadata:
     """Product owner metadata from spreadsheet."""
+    city: str = ""
+    state: str = ""
     priority_score: Optional[int] = None
     outcome_tier: Optional[str] = None
     consider_label: Optional[str] = None
@@ -170,11 +172,11 @@ def find_latest_spreadsheet() -> Optional[Path]:
     return candidates[0]
 
 
-def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[str, PlannerMetadata]:
+def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[tuple[str, str], PlannerMetadata]:
     """Load planner metadata from spreadsheet.
     
     Returns:
-        Dictionary mapping normalized museum name to PlannerMetadata
+        Dictionary mapping (state code, normalized museum name) to PlannerMetadata
     """
     print(f"Loading planner spreadsheet: {spreadsheet_path}")
     
@@ -186,6 +188,7 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[str, PlannerMetadat
     
     # Expected columns (with flexible matching)
     column_map = {
+        "City, State": "place",
         "Museum Name": "museum_name",
         "Priority Score": "priority_score",
         "Outcome Tier": "outcome_tier",
@@ -215,7 +218,7 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[str, PlannerMetadat
         return {}
     
     # Build metadata dictionary
-    metadata_by_name: dict[str, PlannerMetadata] = {}
+    metadata_by_name: dict[tuple[str, str], PlannerMetadata] = {}
     
     for idx, row in df.iterrows():
         museum_name = row.get(actual_columns["museum_name"])
@@ -226,10 +229,14 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[str, PlannerMetadat
         normalized_name = normalize_name_for_matching(str(museum_name))
         
         # Extract metadata
-        metadata = PlannerMetadata()
+        place = [part.strip() for part in str(row.get(actual_columns.get("place"), "")).split(",")]
+        if len(place) < 2 or len(place[1]) != 2:
+            print(f"WARNING: No state for {museum_name}, not used")
+            continue
+        metadata = PlannerMetadata(city=place[0], state=place[1].upper())
         
         for field_name, col_name in actual_columns.items():
-            if field_name == "museum_name":
+            if field_name in ("museum_name", "place"):
                 continue
             
             value = row.get(col_name)
@@ -249,19 +256,20 @@ def load_planner_spreadsheet(spreadsheet_path: Path) -> dict[str, PlannerMetadat
             else:
                 setattr(metadata, field_name, str(value).strip())
         
-        metadata_by_name[normalized_name] = metadata
+        metadata_by_name[metadata.state, normalized_name] = metadata
     
     print(f"Loaded metadata for {len(metadata_by_name)} museums from spreadsheet")
     
     return metadata_by_name
 
 
-def match_museum(museum: dict, planner_data: dict[str, PlannerMetadata]) -> Optional[PlannerMetadata]:
+def match_museum(museum: dict, planner_data: dict[tuple[str, str], PlannerMetadata], state_code: str) -> Optional[PlannerMetadata]:
     """Find matching planner metadata for a museum.
     
     Args:
         museum: Museum record from state file
-        planner_data: Dictionary of planner metadata indexed by normalized name
+        planner_data: Dictionary of planner metadata indexed by state and normalized name
+        state_code: The museum's state. Many states have a "Museum of Fine Arts".
         
     Returns:
         PlannerMetadata if match found, None otherwise
@@ -271,13 +279,16 @@ def match_museum(museum: dict, planner_data: dict[str, PlannerMetadata]) -> Opti
     normalized_names = [normalize_name_for_matching(name) for name in names if name]
 
     for normalized_name in normalized_names:
-        if normalized_name in planner_data:
-            return planner_data[normalized_name]
+        if (state_code, normalized_name) in planner_data:
+            return planner_data[state_code, normalized_name]
 
     # Try partial match (for cases where spreadsheet has slightly different name). Not for former names:
-    # one like "University Art Museum" is part of many others.
+    # one like "University Art Museum" is part of many others. And only in the same city.
+    city = normalize_name_for_matching(museum.get("city") or "")
     normalized_name = normalize_name_for_matching(museum.get("museum_name") or "")
-    for planner_name, metadata in planner_data.items():
+    for (state, planner_name), metadata in planner_data.items():
+        if state != state_code or normalize_name_for_matching(metadata.city) != city:
+            continue
         # If either name is a substring of the other (and both > 10 chars to avoid false positives)
         if len(normalized_name) > 10 and len(planner_name) > 10:
             if planner_name in normalized_name or normalized_name in planner_name:
@@ -384,7 +395,7 @@ def process_state(
         stats.total_processed += 1
         
         # Try to match with planner data
-        metadata = match_museum(museum, planner_data)
+        metadata = match_museum(museum, planner_data, state_code)
         
         if not metadata:
             stats.museums_not_found += 1

@@ -286,14 +286,7 @@ def build_evidence_packet(museum: dict, state_code: str = "") -> dict:
     if museum.get("topics"):
         evidence["topics"] = museum.get("topics")
 
-    # Existing scores (for context, not to bias)
-    existing_scores = {}
-    if museum.get("reputation") is not None:
-        existing_scores["prior_reputation"] = museum.get("reputation")
-    if museum.get("collection_tier") is not None:
-        existing_scores["prior_collection_tier"] = museum.get("collection_tier")
-    if existing_scores:
-        evidence["existing_assessments"] = existing_scores
+    # Earlier scores are left out on purpose: a model that sees them repeats them.
 
     # Institutional signals
     signals = {}
@@ -393,6 +386,17 @@ EVIDENCE:
     return json.loads(content)
 
 
+# What the prompt asks for, and what is stored
+STRENGTHS = ("impressionist_strength", "modern_contemporary_strength", "hat_strength", "historical_context_score", "eca_score", "collection_based_strength")
+LEVELS = {
+    "reputation_level": ("International", "National", "Regional", "Supra-Local", "Local"),
+    "collection_level": ("Flagship", "Strong", "Moderate", "Small"),
+}
+SCORES = (*STRENGTHS, *LEVELS)
+# The site still reads the old number, which has no Supra-Local
+OLD_REPUTATION = {"International": 0, "National": 1, "Regional": 2, "Supra-Local": 3, "Local": 3}
+
+
 @dataclass
 class ScoringResult:
     """Result of scoring a single museum."""
@@ -400,10 +404,12 @@ class ScoringResult:
     success: bool
     impressionist_strength: Optional[int] = None
     modern_contemporary_strength: Optional[int] = None
+    hat_strength: Optional[int] = None
     historical_context_score: Optional[int] = None
     eca_score: Optional[int] = None
     collection_based_strength: Optional[int] = None
-    reputation: Optional[int] = None
+    reputation_level: Optional[str] = None
+    collection_level: Optional[str] = None
     confidence: Optional[int] = None
     score_notes: Optional[str] = None
     error: Optional[str] = None
@@ -414,36 +420,22 @@ class ScoringResult:
         if not self.success:
             return {}
 
-        patch = {}
-        if self.impressionist_strength is not None:
-            patch["impressionist_strength"] = self.impressionist_strength
-        if self.modern_contemporary_strength is not None:
-            patch["modern_contemporary_strength"] = self.modern_contemporary_strength
-        if self.historical_context_score is not None:
-            patch["historical_context_score"] = self.historical_context_score
-        if self.eca_score is not None:
-            patch["eca_score"] = self.eca_score
-        if self.collection_based_strength is not None:
-            patch["collection_based_strength"] = self.collection_based_strength
-        if self.reputation is not None:
-            patch["reputation"] = self.reputation
+        patch = {name: getattr(self, name) for name in SCORES if getattr(self, name) is not None}
+        if self.reputation_level:
+            patch["reputation"] = OLD_REPUTATION[self.reputation_level]
         if self.confidence is not None:
             patch["confidence"] = self.confidence
         if self.score_notes:
             patch["score_notes"] = self.score_notes
         if self.model_used:
-            patch["scored_by"] = self.model_used
+            patch["scored_by"] = "assistant"   # The schema has no model names. The cache keeps which model it was.
         
-        # Compute derived fields (MRD Section 4, Field 9)
-        imp = self.impressionist_strength or 0
-        mod = self.modern_contemporary_strength or 0
-        if imp > mod:
-            patch["primary_art_focus"] = "Impressionist"
-        elif mod > imp:
-            patch["primary_art_focus"] = "Modern/Contemporary"
-        elif imp > 0:
-            patch["primary_art_focus"] = "Impressionist"  # Default if equal
-        
+        # The strongest of the three collection scores. The first one wins a tie.
+        focus = max((self.impressionist_strength or 0, "Impressionist"), (self.modern_contemporary_strength or 0, "Modern/Contemporary"),
+                    (self.hat_strength or 0, "Historical Art Traditions"), key=lambda pair: pair[0])
+        if focus[0] > 0:
+            patch["primary_art_focus"] = focus[1]
+
         # Flag potential Must-See candidates (MRD: Historical Context = 5)
         if self.historical_context_score == 5:
             patch["must_see_candidate"] = True
@@ -494,6 +486,7 @@ def is_already_scored(museum: dict) -> bool:
     return any([
         museum.get("impressionist_strength") is not None,
         museum.get("modern_contemporary_strength") is not None,
+        museum.get("hat_strength") is not None,
         museum.get("historical_context_score") is not None,
         museum.get("eca_score") is not None,
         museum.get("collection_based_strength") is not None,
@@ -505,8 +498,7 @@ def validate_scores(scores: dict) -> dict:
     validated = {}
 
     # 0-5 scale fields (updated from 1-5 in MRD v3)
-    for field in ["impressionist_strength", "modern_contemporary_strength", 
-                  "historical_context_score", "eca_score", "collection_based_strength"]:
+    for field in STRENGTHS:
         value = scores.get(field)
         if value is not None:
             if isinstance(value, (int, float)):
@@ -518,11 +510,10 @@ def validate_scores(scores: dict) -> dict:
         if isinstance(value, (int, float)):
             validated["confidence"] = max(1, min(5, int(value)))
 
-    # 0-3 scale fields (reputation only - collection_tier removed in MRD v3)
-    if scores.get("reputation") is not None:
-        value = scores.get("reputation")
-        if isinstance(value, (int, float)):
-            validated["reputation"] = max(0, min(3, int(value)))
+    # A level that is not one of the allowed words is not used
+    for field, allowed in LEVELS.items():
+        if scores.get(field) in allowed:
+            validated[field] = scores[field]
 
     # String fields
     if scores.get("score_notes"):
@@ -557,19 +548,16 @@ def score_museum(
     result = ScoringResult(museum_id=museum_id, success=False)
 
     # Check cache
-    cache_key = f"{museum_id}_{provider}_{model}".replace("/", "_")
+    # "v2": earlier answers were stored without hat_strength, reputation_level and collection_level
+    cache_key = f"{museum_id}_{provider}_{model}_v2".replace("/", "_")
     cache_path = CACHE_DIR / f"{cache_key}.json"
 
     if use_cache and cache_path.exists():
         try:
             cached = load_json(cache_path)
             result.success = cached.get("success", False)
-            result.impressionist_strength = cached.get("impressionist_strength")
-            result.modern_contemporary_strength = cached.get("modern_contemporary_strength")
-            result.historical_context_score = cached.get("historical_context_score")
-            result.eca_score = cached.get("eca_score")
-            result.collection_based_strength = cached.get("collection_based_strength")
-            result.reputation = cached.get("reputation")
+            for name in SCORES:
+                setattr(result, name, cached.get(name))
             result.confidence = cached.get("confidence")
             result.score_notes = cached.get("score_notes")
             result.model_used = cached.get("model_used")
@@ -593,12 +581,8 @@ def score_museum(
         validated = validate_scores(scores)
 
         result.success = True
-        result.impressionist_strength = validated.get("impressionist_strength")
-        result.modern_contemporary_strength = validated.get("modern_contemporary_strength")
-        result.historical_context_score = validated.get("historical_context_score")
-        result.eca_score = validated.get("eca_score")
-        result.collection_based_strength = validated.get("collection_based_strength")
-        result.reputation = validated.get("reputation")
+        for name in SCORES:
+            setattr(result, name, validated.get(name))
         result.confidence = validated.get("confidence")
         result.score_notes = validated.get("score_notes")
         result.model_used = model
@@ -613,12 +597,7 @@ def score_museum(
         cache_data = {
             "museum_id": museum_id,
             "success": result.success,
-            "impressionist_strength": result.impressionist_strength,
-            "modern_contemporary_strength": result.modern_contemporary_strength,
-            "historical_context_score": result.historical_context_score,
-            "eca_score": result.eca_score,
-            "collection_based_strength": result.collection_based_strength,
-            "reputation": result.reputation,
+            **{name: getattr(result, name) for name in SCORES},
             "confidence": result.confidence,
             "score_notes": result.score_notes,
             "model_used": result.model_used,
@@ -736,7 +715,7 @@ def process_state(
             hist = result.historical_context_score if result.historical_context_score is not None else "?"
             eca = result.eca_score if result.eca_score is not None else "?"
             cbs = result.collection_based_strength if result.collection_based_strength is not None else "?"
-            rep = result.reputation if result.reputation is not None else "?"
+            rep = result.reputation_level or "?"
             must_see = " ★MUST-SEE" if result.historical_context_score == 5 else ""
             print(f"OK imp={imp} mod={mod} hist={hist} eca={eca} cbs={cbs} rep={rep}{must_see}")
         else:
