@@ -1902,13 +1902,29 @@
       "score_last_verified": null,
       "data_sources": [
         "https://www.wikidata.org/wiki/Q1851516",
-        "https://geocoding.geo.census.gov/"
+        "https://geocoding.geo.census.gov/",
+        "https://walkerart.org/visit",
+        "https://walkerart.org/visit/garden/",
+        "https://www.walkerart.org/visit/free-admission/",
+        "https://en.wikipedia.org/wiki/Walker_Art_Center"
       ],
       "confidence": null,
       "row_notes_internal": "Added from added-museums.csv; not on the Walker roster.",
       "created_at": "2026-12-29",
       "updated_at": "2026-12-29",
-      "notes": null
+      "notes": null,
+      "content_summary": "A center for modern and contemporary art in Minneapolis, with exhibitions, film and live performance, across the street from the Minneapolis Sculpture Garden.",
+      "content_description": "The **Walker Art Center** shows modern and contemporary art, and also has a cinema and a theater for films and live performances. It grew out of the collection of Thomas Barlow Walker, a lumber businessman, and became the Walker Art Center in 1940. Its 1971 building is by Edward Larrabee Barnes, and Herzog & de Meuron designed the expansion of 2005.\n\nAcross the street is the Minneapolis Sculpture Garden, a project of the Walker and the city’s park board. It has more than 60 sculptures on 11 acres, with *Spoonbridge and Cherry* by Claes Oldenburg and Coosje van Bruggen at its center. The garden is free and open every day. The galleries are free on Thursday nights and on the first Saturday of the month, which is a family day. They are closed on some weekdays, so check the hours before you visit.",
+      "content_highlights": [
+        "Modern and contemporary art, film and live performance",
+        "The Minneapolis Sculpture Garden, free and open every day",
+        "Spoonbridge and Cherry, by Claes Oldenburg and Coosje van Bruggen",
+        "Free gallery admission on Thursday nights and first Saturdays",
+        "The 2005 expansion by Herzog & de Meuron"
+      ],
+      "content_generated_at": "2026-12-29T00:00:00Z",
+      "content_model": null,
+      "content_source": "manual"
     }
   ],
   "updated_at": "2026-12-29T23:28:37Z"

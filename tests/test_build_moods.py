@@ -50,6 +50,15 @@ def test_a_memorial_is_never_called_a_family_day_out():
     assert "family" not in found["holocaust-center"] and "lively" in found["holocaust-center"]
 
 
+def test_the_style_of_a_writer_does_not_count():
+    museums = [{"museum_type": kind, "content_model": model} for model in (None, "ai") for kind in ("Art", "Art", "Zoo")]
+    subject = np.array([[1.0, 0], [3, 0], [0, 5], [1, 0], [3, 0], [0, 5]])
+    style = np.array([[0, 9.0]] * 3 + [[0, 0]] * 3)
+    left = moods.without_style(subject + style, museums)
+    assert np.allclose(left[:3], left[3:])
+    assert np.allclose(left[1] - left[0], [2, 0])
+
+
 def test_a_mood_that_guesses_is_noticed():
     assert moods.how_often_right([1, 1], [1, 1]) == 0.5
     assert moods.how_often_right([1, 2], [3]) == 1

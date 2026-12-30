@@ -117,6 +117,21 @@ def test_moods(museums: list[dict], scores: dict[str, list[float]]) -> dict[str,
     return results
 
 
+def without_style(means, museums: list[dict]):
+    """Takes out how each writer (a person, or one of the AI models) writes. Otherwise short, plain texts look alike and seem
+    to be for families. Writers are compared on museums of the same type, because they did not describe the same mix."""
+    import numpy as np
+
+    def columns(values: list) -> "np.ndarray":
+        kinds = sorted(set(values))
+        return np.array([[float(value == kind) for kind in kinds] for value in values])
+
+    writers = columns([m.get("content_model") or "" for m in museums])
+    types = columns([m.get("museum_type") or "" for m in museums])
+    effects = np.linalg.lstsq(np.hstack([writers, types]), means, rcond=None)[0][:writers.shape[1]]
+    return means - writers @ effects
+
+
 def build(museums: list[dict], embed: Callable[[list[str]], "numpy.ndarray"]) -> dict:   # noqa: F821
     import numpy as np
 
@@ -126,7 +141,9 @@ def build(museums: list[dict], embed: Callable[[list[str]], "numpy.ndarray"]) ->
     vectors = unit(embed([sentence for text in texts for sentence in text]))
     vectors = vectors - vectors.mean(axis=0)   # What all descriptions share, such as praise, says nothing
     ends = np.cumsum([0] + [len(text) for text in texts])
-    means = np.array([vectors[a:b].mean(axis=0) * (b - a) / (b - a + SHORT) for a, b in zip(ends, ends[1:])])
+    means = without_style(np.array([vectors[a:b].mean(axis=0) for a, b in zip(ends, ends[1:])]), museums)
+    counts = np.diff(ends)[:, None]
+    means = means * counts / (counts + SHORT)
 
     directions = {}
     for mood, axis in AXES.items():
