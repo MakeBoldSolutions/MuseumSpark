@@ -7,11 +7,13 @@ on:
       - 'scripts/**'
       - 'tests/**'
       - 'data/schema/**'
+      - 'data/rubrics/**'
   pull_request:
     paths:
       - 'scripts/**'
       - 'tests/**'
       - 'data/schema/**'
+      - 'data/rubrics/**'
   workflow_dispatch:
 
 jobs:

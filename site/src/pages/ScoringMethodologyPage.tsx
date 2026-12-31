@@ -1,3 +1,5 @@
+import Rubrics from '../components/Rubrics'
+
 export default function ScoringMethodologyPage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8 pb-20">
@@ -51,154 +53,14 @@ export default function ScoringMethodologyPage() {
         </div>
       </div>
 
-      {/* Core Scoring Fields */}
+      {/* The rules for each score */}
       <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
-        <h2 className="mb-6 text-2xl font-bold text-ink">Core Scoring Fields (MRD v3.1.T)</h2>
+        <h2 className="mb-4 text-2xl font-bold text-ink">The Rubrics</h2>
         <p className="mb-6 text-muted">
-          Art museums are scored on six dimensions using a 0–5 scale (higher = stronger attribute).
-          Three dimensions measure collection axes; one measures historical interpretation depth;
-          one measures exhibition/curatorial authority; one measures overall collection authority.
+          Each score has a rubric: what it measures and what each step means. The owner of this site, users and AI all follow the same ones.
+          The examples are museums that the owner scored.
         </p>
-
-        <div className="space-y-6">
-          <ScoreRubric
-            title="Impressionist / Post-Impressionist Strength"
-            scale="0-5"
-            description="Measures the depth, authority, and scholarly importance of permanent Impressionist and Post-Impressionist holdings. Core period: c. 1860s–1905 (Monet, Renoir, Degas, Cézanne, Van Gogh, Gauguin, Seurat, etc.). Does NOT include modern works 'in the spirit of' Impressionism or exhibition programming alone."
-            rubric={[
-              { value: 5, label: "Canon-Defining", description: "Field-defining at national/international level. Canonical works, reference institution for Impressionist scholarship." },
-              { value: 4, label: "Major Scholarly", description: "Deep, high-quality holdings with clear scholarly value and national significance." },
-              { value: 3, label: "Strong Regional", description: "Coherent, well-curated holdings with recognized strength within a region or theme." },
-              { value: 2, label: "Modest/Supporting", description: "Contextual or educational value; lacks depth, rarity, or sustained curatorial impact." },
-              { value: 1, label: "Limited", description: "Small or inconsistent holdings with minimal curatorial or scholarly relevance." },
-              { value: 0, label: "None", description: "No meaningful Impressionist works of significance." },
-            ]}
-          />
-
-          <ScoreRubric
-            title="Modern / Contemporary Strength"
-            scale="0-5"
-            description="Measures the depth, authority, and scholarly importance of permanent Modern and Contemporary art holdings. Scope: Late Modern (1920s–1960s) and Contemporary (1970s–present). Defined by modernist rupture, experimentation, abstraction, or conceptual critique."
-            rubric={[
-              { value: 5, label: "Canon-Defining", description: "Field-defining at national/international level. Canonical works, reference institution for Modern/Contemporary scholarship." },
-              { value: 4, label: "Major Scholarly", description: "Deep, high-quality holdings with clear scholarly value and national significance." },
-              { value: 3, label: "Strong Regional", description: "Coherent, well-curated holdings with recognized strength within a region or theme." },
-              { value: 2, label: "Modest/Supporting", description: "Contextual or educational value; lacks depth or sustained impact." },
-              { value: 1, label: "Limited", description: "Small or inconsistent holdings with minimal relevance." },
-              { value: 0, label: "None", description: "No meaningful Modern/Contemporary works of significance." },
-            ]}
-          />
-
-          <ScoreRubric
-            title="Historical Art Traditions (HAT) Strength"
-            scale="0-5"
-            description="New in v3.1.T. Measures depth, authority, and coherence of tradition-based artistic production — art grounded in sustained cultural, academic, workshop, ceremonial, courtly, or lineage-based systems. Includes non-Western canons, Indigenous lineage art, decorative arts, and court traditions. Critical rule: works belonging to the Impressionist movement or defined by modernist rupture belong in those categories, not here."
-            rubric={[
-              { value: 5, label: "Canon-Defining", description: "Field-defining tradition-based collection. Institution is a reference point within its tradition." },
-              { value: 4, label: "Major Scholarly", description: "Deep, high-quality tradition-based holdings with clear scholarly value." },
-              { value: 3, label: "Strong Regional", description: "Coherent, well-curated tradition-based holdings with recognized regional strength." },
-              { value: 2, label: "Modest/Supporting", description: "Tradition-based works provide contextual value; lacks depth or sustained impact." },
-              { value: 1, label: "Limited", description: "Small or inconsistent tradition-based holdings." },
-              { value: 0, label: "None", description: "No tradition-based works of significance." },
-            ]}
-          />
-
-          <ScoreRubric
-            title="Historical Context Score"
-            scale="0-5"
-            description="Measures the quality and depth of historical interpretation — how clearly, rigorously, and insightfully the museum constructs historical understanding. Evaluates interpretive strength, NOT collection size, reputation, or attendance. Applies to art, science, cultural, or social history."
-            rubric={[
-              { value: 5, label: "Canon-Defining Interpretation", description: "Field-shaping; defines or reshapes understanding of a major historical subject. Multi-layered, analytical, grounded in strong primary material. ★ Must-See qualifier." },
-              { value: 4, label: "Deep, Integrated Interpretation", description: "Substantial depth and coherence; integrates multiple layers of context; goes beyond explanation into analysis and synthesis." },
-              { value: 3, label: "Intentional Historical Framing", description: "Clear intent and solid explanatory structure; explains what happened and why it matters; limited in depth or layering." },
-              { value: 2, label: "Descriptive / Place-Based", description: "Primarily descriptive or documentary; focuses on facts, chronology, or preservation; primarily local relevance." },
-              { value: 1, label: "Minimal", description: "Limited or incidental historical content; does not meaningfully construct a narrative." },
-              { value: 0, label: "None", description: "Not historically oriented; history is absent or incidental." },
-            ]}
-          />
-
-          <ScoreRubric
-            title="Exhibitions & Curatorial Authority (ECA)"
-            scale="0-5"
-            description="Measures curatorial influence outside permanent collections: exhibition authorship, commissioning power, and intellectual leadership. ECA evaluates programmatic authority only. In the Priority Score formula, ECA can elevate Effective PAS — allowing exhibition-powerhouse institutions to score well even with weaker permanent holdings."
-            rubric={[
-              { value: 5, label: "Field-Shaping", description: "Produces exhibitions, research, or commissions shaping discourse nationally or internationally." },
-              { value: 4, label: "Nationally Recognized", description: "Sustained record of original, influential exhibitions with national reach. Also qualifies for High Priority tier." },
-              { value: 3, label: "Strong Regional", description: "Original and respected exhibitions with regional influence." },
-              { value: 2, label: "Competent", description: "Professionally executed but largely derivative or touring exhibitions." },
-              { value: 1, label: "Minimal", description: "Limited scope or intellectual contribution." },
-              { value: 0, label: "None", description: "No meaningful exhibition programming or curatorial presence." },
-            ]}
-          />
-
-          <ScoreRubric
-            title="Collection-Based Strength"
-            scale="0-5"
-            description="Measures the depth, authority, and scholarly importance of permanent holdings across ALL art categories. Art-first evaluation; does not evaluate popularity, attendance, branding, or reputation."
-            rubric={[
-              { value: 5, label: "Canon-Defining", description: "Field-defining at national/international level. Encyclopedic breadth or unquestioned domain authority. Reference institution. ★ Must-See qualifier." },
-              { value: 4, label: "Major Scholarly", description: "Deep, high-quality collection with national significance. Important works and artists, supports sustained research." },
-              { value: 3, label: "Strong Regional", description: "Coherent, well-curated collection with strength within a region, medium, movement, or theme." },
-              { value: 2, label: "Modest/Supporting", description: "Contextual or educational value; lacks depth, rarity, or sustained impact." },
-              { value: 1, label: "Limited", description: "Small or inconsistent permanent collection with minimal scholarly relevance." },
-              { value: 0, label: "None", description: "No meaningful permanent collection (exhibition-only spaces, archives without objects)." },
-            ]}
-          />
-        </div>
-      </div>
-
-      {/* Reputation & Collection Level */}
-      <div className="rounded-lg border border-line bg-panel p-6 shadow-sm">
-        <h2 className="mb-6 text-2xl font-bold text-ink">Institutional Classification Fields</h2>
-        <p className="mb-4 text-muted text-sm">
-          These fields use structural evidence only. Media praise, awards, visitor numbers, and building size are
-          explicitly excluded from classification evidence.
-        </p>
-
-        <div className="grid md:grid-cols-2 gap-6">
-          <div>
-            <h3 className="font-bold text-ink mb-3">Reputation Level</h3>
-            <p className="text-sm text-muted mb-3">
-              Structural scope of institutional recognition and role — not collection strength, interpretive quality,
-              or media visibility. Defaults to Local.
-            </p>
-            <div className="space-y-2 text-sm">
-              {[
-                { level: "International", penalty: "+0", desc: "Sustained cross-border institutional role; originating exhibitions with ongoing international circulation." },
-                { level: "National", penalty: "+0", desc: "National governance, funding, or sustained multi-state exhibition/research reach." },
-                { level: "Regional", penalty: "+2", desc: "Functions as a recognized anchor across a broader region (multi-metro or multi-state)." },
-                { level: "Supra-Local", penalty: "+3", desc: "Meaningfully outward-facing beyond one city, but not a recognized regional anchor." },
-                { level: "Local", penalty: "+4", desc: "Recognition confined primarily to the immediate city or locality. Default." },
-              ].map(({ level, penalty, desc }) => (
-                <div key={level} className="flex gap-3 rounded-lg bg-page p-3 border border-line">
-                  <div className="flex-shrink-0 w-32 font-semibold text-ink">{level} <span className="text-warning font-mono text-xs">{penalty}</span></div>
-                  <div className="text-muted">{desc}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <h3 className="font-bold text-ink mb-3">Collection Level</h3>
-            <p className="text-sm text-muted mb-3">
-              Scale and structural role of permanent holdings. Requires explicit, documentable evidence.
-              Defaults to Small.
-            </p>
-            <div className="space-y-2 text-sm">
-              {[
-                { level: "Flagship", penalty: "+0", desc: "Field-shaping depth or breadth; active scholarly reference; substantial primary evidence whose loss would materially reduce the field's research base." },
-                { level: "Strong", penalty: "+0", desc: "Clearly documented central institutional asset; coherent scope; used in sustained curatorial or research contexts." },
-                { level: "Moderate", penalty: "+2", desc: "Documented, identifiable discrete collection with some internal structure; supports interpretation in a recurring way." },
-                { level: "Small", penalty: "+4", desc: "Minimal, fragmented, or incidental holdings; exhibition-driven or insufficient evidence for Moderate. Default." },
-              ].map(({ level, penalty, desc }) => (
-                <div key={level} className="flex gap-3 rounded-lg bg-page p-3 border border-line">
-                  <div className="flex-shrink-0 w-24 font-semibold text-ink">{level} <span className="text-warning font-mono text-xs">{penalty}</span></div>
-                  <div className="text-muted">{desc}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+        <Rubrics />
       </div>
 
       {/* Priority Score Formula */}
@@ -415,44 +277,6 @@ export default function ScoringMethodologyPage() {
           Dual-Strength bonus threshold lowered to ≥3; new Priority Score formula with Effective PAS; Outcome Tier system;
           Kunsthalle Museum and Community Art Center institution types added.
         </div>
-      </div>
-    </div>
-  )
-}
-
-interface ScoreRubricProps {
-  title: string
-  scale: string
-  description: string
-  rubric: Array<{
-    value: number
-    label: string
-    description: string
-  }>
-}
-
-function ScoreRubric({ title, scale, description, rubric }: ScoreRubricProps) {
-  return (
-    <div className="rounded-lg border border-line bg-page p-5">
-      <div className="mb-3">
-        <div className="flex items-center justify-between">
-          <h3 className="text-lg font-bold text-ink">{title}</h3>
-          <span className="rounded-full bg-tint px-3 py-1 text-xs font-bold text-brand">Scale: {scale}</span>
-        </div>
-        <p className="mt-2 text-sm text-muted">{description}</p>
-      </div>
-      <div className="space-y-2">
-        {rubric.map((item) => (
-          <div key={item.value} className="flex gap-3 rounded-lg bg-panel p-3 border border-line">
-            <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-brand text-sm font-bold text-white">
-              {item.value}
-            </div>
-            <div className="flex-1">
-              <div className="font-semibold text-ink">{item.label}</div>
-              <div className="text-sm text-muted">{item.description}</div>
-            </div>
-          </div>
-        ))}
       </div>
     </div>
   )

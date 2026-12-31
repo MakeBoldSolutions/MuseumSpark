@@ -4,21 +4,26 @@
 A user scores museums in a CSV file and sends it to the owner. This script checks the file, shows what would change, and
 saves it only with --save. For each score the owner comes first, then users, then a language model.
 
-Saved files are in scripts/sources/user-scores/, one for each user. They are public, so a user is only "user-1", "user-2" and
+Each score has a rubric with its rules (data/rubrics/). A file can be about one rubric or about all of them. Loading it replaces what the
+same user gave on the rubrics in the file, and nothing else.
+
+Saved files are in scripts/sources/user-scores/, one for each user and rubric. They are public, so a user is only "user-1", "user-2" and
 so on. The files are the source: the museum records follow from them, so taking a file or a row away brings the earlier
 score back. When users give different scores for the same thing, none of them counts until the owner chooses.
 
 Usage:
     # Make the file to send to a user, with the instructions. Only art museums that the owner did not score, unless --all
+    python scripts/phases/phase1_95_user_scores.py template --rubric hat_strength --out reports/for-users
     python scripts/phases/phase1_95_user_scores.py template --out reports/for-users
     python scripts/phases/phase1_95_user_scores.py template --out reports/for-users --state CA --all
 
-    # Check a file from a user, then save it. A later file replaces everything from that user
+    # Check a file from a user, then save it. A later file replaces everything from that user on the same rubrics
     python scripts/phases/phase1_95_user_scores.py load path/to/file.csv --user user-1
     python scripts/phases/phase1_95_user_scores.py load path/to/file.csv --user user-1 --save
 
-    # Take back everything from a user, or one museum
+    # Take back everything from a user, or one rubric, or one museum
     python scripts/phases/phase1_95_user_scores.py remove user-1 --save
+    python scripts/phases/phase1_95_user_scores.py remove user-1 --rubric hat_strength --save
     python scripts/phases/phase1_95_user_scores.py remove user-1 --museum usa-ca-example --save
 
     # Users disagree: choose whose score counts
@@ -46,8 +51,9 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from scripts.phases.phase2_scoring_impl import LEVELS, SCORING_SYSTEM_PROMPT  # noqa: E402
+from scripts.phases.phase2_scoring_impl import LEVELS  # noqa: E402
 from scripts.phases.phase3_priority import now_utc_iso, owner_score, rescore, score_of  # noqa: E402
+from scripts.phases.rubrics import as_text, load_rubrics  # noqa: E402
 
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 SAVED_DIR = PROJECT_ROOT / "scripts" / "sources" / "user-scores"
@@ -58,7 +64,7 @@ SCORES = (*NUMBERS, *LEVELS)
 ABOUT = ("museum_id", "museum_name", "city", "state")
 WHY = {"reason": 500, "source": 300}   # The most characters
 COLUMNS = (*ABOUT, *SCORES, *WHY)
-SAVED_COLUMNS = ("museum_id", "museum_name", *SCORES, *WHY, "saved_on")
+NEEDED = ("museum_id", "museum_name", *WHY)
 CHOICE_COLUMNS = ("museum_id", "score", "user")
 
 LARGEST_FILE = 2_000_000
@@ -68,23 +74,24 @@ EMAIL = re.compile(r"[^\s@]+@[^\s@]+\.[^\s@]+")
 
 INTRODUCTION = """HOW TO SCORE MUSEUMS
 
-Fill in museum-scores.csv, for as many museums as you know well. Leave the other rows as they are.
+Fill in {file}, for as many museums as you know well. Leave the other rows as they are.
 
 - Leave a score empty when you do not know. Empty means "no opinion". A 0 means that the museum has none of it.
 - Do not change museum_id or museum_name. They show which museum you mean.
 - For each museum that you score, write a reason, and the source: how you know. "Visited in May 2026" is a good source.
 - Everything in the file becomes public, but not your name. Leave out names, email addresses and anything else that is private.
 - A museum gets its first priority score when it has at least one of the three art strengths, a reputation level and a
-  collection level.
+  collection level. They can come from different people and at different times.
 - In Excel, save the file as "CSV UTF-8".
 
 WHAT EACH SCORE MEANS
+
 """
 
 
 @dataclass
 class Row:
-    """What one user says about one museum."""
+    """What one user says about one museum. In a saved file it is about one rubric."""
     museum_id: str
     scores: dict[str, Any]
     reason: str
@@ -97,6 +104,8 @@ class Checked:
     """The rows of a file, and what is wrong with it."""
     rows: list[Row] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
+    rubrics: tuple[str, ...] = ()
+    """The rubrics that have a column."""
 
 
 @dataclass
@@ -168,12 +177,14 @@ def check_file(content: bytes, museums: dict[str, dict]) -> Checked:
         return checked
 
     header = table[0] if table else []
-    missing = [name for name in COLUMNS if name not in header]
+    needed = [name for name in NEEDED if name not in header]
+    checked.rubrics = tuple(name for name in SCORES if name in header)
     # "saved_on" is in the saved files, so a user can also correct one of those
-    needed = [name for name in missing if name not in ("city", "state")]
     unknown = [name for name in header if name and name not in (*COLUMNS, "saved_on")]
     if needed:
         checked.errors.append(f"Missing columns: {', '.join(needed)}")
+    if not checked.rubrics:
+        checked.errors.append(f"There is no column with scores. Its name must be one of {', '.join(SCORES)}")
     if unknown:
         checked.errors.append(f"Unknown columns: {', '.join(unknown)}")
     if twice := sorted({name for name in header if name and header.count(name) > 1}):
@@ -220,22 +231,23 @@ def check_file(content: bytes, museums: dict[str, dict]) -> Checked:
 # --- The saved files ---
 
 def read_saved(museums: dict[str, dict], directory: Path = SAVED_DIR) -> tuple[dict[str, list[Row]], list[str]]:
-    """What every user gave. A file changed by hand is checked like a new one."""
+    """What every user gave, with one score in each row. A file changed by hand is checked like a new one."""
     users, errors = {}, []
-    for path in sorted(directory.glob("*.csv"), key=lambda path: (len(path.stem), path.stem)):
-        if path.name == CHOICES:
-            continue
-        if not USER.fullmatch(path.stem):
-            errors.append(f"{path.name}: the name must be user-1.csv, user-2.csv and so on")
+    for path in sorted((path for path in directory.rglob("*.csv") if path != directory / CHOICES), key=lambda path: (len(path.parent.name), path.parent.name, path.name)):
+        user, name = path.parent.name, path.relative_to(directory).as_posix()
+        if path.parent.parent != directory or not USER.fullmatch(user) or path.stem not in SCORES:
+            errors.append(f"{name}: the name must be a user and a rubric, such as user-1/hat_strength.csv")
             continue
         checked = check_file(path.read_bytes(), museums)
+        if checked.rubrics != (path.stem,):
+            checked.errors.append(f"it must have scores for {path.stem} only")
         for row in checked.rows:
             try:
                 date.fromisoformat(row.saved_on)
             except ValueError:
                 checked.errors.append(f'{row.museum_id}: saved_on is "{row.saved_on}", and it must be a date such as 2027-01-31')
-        users[path.stem] = checked.rows
-        errors += [f"{path.name}: {error}" for error in checked.errors]
+        users.setdefault(user, []).extend(checked.rows)
+        errors += [f"{name}: {error}" for error in checked.errors]
     return users, errors
 
 
@@ -262,24 +274,32 @@ def write_csv(path: Path, columns: tuple[str, ...], rows: list[dict], *, for_exc
 
 def write_saved(users: dict[str, list[Row]], choices: dict[tuple[str, str], str], museums: dict[str, dict], directory: Path = SAVED_DIR) -> None:
     for user, rows in users.items():
-        if not rows:
-            (directory / f"{user}.csv").unlink(missing_ok=True)
-            continue
-        write_csv(directory / f"{user}.csv", SAVED_COLUMNS, [
-            {"museum_id": row.museum_id, "museum_name": museums[row.museum_id]["museum_name"], **row.scores,
-             "reason": row.reason, "source": row.source, "saved_on": row.saved_on}
-            for row in sorted(rows, key=lambda row: row.museum_id)])
+        folder = directory / user
+        for rubric in SCORES:
+            about = sorted((row for row in rows if rubric in row.scores), key=lambda row: row.museum_id)
+            if not about:
+                (folder / f"{rubric}.csv").unlink(missing_ok=True)
+                continue
+            write_csv(folder / f"{rubric}.csv", ("museum_id", "museum_name", rubric, *WHY, "saved_on"), [
+                {"museum_id": row.museum_id, "museum_name": museums[row.museum_id]["museum_name"], rubric: row.scores[rubric],
+                 "reason": row.reason, "source": row.source, "saved_on": row.saved_on} for row in about])
+        if folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
     if choices:
         write_csv(directory / CHOICES, CHOICE_COLUMNS, [dict(zip(CHOICE_COLUMNS, (*key, user))) for key, user in sorted(choices.items())])
     else:
         (directory / CHOICES).unlink(missing_ok=True)
 
 
+def one_score_each(rows: list[Row]) -> list[Row]:
+    return [Row(row.museum_id, {name: value}, row.reason, row.source, row.saved_on) for row in rows for name, value in row.scores.items()]
+
+
 def with_dates(rows: list[Row], earlier: list[Row], today: str) -> list[Row]:
-    """A row that did not change keeps its date."""
-    known = {row.museum_id: row for row in earlier}
+    """A row that did not change keeps its date. Each row has one score."""
+    known = {(row.museum_id, *row.scores): row for row in earlier}
     for row in rows:
-        old = known.get(row.museum_id)
+        old = known.get((row.museum_id, *row.scores))
         same = old and (old.scores, old.reason, old.source) == (row.scores, row.reason, row.source)
         row.saved_on = old.saved_on if same else today
     return rows
@@ -291,9 +311,15 @@ def combine(users: dict[str, list[Row]], choices: dict[tuple[str, str], str]) ->
     """The two fields of each museum, and where users disagree."""
     given: dict[str, list[dict]] = {}
     for user, rows in users.items():
-        for row in rows:
-            scores = {name: row.scores[name] for name in SCORES if name in row.scores}
-            given.setdefault(row.museum_id, []).append({"by": user, "on": row.saved_on, "reason": row.reason, "source": row.source, "scores": scores})
+        for row in sorted(rows, key=lambda row: [SCORES.index(name) for name in row.scores]):
+            about = {"by": user, "on": row.saved_on, "reason": row.reason, "source": row.source}
+            entries = given.setdefault(row.museum_id, [])
+            # Scores with the same reason and source are shown together
+            same = next((entry for entry in entries if {name: entry[name] for name in about} == about), None)
+            if same:
+                same["scores"].update(row.scores)
+            else:
+                entries.append({**about, "scores": dict(row.scores)})
     fields, conflicts = {}, []
     for museum_id, entries in given.items():
         counts = {}
@@ -423,28 +449,32 @@ def rebuild() -> int:
     return 0
 
 
-def instructions() -> str:
-    """The instructions for a user: the same definitions that a language model gets, without the score that no formula uses."""
-    definitions = SCORING_SYSTEM_PROMPT[SCORING_SYSTEM_PROMPT.index("=== impressionist_strength"):SCORING_SYSTEM_PROMPT.index("RESPONSE FORMAT:")]
-    parts = [part for part in re.split(r"(?m)^(?==== )", definitions) if part and not part.startswith("=== collection_based_strength")]
-    return INTRODUCTION + "\n" + "".join(parts).rstrip() + "\n"
+def instructions(file: str, rubrics: tuple[str, ...], museums: dict[str, dict]) -> str:
+    """The instructions for a user: the same rules that a language model gets, with a museum as an example for each step."""
+    parts = [INTRODUCTION.format(file=file)]
+    for rubric in (rubric for name, rubric in load_rubrics().items() if name in rubrics):
+        examples = [f"{step['value']} — {museums[step['example']]['museum_name']}, {museums[step['example']]['city']}" for step in rubric["steps"] if step.get("example") in museums]
+        parts.append(as_text(rubric) + "\n" + "\n".join(("Examples, scored by the owner of the site:", *examples)) + "\n\n")
+    return "".join(parts).rstrip() + "\n"
 
 
-def make_template(museums: dict[str, dict], out: Path, state: Optional[str], everything: bool, states: dict[Path, dict]) -> int:
+def make_template(museums: dict[str, dict], out: Path, state: Optional[str], everything: bool, states: dict[Path, dict], rubric: Optional[str] = None) -> int:
+    rubrics = (rubric,) if rubric else SCORES
     chosen = [museum for path, data in states.items() if not state or path.stem.upper() == state.upper() for museum in data["museums"]
               if is_art(museum) and museum.get("status") != "closed"
-              and (everything or any(owner_score(museum, name) is None for name in SCORES))]
+              and (everything or any(owner_score(museum, name) is None for name in rubrics))]
     if not chosen:
         print("[ERROR] No museums for this template")
         return 1
-    if existing := [name for name in ("museum-scores.csv", "how-to-score.txt") if (out / name).exists()]:
+    table, text = (f"{rubric}.csv", f"how-to-score-{rubric}.txt") if rubric else ("museum-scores.csv", "how-to-score.txt")
+    if existing := [name for name in (table, text) if (out / name).exists()]:
         print(f"[ERROR] {out} already has {' and '.join(existing)}. Choose another folder, because a file can have someone's scores")
         return 1
     chosen.sort(key=lambda museum: (museum["state_province"], museum.get("city") or "", museum["museum_name"]))
-    write_csv(out / "museum-scores.csv", COLUMNS, [
+    write_csv(out / table, (*ABOUT, *rubrics, *WHY), [
         {"museum_id": m["museum_id"], "museum_name": m["museum_name"], "city": m.get("city"), "state": m["state_province"]} for m in chosen], for_excel=True)
-    (out / "how-to-score.txt").write_text(instructions(), encoding="utf-8-sig")
-    print(f"[OK] {len(chosen)} museums in {out / 'museum-scores.csv'}, and the instructions in {out / 'how-to-score.txt'}")
+    (out / text).write_text(instructions(table, rubrics, museums), encoding="utf-8-sig")
+    print(f"[OK] {len(chosen)} museums in {out / table}, and the instructions in {out / text}")
     return 0
 
 
@@ -459,6 +489,7 @@ def main(arguments: Optional[list[str]] = None) -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     template = commands.add_parser("template", help="make the file and the instructions for a user")
     template.add_argument("--out", type=Path, required=True, help="a folder")
+    template.add_argument("--rubric", choices=SCORES, help="only this score. Without it, all of them")
     template.add_argument("--state", help="only this state, such as CA")
     template.add_argument("--all", action="store_true", help="also museums that the owner scored")
     load = commands.add_parser("load", help="check a file from a user, and save it with --save")
@@ -467,6 +498,7 @@ def main(arguments: Optional[list[str]] = None) -> int:
     remove = commands.add_parser("remove", help="take back what a user gave")
     remove.add_argument("user", type=user_label)
     remove.add_argument("--museum", help="only this museum ID")
+    remove.add_argument("--rubric", choices=SCORES, help="only this score")
     choose = commands.add_parser("choose", help="choose whose score counts when users disagree")
     choose.add_argument("museum")
     choose.add_argument("score", choices=SCORES)
@@ -479,7 +511,7 @@ def main(arguments: Optional[list[str]] = None) -> int:
     states = load_states()
     museums = {museum["museum_id"]: museum for data in states.values() for museum in data["museums"]}
     if args.command == "template":
-        return make_template(museums, args.out, args.state, args.all, states)
+        return make_template(museums, args.out, args.state, args.all, states, args.rubric)
 
     users, errors = read_saved(museums)
     choices, wrong = read_choices()
@@ -491,14 +523,17 @@ def main(arguments: Optional[list[str]] = None) -> int:
             checked = check_file(args.file.read_bytes(), museums)
             errors += checked.errors
             print(f"{len(checked.rows)} museums with scores, {len(checked.errors)} errors")
-            # A new file from this user replaces the old one, also when the old one has errors
-            errors = [error for error in errors if not error.startswith(f"{args.user}.csv: ")]
-            users[args.user] = with_dates(checked.rows, users.get(args.user, []), date.today().isoformat())
+            # A new file replaces the old ones of this user on the same rubrics, also when these have errors
+            errors = [error for error in errors if not error.startswith(tuple(f"{args.user}/{name}.csv: " for name in checked.rubrics))]
+            earlier = users.get(args.user, [])
+            stay = [row for row in earlier if not row.scores.keys() & set(checked.rubrics)]
+            print(f"It replaces what {args.user} gave on: {', '.join(checked.rubrics)}" + (f". {len(stay)} scores on other rubrics stay" if stay else ""))
+            users[args.user] = stay + with_dates(one_score_each(checked.rows), earlier, date.today().isoformat())
     elif args.command == "remove":
         rows = users.get(args.user, [])
-        users[args.user] = [row for row in rows if args.museum and row.museum_id != args.museum]
+        users[args.user] = [row for row in rows if (args.museum and row.museum_id != args.museum) or (args.rubric and args.rubric not in row.scores)]
         if len(users[args.user]) == len(rows):
-            errors.append(f"{args.user} gave no scores{f' for {args.museum}' if args.museum else ''}")
+            errors.append(f"{args.user} gave no scores{f' for {args.museum}' if args.museum else ''}{f' on {args.rubric}' if args.rubric else ''}")
     elif args.command == "choose":
         _, conflicts = combine(users, choices)
         conflict = next((c for c in conflicts if (c.museum_id, c.score) == (args.museum, args.score)), None)

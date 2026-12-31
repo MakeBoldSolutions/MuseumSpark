@@ -59,3 +59,6 @@ export function strengthOf(museum: Partial<Museum>, name: 'impressionist_strengt
   if (proven == null || score?.by === 'owner' || score?.by === 'user' || (score && score.value >= proven)) return score
   return { value: proven, by: 'paintings' }
 }
+
+/** Where a page can link to for the rules of one score. */
+export const rubricPath = (id: string) => `/roadmap/scoring#${id}`

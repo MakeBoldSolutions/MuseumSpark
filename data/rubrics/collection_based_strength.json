@@ -1,0 +1,43 @@
+{
+  "id": "collection_based_strength",
+  "order": 6,
+  "name": "Strength of the whole collection",
+  "version": "2026-12-31",
+  "in_priority_score": false,
+  "users_score_it": false,
+  "about": [
+    "Measures depth, authority, and scholarly importance of permanent holdings across ALL relevant art categories. Art-first; does not evaluate popularity, attendance, branding, or reputation. Scores based on strongest applicable category or combination."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Canon-Defining",
+      "text": "Field-defining at national/international level. Canonical works, reference institution. Either encyclopedic breadth or unquestioned authority within a specific domain."
+    },
+    {
+      "value": 4,
+      "name": "Major Scholarly",
+      "text": "Deep, high-quality collection with national significance. Supports sustained research."
+    },
+    {
+      "value": 3,
+      "name": "Strong Regional",
+      "text": "Coherent, well-curated collection with recognized strength within a region or theme."
+    },
+    {
+      "value": 2,
+      "name": "Modest/Supporting",
+      "text": "Contextual or educational value; lacks depth, rarity, or sustained curatorial impact."
+    },
+    {
+      "value": 1,
+      "name": "Limited",
+      "text": "Small or inconsistent permanent collection with minimal scholarly relevance."
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "No meaningful permanent collection (exhibition-only, archives without objects)."
+    }
+  ]
+}

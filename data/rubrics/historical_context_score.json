@@ -1,0 +1,49 @@
+{
+  "id": "historical_context_score",
+  "order": 4,
+  "name": "Historical context",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Measures the quality and depth of historical interpretation — how clearly, rigorously, and insightfully the museum constructs historical understanding. Evaluates interpretive strength, NOT collection size, reputation, or attendance. Applies to art, science, cultural, or social history."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Canon-Defining Interpretation",
+      "text": "Field-shaping; defines or reshapes understanding of a major historical subject. Interpretation is multi-layered, analytical, and grounded in exceptionally strong primary material. NOTE: A score of 5 may qualify a museum for Must-See status.",
+      "example": "usa-ar-bentonville-crystal-bridges-museum-of-contemporary-american-art"
+    },
+    {
+      "value": 4,
+      "name": "Deep, Integrated Interpretation",
+      "text": "Substantial depth and coherence; integrates multiple layers of context; goes beyond explanation into analysis and synthesis.",
+      "example": "usa-ct-unknown-yale-center-for-british-art"
+    },
+    {
+      "value": 3,
+      "name": "Intentional Historical Framing",
+      "text": "Clear intent and solid explanatory structure; explains what happened and why it matters; limited in depth or layering.",
+      "example": "usa-ga-atlanta-high-museum-of-art"
+    },
+    {
+      "value": 2,
+      "name": "Descriptive/Place-Based",
+      "text": "Primarily descriptive or documentary; focuses on facts, chronology, or preservation; primarily local relevance.",
+      "example": "usa-fl-jacksonville-cummer-museum-of-art-and-gardens"
+    },
+    {
+      "value": 1,
+      "name": "Minimal",
+      "text": "Limited or incidental historical content; does not meaningfully construct a narrative.",
+      "example": "usa-fl-unknown-sarasota-museum-of-art"
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "Institution is not historically oriented; history is absent or incidental.",
+      "example": "usa-ga-unknown-atlanta-contemporary-art-center"
+    }
+  ]
+}

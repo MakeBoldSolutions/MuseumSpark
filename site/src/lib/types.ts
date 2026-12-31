@@ -265,6 +265,18 @@ export type StateFile = {
   museums: Museum[];
 };
 
+/** The rules for one score. Its ID is the name of the field. */
+export type Rubric = {
+  id: string;
+  name: string;
+  full_name?: string;
+  version: string;
+  in_priority_score: boolean;
+  about: string[];
+  /** The highest first. A level is its own name. */
+  steps: { value: number | string; name?: string; text: string; example?: { id: string; name: string; city: string } }[];
+};
+
 /** How many museums have something. Made by scripts/sync-data.mjs. */
 export type Coverage = Record<"museums" | "website" | "position" | "membership" | "description" | "hours" | "art_museums" | "art_scored", number>;
 /** data/index/coverage.json */

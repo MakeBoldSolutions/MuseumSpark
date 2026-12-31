@@ -7,6 +7,7 @@ folders starting with `m_`, backups, and the raw lists of the membership program
 |---|---|---|
 | `states/{XX}.json` | Museum records, one file per state or region. The source of truth | Yes |
 | `schema/museum.schema.json` | What a valid record is: fields, types and allowed values | Only with a schema change |
+| `rubrics/*.json` | The rules for each score, one file for each. See [scores from users](../.knowledge/operations/user-scores.md) | Yes, with a test of the prompt |
 | `index/walker-reciprocal.csv` | The Walker Art Reciprocal roster that seeds the dataset | Yes |
 | `index/*.json` | Lists and reports built from the state files | No, rebuild them |
 | `index/added-museums.csv` | Museums that are not on the Walker roster | Yes |

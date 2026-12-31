@@ -1,0 +1,52 @@
+{
+  "id": "modern_contemporary_strength",
+  "order": 2,
+  "name": "Modern and contemporary art",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Measures depth, authority, and scholarly importance of permanent Modern and Contemporary art holdings.",
+    "Scope: Late Modern (roughly 1920s–1960s: Surrealism, Abstract Expressionism) and Contemporary (roughly 1970s–present).",
+    "What counts: Works within modern/contemporary artistic framework; permanent holdings by recognized artists or movements.",
+    "What does NOT count: Exhibition programming alone; rotating shows without permanent holdings."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Canon-Defining",
+      "text": "Field-defining at national/international level.",
+      "example": "usa-ca-san-francisco-sfmoma"
+    },
+    {
+      "value": 4,
+      "name": "Major Scholarly",
+      "text": "Deep high-quality holdings with national significance.",
+      "example": "usa-fl-miami-p-rez-art-museum"
+    },
+    {
+      "value": 3,
+      "name": "Strong Regional",
+      "text": "Coherent, well-curated holdings with recognized regional strength.",
+      "example": "usa-ks-unknown-wichita-art-museum"
+    },
+    {
+      "value": 2,
+      "name": "Modest/Supporting",
+      "text": "Contextual value; lacks depth or sustained impact.",
+      "example": "usa-de-unknown-delaware-art-museum"
+    },
+    {
+      "value": 1,
+      "name": "Limited",
+      "text": "Small or inconsistent holdings with minimal relevance.",
+      "example": "usa-ia-unknown-dubuque-museum-of-art"
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "No meaningful Modern/Contemporary holdings.",
+      "example": "usa-co-unknown-aspen-art-museum"
+    }
+  ]
+}

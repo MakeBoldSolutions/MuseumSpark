@@ -1,0 +1,33 @@
+{
+  "id": "collection_level",
+  "order": 8,
+  "name": "Collection level",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Scale and structural role of a museum's permanent holdings. Requires explicit, documentable evidence. Do not infer from exhibition volume, media, visitor numbers, building size, or awards."
+  ],
+  "steps": [
+    {
+      "value": "Flagship",
+      "text": "field-shaping depth or breadth; active scholarly reference; substantial primary evidence whose loss would materially reduce the field's accessible research base. ALL three conditions must be met.",
+      "example": "usa-ct-unknown-yale-university-art-gallery"
+    },
+    {
+      "value": "Strong",
+      "text": "clearly documented permanent holdings forming a central institutional asset; coherent scope; used in sustained curatorial, interpretive, or research contexts. ALL conditions must be met.",
+      "example": "usa-az-unknown-phoenix-art-museum"
+    },
+    {
+      "value": "Moderate",
+      "text": "documented, identifiable discrete collection; some internal structure or focus; supports interpretation or exhibitions in a sustained and recurring way. ALL conditions must be met.",
+      "example": "usa-fl-unknown-tampa-museum-of-art"
+    },
+    {
+      "value": "Small",
+      "text": "default/floor: minimal, fragmented, weakly documented, or incidental holdings; exhibition-driven institution; or insufficient evidence to qualify for Moderate or higher.",
+      "example": "usa-ct-ridgefield-aldrich-contemporary-art-museum"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ import AddToTrip from '../trips/AddToTrip'
 import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
-import { levelOf, scoreOf, strengthOf, type Score, type Source } from '../lib/scoreSources'
+import { levelOf, rubricPath, scoreOf, strengthOf, type Score, type Source } from '../lib/scoreSources'
 import type { Museum } from '../lib/types'
 import { ART_INSTITUTE } from '../artic/api'
 
@@ -106,14 +106,19 @@ function RatingBar({ label, value }: { label: string; value: number | null | und
   )
 }
 
+/** The name of a score, with a link to its rules. */
+function ScoreName({ id, label }: { id: string; label: string }) {
+  return <Link to={rubricPath(id)} title={`How ${label} is scored`} className="font-medium text-ink underline decoration-line underline-offset-4 hover:text-brand">{label}</Link>
+}
+
 /** A score with the words for its level, and who gave it. */
-function ScoreBar({ label, score, words = STRENGTH_MAP }: { label: string; score: Score<number> | null; words?: Record<number, string> }) {
+function ScoreBar({ id, label, score, words = STRENGTH_MAP }: { id: string; label: string; score: Score<number> | null; words?: Record<number, string> }) {
   if (!score) return null
   const { value, by } = score
   return (
     <div className="mb-4">
       <div className="mb-1 flex justify-between gap-3 text-sm">
-        <span className="font-medium text-ink">{label}</span>
+        <ScoreName id={id} label={label} />
         <span className="text-right text-muted">{words[value]} <span className="whitespace-nowrap">({value} of 5)</span></span>
       </div>
       <div className="h-2 w-full overflow-hidden rounded-full bg-soft">
@@ -124,12 +129,12 @@ function ScoreBar({ label, score, words = STRENGTH_MAP }: { label: string; score
   )
 }
 
-function ScoreLevel({ label, score }: { label: string; score: Score<string> | null }) {
+function ScoreLevel({ id, label, score }: { id: string; label: string; score: Score<string> | null }) {
   if (!score) return null
   return (
     <div className="mb-4">
       <div className="flex justify-between gap-3 text-sm">
-        <span className="font-medium text-ink">{label}</span>
+        <ScoreName id={id} label={label} />
         <span className="text-right text-muted">{score.value}</span>
       </div>
       <p className="mt-1 text-xs text-muted">{SOURCES[score.by]}</p>
@@ -384,18 +389,18 @@ export default function MuseumDetailPage() {
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
                    <h3 className="mb-3 text-sm font-semibold text-ink">Collection Strengths (0-5)</h3>
-                   <ScoreBar label="Impressionist" score={strengthOf(museum, 'impressionist_strength')} />
-                   <ScoreBar label="Modern & Contemporary" score={strengthOf(museum, 'modern_contemporary_strength')} />
-                   <ScoreBar label="Historical Art" score={strengthOf(museum, 'hat_strength')} />
-                   <ScoreBar label="Collection-Based Strength" score={museum.collection_based_strength == null ? null : { value: museum.collection_based_strength, by: 'ai' }} />
-                   <ScoreLevel label="Collection Level" score={collection} />
+                   <ScoreBar id="impressionist_strength" label="Impressionist" score={strengthOf(museum, 'impressionist_strength')} />
+                   <ScoreBar id="modern_contemporary_strength" label="Modern & Contemporary" score={strengthOf(museum, 'modern_contemporary_strength')} />
+                   <ScoreBar id="hat_strength" label="Historical Art" score={strengthOf(museum, 'hat_strength')} />
+                   <ScoreBar id="collection_based_strength" label="Collection-Based Strength" score={museum.collection_based_strength == null ? null : { value: museum.collection_based_strength, by: 'ai' }} />
+                   <ScoreLevel id="collection_level" label="Collection Level" score={collection} />
                    {museum.art_from_paintings && <p className="text-xs text-muted">Known paintings can raise a score by AI. We do not know of every painting.</p>}
                 </div>
                 <div>
                   <h3 className="mb-3 text-sm font-semibold text-ink">Context & Authority</h3>
-                  <ScoreBar label="Historical Context" score={scoreOf(museum, 'historical_context_score')} words={CONTEXT_MAP} />
-                  <ScoreBar label="Exhibitions & Curatorial (ECA)" score={exhibitions} words={ECA_MAP} />
-                  <ScoreLevel label="Reputation" score={reputation} />
+                  <ScoreBar id="historical_context_score" label="Historical Context" score={scoreOf(museum, 'historical_context_score')} words={CONTEXT_MAP} />
+                  <ScoreBar id="eca_score" label="Exhibitions & Curatorial (ECA)" score={exhibitions} words={ECA_MAP} />
+                  <ScoreLevel id="reputation_level" label="Reputation" score={reputation} />
                   
                   {museum.primary_art && (
                     <div className="mt-4">
