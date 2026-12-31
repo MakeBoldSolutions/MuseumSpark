@@ -4,6 +4,7 @@
 
 ### Added
 
+- Choosing museums for a trip starts with the best art near each city, and each museum says why. A ranking saved in "My ranking" gives the order instead, and "Nearest first" is still there. From a museum in the trip you can see what is close to it. For each day the site can suggest a shorter order, in straight lines, which you accept or refuse.
 - A small AI model on the owner's computer suggests scores for art museums without one. `scripts/phases/phase1_96_score_suggestions.py` asks it, makes a list, and saves what the owner accepts. An accepted score counts after every other one, and can be taken back.
 - Users can score museums in a CSV file. `scripts/phases/phase1_95_user_scores.py` makes the file, checks it and shows what would change before it saves. For each score the owner counts first, then users, then AI. When users disagree the owner chooses, and scores can be taken back.
 - Museum pages say who gave each score: the owner, a user, AI, or the paintings we know of. They show the owner's score when there is one, where they showed the one by AI, and also scores of 0.

@@ -75,8 +75,15 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
   it is chosen. A museum's "Add to trip" starts a trip or names the trip it goes to; the site never picks one of several by itself.
 - `/trips/shared#…` opens a copy of a trip. The trip is after the `#`, which browsers do not send. The link leaves out membership
   cards, and has the towns and the note only when the sender includes them, each with its own choice.
-- **Trip pages must load only files that are the same for every trip.** A file for each museum would tell the web server which
+- **Trip pages must load only files that are the same for every trip.** A saved ranking with painters also loads their files, as `/rank` does. A file for each museum would tell the web server which
   museums are in it. That is why `museum-list.json` has the link to opening hours. A test checks this.
+- Step 2 puts museums in order with `rank()` in `site/src/lib/ranking.ts`: with the visitor's saved ranking (`site/src/ranking/savedRanking.ts`), or
+  with the fixed weights `BEST_ART`. **The priority score does not decide this order**, because most museums do not have one; near New York the
+  Metropolitan would be missing. The weights use only signals from `ranking.json`, so a new signal needs no change in the trip pages.
+  A museum without a strong reason to go is listed after the others and is never hidden (`site/src/trips/choices.ts`).
+- "Museums nearby" at a stop opens step 2 around that museum (`?step=museums&near=<museum ID>`).
+- `site/src/trips/order.ts` finds the shortest order for the museums of a day, in straight lines, for at most 12. **The site only suggests**: a trip
+  changes when the visitor accepts.
 - A stop keeps the museum's ID and its name when it was added. When the site no longer has the museum, the stop stays and says so.
 - Notes belong to a museum, in five fixed categories (`site/src/trips/notes.ts`), and every trip with the museum shows them. They have
   their own place in the browser's storage, with the to-dos that are done for each trip. Trips do not hold them, so a link cannot

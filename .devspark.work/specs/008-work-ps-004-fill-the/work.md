@@ -1,6 +1,6 @@
 # Fill the trip
 
-**Status**: In Progress
+**Status**: Complete
 
 ## Intended outcome
 
@@ -56,7 +56,7 @@ museums without a priority score, because it also counts known paintings. It tak
 - **"Best first" uses the existing ranking code with fixed weights, not the priority score.** Basis: the table above. By priority score, the
   best-known museums of these cities would be missing or last. The owner can still object, see question 1.
 - **Being near the city counts too.** Without it, Buffalo comes before Toronto's own museum. By calculation, "near" at 2 puts Toronto's
-  first. The build must confirm the weight for all six cities. Basis: the table above.
+  first. Checked with the real data: all six cities start with the expected museum, and a weight of 0 or 1 puts Buffalo first. Basis: the table above.
 - **A saved ranking is read from the browser, where the ranking page keeps it.** There is no second place to set preferences. Basis: ps-004.
 - **Rubrics come later, and this must fit them.** The owner's vision: a rubric is the set of rules for one score, a museum is scored on one rubric
   at a time, and users manage the rubrics. That is work for ps-013. Here it means that the list only uses the signals in
@@ -84,20 +84,25 @@ Architectural constraint: one ranking function and one distance function for the
 
 ## Unresolved blockers
 
-None. Two questions have a default, so the work can start:
+None. The owner started the work without answering the two questions, so the defaults are used:
 
-1. May "Best first" differ from "Our pick" on the ranking page? Default: yes, called "Best art first", with the reasons shown. When more
-   museums have a priority score, the two can become one.
-2. Where do history, science and other museums without art go? Default: below, under "Other museums, nearest first". A visitor who prefers
-   history gets them first with a saved ranking.
+1. "Best art first" may differ from "Our pick" on the ranking page.
+2. Museums without a strong reason to go follow under "Other museums, nearest first". History museums are first for someone who saved such a ranking.
 
 ## Implementation status
 
-Not started.
+Done. Choices made while building:
+
+- A museum is in the first group only when something about it stands out, such as a level of 3 or more for modern art.
+- Near a museum in the trip the limit is 25 miles, and the nearest come first.
+- An order is suggested only when it saves at least 1 mile, for 2 to 12 museums in a day. Up to 6 museums, a test compares it with every possible order.
+
+Checked in Chrome at 360 pixels with the real data: the six cities and Erie, the keyboard for the suggested order, "Museums nearby", and a saved
+ranking. No page was too wide and no error appeared. Not checked: a screen reader, and people who plan a real trip with it.
 
 ## Next useful action
 
-Settle the two questions with `/devspark-clarify`, or start with `/devspark-implement` and the defaults.
+Commit, close ps-004 in the roadmap and merge.
 
 ## Spec disposition
 

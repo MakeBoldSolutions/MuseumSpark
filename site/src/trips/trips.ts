@@ -235,6 +235,13 @@ export function setDay(trip: Trip, id: string, day: number): Trip {
   return moved ? { ...trip, stops: inOrder([...trip.stops.filter((stop) => stop !== moved), { ...moved, day }]) } : trip
 }
 
+/** Puts the stops of one day in the order of `ids`. Others of that day come after them. */
+export function setOrder(trip: Trip, day: number, ids: string[]): Trip {
+  const place = ({ museum_id }: Stop) => (ids.includes(museum_id) ? ids.indexOf(museum_id) : ids.length)
+  const sorted = trip.stops.filter((stop) => stop.day === day).sort((a, b) => place(a) - place(b))
+  return { ...trip, stops: inOrder([...trip.stops.filter((stop) => stop.day !== day), ...sorted]) }
+}
+
 export const setMinutes = (trip: Trip, id: string, minutes: number | null): Trip =>
   ({ ...trip, stops: trip.stops.map((stop) => (stop.museum_id === id ? { ...stop, minutes } : stop)) })
 

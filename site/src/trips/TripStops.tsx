@@ -6,6 +6,7 @@ import { describeLimits, PROGRAM_GUIDE } from '../lib/programs'
 import { formatDistance, milesBetween, type Place, type Point } from '../lib/search'
 import type { MuseumListItem, ProgramLimits } from '../lib/types'
 import type { Kind, Note } from './notes'
+import DayOrder from './DayOrder'
 import { AddNote, NoteGroup, type Ticks } from './NoteParts'
 import { dayTitle, daysOf, directions, duration, move, moves, NEAR_MILES, townsOf, visits, type Stop, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
@@ -15,6 +16,8 @@ export type StopActions = {
   setDay: (id: string, day: number) => void
   setMinutes: (id: string, minutes: number | null) => void
   remove: (id: string) => void
+  /** A new order for the stops of one day. */
+  setOrder: (day: number, ids: string[]) => void
 }
 
 /** The visitor's own notes in a trip. */
@@ -39,6 +42,12 @@ function addressOf({ street_address: street, city, state_province: state }: Muse
 }
 const destination = (museum: MuseumListItem) => `${museum.museum_name}, ${addressOf(museum)}`
 const pointOf = (museum?: MuseumListItem) => (museum?.latitude != null && museum.longitude != null ? { lat: museum.latitude, lon: museum.longitude } : null)
+function pointsOf(stops: Stop[], facts: MuseumFacts): Map<string, Point> {
+  return new Map(stops.flatMap(({ museum_id }) => {
+    const point = pointOf(facts.get(museum_id)?.museum)
+    return point ? [[museum_id, point] as const] : []
+  }))
+}
 /** The data has links that are not web addresses, such as "javascript:void(0);". */
 const webAddress = (url?: string | null) => (url && /^https?:\/\//i.test(url) ? url : null)
 
@@ -102,6 +111,10 @@ export default function TripStops({ trip, facts, cards, places, actions, notes }
                   )
                 })}
               </ol>
+            )}
+            {actions && day > 0 && facts && (places || !ends.length) && (
+              <DayOrder title={title} stops={stops} points={pointsOf(stops, facts)} onUse={(ids) => actions.setOrder(day, ids)}
+                from={from ? { name: from, point: towns.get(from) ?? null } : null} to={to ? { name: to, point: towns.get(to) ?? null } : null} />
             )}
           </section>
         )
@@ -167,6 +180,7 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes 
             <p className="flex flex-wrap gap-x-4 gap-y-1 print:hidden">
               <External href={directions(destination(museum), from?.address)}>Directions from {from?.name ?? 'where you are'}</External>
               {hours ? <External href={hours}>Opening hours</External> : website && <External href={website}>Museum website</External>}
+              {actions && point && <Link to={`?step=museums&near=${id}`} aria-label={`Museums nearby: ${name}`} className="text-brand hover:underline">Museums nearby</Link>}
             </p>
             {from?.point && point && <p className="text-xs text-muted">{formatDistance(milesBetween(from.point, point), 'mi')} from {from.name}, in a straight line</p>}
             {far && <p className="text-warning">Far from this day’s towns: {formatDistance(far.miles, 'mi')} from {far.name}, in a straight line.</p>}
