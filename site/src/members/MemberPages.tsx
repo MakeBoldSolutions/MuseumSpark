@@ -3,6 +3,7 @@ import { Link, Navigate, useLocation } from 'react-router-dom'
 import { memberApi } from './api'
 import { signInPath, useMembers } from './context'
 import FavoriteButton, { ArtworkFavoriteButton } from './FavoriteButton'
+import AddToTrip from '../trips/AddToTrip'
 import { Card, MemberForm, PASSWORD_RULE, TextField } from './forms'
 
 /** Shows a page only to a signed-in member. */
@@ -39,7 +40,10 @@ export function FavoritesPage() {
               ) : (
                 <span className="min-w-0 text-ink">{favorite.museum_name} <span className="text-sm text-muted">(no longer listed)</span></span>
               )}
-              <FavoriteButton museum={favorite} compact />
+              <div className="flex shrink-0 items-center gap-1">
+                {favorite.listed && <AddToTrip museum={favorite} compact />}
+                <FavoriteButton museum={favorite} compact />
+              </div>
             </li>
           ))}
         </ul>

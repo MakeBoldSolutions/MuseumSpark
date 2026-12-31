@@ -9,6 +9,7 @@ import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
 import type { MuseumListItem } from '../lib/types'
 import ProgramBadges from '../components/ProgramBadges'
 import FavoriteButton from '../members/FavoriteButton'
+import AddToTrip from '../trips/AddToTrip'
 import { useMembers } from '../members/context'
 import Combobox from './Combobox'
 import { usePlace } from './usePlace'
@@ -186,7 +187,6 @@ export default function SearchPage() {
           <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
             {found.results.slice(0, count).map((result) => (
               <li key={result.museum.museum_id} className="flex items-start gap-3 p-4">
-                {open && <FavoriteButton museum={result.museum} compact />}
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                     {museumLink(result.museum)}
@@ -195,6 +195,10 @@ export default function SearchPage() {
                   <p className="text-sm text-muted">{result.museum.city}, {result.museum.state_province}</p>
                   <ProgramBadges programs={result.museum.programs} />
                   {owned && <Owned result={result} holdings={owned} />}
+                </div>
+                <div className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center">
+                  <AddToTrip museum={result.museum} compact />
+                  {open && <FavoriteButton museum={result.museum} compact />}
                 </div>
               </li>
             ))}

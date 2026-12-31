@@ -3,9 +3,10 @@ import { useMembers } from '../members/context'
 
 type Section = { label: string; pages: [to: string, label: string][]; also?: string[] }
 
-/** The site in three parts. The first page of a section is where its link goes. */
+/** The site in four parts. The first page of a section is where its link goes. */
 const SECTIONS: Section[] = [
   { label: 'Explore', pages: [['/search', 'Find art'], ['/rank', 'My ranking'], ['/browse', 'All museums'], ['/art-institute', 'Art Institute']], also: ['/museums/', '/art-institute/'] },
+  { label: 'Trips', pages: [['/trips', 'My trips']], also: ['/trips/'] },
   {
     label: 'Memberships',
     pages: [['/memberships', 'How it works'], ['/memberships/directory', 'Directory'], ['/memberships/how-the-list-is-made', 'About the list']],
@@ -33,7 +34,7 @@ export default function Navigation() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-line bg-panel">
+      <header className="sticky top-0 z-50 border-b border-line bg-panel print:hidden">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-2 gap-y-1 px-4 py-3">
           <Link to="/" className="mr-auto flex items-center gap-3 text-ink" aria-label="MuseumSpark by MakeBoldSpark home">
             <svg className="h-[19px] w-9 shrink-0" viewBox="0 0 412 208" aria-hidden="true">
@@ -70,8 +71,8 @@ export default function Navigation() {
           </nav>
         </div>
       </header>
-      {current && (
-        <nav className="border-b border-line bg-panel" aria-label={`${current.label} pages`}>
+      {current && current.pages.length > 1 && (
+        <nav className="border-b border-line bg-panel print:hidden" aria-label={`${current.label} pages`}>
           <div className="mx-auto flex max-w-6xl flex-wrap gap-x-6 px-4">
             {current.pages.map(([to, label]) => (
               <NavLink key={to} to={to} end className={({ isActive }) => [

@@ -7,6 +7,7 @@ source_of_truth:
   - scripts/builders/build-index.py
   - site/scripts/sync-data.mjs
   - site/src/App.tsx
+  - site/src/trips/trip-pages.test.tsx
   - .github/workflows/pages.yml
 appliesTo:
   - site/**
@@ -63,6 +64,13 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - `/rank` lets visitors weigh what matters to them. `site/scripts/ranking-signals.mjs` turns records and paintings into levels from 0 to 5
   (`data/index/ranking.json`, made on every build), and `site/src/lib/ranking.ts` ranks in the browser. **To add a slider, add a signal
   to `ranking-signals.mjs`**; the page reads the list. A signal known for fewer than 100 museums stays hidden until the data is there.
+- `/trips` keeps trips in the browser's storage (`site/src/trips/`), without an account. Every change starts from what is stored at that
+  moment, because another tab may have changed it. Stored trips that cannot be read are never overwritten.
+- `/trips/shared#…` opens a copy of a trip. The trip is after the `#`, which browsers do not send. The link leaves out membership
+  cards, and has the note and starting town only when the sender includes them.
+- **Trip pages must load only files that are the same for every trip.** A file for each museum would tell the web server which
+  museums are in it. That is why `museum-list.json` has the link to opening hours. A test checks this.
+- A stop keeps the museum's ID and its name when it was added. When the site no longer has the museum, the stop stays and says so.
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions
   change; the weekly refresh does not. `site/scripts/moods.mjs` leaves out a museum whose text has changed since.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.

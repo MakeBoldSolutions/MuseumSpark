@@ -11,7 +11,7 @@ export default function HomePage() {
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-on-footer sm:text-xl">
             MuseumSpark is a travel prioritization system designed to help you plan the perfect museum visit. 
-            Rank collections by artistic strength, historical context, and travel efficiency.
+            Find the art you love, rank museums your way, and put the best ones in a trip.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-4">
             <Link
@@ -19,6 +19,12 @@ export default function HomePage() {
               className="inline-flex items-center justify-center rounded-md bg-white px-8 py-3 text-base font-medium text-ink shadow-lg transition-colors hover:bg-soft"
             >
               Find Art Near You
+            </Link>
+            <Link
+              to="/trips"
+              className="inline-flex items-center justify-center rounded-md border border-white px-8 py-3 text-base font-medium text-white transition-colors hover:bg-white/10"
+            >
+              Plan a Trip
             </Link>
             <Link
               to="/browse"
@@ -46,8 +52,8 @@ export default function HomePage() {
             icon="🏆"
           />
           <FeatureCard 
-            title="Smart Planning" 
-            description="Filter by City Tier, Time Needed, and Historical Context. Optimize your itinerary whether you have a full day or just a quick stop."
+            title="Trips You Can Take Along"
+            description="Put museums in order, day by day, with the time you want at each. See if your membership card is good there, get directions, and open the plan on your phone. No account needed."
             icon="📍"
           />
           <FeatureCard 

@@ -23,8 +23,9 @@ Rather than a simple directory, MuseumSpark provides:
 - **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Reciprocal Memberships**: See which of five programs (NARM, ROAM, Mod/Co, MARP, AMRN) each museum is in, checked weekly
+- **Trips**: Put museums in order by day, see where your membership card is good, get directions and take the plan along as a link. No account needed
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
-- **Personalized Experience**: Save favorites with a free account and see them on any device. Visited museums and trips are planned
+- **Personalized Experience**: Save favorites with a free account and see them on any device
 
 Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you discover the right museums for your interests and time constraints.
 
@@ -61,8 +62,8 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 | When | What |
 |---|---|
 | Now | Fill gaps in hours and descriptions, score more art museums, add the places in membership programs that have no page |
-| Next | Visited museums, trips, and a review of the scores by people who know art |
-| Later | Trip planner, search by meaning, more kinds of museums, visitor notes |
+| Next | Your own notes on museums, trips and notes in your account, and help with filling a trip |
+| Later | Visited museums, a review of the scores by people who know art, museums along a route, search by meaning |
 
 [Progress and plans](https://museum.makeboldspark.com/roadmap) has current numbers. Changes in each version are in the [changelog](CHANGELOG.md).
 
