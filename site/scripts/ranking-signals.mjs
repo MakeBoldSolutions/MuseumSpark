@@ -2,8 +2,8 @@
  * What the ranking page can weigh. Each signal gives a museum a level from 0 to 5, or nothing when we do not know. To add
  * a slider, add a signal here: the page reads the list. Nothing here asks a language model.
  *
- * A normal signal goes from "none" to "outstanding". It can have a score (written with AI from Wikipedia and museum websites,
- * or by the product owner) and a number of paintings (a fact). The higher one counts, because our list of paintings is
+ * A normal signal goes from "none" to "outstanding". It can have a score (by the product owner, by users, or written with AI from
+ * Wikipedia and museum websites, in that order) and a number of paintings (a fact). The higher one counts, because our list of paintings is
  * incomplete: owning many is evidence, owning none that we know of is not. So no paintings means "not known", never 0.
  *
  * A spectrum has a name for each end (`ends`). Neither end is better: the visitor pulls the slider to the one they like.
@@ -11,6 +11,7 @@
  * A mood is a spectrum that a small language model on our own computer read from the descriptions, so it is a guess. The page
  * keeps moods apart from the rest.
  */
+import { levelOf as wordOf, scoreOf } from '../src/lib/scoreSources.ts'
 
 /** A signal with fewer museums than this is left out until the data is there. */
 export const fewestMuseums = 100
@@ -64,8 +65,8 @@ export const isFromHere = ({ countries }) => (countries?.length ? (any(countries
 
 // --- Signals ---
 
-const first = (...values) => values.find((value) => value != null) ?? null
-const named = (levels, ...values) => first(...values.map((value) => levels[value]))
+const score = (name) => (museum) => scoreOf(museum, name)?.value ?? null
+const word = (name, levels) => (museum) => levels[wordOf(museum, name)?.value] ?? null
 
 function artOrHistory({ primary_domain: domain, museum_type: type }) {
   if (domain === 'Art' || type === 'Art Museum' || type === 'Contemporary Art') return 0
@@ -76,15 +77,15 @@ function artOrHistory({ primary_domain: domain, museum_type: type }) {
 export const signals = [
   {
     id: 'impressionist', group: 'art', label: 'Impressionist art', hint: 'Monet, Renoir, Van Gogh and others of their time',
-    score: (m) => first(m.planner_impressionist_strength, m.impressionist_strength), paintings: 'impressionist',
+    score: score('impressionist_strength'), paintings: 'impressionist',
   },
   {
     id: 'modern', group: 'art', label: 'Modern art', hint: 'Painters born from 1869 on, up to today',
-    score: (m) => first(m.planner_modern_contemporary_strength, m.modern_contemporary_strength), paintings: 'modern',
+    score: score('modern_contemporary_strength'), paintings: 'modern',
   },
   {
     id: 'older', group: 'art', label: 'Older art', hint: 'Painters born before 1800, and older traditions',
-    score: (m) => first(m.planner_traditional_strength, m.hat_strength), paintings: 'older',
+    score: score('hat_strength'), paintings: 'older',
   },
   { id: 'women', group: 'art', label: 'Art by women', hint: 'Cassatt, O’Keeffe, Morisot and others', paintings: 'women' },
   { id: 'abstract', group: 'taste', label: 'Realistic or abstract', ends: ['Realistic', 'Abstract'], hint: 'From the movements of its painters', share: abstractionOf },
@@ -92,19 +93,19 @@ export const signals = [
   { id: 'field', group: 'place', label: 'Art or history', ends: ['Art', 'History'], hint: 'The kind of museum', score: artOrHistory },
   {
     id: 'fame', group: 'place', label: 'Hidden gem or famous', ends: ['Hidden gem', 'Famous'], hint: 'Known locally, or around the world',
-    score: (m) => first(named({ International: 5, National: 4, Regional: 2.5, 'Supra-Local': 1.5, Local: 0.5 }, m.planner_reputation_level, m.reputation_level), [5, 4, 2.5, 0.5][m.reputation]),
+    score: word('reputation_level', { International: 5, National: 4, Regional: 2.5, 'Supra-Local': 1.5, Local: 0.5 }),
   },
   {
     id: 'size', group: 'place', label: 'Small or large', ends: ['Small', 'Large'], hint: 'The collection, not the building',
-    score: (m) => first(named({ Flagship: 5, Strong: 4, Moderate: 2.5, Small: 1 }, m.planner_collection_level, m.collection_level), [5, 4, 2.5, 1][m.collection_tier]),
+    score: word('collection_level', { Flagship: 5, Strong: 4, Moderate: 2.5, Small: 1 }),
     paintings: 'all', steps: wholeCollection,
   },
   { id: 'city', group: 'place', label: 'Quiet town or big city', ends: ['Quiet town', 'Big city'], hint: 'Where the museum is', score: (m) => [null, 5, 2.5, 0][m.city_tier] },
-  { id: 'history', group: 'place', label: 'Tells its story well', hint: 'History and setting', score: (m) => first(m.planner_historical_context, m.historical_context_score) },
+  { id: 'history', group: 'place', label: 'Tells its story well', hint: 'History and setting', score: score('historical_context_score') },
   { id: 'family', group: 'mood', label: 'For adults or for families', ends: ['For adults', 'For families'], hint: 'In-depth, or hands-on for children', mood: true },
   { id: 'lively', group: 'mood', label: 'Calm or lively', ends: ['Calm', 'Lively'], hint: 'Quiet looking, or lots going on', mood: true },
   { id: 'outdoors', group: 'mood', label: 'Indoors or outdoors', ends: ['Indoors', 'Outdoors'], hint: 'Galleries, or gardens and grounds', mood: true },
-  { id: 'exhibitions', group: 'place', label: 'Exhibitions', hint: 'Known for the shows it makes', score: (m) => first(m.planner_exhibition_advantage, m.eca_score) },
+  { id: 'exhibitions', group: 'place', label: 'Exhibitions', hint: 'Known for the shows it makes', score: score('eca_score') },
 ]
 
 const round = (value) => Math.round(value * 100) / 100

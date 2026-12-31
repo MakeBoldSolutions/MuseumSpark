@@ -140,6 +140,11 @@ export type Museum = {
   /** The least the strengths can be, from the paintings we know of. Phase 3 writes it. */
   art_from_paintings?: Partial<Record<"impressionist_strength" | "modern_contemporary_strength" | "hat_strength", number>>;
 
+  /** Scores by users that may count. A score on which users disagree is left out. Phase 1.95 writes it. */
+  user_scores?: UserScores;
+  /** Everything that users gave: who (a label), when, why and how they know. */
+  user_scores_given?: { by: string; on: string; reason: string; source: string; scores: UserScores }[];
+
   /** Overall depth/authority across all art categories */
   collection_based_strength?: 0 | 1 | 2 | 3 | 4 | 5 | null;
 
@@ -223,6 +228,11 @@ export type Museum = {
   created_at?: string | null;
   updated_at?: string | null;
 };
+
+export type UserScores = Partial<
+  Record<"impressionist_strength" | "modern_contemporary_strength" | "hat_strength" | "historical_context_score" | "eca_score", number>
+  & Record<"reputation_level" | "collection_level", string>
+>;
 
 export type AllMuseumsIndex = {
   generated_at?: string;

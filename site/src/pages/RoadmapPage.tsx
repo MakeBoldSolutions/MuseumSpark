@@ -41,12 +41,14 @@ export default function RoadmapPage() {
             <Item title="Score more art museums">
               {total ? `${number(total.art_museums - total.art_scored)} of ${number(total.art_museums)} still need a score.` : 'Many still need a score.'}
             </Item>
+            <Item title="Scores from people we know">
+              A few people with an account can now score the museums they know. Each museum’s page says who gave a score.
+            </Item>
             <Item title="Add more museums">
               {coverage ? `${number(coverage.without_page)} places in a membership program have no page here yet.` : 'Some places in a membership program have no page here yet.'}
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Scores from people we know">A few people with an account can score the museums they know. Each museum will say where its score comes from.</Item>
             <Item title="Help with filling a trip">Good museums near your stops, and a sensible order.</Item>
           </Column>
           <Column title="Later">
