@@ -4,6 +4,7 @@
 
 ### Added
 
+- Notes on museums, in five categories: see, to do, practical, nearby and memory. Write one on a museum's page or in a trip, and every trip with that museum shows it in the right place. To-dos are a checklist that is ticked for each trip. Museums with notes come first when choosing museums. Notes stay in the browser, are never in the link of a trip, can be left out when printing, and can be saved to a backup file and restored.
 - Trips, without an account, in four steps: pick a city, pick museums, arrange your days and take the plan with you. Set how long you want to stay, and see where your membership card is good. Each stop has directions and a link to opening hours or the museum's website. A trip can be printed, or sent as a link that opens a copy. Trips stay in the browser, and the site receives nothing about them.
 - Trips with several cities: choose cities and the nights in each, and where the trip starts and ends. Museums stay with their city when the plan changes. Each day shows its towns, the distance and directions between them, and starts where you woke up. A museum far from that day's towns gets a note. Trips and links made before still work.
 - The collection of the Art Institute of Chicago, which was the ArtSpark site: search it, see what is on view, save artworks and ask AI about them with a MuseumSpark account.

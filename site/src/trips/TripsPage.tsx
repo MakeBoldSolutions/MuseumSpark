@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTrips } from './context'
 import { route, summary } from './trips'
+import YourNotes from './YourNotes'
 
 /** All trips in this browser. */
 export default function TripsPage() {
@@ -41,6 +42,7 @@ export default function TripsPage() {
       ))}
 
       {!problem && <p className="text-sm text-muted">Trips are kept in this browser only. If you clear its data, they are gone. The link of a trip opens a copy anywhere, so it is also a backup.</p>}
+      <YourNotes />
     </div>
   )
 }

@@ -8,6 +8,7 @@ source_of_truth:
   - site/scripts/sync-data.mjs
   - site/src/App.tsx
   - site/src/trips/trip-pages.test.tsx
+  - site/src/trips/note-pages.test.tsx
   - .github/workflows/pages.yml
 appliesTo:
   - site/**
@@ -76,6 +77,11 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - **Trip pages must load only files that are the same for every trip.** A file for each museum would tell the web server which
   museums are in it. That is why `museum-list.json` has the link to opening hours. A test checks this.
 - A stop keeps the museum's ID and its name when it was added. When the site no longer has the museum, the stop stays and says so.
+- Notes belong to a museum, in five fixed categories (`site/src/trips/notes.ts`), and every trip with the museum shows them. They have
+  their own place in the browser's storage, with the to-dos that are done for each trip. Trips do not hold them, so a link cannot
+  either. **Only the visitor deletes a note**: removing a trip, a stop or a museum never does. `/trips` lists all notes, also those on museums that
+  are gone, and has the backup. Restoring only adds.
+- `useStored.ts` keeps both trips and notes: use it for anything else that stays in the browser.
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions
   change; the weekly refresh does not. `site/scripts/moods.mjs` leaves out a museum whose text has changed since.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.

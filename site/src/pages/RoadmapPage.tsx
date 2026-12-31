@@ -46,7 +46,6 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Your notes on museums">What to see, what to do before you go, and more. Private, and in every trip with that museum.</Item>
             <Item title="Trips in your account">The same trips and notes on every device.</Item>
             <Item title="Help with filling a trip">Good museums near your stops, and a sensible order.</Item>
           </Column>
@@ -64,6 +63,7 @@ export default function RoadmapPage() {
           <Done to="/search" title="Find art near you">Museums by painter and distance</Done>
           <Done to="/rank" title="Rank museums your way">Sliders for the art and places you like</Done>
           <Done to="/trips" title="Trips">Museums by day, from city to city, with directions and a link to take along</Done>
+          <Done to="/trips" title="Your notes on museums">Written once, private, and in every trip with that museum</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>

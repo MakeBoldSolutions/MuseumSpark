@@ -5,6 +5,8 @@ import { External } from '../components/PageParts'
 import { describeLimits, PROGRAM_GUIDE } from '../lib/programs'
 import { formatDistance, milesBetween, type Place, type Point } from '../lib/search'
 import type { MuseumListItem, ProgramLimits } from '../lib/types'
+import type { Kind, Note } from './notes'
+import { AddNote, NoteGroup, type Ticks } from './NoteParts'
 import { dayTitle, daysOf, directions, duration, move, moves, NEAR_MILES, townsOf, visits, type Stop, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 
@@ -13,6 +15,19 @@ export type StopActions = {
   setDay: (id: string, day: number) => void
   setMinutes: (id: string, minutes: number | null) => void
   remove: (id: string) => void
+}
+
+/** The visitor's own notes in a trip. */
+export type StopNotes = {
+  list: Note[]
+  ticks: Ticks
+  /** Only this category. */
+  only: Kind | ''
+  /** The to-dos have a list of their own. */
+  apart?: boolean
+  onSaved?: (kind: Kind) => void
+  /** For printing without them. */
+  className?: string
 }
 
 const LENGTHS = [30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 420, 480]
@@ -27,8 +42,8 @@ const pointOf = (museum?: MuseumListItem) => (museum?.latitude != null && museum
 /** The data has links that are not web addresses, such as "javascript:void(0);". */
 const webAddress = (url?: string | null) => (url && /^https?:\/\//i.test(url) ? url : null)
 
-/** The stops of a trip by day. Without `actions` it can only be read. */
-export default function TripStops({ trip, facts, cards, places, actions }: {
+/** The stops of a trip by day. Without `actions` it can only be read. A shared trip has no `notes`. */
+export default function TripStops({ trip, facts, cards, places, actions, notes }: {
   trip: Trip
   /** Null while loading. */
   facts: MuseumFacts | null
@@ -36,6 +51,7 @@ export default function TripStops({ trip, facts, cards, places, actions }: {
   /** The towns and their positions. Null while loading, or when the trip has no towns. */
   places: Place[] | null
   actions?: StopActions
+  notes?: StopNotes
 }) {
   // A stop that goes to another day is drawn again, so the control that moved it needs the focus back.
   const used = useRef<{ control: string; id: string } | null>(null)
@@ -79,7 +95,7 @@ export default function TripStops({ trip, facts, cards, places, actions }: {
                 {stops.map((stop, index) => {
                   const before = facts?.get(stops[index - 1]?.museum_id)?.museum
                   return (
-                    <StopRow key={stop.museum_id} number={index + 1} stop={stop} trip={trip} facts={facts} cards={cards} actions={following}
+                    <StopRow key={stop.museum_id} number={index + 1} stop={stop} trip={trip} facts={facts} cards={cards} actions={following} notes={notes}
                       near={to ? ends.map((name) => ({ name, point: towns.get(name) })) : []}
                       from={before ? { name: before.museum_name, address: destination(before), point: pointOf(before) }
                         : index === 0 && from ? { name: from, address: from, point: towns.get(from) ?? null } : null} />
@@ -112,7 +128,7 @@ function farFrom(near: { name: string; point?: Point }[], museum: Point | null):
   return all[0].miles > NEAR_MILES ? all[0] : null
 }
 
-function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
+function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes }: {
   number: number
   stop: Stop
   trip: Trip
@@ -122,6 +138,7 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
   /** The towns of the day. */
   near: { name: string; point?: Point }[]
   actions?: StopActions
+  notes?: StopNotes
 }) {
   const { museum_id: id, minutes } = stop
   const found = facts?.get(id)
@@ -131,6 +148,8 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
   const website = webAddress(museum?.website)
   const point = pointOf(museum)
   const far = farFrom(near, point)
+  const mine = notes?.list.filter((note) => note.museum_id === id && (!notes.only || note.kind === notes.only)) ?? []
+  const group = (kind: Kind) => notes && <NoteGroup kind={kind} notes={mine} fixed={!actions} onSaved={notes.onSaved} ticks={kind === 'todo' ? notes.ticks : undefined} className={notes.className} />
   const lengths = minutes == null || LENGTHS.includes(minutes) ? LENGTHS : [...LENGTHS, minutes].sort((a, b) => a - b)
 
   return (
@@ -152,9 +171,12 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
             {from?.point && point && <p className="text-xs text-muted">{formatDistance(milesBetween(from.point, point), 'mi')} from {from.name}, in a straight line</p>}
             {far && <p className="text-warning">Far from this day’s towns: {formatDistance(far.miles, 'mi')} from {far.name}, in a straight line.</p>}
             {(hours || website) && <p className="hidden break-all text-xs print:block">{hours ?? website}</p>}
-            <CardHere programs={found.programs} cards={cards} />
           </>
         )}
+        {group('practical')}
+        {found && <CardHere programs={found.programs} cards={cards} />}
+        {group('see')}
+        {!notes?.apart && group('todo')}
         {actions ? (
           <div className="flex flex-wrap items-center gap-2 pt-2 print:hidden">
             <select aria-label={`Visit length: ${name}`} value={minutes ?? ''} onChange={(event) => actions.setMinutes(id, Number(event.target.value) || null)} className={control}>
@@ -172,6 +194,8 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
           </div>
         ) : minutes != null && <p className="text-ink">Visit: {duration(minutes)}</p>}
         {actions && minutes != null && <p className="hidden print:block">Visit: {duration(minutes)}</p>}
+        {actions && notes && <AddNote museum={{ museum_id: id, museum_name: name }} onSaved={notes.onSaved} />}
+        {group('nearby')}
       </div>
     </li>
   )

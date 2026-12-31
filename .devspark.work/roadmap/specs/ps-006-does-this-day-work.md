@@ -32,6 +32,7 @@ In scope, in this order:
 2. A start and end time for a day, and a timeline: getting there, waiting for opening, the visit, and getting back
 3. A plain result for the day: it fits, it is tight, it does not fit, or it cannot be known
 4. The source and date of the hours, and a link to check them with the museum
+5. A status for each stop: considering or booked
 
 Out of scope: live hours, holidays and special closures, prices, and reordering the day automatically.
 
@@ -50,11 +51,11 @@ It ships alone. The closed-day warning is useful before the timeline exists.
 
 - Decide the source of hours first. If the stored ones cannot be used, museum websites and OpenStreetMap are the
   candidates, and coverage must be measured again.
-- Work on ps-002 can go ahead while this is blocked.
 
 ## Completion Expectations
 
 - A stop placed on a Monday at a museum that is usually closed on Mondays shows a warning. Moving it to an open day removes it.
 - A day with too many stops says so, and by how much.
 - A museum without hours never makes a day look confirmed.
+- A stop's status is kept after a reload and is left out of a shared link.
 - It teaches whether estimated travel times are good enough, or driving times are worth their cost.

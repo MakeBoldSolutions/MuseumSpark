@@ -4,7 +4,8 @@ import ProgramBadges from '../components/ProgramBadges'
 import { formatDistance, milesBetween, plain, type Place } from '../lib/search'
 import type { MuseumListItem } from '../lib/types'
 import { useMembers } from '../members/context'
-import { useTrips } from './context'
+import { useNotes, useTrips } from './context'
+import { noteCount } from './notes'
 import { addStop, NEAR_MILES, openDay, removeStop, staysOf, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 
@@ -15,6 +16,7 @@ type Row = { museum: MuseumListItem; miles: number | null }
 export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts: MuseumFacts | null; places: Place[] | null }) {
   const { update } = useTrips()
   const { favorites } = useMembers()
+  const { saved: { notes } } = useNotes()
   const stays = staysOf(trip).filter(({ town }) => town)
   const [chosen, setChosen] = useState(0)
   const [text, setText] = useState('')
@@ -23,6 +25,8 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
   const town = stay?.town
   const point = places?.find(({ label }) => label === town)
   const favorite = useMemo(() => new Set(favorites.map(({ museum_id }) => museum_id)), [favorites])
+
+  const noted = useMemo(() => new Set(notes.map(({ museum_id }) => museum_id)), [notes])
 
   const { rows, near } = useMemo((): { rows: Row[]; near: boolean } => {
     if (!facts) return { rows: [], near: true }
@@ -34,10 +38,10 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
     const order = (a: Row, b: Row) => (a.miles ?? Infinity) - (b.miles ?? Infinity) || a.museum.museum_name.localeCompare(b.museum.museum_name)
     if (typed) return { rows: all.filter(({ museum }) => plain(`${museum.museum_name} ${museum.city}`).includes(typed)).sort(order), near: true }
     const close = all.filter(({ miles }) => miles != null && miles <= NEAR_MILES)
-    const saved = ({ museum }: Row) => Number(favorite.has(museum.museum_id))
+    const saved = ({ museum }: Row) => Number(favorite.has(museum.museum_id) || noted.has(museum.museum_id))
     return close.length ? { rows: close.sort((a, b) => saved(b) - saved(a) || order(a, b)), near: true }
       : { rows: all.filter(({ miles }) => miles != null).sort(order).slice(0, 5), near: false }
-  }, [facts, point, text, favorite])
+  }, [facts, point, text, favorite, noted])
 
   const toggle = ({ museum_id, museum_name }: MuseumListItem, added: boolean) => {
     if (added) {
@@ -82,11 +86,13 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
             <ul aria-label="Museums" className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
               {rows.slice(0, shown).map(({ museum, miles }) => {
                 const stop = trip.stops.find(({ museum_id }) => museum_id === museum.museum_id)
+                const mine = notes.filter(({ museum_id }) => museum_id === museum.museum_id)
                 return (
                   <li key={museum.museum_id} className="flex items-start gap-3 p-4">
                     <div className="mr-auto min-w-0 space-y-1 text-sm">
                       <p className="text-base"><Link to={`/museums/${museum.museum_id}`} className="font-medium text-brand hover:underline">{museum.museum_name}</Link></p>
-                      <p className="text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`}{favorite.has(museum.museum_id) && ' · ♥ Saved'}</p>
+                      <p className="text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`}{favorite.has(museum.museum_id) && ' · ♥ Saved'}{mine.length > 0 && ` · ✎ ${noteCount(mine.length)}`}</p>
+                      {mine.filter(({ kind }) => kind === 'memory').map(({ id, text }) => <p key={id} className="whitespace-pre-wrap wrap-anywhere border-l-2 border-brand/40 pl-3 text-ink"><span className="font-medium text-muted">Memory:</span> {text}</p>)}
                       <ProgramBadges programs={museum.programs ?? []} />
                     </div>
                     <button type="button" aria-pressed={Boolean(stop)} aria-label={`In the trip: ${museum.museum_name}`} onClick={() => toggle(museum, Boolean(stop))}

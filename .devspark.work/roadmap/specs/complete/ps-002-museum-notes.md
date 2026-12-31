@@ -1,11 +1,11 @@
 ---
 id: ps-002
 title: Notes on museums
-status: proposed
+status: complete
 order: 20
 depends_on: [ps-001, ps-008]
 blockers: []
-delivery: []
+delivery: ["Commit abf34de on 003-work-ps-002-notes-on"]
 ---
 
 # ps-002: Notes on museums
@@ -35,11 +35,11 @@ In scope:
 
 - Adding, changing, recategorizing and deleting notes, on the museum page and inside a trip
 - Filtering a trip by category
-- A status for each stop: considering or booked. Visited museums come later (see the roadmap)
-- Filtering the museum list to museums with notes, and starting a trip from them
+- Listing museums with notes first when choosing museums for a trip
 - A warning that notes are kept in this browser only, and a file to download and restore as a backup
 
-Out of scope: custom categories, pictures, public notes, sharing notes, and accounts.
+Out of scope: custom categories, pictures, public notes, sharing notes, accounts, a filter
+for museums with notes, and a status for stops (see ps-006).
 
 It ships alone: notes work fully in the browser, and the backup file protects them if ps-003 never comes.
 
@@ -53,8 +53,7 @@ It ships alone: notes work fully in the browser, and the backup file protects th
 ## Dependencies and Decisions
 
 - Decided: five fixed categories, notes on the museum, and never in a shared trip link.
-- Open: is a ticked to-do done for good, or only for this trip? "Book tickets" comes back on the next visit. Recommended:
-  ticked for each trip.
+- Decided: a to-do is ticked for each trip, because "Book tickets" comes back on the next visit.
 
 ## Completion Expectations
 
@@ -62,5 +61,4 @@ It ships alone: notes work fully in the browser, and the backup file protects th
 - The same notes appear in a second trip with that museum.
 - A shared link contains no museum notes, and a test checks this.
 - A backup restores all notes in another browser.
-- A stop's status is kept after a reload and is left out of a shared link.
 - It teaches whether the five categories fit how people plan.
