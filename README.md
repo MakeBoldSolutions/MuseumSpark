@@ -63,8 +63,8 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 | When | What |
 |---|---|
 | Now | Fill gaps in hours and descriptions, score more art museums, add the places in membership programs that have no page |
-| Next | Trips and notes in your account, and help with filling a trip |
-| Later | Visited museums, a review of the scores by people who know art, museums along a route, search by meaning |
+| Next | Trips and notes in your account, scores from people with an account, and help with filling a trip |
+| Later | Visited museums, a review of the descriptions by people who know art, museums along a route, search by meaning |
 
 [Progress and plans](https://museum.makeboldspark.com/roadmap) has current numbers. Changes in each version are in the [changelog](CHANGELOG.md).
 

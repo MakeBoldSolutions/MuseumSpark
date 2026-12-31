@@ -48,7 +48,7 @@ ApiSpark ships first; the site then uses it. People without an account keep what
 
 - Update ApiSpark's spec and contract with notes, days, places, item types, status and visit lengths
   before building.
-- Decide first whether accounts keep needing an administrator's approval (see the roadmap's Open Decisions).
+- Decide first whether accounts keep needing an administrator's approval (see the roadmap's Open Decisions). ps-009 relies on it.
 - Check restore from backup before members store notes: they cannot be recreated.
 
 ## Completion Expectations
