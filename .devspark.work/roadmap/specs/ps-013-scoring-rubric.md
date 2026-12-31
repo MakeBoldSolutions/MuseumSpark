@@ -5,7 +5,7 @@ status: proposed
 order: 90
 depends_on: [ps-012]
 blockers: []
-delivery: []
+delivery: ["First part: commit 8bc8f41 on 009-work-ps-013-rubrics"]
 ---
 
 # ps-013: Rubrics, one set of rules for each score
@@ -17,20 +17,22 @@ change and retire rubrics, and everyone can read the rules behind each score.
 
 ## Current Reality
 
-- There are seven scores: Impressionist art, modern art, historical art, historical context, exhibitions, reputation and collection size. Their rules
-  are in several places: the instructions for the language model, the text that users get with the CSV template, the questions for the small
-  model, and the methodology page.
-- The list of seven is written into the scripts, so a new score needs a developer.
-- Models and users score a museum on all seven at once.
-- The small model failed with one long prompt for all seven scores. It passed with small questions about each museum.
+- Parts 1 and 2 are built, and so is part 3 for users' CSV files (commit 8bc8f41). Eight scores have a rubric in `data/rubrics/`. The eighth, "strength of the
+  whole collection", is not in the priority formula, and users do not score it.
+- The prompt for the main language model, the users' instructions and the methodology page come from these files. Museum pages link to them.
+- Still open: new rubrics without a developer, their scores in Explore, a model run for one rubric, and the rubric version on each score.
+- The list of scores is still written into the scripts, so a new score needs a developer.
+- The main language model still scores a museum on all scores at once.
+- The small model uses all 25 of its answers for every score, so its questions stay one shared set and are not in the rubric files. A new rubric
+  needs questions and a test of its own.
 - "Rank museums your way" makes a slider from every score in `site/scripts/ranking-signals.mjs`. A score known for fewer than 100 museums stays
   hidden.
 - "All museums" sorts by priority score, name, reputation and collection size only.
 
 ## Scope and Independence
 
-1. **A file for each rubric**: its name, what it measures, what each step means with an example museum, the small questions behind it, and its
-   version. Today's seven scores become the first seven rubrics, with the same rules and the same results
+1. **A file for each rubric**: its name, what it measures, what each step means with an example museum, and its
+   version. Today's scores become the first rubrics, with the same rules and the same results
 2. **One place for the rules**: the prompts, the users' instructions and the methodology page all come from these files
 3. **Scoring on one rubric at a time**: a CSV file or a run of the model covers one rubric, for as many museums as wanted
 4. **New rubrics without a developer**: a script checks a new or changed rubric and shows what it affects
