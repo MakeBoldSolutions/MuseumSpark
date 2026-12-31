@@ -3,7 +3,7 @@ id: ps-003
 title: Trips and notes in an account
 status: proposed
 order: 30
-depends_on: [ps-001, ps-002]
+depends_on: [ps-001, ps-002, ps-005]
 blockers: []
 delivery: []
 ---
@@ -37,13 +37,16 @@ ApiSpark ships first; the site then uses it. People without an account keep what
 
 ## Future Health
 
+- Store a trip as days with places and a list of typed items. Museum is the only type at first; hotel, flight, car and
+  other must fit later without changing saved trips. Leave room for times and a status.
 - One clear current copy after moving, so the browser and the account cannot disagree.
 - An import that removes a museum never changes or deletes what a member saved.
 - Leave room for visits, which come next.
 
 ## Dependencies and Decisions
 
-- Update ApiSpark's spec and contract with notes, days and visit lengths before building.
+- Update ApiSpark's spec and contract with notes, days, places, item types, status and visit lengths
+  before building.
 - Decide first whether accounts keep needing an administrator's approval (see the roadmap's Open Decisions).
 - Check restore from backup before members store notes: they cannot be recreated.
 

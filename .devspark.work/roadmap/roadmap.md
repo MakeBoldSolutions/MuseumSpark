@@ -13,10 +13,11 @@ Checked in code and data on 2026-12-31, at `fff86be`.
 | Find by painter and distance, rank, browse, memberships | Verified in code | Routes in `site/src/App.tsx` |
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
-| Trips, museum notes, visited museums | Missing | ApiSpark's members spec describes trips and visits, not museum notes. Neither is started |
+| Museum notes, visited museums, trips in accounts | Missing | ApiSpark's members spec describes trips and visits, not museum notes. None is started |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
-| Opening hours | Partial | 737 of 1,499 museums have a link |
+| Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
+| Trips on `001-work-ps-001-build-a` | Built, not merged | Days, dates and one starting town. No place for each day, no check against opening hours, no offline use |
 | Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out |
 
 ## Vision Delta
@@ -24,9 +25,12 @@ Checked in code and data on 2026-12-31, at `fff86be`.
 | Area | Classification | Gap | Increment |
 |---|---|---|---|
 | Building a trip | Add | Choices cannot become a plan, though the home page says "Optimize your itinerary" | [ps-001](specs/ps-001-build-a-trip.md) |
+| Trips with several cities | Add | A day does not say where it takes place | [ps-005](specs/ps-005-trips-with-several-cities.md) |
+| Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | Museum notes | Add | People keep ideas and to-dos somewhere else | [ps-002](specs/ps-002-museum-notes.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
 | Choosing what belongs in a trip | Improve | Ranking and distance do not know about the trip | [ps-004](specs/ps-004-fill-the-trip.md) |
+| Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps | Medium term |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
@@ -34,7 +38,7 @@ Checked in code and data on 2026-12-31, at `fff86be`.
 
 ## Strategy
 
-**Trips start in the browser and move to accounts later.** Anyone can plan at once, the first two increments need no
+**Trips start in the browser and move to accounts later.** Anyone can plan at once, nothing before ps-003 needs
 server work, and we see how people use trips before fixing the database design. Rankings already work this way.
 
 - *Accounts from the start* lost: every account waits for approval, so a new visitor could not plan that day.
@@ -44,17 +48,30 @@ server work, and we see how people use trips before fixing the database design. 
 
 **Notes belong to the museum, not the trip**, so an idea returns in every trip that includes the museum.
 
+**A trip answers questions, it does not only record choices.** Where am I that day, is it open, does it fit? These come
+before notes because they make every trip better, with or without notes. The pattern comes from a private trip site the
+owner built, which already does this for one journey.
+
+**The trip format is general, the product is not.** Days, places, times, a status, and stops that may later be a hotel, a
+flight or a car belong in the format that ps-003 stores. MuseumSpark itself still plans museum trips.
+
+- *A shared trip service in ApiSpark now* lost: only MuseumSpark needs one there today, and its format is still changing.
+  Look again when a second site needs trips on the server.
+
 Risks this path must avoid:
 
 - A browser format that cannot move to accounts. Keep the limits of ApiSpark's members spec from the start.
 - Two copies that disagree. Moving to an account must leave one clear current copy.
+- Warnings that sound certain. Hours are a usual pattern, and unknown hours must look unknown.
 - Private notes leaking through a shared link.
 
 ## Experiments and Uncertainties
 
 - **Do people plan by day, or only keep an ordered list?** Days are optional in ps-001. Ask its first users.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
-- **Is a driving route needed?** See after ps-004 whether links to a maps app fall short. A routing service costs money or upkeep.
+- **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
+- **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
+  service costs money or upkeep.
 
 The site has no usage tracking, so these answers come from asking people.
 
@@ -63,9 +80,13 @@ The site has no usage tracking, so these answers come from asking people.
 **Near term**, in order:
 
 1. [ps-001: Build a trip](specs/ps-001-build-a-trip.md)
-2. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
-3. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
-4. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+2. [ps-005: Trips with several cities](specs/ps-005-trips-with-several-cities.md)
+3. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
+   ps-002 does not wait for it.
+4. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
+5. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+6. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+7. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
 
 **Medium term**
 
@@ -76,6 +97,7 @@ The site has no usage tracking, so these answers come from asking people.
 
 **Long term**
 
+- Hotels, flights and rental cars as items in a trip, typed in by the visitor. Searching and booking stay out.
 - Museums along a driving route, and suggested day plans, if people need them.
 - Search by meaning, only if real questions show that painter search and the ranking sliders fall short.
 - AI help with planning, and planning a trip together.
@@ -94,3 +116,6 @@ The site has no usage tracking, so these answers come from asking people.
 - **2026-12-31**: The site is for the public, art-first and in North America. Scores for history and science museums, and
   museums in Europe and Asia, are no longer goals. The site's own `/roadmap` page still lists them, and puts notes under
   "Later"; ps-001 corrects that page.
+- **2026-12-31**: Trips with several cities, a check that each day works, and a Today screen with offline use join the
+  roadmap, the first two before notes. A shared trip service waits for a second site that needs one. Basis: owner's
+  approval after reviewing a trip site they built earlier.

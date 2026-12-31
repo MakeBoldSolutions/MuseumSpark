@@ -35,6 +35,7 @@ In scope:
 
 - Adding, changing, recategorizing and deleting notes, on the museum page and inside a trip
 - Filtering a trip by category
+- A status for each stop: considering or booked. Visited museums come later (see the roadmap)
 - Filtering the museum list to museums with notes, and starting a trip from them
 - A warning that notes are kept in this browser only, and a file to download and restore as a backup
 
@@ -60,4 +61,5 @@ It ships alone: notes work fully in the browser, and the backup file protects th
 - The same notes appear in a second trip with that museum.
 - A shared link contains no museum notes, and a test checks this.
 - A backup restores all notes in another browser.
+- A stop's status is kept after a reload and is left out of a shared link.
 - It teaches whether the five categories fit how people plan.
