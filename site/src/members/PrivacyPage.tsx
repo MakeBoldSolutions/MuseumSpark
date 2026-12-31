@@ -10,12 +10,13 @@ export default function PrivacyPage() {
       <Section title="What we keep">
         <ul className="list-disc space-y-2 pl-6">
           <li>Your name, your email address and a scrambled form of your password.</li>
-          <li>The museums and artworks you save, and when you saved them.</li>
+          <li>The museums and artworks you save while you are signed in, and when you saved them.</li>
           <li>We do not keep what you ask about an artwork, or the answers.</li>
           <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
           <li>If you save a ranking, it stays in your browser. We do not receive it.</li>
           <li>Trips and the membership cards you choose stay in your browser too. A link to a trip holds a copy of it, in a part that browsers do not send to us. Anyone with the link can read that copy.</li>
           <li>Your notes on museums stay in your browser. We do not receive them, and they are never in the link of a trip.</li>
+          <li>Without an account, the museums and artworks you save stay in your browser too. We do not receive them. If you sign in later, we ask before adding them to your account.</li>
           <li>Technical logs of requests. They leave out who you are and which museums you save or ask about.</li>
         </ul>
       </Section>

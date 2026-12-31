@@ -209,7 +209,7 @@ export default function BrowsePage() {
     const rows = sorted.map(museum => {
       return columns.map(col => {
         const value = (museum as Record<string, unknown>)[col.key]
-        const formatted = col.format ? col.format(value) : value
+        const formatted = col.format ? col.format(value as number | null | undefined) : value
         return escapeCSV(formatted)
       }).join(',')
     })

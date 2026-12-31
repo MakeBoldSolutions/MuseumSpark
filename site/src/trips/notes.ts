@@ -2,7 +2,8 @@
  * Notes on museums. A note belongs to its museum, so every trip with the museum shows it. Notes are kept in this browser only.
  * They have their own place there, apart from the trips, so no trip or link can hold them.
  */
-import { Refused } from './trips'
+import { NO_FAVORITES, readFavorites, type BrowserFavorites } from '../members/browserFavorites'
+import { readTrip, Refused, type Trip } from './trips'
 
 export const KINDS = [
   { id: 'see', label: 'See', hint: 'What you want to look at' },
@@ -85,18 +86,40 @@ export function setDone(saved: Notes, tripId: string, id: string, done: boolean)
 
 // --- Backup ---
 
-/** The notes as a file. What is done belongs to trips, which are not in it. */
-export const writeBackup = ({ notes }: Notes): string => JSON.stringify({ ...NO_NOTES, notes }, null, 2)
+export type Backup = { notes: Notes; favorites: BrowserFavorites; trips: Trip[] }
+
+/** Everything of the visitor in this browser as a file, with what is done in the trips. */
+export const writeBackup = (notes: Notes, { museums, artworks }: Pick<BrowserFavorites, 'museums' | 'artworks'> = NO_FAVORITES, trips: Trip[] = []): string =>
+  JSON.stringify({ ...notes, favorites: { version: 1, museums, artworks }, trips }, null, 2)
+
+/** Null when any part cannot be read. The first backup files had only notes. */
+export function readBackup(text: string): Backup | null {
+  const notes = readNotes(text)
+  if (!notes) return null
+  const parts = JSON.parse(text) as { favorites?: unknown; trips?: unknown }
+  const favorites = parts.favorites === undefined ? NO_FAVORITES : readFavorites(parts.favorites)
+  const trips = parts.trips === undefined ? [] : Array.isArray(parts.trips) ? parts.trips.map(readTrip) : [null]
+  if (!favorites || !trips.every((trip) => trip !== null) || new Set(trips.map(({ id }) => id)).size < trips.length) return null
+  return { notes, favorites, trips }
+}
 
 const same = (a: Note, b: Note) => a.museum_id === b.museum_id && a.kind === b.kind && a.text === b.text
 
-/** Adds the notes of a backup that are not here. A note that was changed since the backup stays, and the old one is added beside it. */
-export function restore(saved: Notes, backup: Notes): Notes {
+/** Adds the notes of a backup that are not here. A note that was changed since the backup stays, and the old one is added beside it.
+ * `trips` are the trips that came back with it: what was done in them comes back too. */
+export function restore(saved: Notes, backup: Notes, trips: string[] = []): Notes {
   const missing = backup.notes.filter((note) => !saved.notes.some((other) => same(note, other)))
-  if (!missing.length) return saved
+  const undone = trips.filter((id) => backup.done[id]?.length && !saved.done[id]?.length)
+  if (!missing.length && !undone.length) return saved
   if (saved.notes.length + missing.length > MAX_NOTES) throw new Refused(`This site keeps ${MAX_NOTES} notes at most, so the backup was not restored.`)
   const taken = new Set(saved.notes.map(({ id }) => id))
-  return { ...saved, notes: [...saved.notes, ...missing.map((note) => (taken.has(note.id) ? { ...note, id: crypto.randomUUID() } : note))] }
+  const notes = [...saved.notes, ...missing.map((note) => (taken.has(note.id) ? { ...note, id: crypto.randomUUID() } : note))]
+  // A note can have another ID here than in the backup.
+  const here = (id: string) => {
+    const old = backup.notes.find((note) => note.id === id)
+    return old && notes.find((note) => same(note, old))?.id
+  }
+  return { ...saved, notes, done: { ...saved.done, ...Object.fromEntries(undone.map((trip) => [trip, backup.done[trip].map(here).filter((id) => id !== undefined)])) } }
 }
 
 export const noteCount = (count: number) => `${count} ${count === 1 ? 'note' : 'notes'}`

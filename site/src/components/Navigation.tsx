@@ -58,14 +58,10 @@ export default function Navigation() {
             </div>
             {open && (
               <div className="flex gap-1 sm:ml-2 sm:border-l sm:border-line sm:pl-3">
-                {status === 'signed-out' ? <NavLink to="/sign-in" className={accountLink}>Sign in</NavLink> : (
-                  <>
-                    <NavLink to="/favorites" className={accountLink}>
-                      <span aria-hidden="true">♥</span><span className="sr-only sm:not-sr-only">Favorites</span>
-                    </NavLink>
-                    <NavLink to="/account" className={accountLink}>Account</NavLink>
-                  </>
-                )}
+                <NavLink to="/favorites" className={accountLink}>
+                  <span aria-hidden="true">♥</span><span className="sr-only sm:not-sr-only">Favorites</span>
+                </NavLink>
+                {status === 'signed-out' ? <NavLink to="/sign-in" className={accountLink}>Sign in</NavLink> : <NavLink to="/account" className={accountLink}>Account</NavLink>}
               </div>
             )}
           </nav>

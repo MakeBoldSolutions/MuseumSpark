@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Backup from './Backup'
 import { useTrips } from './context'
 import { route, summary } from './trips'
 import YourNotes from './YourNotes'
@@ -41,8 +42,14 @@ export default function TripsPage() {
         </ul>
       ))}
 
-      {!problem && <p className="text-sm text-muted">Trips are kept in this browser only. If you clear its data, they are gone. The link of a trip opens a copy anywhere, so it is also a backup.</p>}
       <YourNotes />
+      {problem !== 'blocked' && (
+        <section aria-labelledby="backup-title" className="space-y-3">
+          <h2 id="backup-title" className="text-2xl font-semibold text-ink">Backup</h2>
+          <p className="max-w-3xl text-muted">Trips and notes are kept in this browser only. If you clear its data, they are gone, so download a backup now and then.</p>
+          <Backup />
+        </section>
+      )}
     </div>
   )
 }

@@ -29,6 +29,7 @@ let requests: string[]
 beforeEach(() => {
   requests = []
   localStorage.clear()
+  sessionStorage.clear()
   localStorage.setItem('museumspark.trips', JSON.stringify({ ...NOTHING, trips: [ohio, later] }))
   vi.stubGlobal('fetch', async (url: string) => {
     requests.push(url)
@@ -177,15 +178,15 @@ test('notes on a museum that is gone can be read, changed and deleted', async ()
 test('a backup is restored once, and a damaged file changes nothing', async () => {
   store([note('see')])
   start('/trips')
-  const input = screen.getByLabelText<HTMLInputElement>('Backup of notes')
+  const input = screen.getByLabelText<HTMLInputElement>('Backup file')
   const choose = (text: string) => fireEvent.change(input, { target: { files: [new File([text], 'notes.json')] } })
   choose(writeBackup({ ...NO_NOTES, notes: five }))
-  expect(await screen.findByText('4 notes restored.')).toBeTruthy()
+  expect(await screen.findByText('Restored: 4 notes.')).toBeTruthy()
   choose(writeBackup({ ...NO_NOTES, notes: five }))
-  expect(await screen.findByText('Every note in this file is already here.')).toBeTruthy()
+  expect(await screen.findByText('Everything in this file is already here.')).toBeTruthy()
   const before = localStorage.getItem(KEY)
   choose(writeBackup({ ...NO_NOTES, notes: [note('see', 'b', 'New Gallery')] }).slice(0, -9))
-  expect(await screen.findByText(/notes.json is not a backup of notes, or it is damaged/)).toBeTruthy()
+  expect(await screen.findByText(/notes.json is not a backup from this site, or it is damaged/)).toBeTruthy()
   expect(localStorage.getItem(KEY)).toBe(before)
 })
 
@@ -228,4 +229,69 @@ test('a note that could not be saved stays in its field', async () => {
   await userEvent.click(button('Save note'))
   await waitFor(() => expect(screen.getByText(/could not save this change/)).toBeTruthy())
   expect(screen.getByRole<HTMLTextAreaElement>('textbox').value).toBe('Important')
+})
+
+test('a museum saved without an account comes first, and is restored from a backup', async () => {
+  const favorites = { version: 1 as const, artworks: [], museums: [{ museum_id: 'a', museum_name: 'Old House', saved_at: '2026-12-01T00:00:00Z' }] }
+  start('/trips')
+  fireEvent.change(screen.getByLabelText('Backup file'), { target: { files: [new File([writeBackup({ ...NO_NOTES, notes: [note('see', 'b', 'New Gallery')] }, favorites)], 'backup.json')] } })
+  expect(await screen.findByText('Restored: 1 note, 1 favorite.')).toBeTruthy()
+  localStorage.removeItem(KEY)
+  again('/trips/ohio?step=museums')
+  const rows = within(await screen.findByRole('list', { name: 'Museums' })).getAllByRole('link').map((link) => link.textContent)
+  expect(rows).toEqual(['Old House', 'New Gallery'])
+  expect(screen.getByText(/♥ Saved/)).toBeTruthy()
+})
+
+test('the list says that saved museums come first only when there are some', async () => {
+  start('/trips/ohio?step=museums')
+  expect(await screen.findByText(/of Pittsburgh, PA, nearest first/)).toBeTruthy()
+  store([note('see')])
+  again('/trips/ohio?step=museums')
+  expect(await screen.findByText(/of Pittsburgh, PA, yours first, then the nearest/)).toBeTruthy()
+})
+
+test('trips come back from a backup with what was done in them, and a changed trip is left alone', async () => {
+  const mine = { ...ohio, name: 'Changed since' }
+  localStorage.setItem('museumspark.trips', JSON.stringify({ ...NOTHING, trips: [mine] }))
+  start('/trips')
+  const text = writeBackup({ ...NO_NOTES, notes: [note('todo')], done: { later: ['todo-a'], ohio: ['todo-a'] } }, undefined, [ohio, later])
+  fireEvent.change(screen.getByLabelText('Backup file'), { target: { files: [new File([text], 'backup.json')] } })
+  expect(await screen.findByText('Restored: 1 trip, 1 note. 1 trip that you changed since was left as it is.')).toBeTruthy()
+  expect(JSON.parse(localStorage.getItem('museumspark.trips')!).trips).toEqual([mine, later])
+  expect(stored().done).toEqual({ later: ['todo-a'] })
+})
+
+test('no backup is offered that would miss a part that cannot be read', () => {
+  store([note('see')])
+  localStorage.setItem('museumspark.trips', '{"version":9}')
+  start('/trips')
+  expect(screen.queryByRole('button', { name: 'Download a backup' })).toBeNull()
+  expect(button('Restore a backup')).toBeTruthy()
+})
+
+test('a note that was not saved is still there after leaving the page, until it is saved or cancelled', async () => {
+  start('/trips/ohio?step=days')
+  await userEvent.click(button('Add a note: Old House'))
+  await userEvent.keyboard('Half a thought')
+  await userEvent.click(screen.getByRole('radio', { name: /^Nearby/ }))
+  await userEvent.click(screen.getByRole('link', { name: '4Take it' }))
+  expect(screen.queryByRole('textbox', { name: 'Note on Old House' })).toBeNull()
+  again('/museums/a')
+  const field = await screen.findByRole<HTMLTextAreaElement>('textbox', { name: 'Note on Old House' })
+  expect(field.value).toBe('Half a thought')
+  expect(document.activeElement).not.toBe(field)
+  expect(screen.getByText('You did not save this note yet.')).toBeTruthy()
+  await userEvent.click(button('Save note'))
+  expect(stored().notes).toMatchObject([{ kind: 'nearby', text: 'Half a thought' }])
+  await userEvent.click(button('Change note: Half a thought'))
+  await userEvent.type(screen.getByRole('textbox'), ', and more')
+  again('/museums/a')
+  expect((await screen.findByRole<HTMLTextAreaElement>('textbox')).value).toBe('Half a thought, and more')
+  await userEvent.click(button('Cancel'))
+  expect(screen.getByText('Half a thought')).toBeTruthy()
+  expect(sessionStorage.length).toBe(0)
+  again('/museums/a')
+  await screen.findByRole('button', { name: 'Add a note: Old House' })
+  expect(screen.queryByRole('textbox')).toBeNull()
 })

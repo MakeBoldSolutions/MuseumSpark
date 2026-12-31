@@ -10,7 +10,7 @@
     "predev": "npm run sync-data",
     "dev": "vite",
     "prebuild": "npm run sync-data",
-    "build": "npm run lint && vite build",
+    "build": "npm run lint && tsc --noEmit && vite build",
     "postbuild": "node -e \"fs.copyFileSync('dist/index.html', 'dist/art-institute.html')\"",
     "preview": "vite preview"
   },

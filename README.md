@@ -26,7 +26,7 @@ Rather than a simple directory, MuseumSpark provides:
 - **Trips**: Pick cities, pick museums near them, arrange your days, see where your membership card is good, get directions and take the plan along as a link. No account needed
 - **Notes on museums**: Write what to see, what to do and where to park once, and every trip with that museum shows it. Private, in your browser, with a backup file
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
-- **Personalized Experience**: Save favorites with a free account and see them on any device
+- **Personalized Experience**: Save museums and artworks for later, in your browser. The few people with an account see them on any device
 
 Whether planning a 2-hour layover or a weekend art tour, MuseumSpark helps you discover the right museums for your interests and time constraints.
 

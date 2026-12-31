@@ -1,9 +1,11 @@
-import { useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link, Navigate, useLocation } from 'react-router-dom'
 import { memberApi } from './api'
 import { signInPath, useMembers } from './context'
 import FavoriteButton, { ArtworkFavoriteButton } from './FavoriteButton'
+import { loadMuseumList } from '../lib/api'
 import AddToTrip from '../trips/AddToTrip'
+import Backup from '../trips/Backup'
 import { Card, MemberForm, PASSWORD_RULE, TextField } from './forms'
 
 /** Shows a page only to a signed-in member. */
@@ -23,11 +25,46 @@ export function MembersOnly({ children }: { children: ReactNode }) {
   return children
 }
 
+/** The favorites of the account, or those in this browser when nobody is signed in. */
 export function FavoritesPage() {
-  const { favorites, artworks } = useMembers()
+  return useMembers().status === 'signed-out' ? <BrowserFavorites /> : <MembersOnly><FavoriteList /></MembersOnly>
+}
+
+function BrowserFavorites() {
+  const { browser: { problem, startOver, saved: { museums } } } = useMembers()
+  const [listed, setListed] = useState<Set<string> | null>(null)
+  const some = museums.length > 0
+  useEffect(() => {
+    // The list of all museums is the same for everyone, so it says nothing about what is saved. Without it every museum gets a link.
+    if (some) loadMuseumList().then((list) => setListed(new Set(list.museums.map(({ museum_id }) => museum_id)))).catch(() => undefined)
+  }, [some])
+  if (problem === 'blocked') return <Page><p role="alert" className="rounded-md bg-warning-tint p-4 text-warning">Your browser does not let this site keep anything, so favorites cannot be saved. Allow site data for this site, or use another browser.</p></Page>
+  if (problem) {
+    return (
+      <Page>
+        <div role="alert" className="space-y-3 rounded-md bg-warning-tint p-4 text-warning">
+          <p>The favorites in this browser cannot be read. They may come from a newer version of this site, so reload the page first. We have not changed them.</p>
+          <button type="button" onClick={startOver} className="rounded-md border border-warning px-3 py-1.5 text-sm font-medium">Delete them and start again</button>
+        </div>
+      </Page>
+    )
+  }
   return (
     <div className="space-y-6">
-      <h1 className="text-3xl font-bold text-ink">Favorites</h1>
+      <FavoriteList listed={listed} />
+      <p className="max-w-3xl text-muted">Favorites are kept in this browser only. If you clear its data, they are gone. Museums you saved come first when you choose museums for a <Link to="/trips" className="text-brand underline">trip</Link>.</p>
+      <Backup />
+    </div>
+  )
+}
+
+const Page = ({ children }: { children: ReactNode }) => <div className="space-y-6"><h1 className="text-3xl font-bold text-ink">Favorites</h1>{children}</div>
+
+function FavoriteList({ listed }: { /** The museums that the site has, when that is not known from the favorites themselves. */ listed?: Set<string> | null }) {
+  const { favorites: saved, artworks } = useMembers()
+  const favorites = listed ? saved.map((favorite) => ({ ...favorite, listed: listed.has(favorite.museum_id) })) : saved
+  return (
+    <Page>
       {artworks && artworks.length > 0 && <h2 className="text-xl font-semibold text-ink">Museums</h2>}
       {favorites.length === 0 ? (
         <p className="text-ink">Nothing saved yet. <Link to="/browse" className="text-brand underline">Browse museums</Link> and choose ♡ to save one.</p>
@@ -64,7 +101,7 @@ export function FavoritesPage() {
           </ul>
         </>
       )}
-    </div>
+    </Page>
   )
 }
 

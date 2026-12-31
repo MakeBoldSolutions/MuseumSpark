@@ -1,10 +1,20 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type Dispatch, type ReactNode, type SetStateAction } from 'react'
 import { memberApi, MemberError, type Favorite, type FavoriteArtwork, type Member } from './api'
+import { useStored } from '../trips/useStored'
+import { addFavorites, favoriteCount, NO_FAVORITES, readStoredFavorites, removeArtwork, removeMuseum } from './browserFavorites'
 import { ACCOUNTS_OPEN, MemberContext, type MemberState } from './context'
 
 // Says only that this browser signed in, so visitors who never did cause no request to ApiSpark. The session itself is
 // in a cookie that scripts cannot read.
 const HINT = 'museumspark.signed-in'
+
+const BROWSER = {
+  key: 'museumspark.favorites', read: readStoredFavorites, nothing: NO_FAVORITES,
+  refusals: {
+    blocked: 'Your browser does not let this site keep favorites, so nothing was saved.',
+    unreadable: 'The favorites in this browser cannot be read, so nothing was changed. Open Favorites to see what you can do.',
+  },
+}
 
 function hasHint(): boolean {
   try { return localStorage.getItem(HINT) !== null } catch { return false }
@@ -26,6 +36,8 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
   const [artworks, setArtworks] = useState<FavoriteArtwork[] | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [left, setLeft] = useState(false)
+  const say = useCallback((notice: { text: string } | null) => setNotice(notice?.text ?? null), [])
+  const browser = useStored(BROWSER, say)
   // Raised whenever the session changes, so an answer to an older request is dropped.
   const session = useRef(0)
 
@@ -88,8 +100,53 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
     }
   }, [forget])
 
+  const signedOut = status === 'signed-out'
+  const { saved: here, update } = browser
+  const offer = useMemo(() => {
+    if (status !== 'signed-in' || here.stay) return null
+    const museums = here.museums.filter(({ museum_id }) => !favorites.some((other) => other.museum_id === museum_id))
+    // Without the account's artworks, nobody knows which are missing there.
+    const missing = artworks ? here.artworks.filter(({ artwork_id }) => !artworks.some((other) => other.artwork_id === artwork_id)) : []
+    return museums.length + missing.length ? { museums, artworks: missing } : null
+  }, [status, here, favorites, artworks])
+
+  /** Moves the offered favorites to the account, the oldest first so that they keep their order. What the server refuses stays here. */
+  const takeFavorites = useCallback(async () => {
+    if (!offer) return
+    const current = session.current
+    setNotice(null)
+    let added = 0
+    const moves = [
+      ...offer.museums.map(({ museum_id: id }) => ({ send: () => memberApi.addFavorite(id), done: () => update((now) => removeMuseum(now, id)) })).reverse(),
+      ...offer.artworks.map(({ artwork_id: id }) => ({ send: () => memberApi.addArtwork(id), done: () => update((now) => removeArtwork(now, id)) })).reverse(),
+    ]
+    for (const { send, done } of moves) {
+      try {
+        await send()
+      } catch (error) {
+        if (current !== session.current) return
+        if (error instanceof MemberError && error.status === 401) {
+          forget()
+          setNotice('You were signed out. The favorites that are not in your account yet are still in this browser.')
+          return
+        }
+        continue
+      }
+      done()
+      added++
+      if (current !== session.current) return
+    }
+    const failed = moves.length - added
+    if (failed) update((now) => ({ ...now, stay: true }))
+    await reload()
+    setNotice(`${favoriteCount(added)} added to your account.${failed ? ` ${failed} could not be added and ${failed === 1 ? 'stays' : 'stay'} in this browser.` : ''}`)
+  }, [offer, update, forget, reload])
+
   const value = useMemo<MemberState>(() => ({
-    open, status, member, favorites, artworks, notice, left, setNotice, forget, reload,
+    open, status, member, notice, left, setNotice, forget, reload, browser, offer, takeFavorites,
+    favorites: signedOut ? here.museums.map((museum) => ({ ...museum, listed: true })) : favorites,
+    artworks: signedOut ? here.artworks : artworks,
+    leaveFavorites: () => { update((now) => ({ ...now, stay: true })) },
     async signIn(email, password) {
       await memberApi.signIn(email, password)
       setHint(true)
@@ -108,15 +165,29 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
       forget()
       setNotice('Your account was deleted.')
     },
-    setFavorite: (museum, saved) => save(setFavorites, favorites, saved, museum.museum_name,
-      (f) => f.museum_id === museum.museum_id,
-      { museum_id: museum.museum_id, museum_name: museum.museum_name, listed: true, saved_at: new Date().toISOString() },
-      () => (saved ? memberApi.addFavorite(museum.museum_id) : memberApi.removeFavorite(museum.museum_id))),
-    setArtwork: (artwork, saved) => save(setArtworks as Dispatch<SetStateAction<FavoriteArtwork[]>>, artworks ?? [], saved, artwork.title,
-      (f) => f.artwork_id === artwork.id,
-      { artwork_id: artwork.id, title: artwork.title, artist: artwork.artist_title, saved_at: new Date().toISOString() },
-      () => (saved ? memberApi.addArtwork(artwork.id) : memberApi.removeArtwork(artwork.id))),
-  }), [open, status, member, favorites, artworks, notice, left, forget, reload, save])
+    setFavorite: async ({ museum_id, museum_name }, saved) => {
+      if (signedOut) {
+        setNotice(null)
+        update((now) => (saved ? addFavorites(now, { museums: [{ museum_id, museum_name, saved_at: new Date().toISOString() }], artworks: [] }) : removeMuseum(now, museum_id)))
+        return
+      }
+      await save(setFavorites, favorites, saved, museum_name, (f) => f.museum_id === museum_id,
+        { museum_id, museum_name, listed: true, saved_at: new Date().toISOString() },
+        () => (saved ? memberApi.addFavorite(museum_id) : memberApi.removeFavorite(museum_id)))
+    },
+    setArtwork: async (artwork, saved) => {
+      if (signedOut) {
+        setNotice(null)
+        const { id, title, artist_title } = artwork
+        update((now) => (saved ? addFavorites(now, { museums: [], artworks: [{ artwork_id: id, title, artist: artist_title, saved_at: new Date().toISOString() }] }) : removeArtwork(now, id)))
+        return
+      }
+      await save(setArtworks as Dispatch<SetStateAction<FavoriteArtwork[]>>, artworks ?? [], saved, artwork.title,
+        (f) => f.artwork_id === artwork.id,
+        { artwork_id: artwork.id, title: artwork.title, artist: artwork.artist_title, saved_at: new Date().toISOString() },
+        () => (saved ? memberApi.addArtwork(artwork.id) : memberApi.removeArtwork(artwork.id)))
+    },
+  }), [open, status, member, favorites, artworks, notice, left, forget, reload, save, signedOut, here, update, browser, offer, takeFavorites])
 
   return <MemberContext.Provider value={value}>{children}</MemberContext.Provider>
 }
