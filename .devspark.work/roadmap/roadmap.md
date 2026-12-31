@@ -31,7 +31,8 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
-| Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet | [ps-012](specs/ps-012-local-model-scores.md) if a model passes the test, and medium term |
+| Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet | [ps-012](specs/ps-012-local-model-scores.md), and medium term |
+| Knowing how a score is made | Improve | The scoring rules are in several places. Visitors can change how much a score counts, not how it is made | [ps-013](specs/ps-013-scoring-rubric.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
 
@@ -64,8 +65,13 @@ values, so one never erases another. The owner's come first, then those of users
 - *Public suggestions* lost: they need the owner to judge each one, and an approved account already shows who someone is.
 - *A separate role for trusted users* lost: an approved account is enough.
 - *Users writing over the language models' values* lost: a mistake could not be taken back.
-- *A small model on our own server that fills in scores* lost for now: it failed the test. A larger one may still suggest scores for the owner
-  to accept.
+- *A small model that fills in scores by itself* lost: its suggestions are good enough to help the owner, not to publish.
+
+**A small model gets small questions.** A frontier model writes the questions once. The small model answers them for each museum, and fixed
+rules turn the answers into scores. Museums of all types share one scale, so that they can be compared.
+
+- *One long prompt for all seven scores* lost: the small model failed with it.
+- *A separate scale for each type of museum* lost: a 3 would no longer mean the same everywhere.
 
 Risks this path must avoid:
 
@@ -81,8 +87,8 @@ Risks this path must avoid:
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
 - **Do users have scores worth using?** A file from one or two users answers this, before anything is built on the server.
-- **Can a model on our own server help with scores?** A small one could not: it passed 4 of 7 scores and caught 51% of the wrong ones. A larger
-  one gets the same test before ps-012 builds anything. See [what we learned](../research/local-model-scoring/README.md).
+- **Can a small model of our own help with scores?** Yes, it can suggest them: with small questions it passed 7 of 7 scores on museums it had not
+  seen. No, it cannot find wrong ones: it caught 62% and needed 70%, with too many false alarms. See [what we learned](../research/local-model-scoring/README.md).
 - **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
   service costs money or upkeep.
 
@@ -113,7 +119,10 @@ The site has no usage tracking, so these answers come from asking people.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
-- [ps-012: Score suggestions from a model on our own server](specs/ps-012-local-model-scores.md). Blocked until a larger model passes the test.
+- [ps-012: Score suggestions from a small model of our own](specs/ps-012-local-model-scores.md). The model passed the test for this. It runs on
+  the owner's computer, so it needs no container.
+- [ps-013: A scoring rubric that people can read and change](specs/ps-013-scoring-rubric.md). It
+  builds on the questions of ps-012.
 - A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
 
@@ -154,6 +163,12 @@ None.
   "user-1" and so on, and when two users disagree the owner chooses. Basis: owner.
 - **2026-12-31**: A model on our own server may only suggest and flag scores, and only after it passes a test against the owner's scores.
   The first model failed, so no container is built. The next test waits for the owner's time. Basis: owner.
+- **2026-12-31**: A frontier model writes the prompts for the model on our server: a series of small questions, which may differ by type of
+  museum. Basis: owner.
+- **2026-12-31**: The small model may suggest scores and not flag them, and it needs no container on the server. Basis: the final test, with the
+  pass marks set before the first one.
+- **2026-12-31**: People can configure how museums are scored, in a scoring rubric. A personal rubric changes only that person's ranking.
+  Basis: owner.
 
 ## Evidence Reviewed
 
