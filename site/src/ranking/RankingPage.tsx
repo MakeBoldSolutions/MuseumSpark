@@ -10,6 +10,7 @@ import {
 import { findArtists, formatDistance, type Artist, type ArtistHoldings } from '../lib/search'
 import type { MuseumListItem } from '../lib/types'
 import FavoriteButton from '../members/FavoriteButton'
+import AddToTrip from '../trips/AddToTrip'
 import { useMembers } from '../members/context'
 import Combobox from '../search/Combobox'
 import { usePlace } from '../search/usePlace'
@@ -255,7 +256,10 @@ function Row({ result: { museum, place, score, moved, miles, reasons, missing },
         {missing.length > 0 && <p className="text-xs text-muted">Not known: {missing.join(', ')}</p>}
         <ProgramBadges programs={museum.programs} />
       </div>
-      {favorite && <FavoriteButton museum={museum} compact />}
+      <div className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center">
+        <AddToTrip museum={museum} compact />
+        {favorite && <FavoriteButton museum={museum} compact />}
+      </div>
     </li>
   )
 }

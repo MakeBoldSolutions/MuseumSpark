@@ -19,7 +19,7 @@ const listFields = [
   'museum_id', 'state_province', 'city', 'museum_name', 'alternate_names', 'museum_type', 'primary_domain',
   'time_needed', 'reputation', 'collection_based_strength', 'eca_score', 'overall_quality_score',
   'priority_score', 'nearby_museum_count', 'impressionist_strength', 'modern_contemporary_strength',
-  'historical_context_score', 'must_see_candidate', 'is_scoreable', 'website', 'street_address',
+  'historical_context_score', 'must_see_candidate', 'is_scoreable', 'website', 'open_hours_url', 'street_address',
   'postal_code', 'latitude', 'longitude', 'phone', 'status',
 ]
 

@@ -21,12 +21,18 @@ import PrivacyPage from './members/PrivacyPage'
 import { useMembers } from './members/context'
 import { CollectionPage, PicksPage } from './artic/CollectionPages'
 import ArtworkPage from './artic/ArtworkPage'
+import TripProvider from './trips/TripProvider'
+import TripNotice from './trips/TripNotice'
+import TripsPage from './trips/TripsPage'
+import TripPage from './trips/TripPage'
+import SharedTripPage from './trips/SharedTripPage'
 
 /** What happened to something the visitor did, wherever they are on the site. */
 function Notice() {
   const { notice, setNotice } = useMembers()
   return (
-    <div role="status" className="sticky bottom-0 z-40">
+    <div role="status" className="sticky bottom-0 z-40 print:hidden">
+      <TripNotice />
       {notice && (
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-t-lg border border-line bg-panel px-4 py-3 text-sm text-ink shadow-lg">
           <span>{notice}</span>
@@ -40,7 +46,9 @@ function Notice() {
 export default function App({ accounts }: { accounts?: boolean }) {
   return (
     <MemberProvider open={accounts}>
-      <Site />
+      <TripProvider>
+        <Site />
+      </TripProvider>
     </MemberProvider>
   )
 }
@@ -56,6 +64,9 @@ function Site() {
           <Route path="/browse" element={<BrowsePage />} />
           <Route path="/search" element={<SearchPage />} />
           <Route path="/rank" element={<RankingPage />} />
+          <Route path="/trips" element={<TripsPage />} />
+          <Route path="/trips/shared" element={<SharedTripPage />} />
+          <Route path="/trips/:tripId" element={<TripPage />} />
           <Route path="/memberships" element={<MembershipsPage />} />
           <Route path="/memberships/directory" element={<DirectoryPage />} />
           <Route path="/memberships/how-the-list-is-made" element={<ListMethodPage />} />
@@ -94,7 +105,7 @@ function Site() {
         </Routes>
       </main>
       <Notice />
-      <footer className="bg-footer px-4 py-6 text-center text-sm text-on-footer">
+      <footer className="bg-footer px-4 py-6 text-center text-sm text-on-footer print:hidden">
         <p>
           <a href="https://museum.makeboldspark.com/" className="hover:underline">MuseumSpark</a> —
           built by <a href="https://markhazleton.com" className="hover:underline">Mark Hazleton</a> ·{' '}

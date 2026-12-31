@@ -16,9 +16,9 @@ afterEach(() => {
 const start = (path: string) => render(<MemoryRouter initialEntries={[path]}><App accounts={false} /></MemoryRouter>)
 const names = (nav: HTMLElement) => within(nav).getAllByRole('link').map((link) => link.textContent)
 
-test('three sections, and the pages of the current one', async () => {
+test('four sections, and the pages of the current one', async () => {
   start('/')
-  expect(names(screen.getByRole('navigation'))).toEqual(['Explore', 'Memberships', 'About'])
+  expect(names(screen.getByRole('navigation'))).toEqual(['Explore', 'Trips', 'Memberships', 'About'])
   await userEvent.click(screen.getByRole('link', { name: 'About' }))
   const tabs = screen.getByRole('navigation', { name: 'About pages' })
   expect(within(tabs).getByRole('link', { current: 'page' }).textContent).toBe('Overview')

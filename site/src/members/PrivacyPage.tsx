@@ -14,6 +14,7 @@ export default function PrivacyPage() {
           <li>We do not keep what you ask about an artwork, or the answers.</li>
           <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
           <li>If you save a ranking, it stays in your browser. We do not receive it.</li>
+          <li>Trips and the membership cards you choose stay in your browser too. A link to a trip holds a copy of it, in a part that browsers do not send to us. Anyone with the link can read that copy.</li>
           <li>Technical logs of requests. They leave out who you are and which museums you save or ask about.</li>
         </ul>
       </Section>
@@ -29,6 +30,7 @@ export default function PrivacyPage() {
           GitHub and Cloudflare deliver this site and Google provides its fonts. They see your internet address. Accounts are
           kept on a server hosted on Microsoft Azure.
         </p>
+        <p className="mt-3">Directions in a trip open Google Maps, which then sees the places you asked about.</p>
         <p className="mt-3">
           The Art Institute of Chicago provides the pictures and facts on its collection pages, so it sees your internet
           address and what you look at there. If you ask about an artwork, OpenAI receives your questions to write the

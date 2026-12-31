@@ -46,15 +46,15 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Visited museums">Mark where you have been.</Item>
-            <Item title="Trips">Collect museums for a trip in one list.</Item>
-            <Item title="Check the scores">Have people who know art review the scores and descriptions.</Item>
+            <Item title="Your notes on museums">What to see, what to do before you go, and more. Private, and in every trip with that museum.</Item>
+            <Item title="Trips in your account">The same trips and notes on every device.</Item>
+            <Item title="Help with filling a trip">Good museums near your stops, and a sensible order.</Item>
           </Column>
           <Column title="Later">
-            <Item title="Trip planner">Museums along a route, and plans for a day.</Item>
-            <Item title="Search by meaning">Questions such as “a quiet house with gardens”.</Item>
-            <Item title="More kinds of museums">Scores for history and science museums, and museums in Europe and Asia.</Item>
-            <Item title="Your notes">Visit notes and corrections from members. This is still an idea.</Item>
+            <Item title="Visited museums">Mark where you have been.</Item>
+            <Item title="Check the scores">Have people who know art review the scores and descriptions.</Item>
+            <Item title="Museums along a route">And plans for a day, if people need them.</Item>
+            <Item title="Search by meaning">Questions such as “a quiet house with gardens”. This is still an idea.</Item>
           </Column>
         </div>
       </Part>
@@ -63,6 +63,7 @@ export default function RoadmapPage() {
         <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">
           <Done to="/search" title="Find art near you">Museums by painter and distance</Done>
           <Done to="/rank" title="Rank museums your way">Sliders for the art and places you like</Done>
+          <Done to="/trips" title="Trips">Museums by day, with directions and a link to take along</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>
