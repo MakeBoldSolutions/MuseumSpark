@@ -34,6 +34,8 @@ that everyone sees. Everyone else uses the site without an account.
 6. Remember visits, so the next trip starts better.
 7. Users update museum scores, many at once. They are a source of scores beside the product owner and
    language models, under the same rules.
+8. Know which scores need attention. A model on our own server may suggest a score or point at one that looks wrong, and the product
+   owner decides.
 
 ## Explicit Exclusions
 
@@ -57,5 +59,7 @@ The product is complete when a person can choose, plan, visit and remember witho
 - The automatic data refresh uses only free public information.
 - The product owner's scoring rules are authoritative. Every source of scores follows them, and none changes the formula. The
   owner's own scores come before all others.
+- A new model may suggest scores only after a test against the product owner's scores, with pass marks set before the test. It never
+  publishes a score by itself.
 - Browsing works when ApiSpark is down.
 - What a person saves is private. A shared trip never contains their museum notes.

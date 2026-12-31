@@ -43,7 +43,9 @@ It needs ApiSpark. Build it only if the first files from users prove useful and 
 
 - Decided: every user can upload, and an account is enough. Basis: owner, 2026-12-31.
 - Decided: this is separate from ps-009. Basis: owner, 2026-12-31.
-- Open: how do scores get from ApiSpark into the repository? Decide before building.
+- Open: how do scores get from ApiSpark into the repository? Decide before building. Recommended: a container on the owner's server asks
+  ApiSpark for waiting files, checks them and sends back a report. The server then needs no open port to the internet. Keep it apart from the
+  refresh container, which can write to the repository and should not read files from outside. No model is needed for this.
 
 ## Completion Expectations
 
