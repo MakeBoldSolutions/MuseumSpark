@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2026-12-31T18:37:55Z"
+    "at": "2026-12-31T20:40:16Z"
   },
   "roots": [
     {
@@ -210,6 +210,29 @@
         "Fields Not Updating",
         "Museums Showing as \"Skipped (current)\"?",
         "See Also"
+      ]
+    },
+    {
+      "id": "score-suggestions",
+      "type": "operations-runbook",
+      "form": "flat-document",
+      "role": "operations-runbook",
+      "path": ".knowledge/operations/score-suggestions.md",
+      "title": "Score Suggestions (Phase 1.96)",
+      "appliesTo": [
+        "scripts/phases/phase1_96_score_suggestions.py",
+        "scripts/phases/museum_questions.py",
+        "scripts/sources/score-suggestions/**"
+      ],
+      "headings": [
+        "Score Suggestions",
+        "Steps",
+        "Deciding",
+        "Taking decisions back",
+        "Order of scores",
+        "Getting the model",
+        "Where it is kept",
+        "When a museum is renamed or removed"
       ]
     },
     {

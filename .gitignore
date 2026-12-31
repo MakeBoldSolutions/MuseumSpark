@@ -182,3 +182,6 @@ temp_*.json
 
 # Tokens for the data refresh container
 secrets/
+
+# The owner's working list of score suggestions. The decisions are in scripts/sources/score-suggestions/
+reports/score-suggestions*.csv

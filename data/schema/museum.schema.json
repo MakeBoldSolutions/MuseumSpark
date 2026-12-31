@@ -372,6 +372,20 @@
           },
           "description": "Everything that users gave, also what does not count. Phase 1.95 writes it from scripts/sources/user-scores/"
         },
+        "suggested_scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["model", "rules", "on"],
+          "anyOf": [{ "required": ["by_ai"] }, { "required": ["by_owner"] }],
+          "properties": {
+            "model": { "type": "string", "minLength": 1, "description": "The small language model that suggested scores" },
+            "rules": { "type": "string", "format": "date", "description": "The version of the rules that turn its answers into scores" },
+            "on": { "type": "string", "format": "date", "description": "When the owner decided" },
+            "by_ai": { "$ref": "#/$defs/given_scores", "description": "Accepted as suggested. They count after every other score" },
+            "by_owner": { "$ref": "#/$defs/given_scores", "description": "Changed by the owner. They count as the owner's, after the spreadsheet" }
+          },
+          "description": "Suggestions that the owner accepted. Phase 1.96 writes it from scripts/sources/score-suggestions/decisions.csv"
+        },
         "hat_strength": {
           "type": ["integer", "null"],
           "minimum": 0,

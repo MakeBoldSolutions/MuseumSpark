@@ -116,7 +116,8 @@ python .devspark.work/research/local-model-scoring/rules.py check answers.json s
 python .devspark.work/research/local-model-scoring/mark.py scores.json
 ```
 
-`answers-tuning.json` and `answers-final.json` have the answers of the test above.
+The questions are now in `scripts/phases/museum_questions.py` and the rules in `scripts/sources/score-suggestions/rules.json`, because the
+suggestions use them. `answers-tuning.json` and `answers-final.json` have the answers of the test above.
 
 ## Running the test on the server
 

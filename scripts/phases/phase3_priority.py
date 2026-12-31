@@ -89,7 +89,8 @@ PAINTINGS_NEEDED = {
     "modern_contemporary_strength": (10, 75, 300),
     "hat_strength": (10, 50, 150),
 }
-# The owner's score for the same thing. For each score the owner comes first, then users (phase 1.95), then a language model.
+# The owner's score for the same thing. For each score the owner comes first, then users (phase 1.95), then a language model, and last
+# the suggestions of a small model that the owner accepted (phase 1.96).
 # site/src/lib/scoreSources.ts has the same order.
 PLANNER_FIELD = {
     "impressionist_strength": "planner_impressionist_strength",
@@ -248,6 +249,17 @@ def strengths_from_paintings(art: dict) -> dict[str, dict[str, int]]:
     return found
 
 
+def suggested_score(museum: dict, name: str, by: str) -> Any:
+    """A suggestion of the small model that the owner accepted ("by_ai"), or a score that the owner put in its place ("by_owner")."""
+    return (museum.get("suggested_scores") or {}).get(by, {}).get(name)
+
+
+def owner_score(museum: dict, name: str) -> Any:
+    """The owner's score, from the spreadsheet or else from the decisions about suggestions (phase 1.96)."""
+    value = museum.get(PLANNER_FIELD[name])
+    return value if value is not None else suggested_score(museum, name, "by_owner")
+
+
 def user_score(museum: dict, name: str) -> Any:
     """What users say, or None. Phase 1.95 leaves out a score on which users disagree."""
     return (museum.get("user_scores") or {}).get(name)
@@ -255,14 +267,14 @@ def user_score(museum: dict, name: str) -> Any:
 
 def score_of(museum: dict, name: str) -> Any:
     """The score that counts. A strength of 0 is a real score, not a missing one."""
-    values = (museum.get(PLANNER_FIELD[name]), user_score(museum, name), museum.get(name))
+    values = (owner_score(museum, name), user_score(museum, name), museum.get(name), suggested_score(museum, name, "by_ai"))
     return next((value for value in values if value is not None), None)
 
 
 def raise_to_paintings(museum: dict, name: str, strength: Optional[int]) -> Optional[int]:
     """The strength, or what the known paintings prove when that is more."""
     proven = (museum.get("art_from_paintings") or {}).get(name)
-    if proven is None or museum.get(PLANNER_FIELD[name]) is not None or user_score(museum, name) is not None:
+    if proven is None or owner_score(museum, name) is not None or user_score(museum, name) is not None:
         return strength
     return max(proven, strength or 0)
 
@@ -276,7 +288,7 @@ def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[in
         (reputation_label, penalty) or (None, None) if unresolvable
     """
     # The owner, then users, then the string reputation_level (v3.1.T)
-    for level in (museum.get("planner_reputation_level"), user_score(museum, "reputation_level"), museum.get("reputation_level")):
+    for level in (museum.get("planner_reputation_level"), suggested_score(museum, "reputation_level", "by_owner"), user_score(museum, "reputation_level"), museum.get("reputation_level")):
         if level in REPUTATION_PENALTY:
             return level, REPUTATION_PENALTY[level]
 
@@ -286,7 +298,8 @@ def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[in
         label = {0: "International", 1: "National", 2: "Regional", 3: "Local"}.get(rep_int)
         return label, REPUTATION_PENALTY_INT[rep_int]
 
-    return None, None
+    level = suggested_score(museum, "reputation_level", "by_ai")
+    return (level, REPUTATION_PENALTY[level]) if level else (None, None)
 
 
 def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[int]]:
@@ -298,7 +311,7 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
         (collection_label, penalty) or (None, None) if unresolvable
     """
     # The owner, then users, then the string collection_level (v3.1.T)
-    for level in (museum.get("planner_collection_level"), user_score(museum, "collection_level"), museum.get("collection_level")):
+    for level in (museum.get("planner_collection_level"), suggested_score(museum, "collection_level", "by_owner"), user_score(museum, "collection_level"), museum.get("collection_level")):
         if level in COLLECTION_PENALTY:
             return level, COLLECTION_PENALTY[level]
 
@@ -308,7 +321,8 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
         label = {0: "Flagship", 1: "Strong", 2: "Moderate", 3: "Small"}.get(coll_int)
         return label, COLLECTION_PENALTY_INT[coll_int]
 
-    return None, None
+    level = suggested_score(museum, "collection_level", "by_ai")
+    return (level, COLLECTION_PENALTY[level]) if level else (None, None)
 
 
 def compute_priority_score(museum: dict) -> ScoreBreakdown:
@@ -481,7 +495,7 @@ def derive_primary_art(breakdown: ScoreBreakdown) -> Optional[str]:
 
 def may_score(museum: dict) -> bool:
     """Only art museums get a priority score, and only when someone or something judged them."""
-    judged = museum.get("planner_priority_score") is not None or bool(museum.get("user_scores"))
+    judged = museum.get("planner_priority_score") is not None or bool(museum.get("user_scores") or museum.get("suggested_scores"))
     return bool(museum.get("is_scoreable") or museum.get("art_from_paintings") or (museum.get("primary_domain") == "Art" and judged))
 
 

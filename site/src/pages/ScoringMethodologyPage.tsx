@@ -38,6 +38,7 @@ export default function ScoringMethodologyPage() {
               The owner of this site scored many museums, and a few people with an account can score the museums they know. For
               each score, the owner’s counts first, then one by users, then one by AI. When users disagree, their score does not
               count until the owner chooses. Each museum’s page says who gave a score.
+              For museums without a score, a small AI model on our own computer makes suggestions. The owner accepts or refuses each museum.
             </p>
           </div>
           <div className="rounded-lg bg-panel p-4 border border-brand/30">

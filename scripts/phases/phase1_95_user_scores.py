@@ -47,7 +47,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.phases.phase2_scoring_impl import LEVELS, SCORING_SYSTEM_PROMPT  # noqa: E402
-from scripts.phases.phase3_priority import PLANNER_FIELD, now_utc_iso, rescore, score_of  # noqa: E402
+from scripts.phases.phase3_priority import now_utc_iso, owner_score, rescore, score_of  # noqa: E402
 
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 SAVED_DIR = PROJECT_ROOT / "scripts" / "sources" / "user-scores"
@@ -330,11 +330,11 @@ def update(museum: dict, fields: dict) -> bool:
 # --- What would change ---
 
 def source_of(museum: dict, name: str) -> str:
-    if museum.get(PLANNER_FIELD[name]) is not None:
+    if owner_score(museum, name) is not None:
         return "owner"
     if name in (museum.get("user_scores") or {}):
         return "user"
-    return "AI" if museum.get(name) is not None else "nobody"
+    return "AI" if score_of(museum, name) is not None else "nobody"
 
 
 def describe(before: dict, after: dict) -> list[str]:
@@ -383,7 +383,7 @@ def finish(states: dict[Path, dict], users: dict[str, list[Row]], choices: dict[
         said = ", ".join(f"{user} says {value}" for user, value in conflict.given.items())
         if conflict.chosen:
             result = f"you chose {conflict.chosen}"
-        elif museum.get(PLANNER_FIELD[conflict.score]) is not None:
+        elif owner_score(museum, conflict.score) is not None:
             result = "the owner's score counts, so there is nothing to choose"
         else:
             result = f"none counts. To choose: choose {conflict.museum_id} {conflict.score} USER --save"
@@ -433,7 +433,7 @@ def instructions() -> str:
 def make_template(museums: dict[str, dict], out: Path, state: Optional[str], everything: bool, states: dict[Path, dict]) -> int:
     chosen = [museum for path, data in states.items() if not state or path.stem.upper() == state.upper() for museum in data["museums"]
               if is_art(museum) and museum.get("status") != "closed"
-              and (everything or any(museum.get(PLANNER_FIELD[name]) is None for name in SCORES))]
+              and (everything or any(owner_score(museum, name) is None for name in SCORES))]
     if not chosen:
         print("[ERROR] No museums for this template")
         return 1
