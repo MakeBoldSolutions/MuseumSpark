@@ -1,7 +1,7 @@
 ---
 id: ps-013
 title: Rubrics, one set of rules for each score
-status: proposed
+status: active
 order: 90
 depends_on: [ps-012]
 blockers: []
