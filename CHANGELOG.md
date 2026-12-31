@@ -27,6 +27,7 @@
 
 ### Changed
 
+- Accounts are by invitation, and the sign-in pages say so. Planning trips and keeping notes need no account.
 - "Plan a trip" is the main button of the home page and asks for a city first. "Add to trip" beside a museum starts a trip in its city, or asks which trip when there are several. It no longer picks one by itself.
 - The heart says "Save for later". Saved museums come first when choosing museums for a trip.
 - The link of a trip has a separate choice for your towns and for your note. Both are left out unless you choose them.

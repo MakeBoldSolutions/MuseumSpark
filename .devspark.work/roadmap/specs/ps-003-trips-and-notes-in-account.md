@@ -2,7 +2,7 @@
 id: ps-003
 title: Trips and notes in an account
 status: proposed
-order: 30
+order: 60
 depends_on: [ps-001, ps-002, ps-005]
 blockers: []
 delivery: []
@@ -48,7 +48,8 @@ ApiSpark ships first; the site then uses it. People without an account keep what
 
 - Update ApiSpark's spec and contract with notes, days, places, item types, status and visit lengths
   before building.
-- Decide first whether accounts keep needing an administrator's approval (see the roadmap's Open Decisions). ps-009 relies on it.
+- Decided: accounts stay few, and an administrator approves each one. Everyone else keeps trips and notes in the browser, with the
+  link and the backup file.
 - Check restore from backup before members store notes: they cannot be recreated.
 
 ## Completion Expectations

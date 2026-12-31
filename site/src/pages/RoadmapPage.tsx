@@ -46,11 +46,11 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Trips in your account">The same trips and notes on every device.</Item>
-            <Item title="Scores from people with an account">Score a museum you know, or many at once with a file. Each museum will say where its score comes from.</Item>
+            <Item title="Scores from people we know">A few people with an account can score the museums they know. Each museum will say where its score comes from.</Item>
             <Item title="Help with filling a trip">Good museums near your stops, and a sensible order.</Item>
           </Column>
           <Column title="Later">
+            <Item title="Trips in an account">The same trips and notes on every device, for the few people with an account.</Item>
             <Item title="Visited museums">Mark where you have been.</Item>
             <Item title="Check the descriptions">Have people who know art review them.</Item>
             <Item title="Museums along a route">And plans for a day, if people need them.</Item>

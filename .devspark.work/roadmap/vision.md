@@ -13,7 +13,8 @@ The public: art lovers who travel, especially members of a museum in a reciproca
 - turn ideas collected over months into a trip
 - arrive knowing what to see, what to do first and what their card gets them
 
-Users, the people with an account, can also improve the museum scores that everyone sees.
+Users are a very small group: people the product owner knows, trusts and gives an account. They can also improve the museum scores
+that everyone sees. Everyone else uses the site without an account.
 
 ## Defining Attributes
 
@@ -31,7 +32,7 @@ Users, the people with an account, can also improve the museum scores that every
 4. Build a trip: museums in order, by day, with the time you want at each.
 5. Keep several private notes on a museum, by category, and use them in every trip that includes it.
 6. Remember visits, so the next trip starts better.
-7. Users update museum scores, one at a time or many at once. They are a source of scores beside the product owner and
+7. Users update museum scores, many at once. They are a source of scores beside the product owner and
    language models, under the same rules.
 
 ## Explicit Exclusions

@@ -18,10 +18,10 @@ export function SignInPage() {
         <TextField label="Password" name="password" type="password" autoComplete="current-password" required />
       </MemberForm>
       <p className="mt-6 text-sm text-muted">
-        No account yet? <Link to="/request-account" className={link}>Ask for one</Link>.{' '}
+        Accounts are by invitation. Were you invited? <Link to="/request-account" className={link}>Set up your account</Link>.{' '}
         Have a reset code? <Link to="/reset-password" className={link}>Set a new password</Link>.
       </p>
-      <p className="mt-2 text-sm text-muted">You can browse every museum without an account.</p>
+      <p className="mt-2 text-sm text-muted">You can browse every museum and plan trips without an account.</p>
     </Card>
   )
 }
@@ -32,7 +32,7 @@ export function RequestAccountPage() {
     return (
       <Card title="Request received">
         <p role="status" className="text-ink">
-          Thank you. An administrator approves each account. We do not send email, so please try to{' '}
+          Thank you. If you were invited, an administrator approves your account. We do not send email, so please try to{' '}
           <Link to="/sign-in" className={link}>sign in</Link> later.
         </p>
       </Card>
@@ -40,10 +40,10 @@ export function RequestAccountPage() {
   }
 
   return (
-    <Card title="Ask for an account">
-      <p className="mb-4 text-sm text-muted">With an account you can save favorite museums and see them on any device.</p>
+    <Card title="Set up your account">
+      <p className="mb-4 text-sm text-muted">Accounts are by invitation, for a small group of people we know. If you were invited, fill this in and an administrator approves it. Everyone else can <Link to="/trips" className={link}>plan trips</Link> and keep notes without an account.</p>
       <MemberForm
-        submit="Ask for an account"
+        submit="Send"
         action={async (field) => {
           await memberApi.requestAccount({
             email: field('email'), password: field('password'), firstName: field('firstName'), lastName: field('lastName'),

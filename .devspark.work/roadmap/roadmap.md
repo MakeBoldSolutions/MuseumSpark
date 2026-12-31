@@ -36,14 +36,14 @@ Checked in code and data on 2026-12-31, at `b154566`.
 
 ## Strategy
 
-**Trips start in the browser and move to accounts later.** Anyone can plan at once, nothing before ps-003 needs
-server work, and we see how people use trips before fixing the database design. Rankings already work this way.
+**Trips start in the browser, and accounts come last.** Almost everyone uses the site without an account, so what helps every visitor
+comes before what helps the few users. We also see how people use trips before fixing the database design.
 
 - *Accounts from the start* lost: every account waits for approval, so a new visitor could not plan that day.
-- *Browser only* lost: shared links leave notes out, and months of notes should not depend on one browser.
+- *Trips in accounts right after notes* lost once accounts became only for a few vetted people. Everyone else moves a trip with its link
+  and notes with the backup file.
 
-**Accounts come before suggestions**, because losing notes is worse than finding museums by hand. Scores from users come between them:
-they need ApiSpark too, and suggestions are only as good as the scores.
+**Scores from users come before suggestions**, because suggestions are only as good as the scores.
 
 **Notes belong to the museum, not the trip**, so an idea returns in every trip that includes the museum.
 
@@ -77,8 +77,8 @@ Risks this path must avoid:
 - **Do people start with a city or with a museum?** Both start a trip. The answer shapes ps-004.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
-- **Do users have scores worth using?** Ask one or two for a CSV file, and compare it with the current scores by hand, before
-  building ps-009.
+- **Do users have scores worth using?** The first step of ps-009 answers this with a file from one or two users, before anything is
+  built on the site or the server.
 - **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
   service costs money or upkeep.
 
@@ -90,10 +90,10 @@ The site has no usage tracking, so these answers come from asking people.
 
 1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    the items below do not wait for it.
-2. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
-3. [ps-009: Scores from users](specs/ps-009-scores-from-users.md). It depends on nothing above, so it can go earlier.
-4. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-5. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+2. [ps-009: Scores from users](specs/ps-009-scores-from-users.md), starting with a CSV file
+3. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+4. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+5. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
 
 **Complete**
 
@@ -107,6 +107,7 @@ The site has no usage tracking, so these answers come from asking people.
 - Visited museums: mark a stop as visited, and hide visited museums when choosing.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
+- A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
 
 **Long term**
@@ -118,9 +119,7 @@ The site has no usage tracking, so these answers come from asking people.
 
 ## Open Decisions
 
-- Whether accounts should keep needing an administrator's approval. Decide before ps-003, which gives more people a reason
-  to ask for one. The members spec says to add email verification before removing approval. Users can
-  change scores from ps-009 on, so without approval anyone could.
+None.
 
 ## Decisions
 
@@ -139,6 +138,10 @@ The site has no usage tracking, so these answers come from asking people.
   account is enough; there is no separate role. The owner's scores always come first, and scores are apart from private notes. Basis: owner.
 - **2026-12-31**: Notes come without a filter for the museum list, because museums with notes are listed first when choosing. A
   "considering" or "booked" status for a stop moves from ps-002 to ps-006. Basis: owner.
+- **2026-12-31**: The number of users stays very small. Only people the owner has vetted get an account, and an administrator keeps
+  approving each one. That approval also protects the scores. Basis: owner.
+- **2026-12-31**: Trips and notes in accounts move to the end of the near term, and scores from users start with a CSV file. Basis:
+  owner, because few people will have an account.
 
 ## Evidence Reviewed
 
