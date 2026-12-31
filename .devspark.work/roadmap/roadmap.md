@@ -6,36 +6,33 @@
 
 ## Current Reality
 
-Checked in code and data on 2026-12-31, at `fff86be`.
+Checked in code and data on 2026-12-31, at `b154566`.
 
 | Capability | State | Evidence |
 |---|---|---|
 | Find by painter and distance, rank, browse, memberships | Verified in code | Routes in `site/src/App.tsx` |
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
+| Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. No check against opening hours, no ranked suggestions, no offline use |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
 | Museum notes, visited museums, trips in accounts | Missing | ApiSpark's members spec describes trips and visits, not museum notes. None is started |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
-| Trips on `001-work-ps-001-build-a` | Built, not merged | Days, dates and one starting town. No place for each day, no check against opening hours, no offline use |
 | Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out |
 
 ## Vision Delta
 
 | Area | Classification | Gap | Increment |
 |---|---|---|---|
-| Building a trip | Add | Choices cannot become a plan, though the home page says "Optimize your itinerary" | [ps-001](specs/ps-001-build-a-trip.md) |
-| Trips with several cities | Add | A day does not say where it takes place | [ps-005](specs/ps-005-trips-with-several-cities.md) |
-| An easy path to a plan | Improve | “Plan a Trip” leads to an empty page, and “+ Trip” makes or picks a trip without saying so | [ps-008](specs/ps-008-plan-a-trip-in-four-steps.md) |
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | Museum notes | Add | People keep ideas and to-dos somewhere else | [ps-002](specs/ps-002-museum-notes.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
-| Choosing what belongs in a trip | Improve | Ranking and distance do not know about the trip | [ps-004](specs/ps-004-fill-the-trip.md) |
+| Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps | Medium term |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
-| Finding, ranking, memberships | Keep | | |
+| Finding, ranking, memberships, planning a trip | Keep | | |
 
 ## Strategy
 
@@ -68,7 +65,8 @@ Risks this path must avoid:
 
 ## Experiments and Uncertainties
 
-- **Do people plan by day, or only keep an ordered list?** Days are optional in ps-001. Ask its first users.
+- **Can someone new plan a trip without help?** Watch a few people use the four steps before adding more to them.
+- **Do people start with a city or with a museum?** Both start a trip. The answer shapes ps-004.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
 - **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
@@ -80,15 +78,18 @@ The site has no usage tracking, so these answers come from asking people.
 
 **Near term**, in order:
 
-1. [ps-001: Build a trip](specs/ps-001-build-a-trip.md)
-2. [ps-005: Trips with several cities](specs/ps-005-trips-with-several-cities.md)
-3. [ps-008: Plan a trip in four steps](specs/ps-008-plan-a-trip-in-four-steps.md), released together with ps-005
-4. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
+1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    ps-002 does not wait for it.
-5. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
-6. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
-7. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-8. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+2. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
+3. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+4. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+5. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+
+**Complete**
+
+- [ps-001: Build a trip](specs/complete/ps-001-build-a-trip.md)
+- [ps-005: Trips with several cities](specs/complete/ps-005-trips-with-several-cities.md)
+- [ps-008: Plan a trip in four steps](specs/complete/ps-008-plan-a-trip-in-four-steps.md)
 
 **Medium term**
 
@@ -116,10 +117,13 @@ The site has no usage tracking, so these answers come from asking people.
 - **2026-12-31**: Museum notes are part of trip planning: private, several per museum, in five fixed categories. Basis:
   owner's request for an interactive planning experience.
 - **2026-12-31**: The site is for the public, art-first and in North America. Scores for history and science museums, and
-  museums in Europe and Asia, are no longer goals. The site's own `/roadmap` page still lists them, and puts notes under
-  "Later"; ps-001 corrects that page.
+  museums in Europe and Asia, are no longer goals. The site's own `/roadmap` page follows this.
 - **2026-12-31**: Trips with several cities, a check that each day works, and a Today screen with offline use join the
   roadmap, the first two before notes. A shared trip service waits for a second site that needs one. Basis: owner's
   approval after reviewing a trip site they built earlier.
 - **2026-12-31**: A visitor starts a trip and then adds museums to it. The heart only means "save for later". Basis: owner,
   who found adding museums confusing and hard to show to people.
+
+## Evidence Reviewed
+
+- `b154566cf1` (2026-12-31)

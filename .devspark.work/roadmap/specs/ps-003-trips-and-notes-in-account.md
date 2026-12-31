@@ -37,6 +37,7 @@ ApiSpark ships first; the site then uses it. People without an account keep what
 
 ## Future Health
 
+- The browser's format has a version (2 now), and the site reads older ones. The account must take both.
 - Store a trip as days with places and a list of typed items. Museum is the only type at first; hotel, flight, car and
   other must fit later without changing saved trips. Leave room for times and a status.
 - One clear current copy after moving, so the browser and the account cannot disagree.

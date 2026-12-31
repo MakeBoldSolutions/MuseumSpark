@@ -1,11 +1,11 @@
 ---
 id: ps-008
 title: Plan a trip in four steps
-status: active
+status: complete
 order: 14
 depends_on: [ps-001, ps-005]
 blockers: []
-delivery: [002-work-ps-005-trips-with]
+delivery: ["PR #69, merged to main as b154566"]
 ---
 
 # ps-008: Plan a trip in four steps

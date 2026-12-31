@@ -1,11 +1,11 @@
 ---
 id: ps-001
 title: Build a trip
-status: active
+status: complete
 order: 10
 depends_on: []
 blockers: []
-delivery: [001-work-ps-001-build-a]
+delivery: ["PR #68, merged to main as f610ba7"]
 ---
 
 # ps-001: Build a trip
@@ -48,8 +48,8 @@ It ships alone: it needs no server and is useful if nothing follows.
 ## Dependencies and Decisions
 
 - Decided: no account needed. A shared link is a copy, so later changes do not follow it.
-- Open: does the link include the trip's own note? Recommended: the sender chooses, and it is off by default.
-- Open: how many stops can a maps app take in one link? Check before designing the directions.
+- Decided: the sender chooses whether the link includes the trip's own note. It is off by default.
+- Decided: directions go from one stop to the next, because a maps link takes few stops on a phone.
 
 ## Completion Expectations
 

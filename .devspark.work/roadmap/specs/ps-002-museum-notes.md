@@ -3,7 +3,7 @@ id: ps-002
 title: Notes on museums
 status: proposed
 order: 20
-depends_on: [ps-001]
+depends_on: [ps-001, ps-008]
 blockers: []
 delivery: []
 ---
@@ -48,6 +48,7 @@ It ships alone: notes work fully in the browser, and the backup file protects th
 - Show notes as text, never as HTML.
 - Set limits on length and number that ps-003 can keep.
 - Changing or removing a museum must never delete its notes.
+- Notes go inside the four steps of a trip, not on a new page.
 
 ## Dependencies and Decisions
 

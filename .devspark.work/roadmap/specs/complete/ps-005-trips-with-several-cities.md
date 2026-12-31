@@ -1,11 +1,11 @@
 ---
 id: ps-005
 title: Trips with several cities
-status: active
+status: complete
 order: 12
 depends_on: [ps-001]
 blockers: []
-delivery: [002-work-ps-005-trips-with]
+delivery: ["PR #69, merged to main as b154566"]
 ---
 
 # ps-005: Trips with several cities
@@ -44,6 +44,7 @@ It ships alone: a trip in one city works as it does now.
 ## Dependencies and Decisions
 
 - Decided: a day's place is where the traveler sleeps, so the next day starts there and a hotel can be attached to it later.
+- Decided: visitors choose cities and nights, and the days follow from them (ps-008). A field for each day made long pages.
 
 ## Completion Expectations
 

@@ -3,7 +3,7 @@ id: ps-004
 title: Fill the trip
 status: proposed
 order: 40
-depends_on: [ps-001]
+depends_on: [ps-001, ps-008]
 blockers: []
 delivery: []
 ---
@@ -17,6 +17,8 @@ trip" gap.
 
 ## Current Reality
 
+- Step 2 of a trip lists every museum within 60 miles of each city, nearest first, and finds others by name. It does not say
+  which are worth the visit.
 - Distances are calculated in the browser (`site/src/lib/search.ts`), and so are personal rankings (`site/src/lib/ranking.ts`).
 - 1,493 of 1,499 museums have a position. Half have at least 5 others within 25 miles; 209 have none.
 - Many art museums have no score, so a suggestion can miss a good one.
@@ -32,7 +34,7 @@ In scope:
 
 Out of scope: driving times, museums along a route, automatic day plans, and AI.
 
-It ships alone, on top of ps-001, and does not need ps-002 or ps-003.
+It ships alone, on top of ps-008, and does not need ps-002 or ps-003.
 
 ## Future Health
 
@@ -46,6 +48,6 @@ It ships alone, on top of ps-001, and does not need ps-002 or ps-003.
 
 ## Completion Expectations
 
-- From a town and a radius, a visitor builds a trip of several museums without leaving the page.
+- For a city with many museums, the first ones listed are worth the visit, and each says why.
 - Nothing is added or reordered unless the visitor accepts it.
 - It teaches whether straight-line distance is enough or a routing service is worth its cost.

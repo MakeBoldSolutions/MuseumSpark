@@ -2,8 +2,8 @@
 id: ps-006
 title: Does this day work?
 status: proposed
-order: 15
-depends_on: [ps-001, ps-005]
+order: 10
+depends_on: [ps-001, ps-005, ps-008]
 blockers:
   - "The source of the stored opening hours must be checked: how old they are, and whether its terms let us keep and show them"
 delivery: []
@@ -40,8 +40,10 @@ It ships alone. The closed-day warning is useful before the timeline exists.
 ## Future Health
 
 - Hours are the usual weekly pattern, never a promise. The Vision excludes a live source for hours, and this keeps to that.
+- Warnings go inside step 3 of a trip, on the day they are about.
 - Unknown hours are shown as unknown, never as open.
 - Hours need a source and a date for each museum, and a free way to refresh them.
+- A museum that is added goes to the day with the fewest museums, also when it is closed that day. Consider hours there too.
 - Travel time is an estimate from straight-line distance, and says so.
 
 ## Dependencies and Decisions

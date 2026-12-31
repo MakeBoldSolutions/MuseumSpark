@@ -3,7 +3,7 @@ id: ps-007
 title: Today screen and offline use
 status: proposed
 order: 50
-depends_on: [ps-001, ps-005]
+depends_on: [ps-001, ps-005, ps-008]
 blockers: []
 delivery: []
 ---
