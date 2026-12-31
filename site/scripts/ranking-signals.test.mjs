@@ -43,3 +43,12 @@ test('a mood places a museum among the others, and stays unknown without a descr
   expect(signals.find(({ id }) => id === 'family')).toMatchObject({ mood: true, known: fewestMuseums, facts: 0 })
   expect(signals.map(({ id }) => id)).not.toContain('lively')
 })
+
+test('a score by a user comes after the owner’s and before one by AI', () => {
+  const levels = buildRanking([
+    ...museums,
+    { museum_id: 'user', impressionist_strength: 2, reputation: 0, user_scores: { impressionist_strength: 4, reputation_level: 'Local' } },
+    { museum_id: 'owner', planner_impressionist_strength: 1, impressionist_strength: 2, user_scores: { impressionist_strength: 4 } },
+  ], art).museums
+  expect([levels.user.impressionist, levels.user.fame, levels.owner.impressionist]).toEqual([[4], [0.5], [1]])
+})

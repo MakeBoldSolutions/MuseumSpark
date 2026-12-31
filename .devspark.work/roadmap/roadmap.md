@@ -20,7 +20,7 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
-| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from language models |
+| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from users' CSV files (none yet), then from language models. Museum pages say which |
 
 ## Vision Delta
 
@@ -31,7 +31,7 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
-| Trust in scores | Improve | Many art museums have no score, or one with gaps. Only the owner and language models can give one | [ps-009](specs/ps-009-scores-from-users.md), then medium term |
+| Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet | Medium term |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
 
@@ -78,8 +78,7 @@ Risks this path must avoid:
 - **Do people start with a city or with a museum?** Both start a trip. The answer shapes ps-004.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
-- **Do users have scores worth using?** The first step of ps-009 answers this with a file from one or two users, before anything is
-  built on the site or the server.
+- **Do users have scores worth using?** A file from one or two users answers this, before anything is built on the server.
 - **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
   service costs money or upkeep.
 
@@ -91,10 +90,9 @@ The site has no usage tracking, so these answers come from asking people.
 
 1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    the items below do not wait for it.
-2. [ps-009: Scores from users](specs/ps-009-scores-from-users.md), starting with a CSV file
-3. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-4. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
-5. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+2. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+3. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+4. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
 
 **Complete**
 
@@ -103,12 +101,14 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-008: Plan a trip in four steps](specs/complete/ps-008-plan-a-trip-in-four-steps.md)
 - [ps-002: Notes on museums](specs/complete/ps-002-museum-notes.md)
 - [ps-010: Hearts without an account](specs/complete/ps-010-hearts-without-an-account.md)
+- [ps-009: Scores from users](specs/complete/ps-009-scores-from-users.md)
 
 **Medium term**
 
 - Visited museums: mark a stop as visited, and hide visited museums when choosing.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
+- [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
 - A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
 
@@ -145,6 +145,8 @@ None.
 - **2026-12-31**: Trips and notes in accounts move to the end of the near term, and scores from users start with a CSV file. Basis:
   owner, because few people will have an account.
 - **2026-12-31**: Hearts work without an account and are then kept in the browser. Basis: owner, because most visitors cannot get an account.
+- **2026-12-31**: Uploading scores on the site becomes its own item, ps-011, so ps-009 needs no server. Users appear in public only as
+  "user-1" and so on, and when two users disagree the owner chooses. Basis: owner.
 
 ## Evidence Reviewed
 

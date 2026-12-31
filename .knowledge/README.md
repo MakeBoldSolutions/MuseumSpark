@@ -17,6 +17,7 @@ What is true about MuseumSpark now. When documents disagree, follow the order in
 | [Never replace known with null](patterns/never-replace-known-with-null.md) | The rule every enrichment phase follows |
 | [Enrichment pipeline](operations/enrichment-pipeline.md) | Phases and how to run them |
 | [Planner spreadsheet sync](operations/planner-metadata-sync.md) | Loading the product owner's scores |
+| [Scores from users](operations/user-scores.md) | Checking, saving and taking back a user's file |
 | [API keys](operations/api-keys.md) | Keys the pipeline needs |
 | [Site deployment](operations/site-deployment.md) | Publishing the site |
 | [Data refresh](operations/data-refresh.md) | The weekly refresh container, and the free data it may use |

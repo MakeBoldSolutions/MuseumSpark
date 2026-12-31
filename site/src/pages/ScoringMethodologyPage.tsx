@@ -33,6 +33,14 @@ export default function ScoringMethodologyPage() {
             </p>
           </div>
           <div className="rounded-lg bg-panel p-4 border border-brand/30">
+            <h3 className="font-bold text-brand mb-2">People come first</h3>
+            <p className="text-ink text-sm">
+              The owner of this site scored many museums, and a few people with an account can score the museums they know. For
+              each score, the owner’s counts first, then one by users, then one by AI. When users disagree, their score does not
+              count until the owner chooses. Each museum’s page says who gave a score.
+            </p>
+          </div>
+          <div className="rounded-lg bg-panel p-4 border border-brand/30">
             <h3 className="font-bold text-brand mb-2">Phase 2: Deterministic Calculation (Pipeline Phase 3)</h3>
             <p className="text-ink text-sm">
               Priority Score and Outcome Tier are computed using fixed formulas from MRD v3.1.T.

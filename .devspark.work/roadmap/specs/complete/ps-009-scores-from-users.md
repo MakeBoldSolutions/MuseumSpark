@@ -1,11 +1,11 @@
 ---
 id: ps-009
 title: Scores from users
-status: proposed
+status: complete
 order: 30
 depends_on: []
 blockers: []
-delivery: []
+delivery: ["Commit 557d9f1 on 005-work-ps-009-scores-from"]
 ---
 
 # ps-009: Scores from users
@@ -40,24 +40,20 @@ In scope, in this order:
 3. User scores as a source of their own. For each value the order is: the owner, then users, then language models. The owner can undo
    one score or everything from one user
 4. The museum's page says whether a score comes from the owner, a user or a language model
-5. An upload page for signed-in users, with the same checks and preview. The update then happens without the owner approving each
-   museum, and the owner sees what changed
 
-Out of scope: a form to score one museum on its page, scores from visitors without an account, a separate role for people who may score, votes and public ratings (see the Vision), changing the formula, setting the priority score
+Out of scope: an upload page (ps-011), a form to score one museum on its page, scores from visitors without an account, a separate role for people who may score, votes and public ratings (see the Vision), changing the formula, setting the priority score
 directly, and using private notes.
 
-It ships alone and depends on no trip work. Points 1 to 4 are complete without point 5 and need no
-server. Point 5 needs ApiSpark, and follows only if the first files prove useful.
+It ships alone, depends on no trip work, and needs no server.
 
 ## Future Health
 
 - Keep each source's values apart, as the planner values are today. Then taking one away brings back the next one, and a new run of
   one source never erases another.
-- The script and the upload page share one set of checks.
+- Keep the checks apart from the script, so an upload page can use the same ones.
 - The formula stays the same for every source, so the owner's scoring rules stay authoritative.
 - An empty cell means "no opinion" and never clears a value.
 - Match rows by museum ID. A name alone can fit several museums, so the user confirms the match.
-- An update that changes unusually many museums waits for the owner, as in the weekly refresh.
 - A file is data from outside: limit its size and rows, show its text as text, and make sure that an export cannot run as a formula in a
   spreadsheet.
 - Sending a corrected file replaces that user's values, and does not add them twice.
@@ -71,14 +67,16 @@ server. Point 5 needs ApiSpark, and follows only if the first files prove useful
 - Decided: only a very small group of vetted people get an account. That approval is what protects the scores. Basis: owner, 2026-12-31.
 - Decided: scores are separate from private notes. Basis: owner, 2026-12-31.
 - Decided: the owner's own values come before those of users. Basis: owner, 2026-12-31.
-- Open: what if two users disagree? Recommended: keep both, use neither until the owner chooses, and say so to the owner.
-- Open: is a user named in public, or only as "a user"? The museum data is public. Decide before the first update.
-- Open: do users need instructions for each level? Recommended: yes, the same ones the language models get.
+- Decided: when two users disagree, both values are kept and neither counts until the owner chooses. Basis: owner, 2026-12-31.
+- Decided: a user appears in public only as "user-1", "user-2" and so on. Basis: owner, 2026-12-31.
+- Decided: users' scores can give a museum its first priority score, once every value the formula needs is there. Basis: owner,
+  2026-12-31.
+- Decided: users get the same instructions for each level as the language models. Basis: owner, 2026-12-31.
+- Decided: the upload page is a separate item, ps-011. Basis: owner, 2026-12-31.
 
 ## Completion Expectations
 
 - A user updates many museums with one file, and the site shows the new scores after its next build.
-  With the upload page, someone who is not signed in cannot.
 - A file with unknown museums, wrong values or repeated rows says so before anything changes.
 - A user's score is used instead of a language model's, never instead of the owner's, and stays when the language models or the weekly refresh run again.
 - Taking back a user's scores brings back the scores from before.

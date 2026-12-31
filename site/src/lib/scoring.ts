@@ -1,4 +1,4 @@
-import type { Museum, OutcomeTier, ReputationLevel, CollectionLevel } from "./types";
+import type { OutcomeTier, ReputationLevel, CollectionLevel } from "./types";
 
 // ── Priority Score display helpers ───────────────────────────────────────────
 // v3.1.T: Priority Score has a floor of 1. Lower = higher priority.
@@ -112,28 +112,6 @@ export function getCollectionLevelBadgeColor(level: CollectionLevel | string | n
     case "Small":    return "bg-soft text-muted";
     default:         return "bg-soft text-muted";
   }
-}
-
-// ── Effective PAS / Collection-Based PAS helpers ──────────────────────────────
-
-/** Compute Collection-Based PAS client-side when not pre-computed. */
-export function computeCollectionBasedPas(museum: Museum): number | null {
-  const values = [
-    museum.collection_based_pas,
-    museum.impressionist_strength,
-    museum.modern_contemporary_strength,
-    museum.hat_strength,
-    museum.planner_collection_pas,
-  ].filter((v): v is number => v != null);
-  return values.length > 0 ? Math.max(...values) : null;
-}
-
-/** Compute Effective PAS client-side when not pre-computed. */
-export function computeEffectivePas(museum: Museum): number | null {
-  const cbp = museum.effective_pas ?? computeCollectionBasedPas(museum);
-  const eca = museum.eca_score ?? museum.planner_exhibition_advantage ?? null;
-  const values = [cbp, eca].filter((v): v is number => v != null);
-  return values.length > 0 ? Math.max(...values) : null;
 }
 
 // ── Legacy TourPlanningScores helpers ─────────────────────────────────────────

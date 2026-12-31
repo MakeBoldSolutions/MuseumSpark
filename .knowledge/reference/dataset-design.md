@@ -168,6 +168,8 @@ These fields are primarily used for visual art museums; non-art museums have the
 | `scoring_version` | string \| null | Version label of the scoring algorithm used. | e.g. `v3.1.T` |
 | `scored_by` | `assistant` \| `manual` \| `hybrid` \| null | How the score was produced. | `hybrid` |
 | `score_notes` | string \| null | Notes about scoring decisions. |  |
+| `user_scores` | object | Scores by users that may count. They come after the `planner_` fields and before the fields above. | See [scores from users](../operations/user-scores.md) |
+| `user_scores_given` | array | Everything that users gave: `by` (a label such as `user-1`), `on`, `reason`, `source`, `scores`. | Written by phase 1.95 |
 | `score_last_verified` | date (YYYY-MM-DD) \| null | Date score inputs/outputs last verified. |  |
 
 ### 🔹 Provenance, quality, and maintenance

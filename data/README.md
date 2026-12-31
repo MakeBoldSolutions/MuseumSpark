@@ -21,7 +21,8 @@ folders starting with `m_`, backups, and the raw lists of the membership program
 1. Edit the record in `states/{XX}.json`. Field meanings are in
    [dataset-design.md](../.knowledge/reference/dataset-design.md); the schema has the exact allowed values.
 2. Never replace a known value with `null`.
-3. Do not type in `priority_score` or `outcome_tier`. Phase 3 calculates them.
+3. Do not type in `priority_score` or `outcome_tier`. Phase 3 calculates them. `user_scores` comes from
+   [users' files](../.knowledge/operations/user-scores.md).
 4. Validate, rescore and rebuild from the repository root:
 
 ```bash

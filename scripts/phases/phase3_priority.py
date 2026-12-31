@@ -37,7 +37,7 @@ Priority Score Formula (MRD v3.1.T Section 5):
 
 Known paintings:
     data/art/holdings.json says who painted what a museum owns. It is not complete, so it can raise an art strength, never
-    lower it. A strength that a person set stays. Paintings alone never give a 5, because a 5 makes a museum Must-See.
+    lower it. A strength that the owner or a user set stays. Paintings alone never give a 5, because a 5 makes a museum Must-See.
 
 Outcome Tier Assignment (MRD v3.1.T Section 6):
     Must-See       — Collection-Based PAS = 5, OR Historical Context = 5
@@ -89,11 +89,16 @@ PAINTINGS_NEEDED = {
     "modern_contemporary_strength": (10, 75, 300),
     "hat_strength": (10, 50, 150),
 }
-# The person's score for the same thing
+# The owner's score for the same thing. For each score the owner comes first, then users (phase 1.95), then a language model.
+# site/src/lib/scoreSources.ts has the same order.
 PLANNER_FIELD = {
     "impressionist_strength": "planner_impressionist_strength",
     "modern_contemporary_strength": "planner_modern_contemporary_strength",
     "hat_strength": "planner_traditional_strength",
+    "historical_context_score": "planner_historical_context",
+    "eca_score": "planner_exhibition_advantage",
+    "reputation_level": "planner_reputation_level",
+    "collection_level": "planner_collection_level",
 }
 # Wikidata: Impressionism, Post- and Neo-Impressionism, pointillism. site/scripts/ranking-signals.mjs has the same rules.
 IMPRESSIONISM = {"Q40415", "Q166713", "Q150091", "Q200034", "Q24191572"}
@@ -243,10 +248,21 @@ def strengths_from_paintings(art: dict) -> dict[str, dict[str, int]]:
     return found
 
 
+def user_score(museum: dict, name: str) -> Any:
+    """What users say, or None. Phase 1.95 leaves out a score on which users disagree."""
+    return (museum.get("user_scores") or {}).get(name)
+
+
+def score_of(museum: dict, name: str) -> Any:
+    """The score that counts. A strength of 0 is a real score, not a missing one."""
+    values = (museum.get(PLANNER_FIELD[name]), user_score(museum, name), museum.get(name))
+    return next((value for value in values if value is not None), None)
+
+
 def raise_to_paintings(museum: dict, name: str, strength: Optional[int]) -> Optional[int]:
     """The strength, or what the known paintings prove when that is more."""
     proven = (museum.get("art_from_paintings") or {}).get(name)
-    if proven is None or museum.get(PLANNER_FIELD[name]) is not None:
+    if proven is None or museum.get(PLANNER_FIELD[name]) is not None or user_score(museum, name) is not None:
         return strength
     return max(proven, strength or 0)
 
@@ -259,15 +275,10 @@ def resolve_reputation_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     Returns:
         (reputation_label, penalty) or (None, None) if unresolvable
     """
-    # A person's judgement comes first
-    planner_rep = museum.get("planner_reputation_level")
-    if planner_rep and planner_rep in REPUTATION_PENALTY:
-        return planner_rep, REPUTATION_PENALTY[planner_rep]
-
-    # Then the string reputation_level (v3.1.T)
-    rep_level = museum.get("reputation_level")
-    if rep_level and rep_level in REPUTATION_PENALTY:
-        return rep_level, REPUTATION_PENALTY[rep_level]
+    # The owner, then users, then the string reputation_level (v3.1.T)
+    for level in (museum.get("planner_reputation_level"), user_score(museum, "reputation_level"), museum.get("reputation_level")):
+        if level in REPUTATION_PENALTY:
+            return level, REPUTATION_PENALTY[level]
 
     # Fall back to legacy integer reputation field
     rep_int = museum.get("reputation")
@@ -286,15 +297,10 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
     Returns:
         (collection_label, penalty) or (None, None) if unresolvable
     """
-    # A person's judgement comes first
-    planner_coll = museum.get("planner_collection_level")
-    if planner_coll and planner_coll in COLLECTION_PENALTY:
-        return planner_coll, COLLECTION_PENALTY[planner_coll]
-
-    # Then the string collection_level (v3.1.T)
-    coll_level = museum.get("collection_level")
-    if coll_level and coll_level in COLLECTION_PENALTY:
-        return coll_level, COLLECTION_PENALTY[coll_level]
+    # The owner, then users, then the string collection_level (v3.1.T)
+    for level in (museum.get("planner_collection_level"), user_score(museum, "collection_level"), museum.get("collection_level")):
+        if level in COLLECTION_PENALTY:
+            return level, COLLECTION_PENALTY[level]
 
     # Fall back to legacy integer collection_tier field
     coll_int = museum.get("collection_tier")
@@ -303,11 +309,6 @@ def resolve_collection_penalty(museum: dict) -> tuple[Optional[str], Optional[in
         return label, COLLECTION_PENALTY_INT[coll_int]
 
     return None, None
-
-
-def first_set(museum: dict, *keys: str) -> Optional[int]:
-    """Return the first value that is set. A strength of 0 is a real score, not a missing one."""
-    return next((museum[k] for k in keys if museum.get(k) is not None), None)
 
 
 def compute_priority_score(museum: dict) -> ScoreBreakdown:
@@ -330,12 +331,9 @@ def compute_priority_score(museum: dict) -> ScoreBreakdown:
     museum_id = museum.get("museum_id", "")
     breakdown = ScoreBreakdown(museum_id=museum_id)
 
-    # Gather art strength inputs. A person's score comes before one by a language model.
-    breakdown.impressionist_strength = first_set(museum, "planner_impressionist_strength", "impressionist_strength")
-    breakdown.modern_contemporary_strength = first_set(museum, "planner_modern_contemporary_strength", "modern_contemporary_strength")
-    breakdown.hat_strength = first_set(museum, "planner_traditional_strength", "hat_strength")
-    breakdown.historical_context_score = first_set(museum, "planner_historical_context", "historical_context_score")
-    breakdown.eca_score = first_set(museum, "planner_exhibition_advantage", "eca_score")
+    # Gather art strength inputs. The owner's score comes first, then one by users, then one by a language model.
+    for name in (*PAINTINGS_NEEDED, "historical_context_score", "eca_score"):
+        setattr(breakdown, name, score_of(museum, name))
 
     # Paintings improve a score, but do not make the first one: with nothing else to go on it would be far too low.
     if any(getattr(breakdown, name) is not None for name in PAINTINGS_NEEDED):
@@ -481,6 +479,27 @@ def derive_primary_art(breakdown: ScoreBreakdown) -> Optional[str]:
     return best[0] if best[1] > 0 else None
 
 
+def may_score(museum: dict) -> bool:
+    """Only art museums get a priority score, and only when someone or something judged them."""
+    judged = museum.get("planner_priority_score") is not None or bool(museum.get("user_scores"))
+    return bool(museum.get("is_scoreable") or museum.get("art_from_paintings") or (museum.get("primary_domain") == "Art" and judged))
+
+
+def rescore(museum: dict) -> None:
+    """Calculate one museum again after a source was added or taken away. Without enough to go on, its score goes."""
+    breakdown = compute_priority_score(museum) if may_score(museum) else ScoreBreakdown(museum_id=museum["museum_id"])
+    if breakdown.can_score:
+        museum.update(collection_based_pas=breakdown.collection_based_pas, effective_pas=breakdown.effective_pas,
+                      priority_score=breakdown.priority_score, outcome_tier=assign_outcome_tier(museum, breakdown),
+                      primary_art=derive_primary_art(breakdown), scoring_version=SCORING_VERSION)
+        return
+    for key in ("collection_based_pas", "effective_pas", "outcome_tier"):
+        museum.pop(key, None)
+    museum.update(priority_score=None, primary_art=None)
+    if not museum.get("scored_by"):
+        museum["scoring_version"] = None
+
+
 def process_state(
     state_code: str,
     *,
@@ -526,8 +545,7 @@ def process_state(
         museum.pop("art_from_paintings", None)
         if proven:
             museum["art_from_paintings"] = proven
-        judged = museum.get("primary_domain") == "Art" and museum.get("planner_priority_score") is not None
-        if not museum.get("is_scoreable", False) and not proven and not judged:
+        if not may_score(museum):
             stats.skipped_not_art += 1
             continue
 

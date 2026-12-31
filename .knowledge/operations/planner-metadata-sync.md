@@ -38,7 +38,7 @@ A row needs the same name, city and state as our record. `scripts/sources/planne
 left out because they are only a part of a museum or are not in our data. Add a line there when a row does not match by itself.
 
 The spreadsheet's own Priority Score does not always follow its formula, so it is only stored as `planner_priority_score`. Phase 3
-calculates the score that the site uses. In Phase 3 a planner score comes before one by a language model.
+calculates the score that the site uses. In Phase 3 a planner score comes first, then one by [users](user-scores.md), then one by a language model.
 
 ## Fields Added
 

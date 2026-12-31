@@ -8,14 +8,15 @@ import AddToTrip from '../trips/AddToTrip'
 import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
+import { levelOf, scoreOf, strengthOf, type Score, type Source } from '../lib/scoreSources'
 import type { Museum } from '../lib/types'
 import { ART_INSTITUTE } from '../artic/api'
 
-const REPUTATION_MAP: Record<number, string> = {
-  0: 'International',
-  1: 'National',
-  2: 'Regional',
-  3: 'Local',
+const SOURCES: Record<Source, string> = {
+  owner: 'Scored by the owner of this site',
+  user: 'Scored by a user',
+  ai: 'Scored by AI',
+  paintings: 'From the paintings we know of',
 }
 
 // MRD v3: Collection-Based Strength replaces Collection Tier (0-5 scale)
@@ -44,6 +45,16 @@ const ECA_MAP: Record<number, string> = {
   4: 'Nationally Recognized',
   3: 'Strong Regional',
   2: 'Competent',
+  1: 'Minimal',
+  0: 'None',
+}
+
+// MRD v3: Historical Context
+const CONTEXT_MAP: Record<number, string> = {
+  5: 'Canon-Defining',
+  4: 'Deep, Integrated',
+  3: 'Intentional Framing',
+  2: 'Descriptive',
   1: 'Minimal',
   0: 'None',
 }
@@ -91,6 +102,37 @@ function RatingBar({ label, value }: { label: string; value: number | null | und
       <div className="h-2 w-full overflow-hidden rounded-full bg-soft">
         <div className={`h-full ${colorClass}`} style={{ width: `${pct}%` }} />
       </div>
+    </div>
+  )
+}
+
+/** A score with the words for its level, and who gave it. */
+function ScoreBar({ label, score, words = STRENGTH_MAP }: { label: string; score: Score<number> | null; words?: Record<number, string> }) {
+  if (!score) return null
+  const { value, by } = score
+  return (
+    <div className="mb-4">
+      <div className="mb-1 flex justify-between gap-3 text-sm">
+        <span className="font-medium text-ink">{label}</span>
+        <span className="text-right text-muted">{words[value]} <span className="whitespace-nowrap">({value} of 5)</span></span>
+      </div>
+      <div className="h-2 w-full overflow-hidden rounded-full bg-soft">
+        <div className={`h-full ${value >= 4 ? 'bg-success' : value >= 3 ? 'bg-brand' : 'bg-line'}`} style={{ width: `${value * 20}%` }} />
+      </div>
+      <p className="mt-1 text-xs text-muted">{SOURCES[by]}</p>
+    </div>
+  )
+}
+
+function ScoreLevel({ label, score }: { label: string; score: Score<string> | null }) {
+  if (!score) return null
+  return (
+    <div className="mb-4">
+      <div className="flex justify-between gap-3 text-sm">
+        <span className="font-medium text-ink">{label}</span>
+        <span className="text-right text-muted">{score.value}</span>
+      </div>
+      <p className="mt-1 text-xs text-muted">{SOURCES[score.by]}</p>
     </div>
   )
 }
@@ -187,9 +229,10 @@ export default function MuseumDetailPage() {
 
   const isFull = isFullRecord(museum)
   const isArt = museum.primary_domain === 'Art' || museum.museum_type?.toLowerCase().includes('art')
-  const proven = museum.art_from_paintings ?? {}
-  const atLeast = (value: number | null | undefined, least: number | undefined) => Math.max(value ?? 0, least ?? 0)
-  const hasScores = museum.art_from_paintings || museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
+  const reputation = levelOf(museum, 'reputation_level')
+  const collection = levelOf(museum, 'collection_level')
+  const exhibitions = scoreOf(museum, 'eca_score')
+  const hasScores = museum.art_from_paintings || museum.user_scores || reputation || collection || museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
   const hasContent = museum.content_summary || museum.content_description || museum.content_highlights
   const hasPlannerData = museum.planner_priority_score || museum.planner_outcome_tier || museum.planner_notes
 
@@ -221,9 +264,9 @@ export default function MuseumDetailPage() {
                   {museum.museum_type}
                 </span>
               )}
-              {typeof museum.reputation === 'number' && (
+              {reputation && (
                 <span className="inline-flex items-center rounded-full bg-tint px-2.5 py-0.5 text-xs font-medium text-brand">
-                  {REPUTATION_MAP[museum.reputation]} Reputation
+                  {reputation.value} Reputation
                 </span>
               )}
               {typeof museum.collection_based_strength === 'number' && (
@@ -231,9 +274,9 @@ export default function MuseumDetailPage() {
                   {COLLECTION_STRENGTH_MAP[museum.collection_based_strength]} Collection
                 </span>
               )}
-              {typeof museum.eca_score === 'number' && museum.eca_score >= 4 && (
+              {exhibitions && exhibitions.value >= 4 && (
                 <span className="inline-flex items-center rounded-full bg-warning-tint px-2.5 py-0.5 text-xs font-medium text-warning">
-                  {ECA_MAP[museum.eca_score]} Curatorial Program
+                  {ECA_MAP[exhibitions.value]} Curatorial Program
                 </span>
               )}
               {museum.must_see_candidate && (
@@ -336,26 +379,28 @@ export default function MuseumDetailPage() {
             </Section>
           )}
 
-          {hasScores && isArt && (
+          {hasScores && (isArt || museum.user_scores) && (
             <Section title="Artistic Profile (MRD v3)">
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
                    <h3 className="mb-3 text-sm font-semibold text-ink">Collection Strengths (0-5)</h3>
-                   <RatingBar label="Impressionist" value={atLeast(museum.impressionist_strength, proven.impressionist_strength)} />
-                   <RatingBar label="Modern & Contemporary" value={atLeast(museum.modern_contemporary_strength, proven.modern_contemporary_strength)} />
-                   <RatingBar label="Historical Art" value={atLeast(museum.hat_strength, proven.hat_strength)} />
-                   <RatingBar label="Collection-Based Strength" value={museum.collection_based_strength} />
-                   {museum.art_from_paintings && <p className="text-xs text-muted">Known paintings can raise these levels. We do not know of every painting.</p>}
+                   <ScoreBar label="Impressionist" score={strengthOf(museum, 'impressionist_strength')} />
+                   <ScoreBar label="Modern & Contemporary" score={strengthOf(museum, 'modern_contemporary_strength')} />
+                   <ScoreBar label="Historical Art" score={strengthOf(museum, 'hat_strength')} />
+                   <ScoreBar label="Collection-Based Strength" score={museum.collection_based_strength == null ? null : { value: museum.collection_based_strength, by: 'ai' }} />
+                   <ScoreLevel label="Collection Level" score={collection} />
+                   {museum.art_from_paintings && <p className="text-xs text-muted">Known paintings can raise a score by AI. We do not know of every painting.</p>}
                 </div>
                 <div>
                   <h3 className="mb-3 text-sm font-semibold text-ink">Context & Authority</h3>
-                  <RatingBar label="Historical Context" value={museum.historical_context_score} />
-                  <RatingBar label="Exhibitions & Curatorial (ECA)" value={museum.eca_score} />
+                  <ScoreBar label="Historical Context" score={scoreOf(museum, 'historical_context_score')} words={CONTEXT_MAP} />
+                  <ScoreBar label="Exhibitions & Curatorial (ECA)" score={exhibitions} words={ECA_MAP} />
+                  <ScoreLevel label="Reputation" score={reputation} />
                   
-                  {museum.primary_art_focus && (
+                  {museum.primary_art && (
                     <div className="mt-4">
                       <div className="text-xs font-medium text-muted uppercase">Primary Focus</div>
-                      <div className="text-lg font-medium text-ink">{museum.primary_art_focus}</div>
+                      <div className="text-lg font-medium text-ink">{museum.primary_art}</div>
                     </div>
                   )}
                   
@@ -372,7 +417,8 @@ export default function MuseumDetailPage() {
                   )}
                   
                   {museum.score_notes && (
-                    <div className="mt-4 text-sm text-muted bg-page p-3 rounded border border-line">
+                    <div className="mt-4 wrap-anywhere text-sm text-muted bg-page p-3 rounded border border-line">
+                      <h4 className="mb-1 font-medium text-ink">What AI said about its own scores</h4>
                       {museum.score_notes}
                     </div>
                   )}
