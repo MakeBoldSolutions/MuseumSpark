@@ -1,0 +1,53 @@
+{
+  "id": "hat_strength",
+  "order": 3,
+  "name": "Historical art",
+  "full_name": "Historical Art Traditions",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Measures depth, authority, and coherence of tradition-based artistic production — art grounded in sustained cultural, academic, workshop, ceremonial, courtly, or lineage-based systems. Defined by continuity of tradition rather than chronology alone.",
+    "What counts: Painting, sculpture, decorative arts, textiles, ceremonial works, court art, and materially grounded visual traditions. Non-Western canons, Indigenous lineage art, and workshop traditions when interpreted as art-historical traditions (not merely ethnographic material).",
+    "CRITICAL SORTING RULE: When a collection aligns with a defined art movement, movement classification takes precedence. Impressionist/Post-Impressionist works belong in impressionist_strength. Works defined by modernist rupture belong in modern_contemporary_strength, NOT here.",
+    "What does NOT count: Objects presented primarily as historical artifacts without art-historical interpretation (those influence historical_context_score, not hat_strength)."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Canon-Defining",
+      "text": "Field-defining tradition-based collection; institution is a reference point within its tradition.",
+      "example": "usa-ca-san-francisco-asian-art-museum"
+    },
+    {
+      "value": 4,
+      "name": "Major Scholarly",
+      "text": "Deep, high-quality tradition-based holdings with clear scholarly value.",
+      "example": "usa-fl-sarasota-john-and-mable-ringling-museum-of-art"
+    },
+    {
+      "value": 3,
+      "name": "Strong Regional",
+      "text": "Coherent, well-curated tradition-based holdings with recognized regional strength.",
+      "example": "usa-ca-sacramento-crocker-art-museum"
+    },
+    {
+      "value": 2,
+      "name": "Modest/Supporting",
+      "text": "Tradition-based works provide contextual value; lacks depth or sustained impact.",
+      "example": "usa-fl-unknown-tampa-museum-of-art"
+    },
+    {
+      "value": 1,
+      "name": "Limited",
+      "text": "Small or inconsistent tradition-based holdings.",
+      "example": "usa-id-unknown-boise-art-museum"
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "No tradition-based works of significance.",
+      "example": "usa-il-chicago-museum-of-contemporary-art"
+    }
+  ]
+}

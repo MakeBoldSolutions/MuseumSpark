@@ -69,8 +69,9 @@ def test_every_problem_is_reported_at_once():
 
 def test_files_that_are_not_what_we_expect():
     assert "UTF-8" in check(line(imp="1"), encoding="cp1252").errors[0]
-    assert "Missing columns: hat_strength" in check(line(imp="1"), header=HEADER.replace("hat_strength", "hat")).errors[0]
-    assert "Unknown columns: hat" in check(line(imp="1"), header=HEADER.replace("hat_strength", "hat")).errors[1]
+    assert "Missing columns: source" in check(line(imp="1"), header=HEADER.replace("source", "origin")).errors[0]
+    assert "Unknown columns: hat" in check(line(imp="1"), header=HEADER.replace("hat_strength", "hat")).errors[0]
+    assert "no column with scores" in check("usa-co-art,Café Museum,r,s", header="museum_id,museum_name,reason,source").errors[0]
     assert "larger" in phase.check_file(b"x" * (phase.LARGEST_FILE + 1), MUSEUMS).errors[0]
     assert "more than" in check(*["," * 12] * (phase.MOST_ROWS + 1)).errors[0]
     assert phase.check_file(b"", MUSEUMS).errors
@@ -163,7 +164,7 @@ def test_a_file_is_saved_only_when_asked_and_only_without_errors(folder, capsys)
     assert files(folder) == before
     assert phase.main(["load", str(good), "--user", "user-1", "--save"]) == 0
     saved = files(folder)
-    assert saved.keys() - before.keys() == {folder / "saved" / "user-1.csv"}
+    assert saved.keys() - before.keys() == {folder / "saved" / "user-1" / "hat_strength.csv"}
     assert phase.main(["load", str(good), "--user", "user-1", "--save"]) == 0 and phase.main(["apply", "--save"]) == 0
     assert files(folder) == saved
 
@@ -219,9 +220,73 @@ def test_the_schema_accepts_what_is_written_and_no_name():
     assert not check_one.is_valid(good)
 
 
-def test_a_corrected_file_replaces_everything_from_that_user(folder):
+def test_a_file_with_every_rubric_replaces_everything_from_that_user(folder):
     for lines in ((line(hat="4", eca="5"), line("usa-co-two", "Museum of Art", hat="5")), (line(hat="3"),)):
         (folder / "in.csv").write_text("\n".join((HEADER, *lines)), encoding="utf-8")
         assert phase.main(["load", str(folder / "in.csv"), "--user", "user-1", "--save"]) == 0
     first, second = next(iter(phase.load_states().values()))["museums"]
     assert first["user_scores"] == {"hat_strength": 3} and "user_scores" not in second
+
+
+def load(folder, user, rubric, *rows):
+    """Loads a file about one rubric. Each row is a museum, its name, a score and a reason."""
+    text = "\n".join((f"museum_id,museum_name,{rubric},reason,source", *(f"{museum_id},{name},{score},{reason},Visited" for museum_id, name, score, reason in rows)))
+    (folder / "in.csv").write_text(text, encoding="utf-8")
+    return phase.main(["load", str(folder / "in.csv"), "--user", user, "--save"])
+
+
+def records():
+    return {museum["museum_id"]: museum for museum in next(iter(phase.load_states().values()))["museums"]}
+
+
+ART_ROW, TWO_ROW = ("usa-co-art", "Café Museum"), ("usa-co-two", "Museum of Art")
+
+
+def test_a_file_about_one_rubric_changes_only_that_rubric(folder):
+    start = records()
+    assert load(folder, "user-1", "hat_strength", (*ART_ROW, 4, "Old masters"), (*TWO_ROW, 5, "Bronzes")) == 0
+    assert load(folder, "user-1", "eca_score", (*ART_ROW, 2, "Few shows")) == 0
+    given = records()["usa-co-art"]
+    assert given["user_scores"] == {"hat_strength": 4, "eca_score": 2}
+    assert [(entry["reason"], entry["scores"]) for entry in given["user_scores_given"]] == [("Old masters", {"hat_strength": 4}), ("Few shows", {"eca_score": 2})]
+    # A corrected file, without the second museum
+    assert load(folder, "user-1", "hat_strength", (*ART_ROW, 3, "Fewer than I thought")) == 0
+    assert records()["usa-co-art"]["user_scores"] == {"hat_strength": 3, "eca_score": 2} and "user_scores" not in records()["usa-co-two"]
+    assert phase.main(["remove", "user-1", "--rubric", "hat_strength", "--save"]) == 0
+    assert records()["usa-co-art"]["user_scores"] == {"eca_score": 2}
+    assert phase.main(["remove", "user-1", "--rubric", "hat_strength", "--save"]) == 1
+    assert phase.main(["remove", "user-1", "--save"]) == 0
+    assert not (folder / "saved" / "user-1").exists()
+    after = records()
+    for museum_id in start:
+        assert {k: v for k, v in after[museum_id].items() if k not in ("updated_at", "scoring_version")} == {k: v for k, v in start[museum_id].items() if k not in ("updated_at", "scoring_version")} or start[museum_id].get("priority_score") is None
+
+
+def test_users_disagree_about_one_rubric_and_agree_about_another(folder):
+    load(folder, "user-1", "hat_strength", (*ART_ROW, 4, "a"))
+    load(folder, "user-2", "hat_strength", (*ART_ROW, 5, "b"))
+    load(folder, "user-2", "eca_score", (*ART_ROW, 3, "c"))
+    assert records()["usa-co-art"]["user_scores"] == {"eca_score": 3}
+    assert phase.main(["choose", "usa-co-art", "hat_strength", "user-1", "--save"]) == 0
+    assert records()["usa-co-art"]["user_scores"] == {"hat_strength": 4, "eca_score": 3}
+
+
+def test_a_saved_file_in_the_wrong_place_stops_everything(folder):
+    load(folder, "user-1", "hat_strength", (*ART_ROW, 4, "a"))
+    saved = folder / "saved"
+    (saved / "user-1" / "hat_strength.csv").rename(saved / "user-1" / "eca_score.csv")
+    (saved / "user-2.csv").write_text("x", encoding="utf-8")
+    _, errors = phase.read_saved(MUSEUMS)
+    assert any("scores for eca_score only" in error for error in errors) and any("user-2.csv: the name must be" in error for error in errors)
+    assert phase.main(["apply", "--save"]) == 1
+
+
+def test_the_template_for_one_rubric_has_one_score_and_its_rules_only(folder):
+    out = folder / "out"
+    assert phase.main(["template", "--rubric", "eca_score", "--out", str(out)]) == 0
+    assert phase.main(["template", "--rubric", "hat_strength", "--out", str(out)]) == 0
+    header = (out / "eca_score.csv").read_text(encoding="utf-8-sig").splitlines()[0]
+    assert header == "museum_id,museum_name,city,state,eca_score,reason,source"
+    text = (out / "how-to-score-eca_score.txt").read_text(encoding="utf-8-sig")
+    assert "Fill in eca_score.csv" in text and text.count("===") == 2 and "=== eca_score" in text
+    assert phase.main(["template", "--rubric", "eca_score", "--out", str(out)]) == 1

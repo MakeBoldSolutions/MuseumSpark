@@ -248,6 +248,23 @@ async function writeMuseumFiles() {
   console.log(`[OK] Museum files -> ${written.size}, ${art.size} with art facts, ${moods.size} with a mood`)
 }
 
+// The rules for each score in one file, with the names of the museums that are examples.
+async function writeRubrics() {
+  const directory = path.join(destDataDir, 'rubrics')
+  const files = (await readdir(directory)).filter((name) => name.endsWith('.json'))
+  const rubrics = await Promise.all(files.map(async (name) => JSON.parse(await readFile(path.join(directory, name), 'utf8'))))
+  if (!rubrics.length) throw new Error('No rubrics in data/rubrics/')
+  const { museums } = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
+  const records = new Map(museums.map((museum) => [museum.museum_id, museum]))
+  const withExample = ({ example, ...step }) => {
+    const museum = records.get(example)
+    if (example && !museum) throw new Error(`A rubric has an unknown museum as an example: ${example}`)
+    return { ...step, ...(museum && { example: { id: example, name: museum.museum_name, city: museum.city } }) }
+  }
+  await writeFile(path.join(directory, 'all.json'), JSON.stringify(rubrics.sort((a, b) => a.order - b.order).map((rubric) => ({ ...rubric, steps: rubric.steps.map(withExample) }))))
+  console.log(`[OK] Rubrics -> ${rubrics.length}`)
+}
+
 async function main() {
   if (!existsSync(srcDataDir)) {
     throw new Error(`Expected data directory at: ${srcDataDir}`)
@@ -280,6 +297,7 @@ async function main() {
   await writePrograms()
   await writeCoverage()
   await writeRanking()
+  await writeRubrics()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)
 }

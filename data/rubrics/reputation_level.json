@@ -1,0 +1,38 @@
+{
+  "id": "reputation_level",
+  "order": 7,
+  "name": "Reputation",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Structural scope of institutional recognition and role — NOT collection strength, interpretive quality, attendance, or media visibility. Use structural evidence only (governance, funding, originating exhibitions with documented reach, formal institutional roles). Media coverage may NEVER increase reputation level."
+  ],
+  "steps": [
+    {
+      "value": "International",
+      "text": "sustained cross-border institutional role; originating exhibitions/research with ongoing international circulation; formal cross-national governance; multi-national network leadership.",
+      "example": "usa-il-unknown-art-institute-of-chicago"
+    },
+    {
+      "value": "National",
+      "text": "national-scale institutional role; national governance/funding/designation; sustained multi-state exhibition/research reach; national network leadership.",
+      "example": "usa-ar-bentonville-crystal-bridges-museum-of-contemporary-american-art"
+    },
+    {
+      "value": "Regional",
+      "text": "functions as recognized anchor across a broader region (multi-metro, multi-state, or culturally defined region). Regional status does not require influence beyond the defined region.",
+      "example": "usa-ga-atlanta-high-museum-of-art"
+    },
+    {
+      "value": "Supra-Local",
+      "text": "operates meaningfully beyond its immediate locality (multi-city participation, statewide governance/funding, originated programming with reach beyond one city), but is NOT a recognized regional anchor.",
+      "example": "usa-fl-unknown-orlando-museum-of-art"
+    },
+    {
+      "value": "Local",
+      "text": "recognition confined primarily to the immediate city or locality. Default if unclear.",
+      "example": "usa-ca-unknown-fresno-art-museum"
+    }
+  ]
+}

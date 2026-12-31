@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2026-12-31T20:40:16Z"
+    "at": "2026-12-31T22:53:40Z"
   },
   "roots": [
     {
@@ -258,10 +258,13 @@
       "title": "Scores from Users (Phase 1.95)",
       "appliesTo": [
         "scripts/phases/phase1_95_user_scores.py",
+        "scripts/phases/rubrics.py",
+        "data/rubrics/**",
         "scripts/sources/user-scores/**"
       ],
       "headings": [
         "Scores from Users",
+        "Rubrics",
         "Steps",
         "When users disagree",
         "Taking scores back",

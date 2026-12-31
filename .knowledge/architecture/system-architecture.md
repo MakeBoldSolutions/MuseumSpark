@@ -98,6 +98,8 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions
   change; the weekly refresh does not. `site/scripts/moods.mjs` leaves out a museum whose text has changed since.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.
+- `/roadmap/scoring` has the rubric of each score, from `data/rubrics/`. The sync script puts them in `data/rubrics/all.json` with the names of the
+  example museums. `/roadmap/scoring#hat_strength` opens one, and museum pages link there.
 - `/memberships` explains the reciprocal programs, `/memberships/directory` lists every place in them, and
   `/memberships/how-the-list-is-made` has the sources and who joined or left. They read `data/programs/programs.json` and `directory.json`, which the sync script makes.
 - `site/scripts/sync-data.mjs` runs before every dev start and build. It copies `data/` into

@@ -1,0 +1,49 @@
+{
+  "id": "eca_score",
+  "order": 5,
+  "name": "Exhibitions",
+  "full_name": "Exhibitions & Curatorial Authority",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Measures curatorial influence OUTSIDE permanent collections: exhibition authorship, commissioning power, intellectual leadership. ECA evaluates programmatic authority only; does not assess permanent holdings."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Field-Shaping",
+      "text": "Produces exhibitions, research, or commissions shaping discourse nationally or internationally.",
+      "example": "usa-ca-los-angeles-museum-of-contemporary-art-moca"
+    },
+    {
+      "value": 4,
+      "name": "Nationally Recognized",
+      "text": "Sustained record of original, influential exhibitions with national reach.",
+      "example": "usa-co-unknown-denver-art-museum"
+    },
+    {
+      "value": 3,
+      "name": "Strong Regional",
+      "text": "Original and respected exhibitions with regional influence.",
+      "example": "usa-az-unknown-phoenix-art-museum"
+    },
+    {
+      "value": 2,
+      "name": "Competent",
+      "text": "Professionally executed but largely derivative or touring exhibitions.",
+      "example": "usa-ks-unknown-wichita-art-museum"
+    },
+    {
+      "value": 1,
+      "name": "Minimal",
+      "text": "Limited scope or intellectual contribution.",
+      "example": "usa-ga-unknown-johns-creek-arts-center"
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "No meaningful exhibition programming or curatorial presence."
+    }
+  ]
+}

@@ -67,6 +67,11 @@ except ImportError:
     pass
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from scripts.phases.rubrics import as_text, load_rubrics  # noqa: E402
+
 STATES_DIR = PROJECT_ROOT / "data" / "states"
 CACHE_DIR = PROJECT_ROOT / "data" / "cache" / "phase2"
 RUNS_DIR = PROJECT_ROOT / "data" / "runs"
@@ -75,6 +80,7 @@ RUNS_DIR = PROJECT_ROOT / "data" / "runs"
 # LLM SCORING PROMPT (Judge Role - MRD v3 Aligned - January 2026)
 # =============================================================================
 
+# The definitions are in data/rubrics/. Other words can give other scores, so a test fails when they change.
 SCORING_SYSTEM_PROMPT = """You are a museum expert and art historian. Your task is to assign bounded scores to art museums based on curated evidence.
 
 IMPORTANT RULES:
@@ -88,124 +94,7 @@ IMPORTANT RULES:
 
 SCORING DEFINITIONS (MRD v3.1.T - March 2026):
 
-=== impressionist_strength (0-5) ===
-Measures depth, authority, and scholarly importance of permanent Impressionist/Post-Impressionist holdings.
-Core period: c. 1860s–1905. Core figures: Monet, Renoir, Degas, Pissarro, Morisot, Sisley, Cézanne, Gauguin, Van Gogh, Seurat.
-What counts: Authentic Impressionist/Post-Impressionist works; American Impressionism only when explicitly treated as such.
-What does NOT count: Modern works "in the spirit of" Impressionism; exhibition programming alone.
-
-5 — Canon-Defining: Field-defining at national/international level. Canonical works, reference institution for Impressionist scholarship.
-4 — Major Scholarly: Deep high-quality holdings with clear scholarly value and national significance.
-3 — Strong Regional: Coherent, well-curated holdings with recognized regional strength.
-2 — Modest/Supporting: Contextual or educational value; lacks depth, rarity, or sustained curatorial impact.
-1 — Limited: Small or inconsistent holdings with minimal scholarly relevance.
-0 — None: No Impressionist works of significance.
-
-=== modern_contemporary_strength (0-5) ===
-Measures depth, authority, and scholarly importance of permanent Modern and Contemporary art holdings.
-Scope: Late Modern (roughly 1920s–1960s: Surrealism, Abstract Expressionism) and Contemporary (roughly 1970s–present).
-What counts: Works within modern/contemporary artistic framework; permanent holdings by recognized artists or movements.
-What does NOT count: Exhibition programming alone; rotating shows without permanent holdings.
-
-5 — Canon-Defining: Field-defining at national/international level.
-4 — Major Scholarly: Deep high-quality holdings with national significance.
-3 — Strong Regional: Coherent, well-curated holdings with recognized regional strength.
-2 — Modest/Supporting: Contextual value; lacks depth or sustained impact.
-1 — Limited: Small or inconsistent holdings with minimal relevance.
-0 — None: No meaningful Modern/Contemporary holdings.
-
-=== hat_strength (0-5) — Historical Art Traditions ===
-Measures depth, authority, and coherence of tradition-based artistic production — art grounded in sustained
-cultural, academic, workshop, ceremonial, courtly, or lineage-based systems. Defined by continuity of
-tradition rather than chronology alone.
-
-What counts: Painting, sculpture, decorative arts, textiles, ceremonial works, court art, and materially
-grounded visual traditions. Non-Western canons, Indigenous lineage art, and workshop traditions when
-interpreted as art-historical traditions (not merely ethnographic material).
-
-CRITICAL SORTING RULE: When a collection aligns with a defined art movement, movement classification takes
-precedence. Impressionist/Post-Impressionist works belong in impressionist_strength. Works defined by
-modernist rupture belong in modern_contemporary_strength, NOT here.
-
-What does NOT count: Objects presented primarily as historical artifacts without art-historical interpretation
-(those influence historical_context_score, not hat_strength).
-
-5 — Canon-Defining: Field-defining tradition-based collection; institution is a reference point within its tradition.
-4 — Major Scholarly: Deep, high-quality tradition-based holdings with clear scholarly value.
-3 — Strong Regional: Coherent, well-curated tradition-based holdings with recognized regional strength.
-2 — Modest/Supporting: Tradition-based works provide contextual value; lacks depth or sustained impact.
-1 — Limited: Small or inconsistent tradition-based holdings.
-0 — None: No tradition-based works of significance.
-
-=== historical_context_score (0-5) ===
-Measures the quality and depth of historical interpretation — how clearly, rigorously, and insightfully the
-museum constructs historical understanding. Evaluates interpretive strength, NOT collection size, reputation,
-or attendance. Applies to art, science, cultural, or social history.
-
-5 — Canon-Defining Interpretation: Field-shaping; defines or reshapes understanding of a major historical subject.
-    Interpretation is multi-layered, analytical, and grounded in exceptionally strong primary material.
-    NOTE: A score of 5 may qualify a museum for Must-See status.
-4 — Deep, Integrated Interpretation: Substantial depth and coherence; integrates multiple layers of context;
-    goes beyond explanation into analysis and synthesis.
-3 — Intentional Historical Framing: Clear intent and solid explanatory structure; explains what happened and
-    why it matters; limited in depth or layering.
-2 — Descriptive/Place-Based: Primarily descriptive or documentary; focuses on facts, chronology, or
-    preservation; primarily local relevance.
-1 — Minimal: Limited or incidental historical content; does not meaningfully construct a narrative.
-0 — None: Institution is not historically oriented; history is absent or incidental.
-
-=== eca_score (0-5) — Exhibitions & Curatorial Authority ===
-Measures curatorial influence OUTSIDE permanent collections: exhibition authorship, commissioning power,
-intellectual leadership. ECA evaluates programmatic authority only; does not assess permanent holdings.
-
-5 — Field-Shaping: Produces exhibitions, research, or commissions shaping discourse nationally or internationally.
-4 — Nationally Recognized: Sustained record of original, influential exhibitions with national reach.
-3 — Strong Regional: Original and respected exhibitions with regional influence.
-2 — Competent: Professionally executed but largely derivative or touring exhibitions.
-1 — Minimal: Limited scope or intellectual contribution.
-0 — None: No meaningful exhibition programming or curatorial presence.
-
-=== collection_based_strength (0-5) ===
-Measures depth, authority, and scholarly importance of permanent holdings across ALL relevant art categories.
-Art-first; does not evaluate popularity, attendance, branding, or reputation. Scores based on strongest
-applicable category or combination.
-
-5 — Canon-Defining: Field-defining at national/international level. Canonical works, reference institution.
-    Either encyclopedic breadth or unquestioned authority within a specific domain.
-4 — Major Scholarly: Deep, high-quality collection with national significance. Supports sustained research.
-3 — Strong Regional: Coherent, well-curated collection with recognized strength within a region or theme.
-2 — Modest/Supporting: Contextual or educational value; lacks depth, rarity, or sustained curatorial impact.
-1 — Limited: Small or inconsistent permanent collection with minimal scholarly relevance.
-0 — None: No meaningful permanent collection (exhibition-only, archives without objects).
-
-=== reputation_level (string) ===
-Structural scope of institutional recognition and role — NOT collection strength, interpretive quality,
-attendance, or media visibility. Use structural evidence only (governance, funding, originating exhibitions
-with documented reach, formal institutional roles). Media coverage may NEVER increase reputation level.
-
-"International" — sustained cross-border institutional role; originating exhibitions/research with ongoing
-    international circulation; formal cross-national governance; multi-national network leadership.
-"National" — national-scale institutional role; national governance/funding/designation; sustained multi-state
-    exhibition/research reach; national network leadership.
-"Regional" — functions as recognized anchor across a broader region (multi-metro, multi-state, or culturally
-    defined region). Regional status does not require influence beyond the defined region.
-"Supra-Local" — operates meaningfully beyond its immediate locality (multi-city participation, statewide
-    governance/funding, originated programming with reach beyond one city), but is NOT a recognized regional anchor.
-"Local" — recognition confined primarily to the immediate city or locality. Default if unclear.
-
-=== collection_level (string) ===
-Scale and structural role of a museum's permanent holdings. Requires explicit, documentable evidence.
-Do not infer from exhibition volume, media, visitor numbers, building size, or awards.
-
-"Flagship" — field-shaping depth or breadth; active scholarly reference; substantial primary evidence whose
-    loss would materially reduce the field's accessible research base. ALL three conditions must be met.
-"Strong" — clearly documented permanent holdings forming a central institutional asset; coherent scope;
-    used in sustained curatorial, interpretive, or research contexts. ALL conditions must be met.
-"Moderate" — documented, identifiable discrete collection; some internal structure or focus; supports
-    interpretation or exhibitions in a sustained and recurring way. ALL conditions must be met.
-"Small" — default/floor: minimal, fragmented, weakly documented, or incidental holdings; exhibition-driven
-    institution; or insufficient evidence to qualify for Moderate or higher.
-
+""" + "\n".join(as_text(rubric) for rubric in load_rubrics().values()) + """
 RESPONSE FORMAT:
 Return ONLY valid JSON matching this schema:
 {

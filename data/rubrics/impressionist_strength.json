@@ -1,0 +1,52 @@
+{
+  "id": "impressionist_strength",
+  "order": 1,
+  "name": "Impressionist art",
+  "version": "2026-12-31",
+  "in_priority_score": true,
+  "users_score_it": true,
+  "about": [
+    "Measures depth, authority, and scholarly importance of permanent Impressionist/Post-Impressionist holdings.",
+    "Core period: c. 1860s–1905. Core figures: Monet, Renoir, Degas, Pissarro, Morisot, Sisley, Cézanne, Gauguin, Van Gogh, Seurat.",
+    "What counts: Authentic Impressionist/Post-Impressionist works; American Impressionism only when explicitly treated as such.",
+    "What does NOT count: Modern works \"in the spirit of\" Impressionism; exhibition programming alone."
+  ],
+  "steps": [
+    {
+      "value": 5,
+      "name": "Canon-Defining",
+      "text": "Field-defining at national/international level. Canonical works, reference institution for Impressionist scholarship.",
+      "example": "usa-il-unknown-art-institute-of-chicago"
+    },
+    {
+      "value": 4,
+      "name": "Major Scholarly",
+      "text": "Deep high-quality holdings with clear scholarly value and national significance.",
+      "example": "usa-ct-hartford-wadsworth-atheneum-museum-of-art"
+    },
+    {
+      "value": 3,
+      "name": "Strong Regional",
+      "text": "Coherent, well-curated holdings with recognized regional strength.",
+      "example": "usa-co-unknown-denver-art-museum"
+    },
+    {
+      "value": 2,
+      "name": "Modest/Supporting",
+      "text": "Contextual or educational value; lacks depth, rarity, or sustained curatorial impact.",
+      "example": "usa-az-unknown-phoenix-art-museum"
+    },
+    {
+      "value": 1,
+      "name": "Limited",
+      "text": "Small or inconsistent holdings with minimal scholarly relevance.",
+      "example": "usa-ca-sacramento-crocker-art-museum"
+    },
+    {
+      "value": 0,
+      "name": "None",
+      "text": "No Impressionist works of significance.",
+      "example": "usa-ca-san-francisco-sfmoma"
+    }
+  ]
+}

@@ -40,5 +40,6 @@ test('says who gave each score, never which user', async () => {
   expect(await about('Reputation')).toBe('ReputationRegionalScored by a user')
   expect(await about('Historical Context')).toBe('Historical ContextIntentional Framing (3 of 5)Scored by AI')
   expect(screen.queryByText('Modern & Contemporary')).toBeNull()
+  expect(screen.getByRole('link', { name: 'Historical Art' }).getAttribute('href')).toBe('/roadmap/scoring#hat_strength')
   expect(document.body.textContent).not.toContain('user-1')
 })

@@ -1,6 +1,6 @@
 import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
 import type { RankingFile } from "./ranking";
-import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile } from "./types";
+import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile, Rubric } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -38,6 +38,11 @@ export async function loadArtists(): Promise<Artist[]> {
 /** The museums that own paintings by one artist. */
 export function loadHoldings(artistId: string): Promise<ArtistHoldings> {
   return fetchJson<ArtistHoldings>(`data/art/artists/${encodeURIComponent(artistId)}.json`);
+}
+
+/** The rules for each score. Made by scripts/sync-data.mjs from data/rubrics/. */
+export function loadRubrics(): Promise<Rubric[]> {
+  return fetchJson<Rubric[]>("data/rubrics/all.json");
 }
 
 /** What the ranking page can weigh, and the levels of each museum. */
