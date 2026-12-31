@@ -98,7 +98,7 @@ notes, a shared link. Not tested: a real phone and a screen reader. Not deployed
 
 ## Next useful action
 
-Open a pull request. After deployment, write a note on the live site and find it in a trip.
+Merge. After deployment, write a note on the live site and find it in a trip.
 
 ## Spec disposition
 

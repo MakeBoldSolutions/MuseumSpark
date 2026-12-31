@@ -14,25 +14,25 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
 | Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. No check against opening hours, no ranked suggestions, no offline use |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
-| Museum notes, visited museums, trips in accounts | Missing | ApiSpark's members spec describes trips and visits, not museum notes. None is started |
+| Private notes on museums, used in every trip | Verified in code, not yet on the live site | `site/src/trips/notes.ts`. In the browser only, with a backup file |
+| Visited museums, trips and notes in accounts | Missing | ApiSpark's members spec describes trips and visits, not museum notes. None is started |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
-| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out |
+| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from language models |
 
 ## Vision Delta
 
 | Area | Classification | Gap | Increment |
 |---|---|---|---|
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
-| Museum notes | Add | People keep ideas and to-dos somewhere else | [ps-002](specs/ps-002-museum-notes.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
 | Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
-| Trust in scores | Improve | Many art museums have no score, or one with gaps | Medium term |
+| Trust in scores | Improve | Many art museums have no score, or one with gaps. Only the owner and language models can give one | [ps-009](specs/ps-009-scores-from-trusted-users.md), then medium term |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
-| Finding, ranking, memberships, planning a trip | Keep | | |
+| Finding, ranking, memberships, planning a trip, museum notes | Keep | | |
 
 ## Strategy
 
@@ -56,6 +56,12 @@ flight or a car belong in the format that ps-003 stores. MuseumSpark itself stil
 - *A shared trip service in ApiSpark now* lost: only MuseumSpark needs one there today, and its format is still changing.
   Look again when a second site needs trips on the server.
 
+**Scores have several sources and one formula.** Trusted users join the owner and the language models as a source. Each source keeps its
+own values, so one never erases another, and people come before language models.
+
+- *Public suggestions* lost: they need the owner to judge each one, and the people who know museums can be asked directly.
+- *Trusted users writing over the language models' values* lost: a mistake could not be taken back.
+
 Risks this path must avoid:
 
 - A browser format that cannot move to accounts. Keep the limits of ApiSpark's members spec from the start.
@@ -69,6 +75,8 @@ Risks this path must avoid:
 - **Do people start with a city or with a museum?** Both start a trip. The answer shapes ps-004.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
+- **Do trusted users have scores worth using?** Ask one or two for a CSV file, and compare it with the current scores by hand, before
+  building ps-009.
 - **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
   service costs money or upkeep.
 
@@ -79,17 +87,18 @@ The site has no usage tracking, so these answers come from asking people.
 **Near term**, in order:
 
 1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
-   ps-002 does not wait for it.
-2. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
-3. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
-4. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-5. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+   the items below do not wait for it.
+2. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+3. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+4. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+5. [ps-009: Scores from trusted users](specs/ps-009-scores-from-trusted-users.md). It depends on nothing above, so it can go earlier.
 
 **Complete**
 
 - [ps-001: Build a trip](specs/complete/ps-001-build-a-trip.md)
 - [ps-005: Trips with several cities](specs/complete/ps-005-trips-with-several-cities.md)
 - [ps-008: Plan a trip in four steps](specs/complete/ps-008-plan-a-trip-in-four-steps.md)
+- [ps-002: Notes on museums](specs/complete/ps-002-museum-notes.md)
 
 **Medium term**
 
@@ -123,6 +132,10 @@ The site has no usage tracking, so these answers come from asking people.
   approval after reviewing a trip site they built earlier.
 - **2026-12-31**: A visitor starts a trip and then adds museums to it. The heart only means "save for later". Basis: owner,
   who found adding museums confusing and hard to show to people.
+- **2026-12-31**: Trusted users can update museum scores, also with a CSV file, as a source beside the owner and the language models. The
+  Vision now includes this. The scores are apart from private notes. Basis: owner.
+- **2026-12-31**: Notes come without a filter for the museum list, because museums with notes are listed first when choosing. A
+  "considering" or "booked" status for a stop moves from ps-002 to ps-006. Basis: owner.
 
 ## Evidence Reviewed
 
