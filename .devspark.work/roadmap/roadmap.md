@@ -6,7 +6,7 @@
 
 ## Current Reality
 
-Checked in code and data on 2026-12-31, at `b154566`.
+Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked at `842451b`.
 
 | Capability | State | Evidence |
 |---|---|---|
@@ -20,7 +20,7 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
-| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from users' CSV files (none yet), then from language models. Museum pages say which |
+| Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from users' CSV files (none yet), then from language models. Museum pages say which. Suggestions for 204 more art museums wait for the owner's decision |
 
 ## Vision Delta
 
@@ -31,7 +31,7 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
-| Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet | [ps-012](specs/ps-012-local-model-scores.md), and medium term |
+| Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
 | Knowing how a score is made | Improve | The scoring rules are in several places. Visitors can change how much a score counts, not how it is made | [ps-013](specs/ps-013-scoring-rubric.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
@@ -112,6 +112,7 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-002: Notes on museums](specs/complete/ps-002-museum-notes.md)
 - [ps-010: Hearts without an account](specs/complete/ps-010-hearts-without-an-account.md)
 - [ps-009: Scores from users](specs/complete/ps-009-scores-from-users.md)
+- [ps-012: Score suggestions from a small model of our own](specs/complete/ps-012-local-model-scores.md)
 
 **Medium term**
 
@@ -119,8 +120,6 @@ The site has no usage tracking, so these answers come from asking people.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
-- [ps-012: Score suggestions from a small model of our own](specs/ps-012-local-model-scores.md). The model passed the test for this. It runs on
-  the owner's computer, so it needs no container.
 - [ps-013: A scoring rubric that people can read and change](specs/ps-013-scoring-rubric.md). It
   builds on the questions of ps-012.
 - A form to score one museum on its page, if users ask for it after ps-009.
@@ -173,3 +172,4 @@ None.
 ## Evidence Reviewed
 
 - `b154566cf1` (2026-12-31)
+- `842451b` (2026-12-31), for score suggestions only

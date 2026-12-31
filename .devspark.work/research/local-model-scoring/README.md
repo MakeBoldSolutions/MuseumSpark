@@ -1,6 +1,6 @@
 # Can a local model score museums?
 
-What we learned on 2026-12-31. The next step is [ps-012](../../roadmap/specs/ps-012-local-model-scores.md).
+What we learned on 2026-12-31. The next step is [ps-012](../../roadmap/specs/complete/ps-012-local-model-scores.md).
 
 **Yes for suggesting scores, no for finding wrong ones.** A model of 4 billion parameters failed with one long prompt. The same model passed
 with 25 small Yes/No questions and fixed rules: 7 of 7 scores on museums that were never used before. It still misses too many wrong scores
