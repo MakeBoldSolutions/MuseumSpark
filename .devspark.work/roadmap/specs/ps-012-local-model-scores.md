@@ -1,64 +1,61 @@
 ---
 id: ps-012
-title: Score suggestions from a model on our own server
+title: Score suggestions from a small model of our own
 status: proposed
 order: 80
 depends_on: [ps-009]
-blockers: ["The owner has to start the test container on the home server, and the model has to pass the test"]
+blockers: []
 delivery: []
 ---
 
-# ps-012: Score suggestions from a model on our own server
+# ps-012: Score suggestions from a small model of our own
 
 ## Outcome
 
-A model on the owner's server suggests scores for art museums that have none, and points at scores that look wrong. The owner decides about
-each one. This helps to close the "Trust in scores" gap at no cost for each museum.
+A small model of our own suggests scores for art museums that have none. The owner decides about each one. This helps to close the "Trust in scores" gap at no cost for each museum.
 
 ## Current Reality
 
-- 270 of 625 art museums have no priority score. 212 of those have a description that a model can read.
-- A 4-billion-parameter model failed the test on 2026-12-31. It passed 4 of 7 scores and caught 51% of the wrong ones.
-- The server has memory for a much larger model, and an old processor. Slow work at night is fine.
+- 270 of 625 art museums have no priority score. 204 of those have a description that is long enough.
+- A small model passed the test for suggesting scores on 2026-12-31, with small Yes/No questions and fixed rules: 7 of 7 scores on 94 museums
+  that were not used before. With one long prompt it had failed.
+- It failed as a check of existing scores: it caught 62% of the wrong ones, with a false alarm in 18% of museums.
+- Its suggestions are rough. The tier is the same as the owner's for 56% of museums.
+- The 204 museums take about 25 minutes on the owner's computer.
 - The weekly refresh may not use language models, and its container is too small.
 - The numbers, the pass marks, the test and the way to run it are in
   [the research note](../../research/local-model-scoring/README.md).
 
 ## Scope and Independence
 
-**Analysis first.** Test Gemma 4 26B on the server, with the same museums and pass marks. Measure its speed there. The two uses pass or fail
-apart: suggesting scores, and flagging problems.
+**The analysis is done** for the small model. Only suggesting scores passed, so only that is built.
 
-**Implementation, only for what passes:**
+1. A script that asks the questions for museums without a score, on the owner's computer
+2. A list for the owner: the museum, each suggested score, how sure the model is, and the answers behind it
+3. A way to accept, change or refuse. Only what the owner accepts reaches the museum records
 
-1. A container of its own, that starts at night or on demand, with limits so that the other containers keep working
-2. A list for the owner: the museum, each suggested score with its reason, and scores that look wrong
-3. A way to accept or refuse. Only what the owner accepts reaches the museum records
-
-If neither use passes, this item is dropped and users stay the way to better scores.
-
-Out of scope: publishing without the owner, changing the formula or the order of sources, checking uploaded files (ps-011), and sending text
+Out of scope: a container on the server, because the work is small enough for the owner's computer. Pointing at wrong scores, until a model
+passes that test; Gemma 4 26B is the next candidate, and the owner has to start it. Also out: publishing without the owner, changing the formula or the order of sources, checking uploaded files (ps-011), and sending text
 to another company.
 
 ## Future Health
 
-- This container cannot write to the repository. The refresh container keeps that token to itself.
 - Never put the model's port on the internet.
 - An accepted suggestion says that a model made it, and which one. It never replaces a score by the owner or a user.
-- A new model or new instructions take the same test again before they are used.
-- Text from descriptions is data. It must not be able to change what the container does.
+- A new model, new questions or new rules take the test again before they are used. That needs museums that were not in the first final test.
+- Text from descriptions is data. It must not be able to change what the script does.
 
 ## Dependencies and Decisions
 
 - Decided: a model may only suggest and flag, and only after it passes a test against the owner's scores. Basis: owner, 2026-12-31.
+- Decided: small questions that a frontier model writes, and different ones by type of museum where that helps. Basis: owner, 2026-12-31.
 - Decided: pass marks are set before a test. Basis: owner, 2026-12-31.
-- Open: where does the owner see the list? A file in the repository is simplest, a page on the server is easier to use.
+- Open: where does the owner see the list? Recommended: a CSV file with the columns of a user's file, so that the script of ps-009 can check it.
 - Open: does an accepted suggestion count as a score by AI? Recommended: yes, so that the order of sources stays the same.
-- Open: may the model also read known paintings and Wikipedia? Recommended: try it only if the first test comes close.
+- Decided: known paintings are an input, and different rules by type of museum are not used. Basis: the test of 2026-12-31.
 
 ## Completion Expectations
 
-- The test result is written down, also when it is a failure.
-- After a pass: one night of work gives the owner a list, and nothing on the site changes until the owner accepts something.
-- The other containers and the weekly refresh work as before.
+- One run gives the owner a list, and nothing on the site changes until the owner accepts something.
+- The weekly refresh works as before.
 - Accepted and refused suggestions show how often the model is right.

@@ -2,7 +2,9 @@
 
 What we learned on 2026-12-31. The next step is [ps-012](../../roadmap/specs/ps-012-local-model-scores.md).
 
-**So far: no.** A model of 4 billion parameters is fast enough and not good enough. A larger one has not been tested.
+**Yes for suggesting scores, no for finding wrong ones.** A model of 4 billion parameters failed with one long prompt. The same model passed
+with 25 small Yes/No questions and fixed rules: 7 of 7 scores on museums that were never used before. It still misses too many wrong scores
+to be a check. A larger model has not been tested.
 
 ## Why look at this
 
@@ -32,7 +34,46 @@ definitions as a user. It never sees the owner's scores. These pass marks were s
 - **B. Flag problems.** A score of the owner is made wrong by 3 steps, and the model flags a score that is 3 or more steps from its own.
   It catches at least 70%, with a false alarm in at most 10% of museums.
 
-## Result: Qwen3.5-4B, Q4_K_M, without thinking
+## Result of small questions: Qwen3.5-4B, Q4_K_M
+
+A frontier model wrote 25 Yes/No questions, such as "Is modern or contemporary art a main strength of the collection that this museum owns?".
+We keep how sure the small model is of each Yes. Fixed rules, learned from the owner's scores of the 120 museums above, turn that and the
+known paintings into scores. After the rules were fixed, the other 94 museums that the owner scored were used once.
+
+| | Needed | Final test, 94 museums |
+|---|---|---|
+| A. Scores that pass | 5 of 7 | 7 of 7: passed |
+| B. Wrong scores caught | 70% | 62%: failed |
+| B. False alarms | At most 10% | 18%: failed |
+
+| Score | Average distance from the owner | Always the usual value | Same | Within 1 step |
+|---|---|---|---|---|
+| Impressionist | 0.37 | 0.46 | 74% | 90% |
+| Modern and contemporary | 0.90 | 1.40 | 46% | 74% |
+| Historical art | 0.71 | 1.11 | 59% | 78% |
+| Historical context | 0.74 | 0.93 | 33% | 93% |
+| Exhibitions | 0.54 | 0.76 | 53% | 95% |
+| Reputation | 0.68 | 1.01 | 43% | 91% |
+| Collection | 0.52 | 0.84 | 55% | 94% |
+
+What this does and does not show:
+
+- Together, the seven scores give a priority score that is 2.8 points from the owner's on average. The tier is the same for 56% of the museums,
+  and 11 of the owner's best 20 are in the model's best 20. So these are suggestions to check, not scores to publish.
+- Two passes are narrow. For Impressionist and for modern art, the model is within 1 step about as often as the current AI (80% and 80%, 79%
+  and 77%). On the tuning museums, with five ways to split them, Impressionist failed 5 times and modern art twice.
+- Only 4 museums have the current AI's score for historical art, reputation and collection, so there the comparison with it says nothing.
+- The museums that the owner scored may be better known than those without a score. Expect weaker results there.
+- These 94 museums cannot be a fresh final test again. A new model or new questions need new scores by the owner or by users.
+
+What we learned about asking:
+
+- Letters from A to F did not work. The model leaned to the high letters: a place without a collection got the highest answer with 79%.
+- With the museum first and the questions after it, the model reads the museum once. That takes 7.5 seconds for each museum on the owner's
+  computer, so about 25 minutes for the 204 art museums without a priority score that have enough text. The server is not needed.
+- Separate rules for each type of museum did not help. It is enough that the type is among the questions.
+
+## Result of one long prompt: Qwen3.5-4B, Q4_K_M, without thinking
 
 | | Needed | Result |
 |---|---|---|
@@ -64,6 +105,18 @@ definitions as a user. It never sees the owner's scores. These pass marks were s
 - Next candidate: Gemma 4 26B A4B (`google/gemma-4-26B-A4B-it-qat-q4_0-gguf`, 14.4 GB, Apache 2.0). It knows more than a small model and uses
   about 4 billion parameters at a time, so it should not be much slower.
 - The refresh container cannot do this. It has 1 GB of memory and a limit of 30 minutes, and it can publish to `main`.
+
+## Running the small questions
+
+Start llama-server with the model and `-c 8192 -np 2`, on port 8099. `fix` is only for new rules, and those need a new final test.
+
+```bash
+python .devspark.work/research/local-model-scoring/steps.py tune answers.json
+python .devspark.work/research/local-model-scoring/rules.py check answers.json scores.json
+python .devspark.work/research/local-model-scoring/mark.py scores.json
+```
+
+`answers-tuning.json` and `answers-final.json` have the answers of the test above.
 
 ## Running the test on the server
 
