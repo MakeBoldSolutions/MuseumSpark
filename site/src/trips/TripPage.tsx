@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import Cards from './Cards'
-import { useTrips } from './context'
+import { useNotes, useTrips } from './context'
+import { doneIn, KINDS, type Kind } from './notes'
+import { Checklist } from './NoteParts'
 import StepMuseums from './StepMuseums'
 import StepWhere from './StepWhere'
 import TripStops from './TripStops'
@@ -40,6 +42,9 @@ const firstStep = (trip: Trip): StepId => (trip.stops.length ? 'days' : staysOf(
 function Plan({ trip }: { trip: Trip }) {
   const { saved, update, setNotice } = useTrips()
   const { facts, failed } = useMuseumFacts()
+  const { saved: notes, problem: notesProblem } = useNotes()
+  const [only, setOnly] = useState<Kind | ''>('')
+  const [printNotes, setPrintNotes] = useState(true)
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const [opened] = useState(() => firstStep(trip))
@@ -65,6 +70,10 @@ function Plan({ trip }: { trip: Trip }) {
     if (update((now) => removeTrip(now, trip.id), { text: `${trip.name} was deleted.`, undo: (now) => addTrip(now, trip, index) })) navigate('/trips')
   }
   const next = STEPS.at(at + 1)
+  // In the order of the visits.
+  const mine = trip.stops.flatMap(({ museum_id }) => notes.notes.filter((note) => note.museum_id === museum_id))
+  const ticks = { tripId: trip.id, done: doneIn(notes, trip.id) }
+  const noPrint = printNotes ? '' : 'print:hidden'
   const loose = trip.days ? trip.stops.filter(({ day }) => !day).length : 0
 
   return (
@@ -95,14 +104,25 @@ function Plan({ trip }: { trip: Trip }) {
         {townsFailed && <p className="text-sm text-danger">The list of towns could not be loaded. Check your connection and reload the page.</p>}
         {failed && step.id !== 'where' && <p className="text-danger">Museum details could not be loaded. Your trip is safe. Check your connection and reload the page.</p>}
 
+        {notesProblem === 'unreadable' && step.id !== 'where' && <p className="text-warning print:hidden">Your museum notes cannot be read, so they are not shown. We have not changed them. <Link to="/trips" className="text-brand hover:underline">See what you can do</Link></p>}
+
         {step.id === 'where' && <StepWhere trip={trip} towns={towns} />}
         {step.id === 'museums' && <StepMuseums trip={trip} facts={facts} places={towns.places} />}
         {step.id === 'days' && (
           <>
             {!trip.stops.length && <Empty>No museums yet. <Link to="?step=museums" className="text-brand hover:underline">Choose museums</Link></Empty>}
             {loose > 0 && <p className="rounded-md bg-warning-tint p-3 text-sm text-warning">{museumCount(loose)} {loose === 1 ? 'has' : 'have'} no day yet. You find {loose === 1 ? 'it' : 'them'} at the end. Choose a day there.</p>}
+            {(only || mine.some(({ kind }) => kind !== 'memory')) && (
+              <label className="flex flex-wrap items-center gap-2 text-sm text-ink print:hidden">
+                Show my notes
+                <select value={only} onChange={(event) => setOnly(event.target.value as Kind | '')} className="rounded-md border border-line bg-panel px-2 py-1.5">
+                  <option value="">All</option>
+                  {KINDS.filter(({ id }) => id !== 'memory').map(({ id, label }) => <option key={id} value={id}>Only “{label}”</option>)}
+                </select>
+              </label>
+            )}
             {(trip.stops.length > 0 || trip.days > 0) && (
-              <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} actions={{
+              <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only, className: noPrint, onSaved: (kind) => { if (only && only !== kind) setOnly('') } }} actions={{
                 move: (id, by) => change((now) => move(now, id, by)),
                 setDay: (id, day) => change((now) => setDay(now, id, day)),
                 setMinutes: (id, minutes) => change((now) => setMinutes(now, id, minutes)),
@@ -118,8 +138,9 @@ function Plan({ trip }: { trip: Trip }) {
         )}
         {step.id === 'take' && (
           <>
-            <Share trip={trip} />
-            {trip.stops.length ? <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} />
+            <Share trip={trip} notes={mine.some(({ kind }) => kind !== 'memory') && <Include label="Print my museum notes" checked={printNotes} onChange={setPrintNotes} />} />
+            <Checklist notes={mine.filter(({ kind }) => kind === 'todo')} ticks={ticks} className={noPrint} />
+            {trip.stops.length ? <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only: '', apart: true, className: noPrint }} />
               : <Empty>No museums yet. <Link to="?step=museums" className="text-brand hover:underline">Choose museums</Link></Empty>}
           </>
         )}
@@ -149,7 +170,7 @@ function Include({ label, checked, onChange }: { label: string; checked: boolean
   )
 }
 
-function Share({ trip }: { trip: Trip }) {
+function Share({ trip, notes }: { trip: Trip; /** The choice to print them, when there are any. */ notes: ReactNode }) {
   const [towns, setTowns] = useState(false)
   const [note, setNote] = useState(false)
   const [copied, setCopied] = useState<{ link: string; done: boolean } | null>(null)
@@ -168,9 +189,10 @@ function Share({ trip }: { trip: Trip }) {
 
   return (
     <div className="space-y-3 rounded-lg border border-line bg-panel p-4 shadow-sm print:hidden">
-      <p className="text-sm text-muted">The link opens a copy of the trip on your phone or for a friend. Later changes are not in it. The trip is in the link itself, so anyone who has the link can read it. We do not receive it.</p>
+      <p className="text-sm text-muted">The link opens a copy of the trip on your phone or for a friend. Later changes are not in it. The trip is in the link itself, so anyone who has the link can read it. We do not receive it.{notes && ' Your museum notes are never in the link.'}</p>
       {(nights || trip.town) && <Include label={nights ? 'Include the towns where I start, sleep and finish' : 'Include my starting town'} checked={towns} onChange={setTowns} />}
       {trip.note && <Include label="Include my note" checked={note} onChange={setNote} />}
+      {notes}
       <div className="flex flex-wrap gap-3">
         <button type="button" onClick={() => void copy()} className="rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep">Copy link</button>
         <button type="button" onClick={() => window.print()} className="rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft">Print</button>

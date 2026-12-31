@@ -5,6 +5,7 @@ import MuseumArtists from '../components/MuseumArtists'
 import MuseumPrograms from '../components/MuseumPrograms'
 import FavoriteButton from '../members/FavoriteButton'
 import AddToTrip from '../trips/AddToTrip'
+import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
 import type { Museum } from '../lib/types'
@@ -272,6 +273,11 @@ export default function MuseumDetailPage() {
               <Link to="/art-institute" className="mt-3 inline-block rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep">Explore the collection</Link>
             </Section>
           )}
+
+          <Section title="My Notes">
+            <p className="mb-3 text-sm text-muted">Private, and in every trip with this museum. Kept in this browser only.</p>
+            <MuseumNotes museum={museum} />
+          </Section>
 
           {/* LLM-Generated Content Summary */}
           {museum.content_summary && (

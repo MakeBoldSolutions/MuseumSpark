@@ -24,6 +24,7 @@ Rather than a simple directory, MuseumSpark provides:
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Reciprocal Memberships**: See which of five programs (NARM, ROAM, Mod/Co, MARP, AMRN) each museum is in, checked weekly
 - **Trips**: Pick cities, pick museums near them, arrange your days, see where your membership card is good, get directions and take the plan along as a link. No account needed
+- **Notes on museums**: Write what to see, what to do and where to park once, and every trip with that museum shows it. Private, in your browser, with a backup file
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
 - **Personalized Experience**: Save favorites with a free account and see them on any device
 
@@ -62,7 +63,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 | When | What |
 |---|---|
 | Now | Fill gaps in hours and descriptions, score more art museums, add the places in membership programs that have no page |
-| Next | Your own notes on museums, trips and notes in your account, and help with filling a trip |
+| Next | Trips and notes in your account, and help with filling a trip |
 | Later | Visited museums, a review of the scores by people who know art, museums along a route, search by meaning |
 
 [Progress and plans](https://museum.makeboldspark.com/roadmap) has current numbers. Changes in each version are in the [changelog](CHANGELOG.md).
