@@ -25,8 +25,8 @@ trip" gap.
 
 In scope:
 
-- Starting a trip from a town, with the best museums nearby
 - Suggesting museums close to a stop
+- Choosing the best museums near a city first, not only the nearest (ps-008 lists the nearest)
 - Using the visitor's own ranking when there is one, and saying why each museum is suggested
 - Suggesting an order by straight-line distance, which the visitor can refuse or undo
 

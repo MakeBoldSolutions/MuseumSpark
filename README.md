@@ -23,7 +23,7 @@ Rather than a simple directory, MuseumSpark provides:
 - **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Reciprocal Memberships**: See which of five programs (NARM, ROAM, Mod/Co, MARP, AMRN) each museum is in, checked weekly
-- **Trips**: Put museums in order by day, see where your membership card is good, get directions and take the plan along as a link. No account needed
+- **Trips**: Pick cities, pick museums near them, arrange your days, see where your membership card is good, get directions and take the plan along as a link. No account needed
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
 - **Personalized Experience**: Save favorites with a free account and see them on any device
 

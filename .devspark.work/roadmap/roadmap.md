@@ -26,6 +26,7 @@ Checked in code and data on 2026-12-31, at `fff86be`.
 |---|---|---|---|
 | Building a trip | Add | Choices cannot become a plan, though the home page says "Optimize your itinerary" | [ps-001](specs/ps-001-build-a-trip.md) |
 | Trips with several cities | Add | A day does not say where it takes place | [ps-005](specs/ps-005-trips-with-several-cities.md) |
+| An easy path to a plan | Improve | “Plan a Trip” leads to an empty page, and “+ Trip” makes or picks a trip without saying so | [ps-008](specs/ps-008-plan-a-trip-in-four-steps.md) |
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | Museum notes | Add | People keep ideas and to-dos somewhere else | [ps-002](specs/ps-002-museum-notes.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
@@ -81,12 +82,13 @@ The site has no usage tracking, so these answers come from asking people.
 
 1. [ps-001: Build a trip](specs/ps-001-build-a-trip.md)
 2. [ps-005: Trips with several cities](specs/ps-005-trips-with-several-cities.md)
-3. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
+3. [ps-008: Plan a trip in four steps](specs/ps-008-plan-a-trip-in-four-steps.md), released together with ps-005
+4. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    ps-002 does not wait for it.
-4. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
-5. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
-6. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-7. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+5. [ps-002: Notes on museums](specs/ps-002-museum-notes.md)
+6. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+7. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
+8. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
 
 **Medium term**
 
@@ -119,3 +121,5 @@ The site has no usage tracking, so these answers come from asking people.
 - **2026-12-31**: Trips with several cities, a check that each day works, and a Today screen with offline use join the
   roadmap, the first two before notes. A shared trip service waits for a second site that needs one. Basis: owner's
   approval after reviewing a trip site they built earlier.
+- **2026-12-31**: A visitor starts a trip and then adds museums to it. The heart only means "save for later". Basis: owner,
+  who found adding museums confusing and hard to show to people.

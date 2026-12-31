@@ -48,7 +48,7 @@ test('lists every town with the name, largest first, and understands a state', (
   expect(labels('portland me')).toEqual(['Portland, ME'])
   expect(labels('Portland, Maine')).toEqual(['Portland, ME'])
   expect(labels('Washington, D.C.')).toEqual(['Washington, DC'])
-  expect(labels('new york')).toEqual(['New York City, NY'])
+  for (const text of ['new york', 'New York, NY', 'New York, New York']) expect(labels(text)).toEqual(['New York City, NY'])
   expect(labels('St. Helens')).toEqual(['Saint Helens, OR'])
   expect(labels('quebec')).toEqual(['Québec, QC'])
   expect(labels('Atlantis')).toEqual([])

@@ -1,11 +1,11 @@
 ---
 id: ps-005
 title: Trips with several cities
-status: proposed
+status: active
 order: 12
 depends_on: [ps-001]
 blockers: []
-delivery: []
+delivery: [002-work-ps-005-trips-with]
 ---
 
 # ps-005: Trips with several cities
@@ -36,15 +36,14 @@ It ships alone: a trip in one city works as it does now.
 
 ## Future Health
 
-- Trips and links made with ps-001 must still open. Their starting town becomes the place for day 1.
+- Trips and links made with ps-001 must still open. Their starting town stays the place where day 1 starts.
 - Settle the day format here, before ps-003 stores it in accounts.
 - Places say more about the sender than museums do. Leave them out of a shared link unless the sender includes them, as
   with the starting town.
 
 ## Dependencies and Decisions
 
-- Open: is a day's place where it starts or where the traveler sleeps? Recommended: where they sleep, because a hotel can
-  be attached to it later.
+- Decided: a day's place is where the traveler sleeps, so the next day starts there and a hotel can be attached to it later.
 
 ## Completion Expectations
 

@@ -4,7 +4,8 @@
 
 ### Added
 
-- Trips, without an account: add museums from any list, put them in order by day, set how long you want to stay, and see where your membership card is good. Each stop has directions and a link to opening hours or the museum's website. A trip can be printed, or sent as a link that opens a copy. Trips stay in the browser, and the site receives nothing about them.
+- Trips, without an account, in four steps: pick a city, pick museums, arrange your days and take the plan with you. Set how long you want to stay, and see where your membership card is good. Each stop has directions and a link to opening hours or the museum's website. A trip can be printed, or sent as a link that opens a copy. Trips stay in the browser, and the site receives nothing about them.
+- Trips with several cities: choose cities and the nights in each, and where the trip starts and ends. Museums stay with their city when the plan changes. Each day shows its towns, the distance and directions between them, and starts where you woke up. A museum far from that day's towns gets a note. Trips and links made before still work.
 - The collection of the Art Institute of Chicago, which was the ArtSpark site: search it, see what is on view, save artworks and ask AI about them with a MuseumSpark account.
 - "My ranking": start with our pick, choose a style or move sliders, and the list follows. Sliders for kinds of art, realistic or abstract, art or history, hidden gem or famous, small or large, your painters and distance. Each museum says why it is where it is and what we do not know. A ranking can be saved in the browser or shared as a link.
 - The scores of the newer planner spreadsheet, for museums from Alabama to Kentucky. A planner score now comes before one by a language model. More than 100 museums have a priority score for the first time.
@@ -25,6 +26,9 @@
 
 ### Changed
 
+- "Plan a trip" is the main button of the home page and asks for a city first. "Add to trip" beside a museum starts a trip in its city, or asks which trip when there are several. It no longer picks one by itself.
+- The heart says "Save for later". Saved museums come first when choosing museums for a trip.
+- The link of a trip has a separate choice for your towns and for your note. Both are left out unless you choose them.
 - The plan on "Progress and plans" puts notes and trips first. Scores for history and science museums, and museums in Europe and Asia, are no longer planned.
 - The top bar has four sections: Explore, Trips, Memberships and About. The pages of a section are tabs under it. Favorites and the account stay in the top bar.
 - Roadmap and Progress are one page, "Progress and plans": now, next, later, what works, and how many museums have each kind of detail. It no longer counts internal fields, which made 2% of the museums look finished. `/progress` leads there.
@@ -36,6 +40,7 @@
 
 ### Fixed
 
+- Typing "New York, NY" finds New York City.
 - A shared or reloaded address with choices in it, such as a search for Monet near Pittsburgh, opens with those choices again.
 - The AI scoring step keeps the scores for historical art, reputation and collection level that it asks for; it lost them before. The model no longer sees earlier scores.
 - The step that reads the planner spreadsheet matches the state and city too, not only the name. Many cities have a "Museum of Fine Arts".

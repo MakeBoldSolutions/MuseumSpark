@@ -87,6 +87,8 @@ export function findPlaces(places: Place[], text: string, limit = 8): Place[] {
   const rank = ({ keys: [name, code, state] }: Place): number => {
     if (typed === name || typed === `${name} ${code}` || typed === `${name} ${state}`) return 0
     if (name.startsWith(typed) || `${name} ${code}`.startsWith(typed) || `${name} ${state}`.startsWith(typed)) return 1
+    // "New York, NY" is New York City.
+    if ([code, state].some((end) => typed.endsWith(` ${end}`) && name.startsWith(typed.slice(0, -end.length - 1)))) return 1
     return matches(typed.split(' '), name.split(' '), true) ? 2 : 3
   }
   return places

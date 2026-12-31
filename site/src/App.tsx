@@ -24,6 +24,7 @@ import ArtworkPage from './artic/ArtworkPage'
 import TripProvider from './trips/TripProvider'
 import TripNotice from './trips/TripNotice'
 import TripsPage from './trips/TripsPage'
+import NewTripPage from './trips/NewTripPage'
 import TripPage from './trips/TripPage'
 import SharedTripPage from './trips/SharedTripPage'
 
@@ -66,6 +67,7 @@ function Site() {
           <Route path="/rank" element={<RankingPage />} />
           <Route path="/trips" element={<TripsPage />} />
           <Route path="/trips/shared" element={<SharedTripPage />} />
+          <Route path="/trips/new" element={<NewTripPage />} />
           <Route path="/trips/:tripId" element={<TripPage />} />
           <Route path="/memberships" element={<MembershipsPage />} />
           <Route path="/memberships/directory" element={<DirectoryPage />} />

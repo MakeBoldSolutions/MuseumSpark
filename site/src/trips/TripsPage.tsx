@@ -1,27 +1,19 @@
-import { Link, useNavigate } from 'react-router-dom'
-import Cards from './Cards'
+import { Link } from 'react-router-dom'
 import { useTrips } from './context'
-import { addTrip, currentTrip, freeName, newTrip, summary } from './trips'
+import { route, summary } from './trips'
 
 /** All trips in this browser. */
 export default function TripsPage() {
-  const { saved, problem, update, startOver } = useTrips()
-  const navigate = useNavigate()
-  const current = currentTrip(saved)
-
-  const create = () => {
-    const trip = newTrip(freeName(saved.trips))
-    if (update((now) => addTrip(now, trip))) navigate(`/trips/${trip.id}`)
-  }
+  const { saved, problem, startOver } = useTrips()
 
   return (
     <div className="space-y-6">
       <header className="flex flex-wrap items-center gap-4">
         <div className="mr-auto">
           <h1 className="text-3xl font-bold text-ink sm:text-4xl">Trips</h1>
-          <p className="mt-2 max-w-3xl text-muted">Collect museums, put them in order and take the plan with you. You need no account.</p>
+          <p className="mt-2 max-w-3xl text-muted">Pick a city, pick museums, arrange your days and take the plan with you. You need no account.</p>
         </div>
-        <button type="button" onClick={create} disabled={Boolean(problem)} className="rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep disabled:opacity-50">New trip</button>
+        {!problem && <Link to="/trips/new" className="rounded-md bg-brand px-5 py-2.5 font-medium text-white hover:bg-brand-deep">Plan a trip</Link>}
       </header>
 
       {problem === 'blocked' && <p role="alert" className="rounded-md bg-warning-tint p-4 text-warning">Your browser does not let this site keep anything, so trips cannot be saved. Allow site data for this site, or use another browser.</p>}
@@ -34,20 +26,20 @@ export default function TripsPage() {
 
       {!problem && (saved.trips.length === 0 ? (
         <p className="rounded-lg border border-line bg-panel p-6 text-ink">
-          No trips yet. Choose “Trip” beside a museum in <Link to="/search" className="text-brand hover:underline">Find art</Link>, <Link to="/rank" className="text-brand hover:underline">My ranking</Link> or <Link to="/browse" className="text-brand hover:underline">All museums</Link>, and your first trip starts by itself.
+          No trips yet. “Plan a trip” starts with a city. You can also choose “Add to trip” beside any museum.
         </p>
       ) : (
         <ul className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
           {saved.trips.map((trip) => (
             <li key={trip.id} className="p-4">
               <Link to={`/trips/${trip.id}`} className="font-medium text-brand hover:underline">{trip.name}</Link>
-              <p className="text-sm text-muted">{summary(trip)}{trip === current && saved.trips.length > 1 && ' · Museums you add go here'}</p>
+              <p className="text-sm text-muted">{summary(trip)}</p>
+              {route(trip) && <p className="text-sm text-muted">{route(trip)}</p>}
             </li>
           ))}
         </ul>
       ))}
 
-      {!problem && <Cards />}
       {!problem && <p className="text-sm text-muted">Trips are kept in this browser only. If you clear its data, they are gone. The link of a trip opens a copy anywhere, so it is also a backup.</p>}
     </div>
   )
