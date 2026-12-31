@@ -1,6 +1,6 @@
 ---
 id: ps-013
-title: A scoring rubric that people can read and change
+title: Rubrics, one set of rules for each score
 status: proposed
 order: 90
 depends_on: [ps-012]
@@ -8,49 +8,67 @@ blockers: []
 delivery: []
 ---
 
-# ps-013: A scoring rubric that people can read and change
+# ps-013: Rubrics, one set of rules for each score
 
 ## Outcome
 
-The rules for scoring a museum are one rubric that everyone can read. A visitor can change it for themselves, and their own ranking follows.
-The scores that everyone else sees stay the same.
+A rubric is the set of rules for one score, such as "Impressionist art, 0 to 5". A museum is scored on one rubric at a time. Users make,
+change and retire rubrics, and everyone can read the rules behind each score.
 
 ## Current Reality
 
-- The rules are in several places: the instructions for the language model, the text that users get with the CSV template, the formula, and
-  the methodology page.
-- "Rank museums your way" already has sliders, styles and a link to share. It works without an account and keeps the rules in the browser. It
-  changes how much each score counts, not how a score is made.
-- ps-012 asks small questions about each museum, such as "Is modern art a main strength of its collection?". Fixed rules turn the answers
-  into scores.
+- There are seven scores: Impressionist art, modern art, historical art, historical context, exhibitions, reputation and collection size. Their rules
+  are in several places: the instructions for the language model, the text that users get with the CSV template, the questions for the small
+  model, and the methodology page.
+- The list of seven is written into the scripts, so a new score needs a developer.
+- Models and users score a museum on all seven at once.
+- The small model failed with one long prompt for all seven scores. It passed with small questions about each museum.
+- "Rank museums your way" makes a slider from every score in `site/scripts/ranking-signals.mjs`. A score known for fewer than 100 museums stays
+  hidden.
+- "All museums" sorts by priority score, name, reputation and collection size only.
 
 ## Scope and Independence
 
-1. **One rubric file** with each score, what its steps mean, the questions behind it, and which questions belong to each type of museum. The
-   model's prompts, the users' instructions and the methodology page all come from it
-2. **The rubric on the site**, in plain words, with an example museum for each step
-3. **"My rubric"**: a visitor says how much each question counts. It adds to the sliders that exist, and it keeps their private ranking only
+1. **A file for each rubric**: its name, what it measures, what each step means with an example museum, the small questions behind it, and its
+   version. Today's seven scores become the first seven rubrics, with the same rules and the same results
+2. **One place for the rules**: the prompts, the users' instructions and the methodology page all come from these files
+3. **Scoring on one rubric at a time**: a CSV file or a run of the model covers one rubric, for as many museums as wanted
+4. **New rubrics without a developer**: a script checks a new or changed rubric and shows what it affects
+5. **Scores in Explore**: once museums are scored on a rubric, visitors use that score as they use today's: a slider in "My ranking", a way to sort
+   and filter "All museums", and a line on the museum page that says who gave it
 
-The first part can be delivered alone.
+Parts 1 and 2 can be delivered alone, and must come first.
 
-Out of scope: a visitor's own rubric changing public scores, questions in a visitor's own words (the model would have to read every museum
-again), and changing the owner's formula.
+Out of scope: managing rubrics on the site (ps-014), changing the owner's priority formula, a rubric that only one visitor sees, and one that
+visitors without an account make.
 
 ## Future Health
 
-- One place for the rules means that the model, the users and the site cannot drift apart.
-- Changing a question or a rule means that the model takes the test of ps-012 again.
-- A ranking by someone's own rubric must never look like the public one.
+- One place for the rules means that the models, the users and the site cannot drift apart.
+- A score says which rubric and which version it was made with. After a change to the rules, older scores count until they are made again, and
+  the site can say that they are older.
+- A rubric that is taken away keeps its scores in the files, so that it can come back.
+- The text of a rubric comes from a person and goes into a prompt. It is data: it must not be able to change what a script does.
+- Many similar rubrics make the ranking page hard to use. Show a few, and the rest on request.
 
 ## Dependencies and Decisions
 
-- Decided: a personal rubric changes only that person's ranking. Basis: owner, 2026-12-31.
-- Decided: people can configure how museums are scored, and the site calls it the scoring rubric. Basis: owner, 2026-12-31.
-- Open: is it for every visitor or only for users with an account? Recommended: every visitor, in the browser, like the sliders today.
-- Open: may the answers of the model be public? They are guesses, so the site would have to say so.
+- Decided: each rubric is a single score, a museum is scored on one rubric at a time, and users manage the rubrics. Basis: owner, 2026-12-31. This
+  replaces the plan for one rubric with all the rules, which visitors change for their own ranking.
+- Decided: users are the people with an account. Visitors without one read the rubrics and move the sliders. Basis: the vision.
+- Decided: scores from a rubric are used in Explore, as today's scores are. Basis: owner, 2026-12-31.
+- Decided: the priority formula stays the owner's and uses the same seven scores. Basis: the vision.
+- Open: does everyone see the scores of a rubric that a user made? Recommended: yes, as a score and slider of its own, with a label that says who
+  made the rules: the owner or "user-1".
+- Open: may a user change one of the first seven rubrics? They feed the priority score. Recommended: users suggest, and the owner decides.
+- Open: may the small model score a new rubric? It must first pass a test against scores by a person, and a new rubric has none. Recommended:
+  the person who makes the rubric scores about 40 museums, and the model takes the test on those.
 
 ## Completion Expectations
 
+- With only the first seven rubrics, no score, tier or ranking changes.
 - The prompts, the users' instructions and the methodology page show the same rules, and a test fails when they do not.
-- With no personal rubric, no score, tier or ranking changes.
-- A changed rubric shows its effect at once, says that it is personal, and has a way back.
+- A new rubric with scores for 100 museums shows in "My ranking" and "All museums" without a change to the code. The museum page shows a score from
+  the first museum on.
+- A museum without a score on a rubric says so, and is not treated as a 0.
+- One rubric can be scored, corrected or taken away without touching the others.

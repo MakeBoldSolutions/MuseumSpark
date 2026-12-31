@@ -32,7 +32,7 @@ Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked 
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
-| Knowing how a score is made | Improve | The scoring rules are in several places. Visitors can change how much a score counts, not how it is made | [ps-013](specs/ps-013-scoring-rubric.md) |
+| Knowing how a score is made | Improve | The rules for the seven scores are in several places, and a new score needs a developer. Each score needs a rubric of its own, which users manage | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
 
@@ -72,6 +72,12 @@ rules turn the answers into scores. Museums of all types share one scale, so tha
 
 - *One long prompt for all seven scores* lost: the small model failed with it.
 - *A separate scale for each type of museum* lost: a 3 would no longer mean the same everywhere.
+
+**One rubric, one score.** A rubric has the rules for a single score, and a museum is scored on one rubric at a time. A score can then be added,
+corrected or taken away without touching the others. Rubrics start as files, like the scores from users, and move to the site if that proves useful.
+
+- *One rubric with all the rules, changed by each visitor for their own ranking* lost: users could not add a score, and the sliders already
+  let everyone choose what counts.
 
 Risks this path must avoid:
 
@@ -120,8 +126,9 @@ The site has no usage tracking, so these answers come from asking people.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
-- [ps-013: A scoring rubric that people can read and change](specs/ps-013-scoring-rubric.md). It
-  builds on the questions of ps-012.
+- [ps-013: Rubrics, one set of rules for each score](specs/ps-013-scoring-rubric.md). It builds on the questions of ps-012. Today's seven scores
+  become the first rubrics.
+- [ps-014: Manage rubrics on the site](specs/ps-014-manage-rubrics-on-the-site.md), if users make rubrics with files first. It needs ApiSpark.
 - A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
 
@@ -167,7 +174,9 @@ None.
 - **2026-12-31**: The small model may suggest scores and not flag them, and it needs no container on the server. Basis: the final test, with the
   pass marks set before the first one.
 - **2026-12-31**: People can configure how museums are scored, in a scoring rubric. A personal rubric changes only that person's ranking.
-  Basis: owner.
+  Basis: owner. The next decision replaces this one.
+- **2026-12-31**: Each rubric is the set of rules for a single score. A museum is scored on one rubric at a time, and users manage the rubrics.
+  Visitors use the scores in Explore, as they do today. Basis: owner.
 
 ## Evidence Reviewed
 
