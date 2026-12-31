@@ -16,11 +16,11 @@ const museums = [
 const files: Record<string, unknown> = {
   'index/museum-list.json': { museums },
   'programs/directory.json': [{ id: 'a', name: 'Old House', city: 'Town', place: 'Ohio', programs: { NARM: { miles: 15 } } }, { name: 'No page', city: 'Town', place: 'Ohio', programs: { NARM: {} } }],
-  'places/places.json': { steps_per_degree: 100, states: { PA: { name: 'Pennsylvania', names: 'Pittsburgh', lat: [4044], lon: [-8000], size: '9' } } },
+  'places/places.json': { steps_per_degree: 100, states: { PA: { name: 'Pennsylvania', names: 'Pittsburgh|Erie|Easton', lat: [4044, 4213, 4069], lon: [-8000, -8008, -7522], size: '987' } } },
   'museums/a.json': museums[0],
 }
 const stop = (museum_id: string, museum_name: string, day = 0, minutes: number | null = null) => ({ museum_id, museum_name, day, minutes })
-const ohio: Trip = { id: 'ohio', name: 'Ohio weekend', start: '', days: 2, town: 'Pittsburgh, PA', note: 'Secret note', stops: [stop('a', 'Old House', 1, 60), stop('b', 'New Gallery', 1), stop('gone', 'Closed Place', 2)] }
+const ohio: Trip = { id: 'ohio', name: 'Ohio weekend', start: '', days: 2, town: 'Pittsburgh, PA', nights: ['', ''], note: 'Secret note', stops: [stop('a', 'Old House', 1, 60), stop('b', 'New Gallery', 1), stop('gone', 'Closed Place', 2)] }
 const store = (changes: Partial<Saved>) => localStorage.setItem(KEY, JSON.stringify({ ...NOTHING, ...changes }))
 const stored = (): Saved => JSON.parse(localStorage.getItem(KEY)!)
 
@@ -89,6 +89,59 @@ test('a trip shows its days, directions, hours and removed museums', async () =>
   expect(await first.findByText('30 miles from Pittsburgh, PA, in a straight line')).toBeTruthy()
   expect(within(screen.getByRole('region', { name: 'Day 2' })).getByText('Closed Place')).toBeTruthy()
   expect(screen.getByText('(no longer listed)')).toBeTruthy()
+})
+
+test('a trip goes from town to town, and each day starts where the visitor woke up', async () => {
+  store({ current: 'ohio', trips: [{ ...ohio, days: 3, nights: ['', '', ''], stops: [stop('a', 'Old House', 1), stop('b', 'New Gallery', 3)] }] })
+  start('/trips/ohio')
+  const field = (name: string) => screen.findByRole('combobox', { name })
+  await userEvent.type(await field('Where you sleep after day 2 (optional)'), 'Erie')
+  await userEvent.click(await screen.findByRole('option', { name: 'Erie, PA' }))
+  expect(stored()).toMatchObject({ version: 2, trips: [{ nights: ['', 'Erie, PA', ''], stops: [{ day: 1 }, { day: 3 }] }] })
+  expect(screen.getByRole('region', { name: 'Day 1 · Pittsburgh, PA' })).toBeTruthy()
+  const second = within(screen.getByRole('region', { name: 'Day 2 · Pittsburgh, PA to Erie, PA' }))
+  expect(second.getByText('117 miles between the towns, in a straight line')).toBeTruthy()
+  expect(second.getByRole('link', { name: 'Directions from Pittsburgh, PA to Erie, PA' }).getAttribute('href')).toContain('destination=Erie')
+  expect(second.getByText('No museums on this travel day.')).toBeTruthy()
+  const third = within(screen.getByRole('region', { name: 'Day 3 · Erie, PA' }))
+  expect(third.getByRole('link', { name: 'Directions from Erie, PA' }).getAttribute('href')).toContain('destination=New+Gallery')
+  expect(third.getByText('Far from this day’s towns: 78 miles from Erie, PA, in a straight line.')).toBeTruthy()
+  await userEvent.click(button('Back to Pittsburgh, PA'))
+  expect(document.activeElement).toBe(await field('Where the trip ends (optional)'))
+  expect(stored().trips[0].nights).toEqual(['', 'Erie, PA', 'Pittsburgh, PA'])
+  expect(screen.getByText('Pittsburgh, PA to Erie, PA to Pittsburgh, PA')).toBeTruthy()
+  expect(screen.queryByText(/Far from/)).toBeNull()
+})
+
+test('a trip can start with its towns, before it has museums', async () => {
+  store({ current: 'ohio', trips: [{ ...ohio, stops: [] }] })
+  start('/trips/ohio')
+  await userEvent.type(await screen.findByRole('combobox', { name: 'Where you sleep after day 1 (optional)' }), 'Easton{Enter}')
+  expect(await screen.findByRole('region', { name: 'Day 1 · Pittsburgh, PA to Easton, PA' })).toBeTruthy()
+})
+
+test('a shorter trip says which towns it lost, and they can come back', async () => {
+  store({ current: 'ohio', trips: [{ ...ohio, nights: ['', 'Erie, PA'] }] })
+  start('/trips/ohio')
+  await userEvent.selectOptions(await screen.findByRole('combobox', { name: 'Days (optional)' }), '1 day')
+  expect(screen.getByText('Ohio weekend is shorter, without the town of the removed days: Erie, PA.')).toBeTruthy()
+  expect(stored().trips[0].nights).toEqual([''])
+  await userEvent.click(button('Undo'))
+  expect(stored().trips[0]).toEqual({ ...ohio, nights: ['', 'Erie, PA'] })
+})
+
+test('trips from before there were nights are kept, and are the same until a town is chosen', async () => {
+  const old = { ...ohio, nights: undefined }
+  const text = JSON.stringify({ version: 1, current: 'ohio', cards: [], trips: [old] })
+  localStorage.setItem(KEY, text)
+  start('/trips/ohio')
+  const second = within(await screen.findByRole('region', { name: 'Day 2' }))
+  expect(second.getByText('Closed Place')).toBeTruthy()
+  expect(screen.getByRole('region', { name: 'Day 1' })).toBeTruthy()
+  expect(screen.getByText('3 museums · 2 days · Starts in Pittsburgh, PA')).toBeTruthy()
+  expect(localStorage.getItem(KEY)).toBe(text)
+  await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Visit length: New Gallery' }), '45 min')
+  expect(stored()).toMatchObject({ version: 2, trips: [{ ...ohio, stops: [ohio.stops[0], { ...ohio.stops[1], minutes: 45 }, ohio.stops[2]] }] })
 })
 
 test('the keyboard stays on a stop that moves to another day, and the move is announced', async () => {
@@ -161,15 +214,18 @@ test('a copied link leaves out the note, the town and the cards, and opens the s
   expect(link.pathname + link.search).toBe('/trips/shared')
   expect(readLink(link.hash)).toMatchObject({ stops: ohio.stops, days: 2, note: '', town: '' })
   expect(atob(link.hash.slice(1).replaceAll('-', '+').replaceAll('_', '/'))).not.toMatch(/ROAM|Secret|Pittsburgh/)
-  await user.click(screen.getByRole('checkbox', { name: 'Include my note and starting town' }))
+  await user.click(screen.getByRole('checkbox', { name: 'Include my note' }))
   expect(screen.queryByText('Link copied.')).toBeNull()
+  await user.click(button('Copy link'))
+  expect(readLink(new URL(await navigator.clipboard.readText()).hash)).toMatchObject({ note: 'Secret note', town: '' })
+  await user.click(screen.getByRole('checkbox', { name: 'Include my starting town' }))
   await user.click(button('Copy link'))
   expect(readLink(new URL(await navigator.clipboard.readText()).hash)).toMatchObject({ note: 'Secret note', town: 'Pittsburgh, PA' })
 })
 
 test('a shared trip is saved beside the trips that are there, and only when asked', async () => {
   store({ current: 'ohio', trips: [ohio] })
-  start(`/trips/shared#${writeLink({ ...ohio, stops: ohio.stops.slice(0, 2) }, false)}`)
+  start(`/trips/shared#${writeLink({ ...ohio, stops: ohio.stops.slice(0, 2) })}`)
   expect(await screen.findByRole('link', { name: 'Old House' })).toBeTruthy()
   expect(screen.getByRole('link', { name: 'New Gallery' })).toBeTruthy()
   expect(screen.getByText('Visit: 1 h')).toBeTruthy()
@@ -191,24 +247,24 @@ test('opening and sharing a trip sends nothing about it', async () => {
   expect([...new Set(requests)].sort()).toEqual(allowed)
   cleanup()
   requests = []
-  start(`/trips/shared#${writeLink(ohio, true)}`)
+  start(`/trips/shared#${writeLink({ ...ohio, nights: ['Erie, PA', ''] }, { towns: true, note: true })}`)
   await screen.findByText('1 a St, Town, OH')
   await waitFor(() => expect([...new Set(requests)].sort()).toEqual(allowed))
 })
 
 test('a damaged link says so and changes nothing', () => {
   store({ trips: [ohio] })
-  start(`/trips/shared#${writeLink(ohio, true).slice(0, -30)}`)
+  start(`/trips/shared#${writeLink(ohio, { towns: true, note: true }).slice(0, -30)}`)
   expect(screen.getByRole('heading', { name: 'This link does not work' })).toBeTruthy()
   expect(stored().trips).toEqual([ohio])
 })
 
 test('trips that cannot be read are never overwritten', async () => {
-  localStorage.setItem(KEY, '{"version":2}')
+  localStorage.setItem(KEY, '{"version":3}')
   start('/museums/a')
   await userEvent.click(await screen.findByRole('button', { name: 'In my trip: Old House' }))
   expect(screen.getByText(/cannot be read, so nothing was changed/)).toBeTruthy()
-  expect(localStorage.getItem(KEY)).toBe('{"version":2}')
+  expect(localStorage.getItem(KEY)).toBe('{"version":3}')
   await userEvent.click(screen.getByRole('link', { name: 'Trips' }))
   await userEvent.click(button('Delete them and start again'))
   expect(screen.getByText(/No trips yet/)).toBeTruthy()

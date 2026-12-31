@@ -20,12 +20,15 @@ export type Trip = {
   days: number
   /** The label of a town in data/places/places.json, or ''. */
   town: string
+  /** The town for the night after each day, or '' for the same as the night before. The last one is where the trip ends. */
+  nights: string[]
   note: string
   /** By day, with the stops without a day last. */
   stops: Stop[]
 }
 export type Saved = {
-  version: 1
+  /** Version 1 had no nights. A tab that still runs it refuses version 2, so it cannot erase them. */
+  version: 2
   /** The trip that "Add to trip" uses. */
   current: string | null
   /** Programs that the visitor's membership card is in. */
@@ -34,7 +37,7 @@ export type Saved = {
 }
 
 export const MAX = { trips: 100, stops: 100, days: 30, name: 100, note: 2000, minutes: 1440 }
-export const NOTHING: Saved = { version: 1, current: null, cards: [], trips: [] }
+export const NOTHING: Saved = { version: 2, current: null, cards: [], trips: [] }
 
 /** A change that cannot be made. The message is for the visitor. */
 export class Refused extends Error {}
@@ -51,12 +54,14 @@ export function isDate(value: unknown): value is string {
   return !Number.isNaN(date.getTime()) && date.toISOString().startsWith(value)
 }
 
+const fit = (nights: string[], days: number): string[] => Array.from({ length: days }, (_, index) => nights[index] ?? '')
+
 /** A trip from storage or a link, or null when any part of it makes no sense. Nothing is dropped silently. */
 export function readTrip(value: unknown): Trip | null {
   if (!isObject(value)) return null
-  const { id, name, start, days, town, note, stops } = value
+  const { id, name, start, days, town, nights = [], note, stops } = value
   if (!isText(id, 100) || !id || !isText(name, MAX.name) || !name.trim() || !(start === '' || isDate(start)) || !isCount(days, MAX.days)
-    || !isText(town, 100) || !isText(note, MAX.note) || !Array.isArray(stops) || stops.length > MAX.stops) return null
+    || !isText(town, 100) || !Array.isArray(nights) || nights.length > days || !nights.every((night) => isText(night, 100)) || !isText(note, MAX.note) || !Array.isArray(stops) || stops.length > MAX.stops) return null
   const read: Stop[] = []
   for (const stop of stops) {
     if (!isObject(stop)) return null
@@ -65,7 +70,7 @@ export function readTrip(value: unknown): Trip | null {
       || !(minutes === null || isCount(minutes, MAX.minutes)) || read.some((other) => other.museum_id === museum_id)) return null
     read.push({ museum_id, museum_name, day, minutes })
   }
-  return { id, name, start, days, town, note, stops: inOrder(read) }
+  return { id, name, start, days, town, nights: fit(nights, days), note, stops: inOrder(read) }
 }
 
 /** Null when something is stored that this version cannot read. It must then not be overwritten. */
@@ -73,11 +78,11 @@ export function readSaved(text: string | null): Saved | null {
   if (text === null) return NOTHING
   try {
     const value: unknown = JSON.parse(text)
-    if (!isObject(value) || value.version !== 1 || !Array.isArray(value.trips) || !Array.isArray(value.cards)) return null
+    if (!isObject(value) || (value.version !== 1 && value.version !== 2) || !Array.isArray(value.trips) || !Array.isArray(value.cards)) return null
     const trips = value.trips.map(readTrip)
     if (!trips.every((trip) => trip !== null)) return null
     return {
-      version: 1, trips, current: typeof value.current === 'string' ? value.current : null,
+      version: 2, trips, current: typeof value.current === 'string' ? value.current : null,
       cards: value.cards.filter((card): card is string => typeof card === 'string'),
     }
   } catch {
@@ -87,11 +92,11 @@ export function readSaved(text: string | null): Saved | null {
 
 // --- Links ---
 
-/** The part of a link after "#". The town and the note say more about the sender, so they are only in it when asked. */
-export function writeLink(trip: Trip, everything: boolean): string {
-  const { name, start, days, town, note, stops } = trip
+/** The part of a link after "#". The towns and the note say more about the sender, so they are only in it when asked. */
+export function writeLink(trip: Trip, include: { towns?: boolean; note?: boolean } = {}): string {
+  const { name, start, days, town, nights, note, stops } = trip
   const copy = {
-    v: 1, name, start, days, ...(everything && { town, note }),
+    v: 1, name, start, days, ...(include.towns && { town, nights }), ...(include.note && { note }),
     stops: stops.map(({ museum_id, museum_name, day, minutes }) => [museum_id, museum_name, day, minutes]),
   }
   const bytes = new TextEncoder().encode(JSON.stringify(copy))
@@ -119,7 +124,20 @@ export function readLink(text: string): Trip | null {
 const inOrder = (stops: Stop[]) => [...stops].sort((a, b) => (a.day || Infinity) === (b.day || Infinity) ? 0 : (a.day || Infinity) - (b.day || Infinity))
 
 export const setDays = (trip: Trip, days: number): Trip =>
-  ({ ...trip, days, stops: inOrder(trip.stops.map((stop) => (stop.day > days ? { ...stop, day: 0 } : stop))) })
+  ({ ...trip, days, nights: fit(trip.nights, days), stops: inOrder(trip.stops.map((stop) => (stop.day > days ? { ...stop, day: 0 } : stop))) })
+
+/** Undoes a shorter trip. What changed since then stays. Null when there is nothing to bring back. */
+export function restoreDays(trip: Trip, before: Trip): Trip | null {
+  if (trip.days >= before.days) return null
+  const dayThen = (stop: Stop) => before.stops.find(({ museum_id }) => museum_id === stop.museum_id)?.day ?? 0
+  return {
+    ...trip, days: before.days, nights: [...trip.nights, ...before.nights.slice(trip.days)],
+    stops: inOrder(trip.stops.map((stop) => (!stop.day && dayThen(stop) > trip.days ? { ...stop, day: dayThen(stop) } : stop))),
+  }
+}
+
+export const setNight = (trip: Trip, day: number, town: string): Trip | null =>
+  (day > trip.days ? null : { ...trip, nights: trip.nights.map((night, index) => (index === day - 1 ? town : night)) })
 
 export function setDay(trip: Trip, id: string, day: number): Trip {
   const moved = trip.stops.find((stop) => stop.museum_id === id)
@@ -153,7 +171,7 @@ type Museum = { museum_id: string; museum_name: string }
 
 const insert = <T>(list: T[], at: number, item: T): T[] => [...list.slice(0, at), item, ...list.slice(at)]
 
-export const newTrip = (name: string): Trip => ({ id: crypto.randomUUID(), name, start: '', days: 0, town: '', note: '', stops: [] })
+export const newTrip = (name: string): Trip => ({ id: crypto.randomUUID(), name, start: '', days: 0, town: '', nights: [], note: '', stops: [] })
 
 export function freeName(trips: Trip[], name = 'My trip'): string {
   const taken = new Set(trips.map((trip) => trip.name))
@@ -198,7 +216,15 @@ export const removeStop = (saved: Saved, id: string, museumId: string): Saved =>
 
 // --- Showing ---
 
-export type Day = { day: number; title: string; stops: Stop[] }
+export type Day = {
+  day: number
+  title: string
+  stops: Stop[]
+  /** The town where the day starts, or '' when it is not known. */
+  from: string
+  /** The town for the night, or '' when it is not known. */
+  to: string
+}
 
 function dateOf(start: string, day: number): string {
   const date = new Date(`${start}T00:00:00Z`)
@@ -210,10 +236,31 @@ export const dayTitle = ({ start }: Trip, day: number): string => (day ? `Day ${
 
 /** The parts of a trip: its days, then the stops without a day. A trip without days has one part without a title. */
 export function daysOf(trip: Trip): Day[] {
-  if (!trip.days) return [{ day: 0, title: '', stops: trip.stops }]
-  const parts = Array.from({ length: trip.days + 1 }, (_, index) => (index + 1) % (trip.days + 1))
-    .map((day) => ({ day, title: dayTitle(trip, day), stops: trip.stops.filter((stop) => stop.day === day) }))
-  return parts.filter(({ day, stops }) => day || stops.length)
+  if (!trip.days) return [{ day: 0, title: '', stops: trip.stops, from: trip.town, to: '' }]
+  // Without any night, only the start of the first day is known.
+  const known = trip.nights.some(Boolean)
+  let from = trip.town
+  const parts = trip.nights.map((night, index) => {
+    const day = index + 1
+    const to = known ? night || from : ''
+    const part = { day, title: dayTitle(trip, day), stops: trip.stops.filter((stop) => stop.day === day), from, to }
+    from = to
+    return part
+  })
+  const rest = trip.stops.filter((stop) => !stop.day)
+  return rest.length ? [...parts, { day: 0, title: dayTitle(trip, 0), stops: rest, from: '', to: '' }] : parts
+}
+
+/** Whether the traveler goes from one town to another that day. */
+export const moves = ({ from, to }: Day): boolean => Boolean(from && to && from !== to)
+
+/** The towns of a day, for its heading. */
+export const townsOf = (day: Day): string => (moves(day) ? `${day.from} to ${day.to}` : day.to)
+
+/** The towns of a trip in order, or '' without any night. */
+export function route(trip: Trip): string {
+  if (!trip.nights.some(Boolean)) return ''
+  return daysOf(trip).flatMap(({ from, to }) => [from, to]).filter((town, index, all) => town && town !== all[index - 1]).join(' to ')
 }
 
 export const museumCount = (count: number) => `${count} ${count === 1 ? 'museum' : 'museums'}`
@@ -235,6 +282,9 @@ export function visits(stops: Stop[]): string {
   const open = stops.length - known.length
   return `${duration(known.reduce((sum, stop) => sum + (stop.minutes ?? 0), 0))} in museums${open ? `, ${open} without a visit length` : ''}`
 }
+
+/** Said when no town has the typed name. */
+export const noTown = (text: string) => `We found no town called "${text}" in the US or Canada. Try a larger one nearby.`
 
 /** Google Maps, without a key. It starts where the visitor is when `from` is not given. */
 export function directions(to: string, from?: string): string {

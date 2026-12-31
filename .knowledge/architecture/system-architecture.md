@@ -66,8 +66,11 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
   to `ranking-signals.mjs`**; the page reads the list. A signal known for fewer than 100 museums stays hidden until the data is there.
 - `/trips` keeps trips in the browser's storage (`site/src/trips/`), without an account. Every change starts from what is stored at that
   moment, because another tab may have changed it. Stored trips that cannot be read are never overwritten.
+- A trip has a town for the night after each day, and the next day starts there. A blank night is spent where the night before was; the
+  last one is where the trip ends. **When the stored format of trips changes, raise its version in `trips.ts` and keep reading the older
+  ones.** A tab that still runs the old site then refuses the new format instead of erasing what it does not know.
 - `/trips/shared#…` opens a copy of a trip. The trip is after the `#`, which browsers do not send. The link leaves out membership
-  cards, and has the note and starting town only when the sender includes them.
+  cards, and has the towns and the note only when the sender includes them, each with its own choice.
 - **Trip pages must load only files that are the same for every trip.** A file for each museum would tell the web server which
   museums are in it. That is why `museum-list.json` has the link to opening hours. A test checks this.
 - A stop keeps the museum's ID and its name when it was added. When the site no longer has the museum, the stop stays and says so.

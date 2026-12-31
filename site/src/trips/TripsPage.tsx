@@ -1,7 +1,7 @@
 import { Link, useNavigate } from 'react-router-dom'
 import Cards from './Cards'
 import { useTrips } from './context'
-import { addTrip, currentTrip, freeName, newTrip, summary } from './trips'
+import { addTrip, currentTrip, freeName, newTrip, route, summary } from './trips'
 
 /** All trips in this browser. */
 export default function TripsPage() {
@@ -42,6 +42,7 @@ export default function TripsPage() {
             <li key={trip.id} className="p-4">
               <Link to={`/trips/${trip.id}`} className="font-medium text-brand hover:underline">{trip.name}</Link>
               <p className="text-sm text-muted">{summary(trip)}{trip === current && saved.trips.length > 1 && ' · Museums you add go here'}</p>
+              {route(trip) && <p className="text-sm text-muted">{route(trip)}</p>}
             </li>
           ))}
         </ul>

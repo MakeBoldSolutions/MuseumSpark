@@ -6,7 +6,7 @@ import Combobox from '../search/Combobox'
 import Cards from './Cards'
 import { useTrips } from './context'
 import TripStops from './TripStops'
-import { addStop, addTrip, changeTrip, isDate, MAX, move, removeStop, removeTrip, setDay, setDays, setMinutes, summary, writeLink, type Trip } from './trips'
+import { addStop, addTrip, changeTrip, isDate, MAX, move, noTown, removeStop, removeTrip, restoreDays, route, setDay, setDays, setMinutes, setNight, summary, writeLink, type Trip } from './trips'
 import { useMuseumFacts } from './useMuseumFacts'
 
 const fieldClass = 'w-full rounded-md border border-line bg-panel px-3 py-2 text-base focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20'
@@ -44,11 +44,18 @@ function Plan({ trip }: { trip: Trip }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only when a trip is opened: two tabs must not take turns
   }, [trip.id])
 
-  const needsPlaces = townUsed || Boolean(trip.town)
+  const needsPlaces = townUsed || Boolean(trip.town) || trip.nights.some(Boolean)
   useEffect(() => {
     if (needsPlaces) loadPlaces().then(setPlaces).catch(() => setPlacesFailed(true))
   }, [needsPlaces])
 
+  const changeDays = (days: number) => {
+    const lost = [...new Set(trip.nights.slice(days).filter(Boolean))]
+    update((now) => changeTrip(now, trip.id, (it) => setDays(it, days)), lost.length ? {
+      text: `${trip.name} is shorter, without ${lost.length === 1 ? 'the town' : 'the towns'} of the removed days: ${lost.join('; ')}.`,
+      undo: (now) => changeTrip(now, trip.id, (it) => restoreDays(it, trip)),
+    } : undefined)
+  }
   const remove = () => {
     const at = saved.trips.indexOf(trip)
     if (update((now) => removeTrip(now, trip.id), { text: `${trip.name} was deleted.`, undo: (now) => addTrip(now, trip, at) })) navigate('/trips')
@@ -59,7 +66,8 @@ function Plan({ trip }: { trip: Trip }) {
       <header>
         <p className="text-sm print:hidden"><Link to="/trips" className="text-brand hover:underline">All trips</Link></p>
         <h1 className="mt-1 text-3xl font-bold break-words text-ink sm:text-4xl">{trip.name}</h1>
-        <p className="mt-1 text-muted">{summary(trip)}{trip.town && ` · Starts in ${trip.town}`}</p>
+        <p className="mt-1 text-muted">{summary(trip)}{!route(trip) && trip.town && ` · Starts in ${trip.town}`}</p>
+        {route(trip) && <p className="text-muted">{route(trip)}</p>}
         {trip.note && <p className="mt-3 hidden whitespace-pre-wrap print:block">{trip.note}</p>}
       </header>
 
@@ -68,10 +76,10 @@ function Plan({ trip }: { trip: Trip }) {
         <Combobox label="Starting town (optional)" placeholder="City or town" chosen={trip.town} loading={!places} onOpen={() => setTownUsed(true)}
           find={(text) => findPlaces(places ?? [], text)} show={({ label }) => ({ key: label, label })}
           onChoose={(place) => change((now) => ({ ...now, town: place?.label ?? '' }))}
-          nothing={(text) => `We found no town called "${text}" in the US or Canada. Try a larger one nearby.`} />
+          nothing={noTown} />
         <label className="block text-sm font-medium text-ink">
           <span className="mb-2 block">Days (optional)</span>
-          <select value={trip.days} onChange={(event) => { const days = Number(event.target.value); change((now) => setDays(now, days)) }} className={fieldClass}>
+          <select value={trip.days} onChange={(event) => changeDays(Number(event.target.value))} className={fieldClass}>
             <option value={0}>One list, not split into days</option>
             {Array.from({ length: MAX.days }, (_, index) => <option key={index} value={index + 1}>{index + 1} {index ? 'days' : 'day'}</option>)}
           </select>
@@ -87,15 +95,18 @@ function Plan({ trip }: { trip: Trip }) {
       </form>
 
       {failed && <p className="text-danger">Museum details could not be loaded. Your trip is safe. Check your connection and reload the page.</p>}
-      {trip.stops.length === 0 ? (
+      {trip.stops.length === 0 && (
         <p className="rounded-lg border border-line bg-panel p-6 text-ink">
           No museums yet. Choose “Trip” beside a museum in <Link to="/search" className="text-brand hover:underline">Find art</Link>, <Link to="/rank" className="text-brand hover:underline">My ranking</Link> or <Link to="/browse" className="text-brand hover:underline">All museums</Link>.
         </p>
-      ) : (
-        <TripStops trip={trip} facts={facts} cards={saved.cards} town={places?.find(({ label }) => label === trip.town)} actions={{
+      )}
+      {(trip.stops.length > 0 || trip.days > 0) && (
+        <TripStops trip={trip} facts={facts} cards={saved.cards} places={places} actions={{
           move: (id, step) => change((now) => move(now, id, step)),
           setDay: (id, day) => change((now) => setDay(now, id, day)),
           setMinutes: (id, minutes) => change((now) => setMinutes(now, id, minutes)),
+          setNight: (day, town) => change((now) => setNight(now, day, town)),
+          openTowns: () => setTownUsed(true),
           remove: (id) => {
             const at = trip.stops.findIndex((stop) => stop.museum_id === id)
             const stop = trip.stops[at]
@@ -132,11 +143,21 @@ function TextField({ label, value, most, long, save }: { label: string; value: s
   )
 }
 
+function Include({ label, checked, onChange }: { label: string; checked: boolean; onChange: (checked: boolean) => void }) {
+  return (
+    <label className="flex items-center gap-2 text-sm text-ink">
+      <input type="checkbox" checked={checked} onChange={(event) => onChange(event.target.checked)} className="h-4 w-4 accent-brand" />
+      {label}
+    </label>
+  )
+}
+
 function Share({ trip }: { trip: Trip }) {
-  const [everything, setEverything] = useState(false)
+  const [towns, setTowns] = useState(false)
+  const [note, setNote] = useState(false)
   const [copied, setCopied] = useState<{ link: string; done: boolean } | null>(null)
-  const more = [trip.note && 'note', trip.town && 'starting town'].filter(Boolean).join(' and ')
-  const link = `${window.location.origin}${import.meta.env.BASE_URL}trips/shared#${writeLink(trip, everything)}`
+  const nights = trip.nights.some(Boolean)
+  const link = `${window.location.origin}${import.meta.env.BASE_URL}trips/shared#${writeLink(trip, { towns, note })}`
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(link)
@@ -152,12 +173,8 @@ function Share({ trip }: { trip: Trip }) {
     <section aria-labelledby="share-title" className="space-y-3 rounded-lg border border-line bg-panel p-4 shadow-sm print:hidden">
       <h2 id="share-title" className="text-lg font-semibold text-ink">Take it with you</h2>
       <p className="text-sm text-muted">The link opens a copy of the trip on your phone or for a friend. Later changes are not in it. The trip is in the link itself, so anyone who has the link can read it. We do not receive it.</p>
-      {more && (
-        <label className="flex items-center gap-2 text-sm text-ink">
-          <input type="checkbox" checked={everything} onChange={(event) => setEverything(event.target.checked)} className="h-4 w-4 accent-brand" />
-          Include my {more}
-        </label>
-      )}
+      {(nights || trip.town) && <Include label={nights ? 'Include the towns where I start, sleep and finish' : 'Include my starting town'} checked={towns} onChange={setTowns} />}
+      {trip.note && <Include label="Include my note" checked={note} onChange={setNote} />}
       <div className="flex flex-wrap gap-3">
         <button type="button" onClick={() => void copy()} className="rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-brand-deep">Copy link</button>
         <button type="button" onClick={() => window.print()} className="rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft">Print</button>
