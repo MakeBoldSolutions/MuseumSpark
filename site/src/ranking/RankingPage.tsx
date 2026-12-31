@@ -15,30 +15,12 @@ import { useMembers } from '../members/context'
 import Combobox from '../search/Combobox'
 import { usePlace } from '../search/usePlace'
 import PreferenceSlider from './PreferenceSlider'
+import { readSavedRanking, writeSavedRanking } from './savedRanking'
 
 const PER_PAGE = 25
-const SAVED = 'museumspark.ranking'
 const MAX_PAINTERS = 5
 const GROUPS: [Signal['group'], string][] = [['art', 'The art you love'], ['taste', 'Your taste'], ['place', 'The kind of place'], ['mood', 'The mood']]
 const number = (value: number) => value.toLocaleString('en-US')
-
-/** Storage can be full or switched off. The page works without it. */
-function readSaved(): string {
-  try {
-    return localStorage.getItem(SAVED) ?? ''
-  } catch {
-    return ''
-  }
-}
-function writeSaved(rules: string): boolean {
-  try {
-    if (rules) localStorage.setItem(SAVED, rules)
-    else localStorage.removeItem(SAVED)
-    return true
-  } catch {
-    return false
-  }
-}
 
 /**
  * The museums in the visitor's own order. "Our pick" is the order until a slider moves. The rules are in the page's address,
@@ -52,7 +34,7 @@ export default function RankingPage() {
   const [artists, setArtists] = useState<Artist[] | null>(null)
   const [loaded, setLoaded] = useState<Record<string, ArtistHoldings>>({})
   const [failed, setFailed] = useState(false)
-  const [saved, setSaved] = useState(readSaved)
+  const [saved, setSaved] = useState(readSavedRanking)
   const [message, setMessage] = useState('')
   const [shown, setShown] = useState({ key: '', count: PER_PAGE })
 
@@ -108,7 +90,7 @@ export default function RankingPage() {
     setParams({}, { replace: true })
   }
   const save = () => {
-    const done = writeSaved(address)
+    const done = writeSavedRanking(address)
     if (done) setSaved(address)
     setMessage(done ? 'Saved in this browser.' : 'Your browser does not let us save this.')
   }
@@ -202,7 +184,7 @@ export default function RankingPage() {
               {custom && <TextButton onClick={save}>Save</TextButton>}
               {custom && <TextButton onClick={copy}>Copy link</TextButton>}
               {saved && saved !== address && <TextButton onClick={() => setParams(new URLSearchParams(saved), { replace: true })}>Open my saved ranking</TextButton>}
-              {saved && saved === address && <TextButton onClick={() => { writeSaved(''); setSaved(''); setMessage('Your saved ranking was deleted.') }}>Delete saved ranking</TextButton>}
+              {saved && saved === address && <TextButton onClick={() => { writeSavedRanking(''); setSaved(''); setMessage('Your saved ranking was deleted.') }}>Delete saved ranking</TextButton>}
             </div>
             <p role="status" className="text-sm text-muted">
               {message || `${number(results.length)} ${results.length === 1 ? 'museum' : 'museums'}${place.name ? `, distances from ${place.name}` : ''}. ${custom

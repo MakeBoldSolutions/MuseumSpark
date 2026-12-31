@@ -7,7 +7,7 @@ import { Checklist } from './NoteParts'
 import StepMuseums from './StepMuseums'
 import StepWhere from './StepWhere'
 import TripStops from './TripStops'
-import { addStop, addTrip, changeTrip, move, museumCount, removeStop, removeTrip, route, setDay, setMinutes, staysOf, summary, writeLink, type Trip } from './trips'
+import { addStop, addTrip, changeTrip, move, museumCount, removeStop, removeTrip, route, setDay, setMinutes, setOrder, staysOf, summary, writeLink, type Trip } from './trips'
 import { useMuseumFacts } from './useMuseumFacts'
 import { useTowns } from './useTowns'
 
@@ -125,6 +125,11 @@ function Plan({ trip }: { trip: Trip }) {
               <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only, className: noPrint, onSaved: (kind) => { if (only && only !== kind) setOnly('') } }} actions={{
                 move: (id, by) => change((now) => move(now, id, by)),
                 setDay: (id, day) => change((now) => setDay(now, id, day)),
+                setOrder: (day, ids) => {
+                  const before = trip.stops.filter((stop) => stop.day === day).map(({ museum_id }) => museum_id)
+                  const order = (ids: string[]) => (now: typeof saved) => changeTrip(now, trip.id, (trip) => setOrder(trip, day, ids))
+                  update(order(ids), { text: `Day ${day} has a new order.`, undo: order(before) })
+                },
                 setMinutes: (id, minutes) => change((now) => setMinutes(now, id, minutes)),
                 remove: (id) => {
                   const index = trip.stops.findIndex((stop) => stop.museum_id === id)

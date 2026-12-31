@@ -12,7 +12,7 @@ Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked 
 |---|---|---|
 | Find by painter and distance, rank, browse, memberships | Verified in code | Routes in `site/src/App.tsx` |
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
-| Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. No check against opening hours, no ranked suggestions, no offline use |
+| Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. The best art or the visitor's own ranking comes first, and a day can get a shorter order. No check against opening hours, no offline use |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
 | Private notes on museums, used in every trip | Verified in code and on the live site | `site/src/trips/notes.ts`. In the browser only |
 | Favorites without an account, and one backup file for trips, notes and favorites | Verified in code | `site/src/members/browserFavorites.ts`, `site/src/trips/Backup.tsx` |
@@ -28,11 +28,10 @@ Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked 
 |---|---|---|---|
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
-| Choosing what belongs in a trip | Improve | A trip lists the nearest museums, not the ones worth the visit | [ps-004](specs/ps-004-fill-the-trip.md) |
 | Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
-| Knowing how a score is made | Improve | The scoring rules are in several places. Visitors can change how much a score counts, not how it is made | [ps-013](specs/ps-013-scoring-rubric.md) |
+| Knowing how a score is made | Improve | The rules for the seven scores are in several places, and a new score needs a developer. Each score needs a rubric of its own, which users manage | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
 
@@ -73,6 +72,12 @@ rules turn the answers into scores. Museums of all types share one scale, so tha
 - *One long prompt for all seven scores* lost: the small model failed with it.
 - *A separate scale for each type of museum* lost: a 3 would no longer mean the same everywhere.
 
+**One rubric, one score.** A rubric has the rules for a single score, and a museum is scored on one rubric at a time. A score can then be added,
+corrected or taken away without touching the others. Rubrics start as files, like the scores from users, and move to the site if that proves useful.
+
+- *One rubric with all the rules, changed by each visitor for their own ranking* lost: users could not add a score, and the sliders already
+  let everyone choose what counts.
+
 Risks this path must avoid:
 
 - A browser format that cannot move to accounts. Keep the limits of ApiSpark's members spec from the start.
@@ -83,13 +88,13 @@ Risks this path must avoid:
 ## Experiments and Uncertainties
 
 - **Can someone new plan a trip without help?** Watch a few people use the four steps before adding more to them.
-- **Do people start with a city or with a museum?** Both start a trip. The answer shapes ps-004.
+- **Do people start with a city or with a museum?** Both start a trip, and both lead to museums nearby.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
 - **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
 - **Do users have scores worth using?** A file from one or two users answers this, before anything is built on the server.
 - **Can a small model of our own help with scores?** Yes, it can suggest them: with small questions it passed 7 of 7 scores on museums it had not
   seen. No, it cannot find wrong ones: it caught 62% and needed 70%, with too many false alarms. See [what we learned](../research/local-model-scoring/README.md).
-- **Is a driving route needed?** See after ps-006 and ps-004 whether links to a maps app fall short. A routing
+- **Is a driving route needed?** A day can now get a shorter order in straight lines. See after ps-006 whether that and links to a maps app fall short. A routing
   service costs money or upkeep.
 
 The site has no usage tracking, so these answers come from asking people.
@@ -100,9 +105,8 @@ The site has no usage tracking, so these answers come from asking people.
 
 1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    the items below do not wait for it.
-2. [ps-004: Fill the trip](specs/ps-004-fill-the-trip.md)
-3. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
-4. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+2. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
+3. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
 
 **Complete**
 
@@ -113,6 +117,7 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-010: Hearts without an account](specs/complete/ps-010-hearts-without-an-account.md)
 - [ps-009: Scores from users](specs/complete/ps-009-scores-from-users.md)
 - [ps-012: Score suggestions from a small model of our own](specs/complete/ps-012-local-model-scores.md)
+- [ps-004: Fill the trip](specs/complete/ps-004-fill-the-trip.md)
 
 **Medium term**
 
@@ -120,8 +125,9 @@ The site has no usage tracking, so these answers come from asking people.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
-- [ps-013: A scoring rubric that people can read and change](specs/ps-013-scoring-rubric.md). It
-  builds on the questions of ps-012.
+- [ps-013: Rubrics, one set of rules for each score](specs/ps-013-scoring-rubric.md). It builds on the questions of ps-012. Today's seven scores
+  become the first rubrics.
+- [ps-014: Manage rubrics on the site](specs/ps-014-manage-rubrics-on-the-site.md), if users make rubrics with files first. It needs ApiSpark.
 - A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
 
@@ -167,9 +173,12 @@ None.
 - **2026-12-31**: The small model may suggest scores and not flag them, and it needs no container on the server. Basis: the final test, with the
   pass marks set before the first one.
 - **2026-12-31**: People can configure how museums are scored, in a scoring rubric. A personal rubric changes only that person's ranking.
-  Basis: owner.
+  Basis: owner. The next decision replaces this one.
+- **2026-12-31**: Each rubric is the set of rules for a single score. A museum is scored on one rubric at a time, and users manage the rubrics.
+  Visitors use the scores in Explore, as they do today. Basis: owner.
 
 ## Evidence Reviewed
 
 - `b154566cf1` (2026-12-31)
 - `842451b` (2026-12-31), for score suggestions only
+- `4c72b7f` (2026-12-31), for choosing and ordering museums in a trip only

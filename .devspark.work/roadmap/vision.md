@@ -36,7 +36,8 @@ that everyone sees. Everyone else uses the site without an account.
    language models, under the same rules.
 8. Know which scores need attention. A small model of our own may suggest a score or point at one that looks wrong, and the product
    owner decides.
-9. Read the scoring rubric, which says how museums are scored, and change it for your own ranking.
+9. Read the rubrics. Each one has the rules for a single score, and a museum is scored on one rubric at a time. Users manage the rubrics.
+   Everyone finds and compares museums by these scores, and chooses how much each score counts in their own ranking.
 
 ## Explicit Exclusions
 
@@ -60,7 +61,8 @@ The product is complete when a person can choose, plan, visit and remember witho
 - The automatic data refresh uses only free public information.
 - The product owner's scoring rules are authoritative. Every source of scores follows them, and none changes the formula. The
   owner's own scores come before all others.
-- A personal rubric changes only that person's ranking, never the scores that others see.
+- How much a score counts in someone's own ranking never changes the scores that others see.
+- A new rubric adds a score. It never changes the priority formula or the scores of another rubric.
 - A new model may suggest scores only after a test against the product owner's scores, with pass marks set before the test. It never
   publishes a score by itself.
 - Browsing works when ApiSpark is down.

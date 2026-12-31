@@ -1,11 +1,11 @@
 ---
 id: ps-004
 title: Fill the trip
-status: proposed
+status: complete
 order: 40
 depends_on: [ps-001, ps-008]
 blockers: []
-delivery: []
+delivery: ["Commit 4c72b7f on 008-work-ps-004-fill-the"]
 ---
 
 # ps-004: Fill the trip

@@ -57,6 +57,9 @@ export const STYLES: { name: string; weights: Weights; program?: string }[] = [
   { name: 'Best use of my card', weights: { size: 2, impressionist: 1, modern: 1, older: 1 }, program: 'any' },
 ]
 
+/** For a visitor who has not said what they like: much good art, and not too far. The weight for near keeps a large museum an hour away behind a good one in town. */
+export const BEST_ART: Weights = { size: 2, impressionist: 1, modern: 1, older: 1, [NEAR]: 2 }
+
 export const hasWeights = (weights: Weights) => Object.values(weights).some(Boolean)
 export const sameWeights = (a: Weights, b: Weights) => [...new Set([...Object.keys(a), ...Object.keys(b)])].every((id) => (a[id] ?? 0) === (b[id] ?? 0))
 
@@ -87,7 +90,7 @@ export function writeRules({ weights, program, within, town, artists }: Rules): 
   return params
 }
 
-export type Reason = { id: string; text: string; /** How much of the score comes from this. */ points: number }
+export type Reason = { id: string; text: string; /** How much of the score comes from this. */ points: number; /** It is what the visitor looks for, not only a fact. */ strong: boolean }
 export type Ranked = {
   museum: MuseumListItem
   /** 0 to 100, or nothing in Our pick. */
@@ -109,10 +112,14 @@ function describe({ label, ends, share, mood, id }: Signal, [level, fact]: [numb
   if (ends) {
     // A guess names an end only for the clearest fifth of the museums on each side.
     const words = level < (mood ? 1 : 2) ? ends[0] : level > (mood ? 4 : 3) ? ends[1] : `Between ${ends[0].toLowerCase()} and ${ends[1].toLowerCase()}`
+    if (id === 'size' && !words.startsWith('Between')) return `${words} collection`
     return mood ? `By its description: ${words.toLowerCase()}` : words
   }
   return `${label}: ${WORDS[Math.round(level)]}`
 }
+
+/** Whether a level is high enough to be a reason to go. In a spectrum it must be past the middle, where describe() names the end. */
+const standsOut = ({ ends, mood }: Signal, level: number) => (ends ? level > (mood ? 4 : 3) : level >= 3)
 
 /** How good a museum is for one painter, 0 to 5. */
 const painterLevel = (count: number, all: number) => (count ? (isStrong(count, all) ? Math.min(5, 3 + Math.log10(count)) : 2) : 0)
@@ -153,28 +160,29 @@ export function rank(museums: MuseumListItem[], file: RankingFile, rules: Rules,
     const reasons: Reason[] = []
     const missing: string[] = []
     let sum = 0
-    const add = (id: string, level: number, factor: number, text: string | null) => {
+    const add = (id: string, level: number, factor: number, text: string | null, strong: boolean) => {
       sum += level * factor
-      if (text) reasons.push({ id, text, points: level * factor })
+      if (text) reasons.push({ id, text, points: level * factor, strong })
     }
     for (const signal of signals) {
       const weight = weightOf(signal.id)
       const low = weight < 0
       const entry = levels[signal.id]
       const level = entry ? entry[0] : low ? signal.typical[1] : signal.typical[0]
-      add(signal.id, low ? 5 - level : level, FACTORS[Math.abs(weight)], entry ? describe(signal, entry, low) : null)
+      const wanted = low ? 5 - level : level
+      add(signal.id, wanted, FACTORS[Math.abs(weight)], entry ? describe(signal, entry, low) : null, standsOut(signal, wanted))
       if (!entry) missing.push(signal.label.toLowerCase())
     }
     if (painterFactor) {
       const found = owned.map(({ list, counts }) => ({ list, count: counts.get(museum.museum_id) ?? 0 }))
       const level = found.reduce((all, { list, count }) => all + painterLevel(count, list.paintings), 0) / found.length
-      add(PAINTERS, level, painterFactor, found.filter(({ count }) => count).map(({ list, count }) => `${count} by ${list.name}`).join(', ') || null)
+      add(PAINTERS, level, painterFactor, found.filter(({ count }) => count).map(({ list, count }) => `${count} by ${list.name}`).join(', ') || null, true)
       if (!level) missing.push(holdings.length > 1 ? 'your painters' : `paintings by ${holdings[0].name}`)
     }
     if (nearFactor) {
       if (miles == null) missing.push('distance')
       // The distance itself is shown beside the museum.
-      add(NEAR, miles == null ? 0 : (5 * HALF_WAY) / (HALF_WAY + miles), nearFactor, null)
+      add(NEAR, miles == null ? 0 : (5 * HALF_WAY) / (HALF_WAY + miles), nearFactor, null, false)
     }
     // A museum about which we know nothing that the visitor asked for is not ranked.
     if (!reasons.length && !(nearFactor && miles != null)) return []

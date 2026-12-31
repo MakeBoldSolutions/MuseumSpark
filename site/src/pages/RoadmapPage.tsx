@@ -49,7 +49,7 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Help with filling a trip">Good museums near your stops, and a sensible order.</Item>
+            <Item title="Your trip on the road">A screen for today, and a plan that opens without a signal.</Item>
           </Column>
           <Column title="Later">
             <Item title="Trips in an account">The same trips and notes on every device, for the few people with an account.</Item>
@@ -66,6 +66,7 @@ export default function RoadmapPage() {
           <Done to="/search" title="Find art near you">Museums by painter and distance</Done>
           <Done to="/rank" title="Rank museums your way">Sliders for the art and places you like</Done>
           <Done to="/trips" title="Trips">Museums by day, from city to city, with directions and a link to take along</Done>
+          <Done to="/trips" title="Help with filling a trip">The best art near each city first, or your own ranking, and a shorter order for a day</Done>
           <Done to="/trips" title="Your notes on museums">Written once, private, and in every trip with that museum</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
