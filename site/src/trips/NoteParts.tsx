@@ -1,6 +1,7 @@
 import { useId, useState, type FormEvent } from 'react'
 import { flushSync } from 'react-dom'
 import { useNotes } from './context'
+import { keepDraft, readDraft } from './drafts'
 import { addNote, changeNote, KINDS, MAX_TEXT, removeNote, setDone, type Kind, type Note } from './notes'
 
 type Museum = { museum_id: string; museum_name: string }
@@ -14,9 +15,22 @@ const short = (text: string) => (text.length > 60 ? `${text.slice(0, 60)}…` : 
 const labelOf = (kind: Kind) => KINDS.find(({ id }) => id === kind)!.label
 
 /** Write first, then choose the category. */
-function NoteForm({ name, first, onSave, onCancel }: { name: string; first?: Note; onSave: (note: Pick<Note, 'kind' | 'text'>) => void; onCancel: () => void }) {
-  const [text, setText] = useState(first?.text ?? '')
-  const [kind, setKind] = useState<Kind>(first?.kind ?? 'see')
+function NoteForm({ name, first, draftId, focused, onSave, onCancel }: {
+  name: string; first?: Note
+  /** Under this name the text is kept until it is saved or cancelled. */
+  draftId: string
+  /** Not when it opens by itself with an earlier draft. */
+  focused: boolean
+  onSave: (note: Pick<Note, 'kind' | 'text'>) => void; onCancel: () => void
+}) {
+  const [draft] = useState(() => readDraft(draftId))
+  const [text, setText] = useState(draft?.text ?? first?.text ?? '')
+  const [kind, setKind] = useState<Kind>(() => KINDS.find(({ id }) => id === draft?.kind)?.id ?? first?.kind ?? 'see')
+  const change = (next: Pick<Note, 'kind' | 'text'>) => {
+    setText(next.text)
+    setKind(next.kind)
+    keepDraft(draftId, next.text === first?.text && next.kind === first.kind ? null : next)
+  }
   const group = useId()
   const submit = (event: FormEvent) => {
     event.preventDefault()
@@ -24,14 +38,15 @@ function NoteForm({ name, first, onSave, onCancel }: { name: string; first?: Not
   }
   return (
     <form onSubmit={submit} className="my-2 space-y-3 rounded-md border border-line bg-page p-3 print:hidden">
-      <textarea autoFocus aria-label={`Note on ${name}`} value={text} maxLength={MAX_TEXT} rows={3} onChange={(event) => setText(event.target.value)}
+      {draft && <p className="text-sm text-muted">You did not save this note yet.</p>}
+      <textarea autoFocus={focused} aria-label={`Note on ${name}`} value={text} maxLength={MAX_TEXT} rows={3} onChange={(event) => change({ kind, text: event.target.value })}
         className="w-full rounded-md border border-line bg-panel px-3 py-2 text-base text-ink focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20" />
       <fieldset>
         <legend className="mb-1 text-sm font-medium text-ink">What is it about?</legend>
         <div className="grid gap-1 sm:grid-cols-2">
           {KINDS.map(({ id, label, hint }) => (
             <label key={id} className={`flex items-start gap-2 rounded-md border px-3 py-2 text-sm ${kind === id ? 'border-brand bg-tint' : 'border-line bg-panel'}`}>
-              <input type="radio" name={group} value={id} checked={kind === id} onChange={() => setKind(id)} className="mt-0.5 h-4 w-4 shrink-0 accent-brand" />
+              <input type="radio" name={group} value={id} checked={kind === id} onChange={() => change({ kind: id, text })} className="mt-0.5 h-4 w-4 shrink-0 accent-brand" />
               <span><span className="font-medium text-ink">{label}</span> <span className="text-muted">{hint}</span></span>
             </label>
           ))}
@@ -48,12 +63,13 @@ function NoteForm({ name, first, onSave, onCancel }: { name: string; first?: Not
 /** The button that opens an empty note. */
 export function AddNote({ museum: { museum_id, museum_name }, onSaved }: { museum: Museum; onSaved?: OnSaved }) {
   const { update } = useNotes()
-  const [open, setOpen] = useState(false)
+  const draftId = `new.${museum_id}`
+  const [open, setOpen] = useState<'' | 'draft' | 'asked'>(() => (readDraft(draftId) ? 'draft' : ''))
   // The button must be back before it can have the focus.
-  const close = () => { flushSync(() => setOpen(false)); focus(addId(museum_id)) }
-  if (!open) return <button type="button" id={addId(museum_id)} aria-label={`Add a note: ${museum_name}`} onClick={() => setOpen(true)} className={`print:hidden ${link}`}>Add a note</button>
+  const close = () => { keepDraft(draftId, null); flushSync(() => setOpen('')); focus(addId(museum_id)) }
+  if (!open) return <button type="button" id={addId(museum_id)} aria-label={`Add a note: ${museum_name}`} onClick={() => setOpen('asked')} className={`print:hidden ${link}`}>Add a note</button>
   return (
-    <NoteForm name={museum_name} onCancel={close} onSave={({ kind, text }) => {
+    <NoteForm name={museum_name} draftId={draftId} focused={open === 'asked'} onCancel={close} onSave={({ kind, text }) => {
       const note = { id: crypto.randomUUID(), museum_id, museum_name, kind, text }
       // The form stays open with the text when it could not be saved.
       if (!update((now) => addNote(now, note), { text: `Note saved under “${labelOf(kind)}”.${onSaved && kind === 'memory' ? ' It shows on the museum’s page and when you choose museums.' : ''}` })) return
@@ -68,16 +84,17 @@ export type Ticks = { tripId: string; done: string[] }
 
 function NoteItem({ note, ticks, fixed, withMuseum, onSaved }: { note: Note; ticks?: Ticks; fixed?: boolean; withMuseum?: boolean; onSaved?: OnSaved }) {
   const { saved, update } = useNotes()
-  const [editing, setEditing] = useState(false)
   const { id, text, museum_id, museum_name } = note
+  const [editing, setEditing] = useState<'' | 'draft' | 'asked'>(() => (!fixed && readDraft(id) ? 'draft' : ''))
   const editId = `edit-note-${id}`
   const done = Boolean(ticks?.done.includes(id))
   if (editing) {
-    const close = () => { flushSync(() => setEditing(false)); focus(editId) }
+    const close = () => { keepDraft(id, null); flushSync(() => setEditing('')); focus(editId) }
     return (
       <li>
-        <NoteForm name={museum_name} first={note} onCancel={close} onSave={(change) => {
-          if (!update((now) => changeNote(now, id, change))) return
+        <NoteForm name={museum_name} first={note} draftId={id} focused={editing === 'asked'} onCancel={close} onSave={(change) => {
+          // A note that goes to another category is drawn again there, and must not open with this draft.
+          if (!update((now) => { const next = changeNote(now, id, change); keepDraft(id, null); return next })) { keepDraft(id, change); return }
           onSaved?.(change.kind)
           close()
         }} />
@@ -101,7 +118,7 @@ function NoteItem({ note, ticks, fixed, withMuseum, onSaved }: { note: Note; tic
       ) : words}
       {!fixed && (
         <span className="flex shrink-0 gap-3 print:hidden">
-          <button type="button" id={editId} aria-label={`Change note: ${short(text)}`} onClick={() => setEditing(true)} className={link}>Change</button>
+          <button type="button" id={editId} aria-label={`Change note: ${short(text)}`} onClick={() => setEditing('asked')} className={link}>Change</button>
           <button type="button" aria-label={`Delete note: ${short(text)}`} onClick={remove} className={link}>Delete</button>
         </span>
       )}

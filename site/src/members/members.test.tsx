@@ -93,18 +93,113 @@ test('a visitor who never signed in browses without any request to ApiSpark', as
   expect(server.calls).toEqual([])
 })
 
-test('saving while signed out asks for sign-in and returns to the museum', async () => {
-  const user = open('/browse')
-  await user.click(await heart('LACMA'))
-  expect(address()).toBe('/sign-in?next=%2Fmuseums%2Fusa-ca-lacma')
+const KEY = 'museumspark.favorites'
+const kept = () => JSON.parse(localStorage.getItem(KEY)!) as { museums: { museum_id: string }[]; stay: boolean }
+const keep = (...museums: (typeof lacma)[]) => localStorage.setItem(KEY, JSON.stringify({
+  version: 1, artworks: [], stay: false, museums: museums.map(({ museum_id, museum_name }) => ({ museum_id, museum_name, saved_at: '2026-12-02T00:00:00Z' })),
+}))
+async function signIn(user: ReturnType<typeof open>) {
   await user.type(screen.getByLabelText('Email'), 'ana@example.com')
   await user.type(screen.getByLabelText('Password'), 'a fictional passphrase')
   await user.click(screen.getByRole('button', { name: 'Sign in' }))
-  await screen.findByRole('heading', { name: 'LACMA' })
-  expect(address()).toBe('/museums/usa-ca-lacma')
+}
+
+test('without signing in a museum is saved in the browser, and nothing is sent', async () => {
+  let user = open('/browse')
   await user.click(await heart('LACMA'))
-  await waitFor(async () => expect(await pressed('LACMA')).toBe('true'))
-  expect(server.favorites.map((f) => f.museum_id)).toEqual(['usa-ca-lacma'])
+  expect(address()).toBe('/browse')
+  expect(await pressed('LACMA')).toBe('true')
+  cleanup()
+  user = open('/museums/usa-ca-lacma')
+  expect(await pressed('LACMA')).toBe('true')
+  await user.click(screen.getByRole('link', { name: 'Favorites' }))
+  expect(address()).toBe('/favorites')
+  expect(screen.getByText(/kept in this browser only/)).toBeTruthy()
+  expect(screen.getByRole('link', { name: 'LACMA' })).toBeTruthy()
+  await user.click(await heart('LACMA'))
+  expect(screen.getByText(/Nothing saved yet/)).toBeTruthy()
+  expect(kept().museums).toEqual([])
+  expect(server.calls).toEqual([])
+})
+
+test('a museum that is gone stays among the favorites of the browser', async () => {
+  keep(lacma, { ...barnes, museum_id: 'gone', museum_name: 'Closed Place' })
+  const user = open('/favorites')
+  await screen.findByText('(no longer listed)')
+  expect(screen.queryByRole('link', { name: 'Closed Place' })).toBeNull()
+  await user.click(await heart('Closed Place'))
+  expect(kept().museums).toHaveLength(1)
+})
+
+test('after sign-in the favorites of the browser are added only when the member agrees', async () => {
+  keep(lacma, barnes)
+  server.favorites = [favorite(lacma)]
+  const user = open('/sign-in')
+  await signIn(user)
+  await screen.findByText('This browser has 1 favorite that is not in your account. Add it?')
+  expect(screen.queryByRole('link', { name: 'Barnes Foundation' })).toBeNull()
+  await user.click(screen.getByRole('button', { name: 'Add to my account' }))
+  await screen.findByText('1 favorite added to your account.')
+  expect(await screen.findByRole('link', { name: 'Barnes Foundation' })).toBeTruthy()
+  expect(server.calls.filter((call) => call.startsWith('PUT'))).toEqual(['PUT /favorites/usa-pa-barnes'])
+  expect(kept().museums.map(({ museum_id }) => museum_id)).toEqual(['usa-ca-lacma'])
+  expect(screen.queryByRole('button', { name: 'Add to my account' })).toBeNull()
+})
+
+test('a member who says no is not asked again, and nothing is mixed', async () => {
+  keep(barnes)
+  const user = openSignedIn('/favorites', favorite(lacma))
+  await user.click(await screen.findByRole('button', { name: 'No, leave it here' }))
+  expect(server.favorites).toHaveLength(1)
+  cleanup()
+  open('/account')
+  await user.click(await screen.findByRole('button', { name: 'Sign out' }))
+  expect(screen.queryByRole('button', { name: 'Add to my account' })).toBeNull()
+  await waitFor(() => expect(address()).toBe('/'))
+  await user.click(screen.getByRole('link', { name: 'Favorites' }))
+  expect(screen.getByRole('link', { name: 'Barnes Foundation' })).toBeTruthy()
+  expect(screen.queryByRole('link', { name: 'LACMA' })).toBeNull()
+  expect(localStorage.getItem(KEY)).not.toContain('lacma')
+})
+
+test('what the account refuses stays in the browser', async () => {
+  keep(lacma, barnes)
+  server.refuse['PUT /favorites/usa-ca-lacma'] = [404, 'This museum cannot be saved yet.']
+  const user = openSignedIn('/favorites')
+  await user.click(await screen.findByRole('button', { name: 'Add to my account' }))
+  await screen.findByText('1 favorite added to your account. 1 could not be added and stays in this browser.')
+  expect(kept()).toMatchObject({ museums: [{ museum_id: 'usa-ca-lacma' }], stay: true })
+  expect(server.favorites.map((f) => f.museum_id)).toEqual(['usa-pa-barnes'])
+})
+
+test('signed in, a heart goes to the account only, also when the server is down', async () => {
+  const user = openSignedIn('/browse')
+  await waitFor(async () => expect((await heart('LACMA')).hasAttribute('disabled')).toBe(false))
+  await user.click(await heart('LACMA'))
+  await waitFor(() => expect(server.favorites).toHaveLength(1))
+  cleanup()
+  server.down = true
+  open('/browse')
+  await user.click(await heart('Barnes Foundation'))
+  await screen.findByText(/Saving is unavailable right now/)
+  expect(localStorage.getItem(KEY)).toBeNull()
+})
+
+test('favorites from another tab are kept, and unreadable ones are not overwritten', async () => {
+  const user = open('/browse')
+  await heart('LACMA')
+  keep(barnes)
+  await user.click(await heart('LACMA'))
+  expect(kept().museums.map(({ museum_id }) => museum_id).sort()).toEqual(['usa-ca-lacma', 'usa-pa-barnes'])
+  cleanup()
+  localStorage.setItem(KEY, '{"version":2}')
+  open('/browse')
+  await user.click(await heart('LACMA'))
+  await screen.findByText(/cannot be read, so nothing was changed/)
+  expect(localStorage.getItem(KEY)).toBe('{"version":2}')
+  await user.click(screen.getByRole('link', { name: 'Favorites' }))
+  await user.click(screen.getByRole('button', { name: 'Delete them and start again' }))
+  expect(screen.getByText(/Nothing saved yet/)).toBeTruthy()
 })
 
 test('a favorite shows in the list, on its page and among the favorites, and can be removed', async () => {

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen, waitFor } from '@testing-library/react'
+import { cleanup, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter, useLocation } from 'react-router-dom'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
@@ -119,10 +119,17 @@ test('no page is offered that the museum cannot give', async () => {
   expect((await searchArtworks({})).pages * 24).toBeLessThanOrEqual(10_000)
 })
 
-test('a visitor signs in to save or ask, and comes back to the artwork', async () => {
+test('a visitor saves an artwork in the browser, but signs in to ask', async () => {
   const user = open('/art-institute/111628')
   expect((await screen.findByRole('region', { name: 'Ask about this work' })).textContent).toMatch(/Sign in to ask/)
   await user.click(screen.getByRole('button', { name: 'Favorite: Nighthawks' }))
+  expect(screen.getByRole('button', { name: 'Favorite: Nighthawks' }).getAttribute('aria-pressed')).toBe('true')
+  expect(screen.getByRole('region', { name: 'Ask about this work' }).textContent).toMatch(/Sign in to ask/)
+  await user.click(screen.getByRole('link', { name: 'Favorites' }))
+  expect(screen.getByRole('link', { name: 'Nighthawks' })).toBeTruthy()
+  expect(members.calls).toEqual([])
+  await user.click(screen.getByRole('link', { name: 'Nighthawks' }))
+  await user.click(within(await screen.findByRole('region', { name: 'Ask about this work' })).getByRole('link', { name: 'Sign in' }))
   expect(address()).toBe('/sign-in?next=%2Fart-institute%2F111628')
   cleanup()
   open('/art-institute/111628', false, false)

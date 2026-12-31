@@ -59,7 +59,7 @@ function Section({ title, children, className = '' }: { title: string; children:
   )
 }
 
-function Field({ label, value, href }: { label: string; value: React.ReactNode; href?: string }) {
+function Field({ label, value, href }: { label: string; value: React.ReactNode; href?: string | null }) {
   let content = value
   if (content === null || content === undefined) return null
   if (href && typeof content === 'string') {
@@ -276,7 +276,7 @@ export default function MuseumDetailPage() {
 
           <Section title="My Notes">
             <p className="mb-3 text-sm text-muted">Private, and in every trip with this museum. Kept in this browser only.</p>
-            <MuseumNotes museum={museum} />
+            <MuseumNotes key={museum.museum_id} museum={museum} />
           </Section>
 
           {/* LLM-Generated Content Summary */}

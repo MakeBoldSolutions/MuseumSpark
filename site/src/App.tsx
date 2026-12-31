@@ -17,6 +17,7 @@ import { AccountPage, FavoritesPage, MembersOnly } from './members/MemberPages'
 import { RequestAccountPage, ResetPasswordPage, SignInPage } from './members/SignInPages'
 import MembershipsPage from './pages/MembershipsPage'
 import DirectoryPage from './pages/DirectoryPage'
+import OfferFavorites from './members/OfferFavorites'
 import PrivacyPage from './members/PrivacyPage'
 import { useMembers } from './members/context'
 import { CollectionPage, PicksPage } from './artic/CollectionPages'
@@ -60,6 +61,7 @@ function Site() {
     <div className="flex min-h-dvh flex-col bg-page text-ink">
       <Navigation />
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 md:py-10">
+        <OfferFavorites />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/browse" element={<BrowsePage />} />
@@ -87,7 +89,7 @@ function Site() {
               <Route path="/sign-in" element={<SignInPage />} />
               <Route path="/request-account" element={<RequestAccountPage />} />
               <Route path="/reset-password" element={<ResetPasswordPage />} />
-              <Route path="/favorites" element={<MembersOnly><FavoritesPage /></MembersOnly>} />
+              <Route path="/favorites" element={<FavoritesPage />} />
               <Route path="/account" element={<MembersOnly><AccountPage /></MembersOnly>} />
               <Route path="/privacy" element={<PrivacyPage />} />
             </>

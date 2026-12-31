@@ -1,20 +1,14 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { signInPath, useMembers } from './context'
+import { useMembers } from './context'
 
-type Props = { name: string; path: string; saved: boolean; compact: boolean; save: (saved: boolean) => Promise<void> }
+type Props = { name: string; saved: boolean; compact: boolean; save: (saved: boolean) => Promise<void> }
 
-/** Saves or removes something. A visitor who is not signed in goes to sign in, then to its page. */
-function Heart({ name, path, saved, compact, save }: Props) {
+/** Saves or removes something: in the account, or in this browser when nobody is signed in. */
+function Heart({ name, saved, compact, save }: Props) {
   const { status, reload, setNotice } = useMembers()
-  const navigate = useNavigate()
   const [busy, setBusy] = useState(false)
 
   async function click() {
-    if (status === 'signed-out') {
-      navigate(signInPath(path))
-      return
-    }
     setBusy(true)
     if (status === 'unavailable') {
       setNotice('Saving is unavailable right now. Please try again later.')
@@ -47,7 +41,7 @@ export default function FavoriteButton({ museum, compact = false }: { museum: { 
   const { open, favorites, setFavorite } = useMembers()
   if (!open) return null
   return (
-    <Heart name={museum.museum_name} path={`/museums/${museum.museum_id}`} compact={compact}
+    <Heart name={museum.museum_name} compact={compact}
       saved={favorites.some((f) => f.museum_id === museum.museum_id)} save={(saved) => setFavorite(museum, saved)} />
   )
 }
@@ -57,7 +51,7 @@ export function ArtworkFavoriteButton({ artwork, compact = false }: { artwork: {
   const { open, status, artworks, setArtwork } = useMembers()
   if (!open || (status === 'signed-in' && !artworks)) return null
   return (
-    <Heart name={artwork.title} path={`/art-institute/${artwork.id}`} compact={compact}
+    <Heart name={artwork.title} compact={compact}
       saved={artworks?.some((f) => f.artwork_id === artwork.id) ?? false} save={(saved) => setArtwork(artwork, saved)} />
   )
 }

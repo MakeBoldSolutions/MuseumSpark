@@ -9,6 +9,7 @@ source_of_truth:
   - site/src/App.tsx
   - site/src/trips/trip-pages.test.tsx
   - site/src/trips/note-pages.test.tsx
+  - site/src/members/members.test.tsx
   - .github/workflows/pages.yml
 appliesTo:
   - site/**
@@ -26,7 +27,7 @@ links:
 
 MuseumSpark is a static site over a JSON dataset. Browsing and search need no server.
 A container on the owner's home server refreshes the free data once a week. See [Data Refresh](../operations/data-refresh.md).
-Accounts and favorites use ApiSpark, in the MakeBoldSpark.com repository. They are on because `pages.yml` sets
+Accounts and their favorites use ApiSpark, in the MakeBoldSpark.com repository. They are on because `pages.yml` sets
 `VITE_ACCOUNTS`. The site sends ApiSpark nothing until a visitor signs in or asks for an account.
 
 ```mermaid
@@ -80,8 +81,13 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - Notes belong to a museum, in five fixed categories (`site/src/trips/notes.ts`), and every trip with the museum shows them. They have
   their own place in the browser's storage, with the to-dos that are done for each trip. Trips do not hold them, so a link cannot
   either. **Only the visitor deletes a note**: removing a trip, a stop or a museum never does. `/trips` lists all notes, also those on museums that
-  are gone, and has the backup. Restoring only adds.
-- `useStored.ts` keeps both trips and notes: use it for anything else that stays in the browser.
+  are gone. A note that is not saved yet is a draft in the tab's session storage (`drafts.ts`).
+- Favorites of someone who is not signed in stay in the browser (`site/src/members/browserFavorites.ts`). `MemberProvider` gives pages
+  one list: the account's when signed in, otherwise the browser's. **The two are only mixed when the member agrees**, because several
+  people can use one browser. After sign-in the member is asked once.
+- The backup file (`site/src/trips/Backup.tsx`) has the trips, the notes with what is done, and the browser's
+  favorites. Files from before it had all of them still work. Restoring never replaces anything.
+- `useStored.ts` keeps trips, notes and these favorites: use it for anything else that stays in the browser.
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions
   change; the weekly refresh does not. `site/scripts/moods.mjs` leaves out a museum whose text has changed since.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.

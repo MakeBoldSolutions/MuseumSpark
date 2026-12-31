@@ -43,6 +43,8 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
       : { rows: all.filter(({ miles }) => miles != null).sort(order).slice(0, 5), near: false }
   }, [facts, point, text, favorite, noted])
 
+  const first = !plain(text) && rows.some(({ museum }) => favorite.has(museum.museum_id) || noted.has(museum.museum_id))
+
   const toggle = ({ museum_id, museum_name }: MuseumListItem, added: boolean) => {
     if (added) {
       const at = trip.stops.findIndex((stop) => stop.museum_id === museum_id)
@@ -80,7 +82,7 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
       {facts && (point || text) && (
         <>
           <p role="status" className="text-sm text-muted">
-            {plain(text) ? `${rows.length} ${rows.length === 1 ? 'museum' : 'museums'} found` : near ? `${rows.length} ${rows.length === 1 ? 'museum' : 'museums'} within ${NEAR_MILES} miles of ${town}, nearest first` : `No museums within ${NEAR_MILES} miles of ${town}. These are the nearest.`}
+            {plain(text) ? `${rows.length} ${rows.length === 1 ? 'museum' : 'museums'} found` : near ? `${rows.length} ${rows.length === 1 ? 'museum' : 'museums'} within ${NEAR_MILES} miles of ${town}, ${first ? 'yours first, then the nearest' : 'nearest first'}` : `No museums within ${NEAR_MILES} miles of ${town}. These are the nearest.`}
           </p>
           {rows.length > 0 && (
             <ul aria-label="Museums" className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">

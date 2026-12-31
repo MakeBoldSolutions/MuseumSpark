@@ -68,7 +68,7 @@ export default function RoadmapPage() {
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>
-          <Done title="Accounts and favorites">Save museums and see them on any device</Done>
+          <Done to="/favorites" title="Favorites">Save museums and artworks for later, without an account</Done>
           <Done to="/memberships/how-the-list-is-made" title="Weekly updates">Paintings and membership lists are checked again</Done>
         </ul>
         <p className="text-sm text-muted">Every change is in the <External href="https://github.com/MakeBoldSolutions/MuseumSpark/blob/main/CHANGELOG.md">changelog</External>.</p>

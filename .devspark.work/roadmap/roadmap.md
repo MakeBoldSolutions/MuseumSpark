@@ -14,7 +14,8 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
 | Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. No check against opening hours, no ranked suggestions, no offline use |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
-| Private notes on museums, used in every trip | Verified in code and on the live site | `site/src/trips/notes.ts`. In the browser only, with a backup file |
+| Private notes on museums, used in every trip | Verified in code and on the live site | `site/src/trips/notes.ts`. In the browser only |
+| Favorites without an account, and one backup file for trips, notes and favorites | Verified in code | `site/src/members/browserFavorites.ts`, `site/src/trips/Backup.tsx` |
 | Visited museums, trips and notes in accounts | Missing | ApiSpark's members spec describes trips and visits, not museum notes. None is started |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
@@ -32,7 +33,7 @@ Checked in code and data on 2026-12-31, at `b154566`.
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Only the owner and language models can give one | [ps-009](specs/ps-009-scores-from-users.md), then medium term |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
-| Finding, ranking, memberships, planning a trip, museum notes | Keep | | |
+| Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
 
 ## Strategy
 
@@ -40,8 +41,8 @@ Checked in code and data on 2026-12-31, at `b154566`.
 comes before what helps the few users. We also see how people use trips before fixing the database design.
 
 - *Accounts from the start* lost: every account waits for approval, so a new visitor could not plan that day.
-- *Trips in accounts right after notes* lost once accounts became only for a few vetted people. Everyone else moves a trip with its link
-  and notes with the backup file.
+- *Trips in accounts right after notes* lost once accounts became only for a few vetted people. Everyone else moves trips and notes
+  with the backup file.
 
 **Scores from users come before suggestions**, because suggestions are only as good as the scores.
 
@@ -101,6 +102,7 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-005: Trips with several cities](specs/complete/ps-005-trips-with-several-cities.md)
 - [ps-008: Plan a trip in four steps](specs/complete/ps-008-plan-a-trip-in-four-steps.md)
 - [ps-002: Notes on museums](specs/complete/ps-002-museum-notes.md)
+- [ps-010: Hearts without an account](specs/complete/ps-010-hearts-without-an-account.md)
 
 **Medium term**
 
@@ -142,6 +144,7 @@ None.
   approving each one. That approval also protects the scores. Basis: owner.
 - **2026-12-31**: Trips and notes in accounts move to the end of the near term, and scores from users start with a CSV file. Basis:
   owner, because few people will have an account.
+- **2026-12-31**: Hearts work without an account and are then kept in the browser. Basis: owner, because most visitors cannot get an account.
 
 ## Evidence Reviewed
 
