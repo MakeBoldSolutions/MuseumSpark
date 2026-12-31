@@ -15,6 +15,12 @@ A trip can move from city to city, and each day shows where the traveler is.
 - A note on a stop that is far from that day's towns
 - The towns appear in the list of trips, in the print view and, when the sender includes them, in a shared trip
 
+Added on 2026-12-31, after the owner found adding museums confusing (ps-008, in the same pull request):
+
+- A trip is planned in four steps on one page: where and when, museums, days, take it with you
+- Visitors choose cities and nights instead of a town for each day. Museums stay with their city
+- "Add to trip" starts a trip in the museum's city, names the only trip, or asks which of several
+
 ## Acceptance evidence
 
 1. Five days in three cities, with one travel day, are unchanged after a reload and readable at 360 pixels wide.
@@ -23,7 +29,7 @@ A trip can move from city to city, and each day shows where the traveler is.
 4. A tab still running the old version cannot erase towns that a newer tab saved.
 5. A shared link contains no towns unless the sender includes them, and no note unless the sender includes that. Each choice
    works without the other.
-6. Making a trip shorter says which towns go with the removed days, and can be undone.
+6. Removing a city says so and how many museums lose their day, and can be undone. No museum leaves the trip.
 7. A new start date moves every date and no town.
 8. A trip without towns looks and works as it does now, except for the two separate choices when sharing.
 9. Trip pages still load only files that are the same for every trip.
@@ -31,7 +37,7 @@ A trip can move from city to city, and each day shows where the traveler is.
 
 ## Material exclusions
 
-Hotels, flights and rental cars, street addresses, driving times, our own routing, suggested routes, reordering days,
+Hotels, flights and rental cars, street addresses, driving times, our own routing, suggested routes, automatic routes,
 opening-hours checks, notes on museums, and accounts.
 
 ## Operating assumptions
@@ -55,9 +61,11 @@ opening-hours checks, notes on museums, and accounts.
   This splits today's single choice. Basis: owner, 2026-12-31.
 - **"Far" means more than 60 miles, in a straight line, from both of the day's towns.** It is a note, never a refusal.
   Basis: ours. Easy to change.
+- **Start a trip, then add museums.** The heart only means "save for later". The site asks which trip when there are several,
+  so it no longer remembers a current one. Basis: owner, 2026-12-31.
 - **Towns belong to numbered days.** A trip that is only a list has a starting town and nothing else.
 
-Domain invariant: changing towns never moves, removes or reorders a museum.
+Domain invariant: changing cities or nights never takes a museum out of the trip. A museum moves only together with its city.
 
 Architectural constraint: every trip and link made before this change stays readable. What an older version of the site
 cannot understand, it must refuse to overwrite.
@@ -88,8 +96,8 @@ from before this change. Not tested with a real screen reader or a real phone.
 
 ## Next useful action
 
-Review and merge. Then open a trip made before the change on the live site (`stage: post-deploy`), and correct the roadmap
-item's sentence about the starting town.
+Review and merge. Then open a trip made before the change on the live site (`stage: post-deploy`), and mark
+both items complete with `/devspark-roadmap`.
 
 ## Spec disposition
 

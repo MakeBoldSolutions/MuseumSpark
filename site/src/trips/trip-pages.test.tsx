@@ -47,38 +47,78 @@ const address = () => screen.getByTestId('address').textContent
 const start = (path: string) => render(<MemoryRouter initialEntries={[path]}><App accounts={false} /><Address /></MemoryRouter>)
 const button = (name: string | RegExp) => screen.getByRole('button', { name })
 
-test('the first museum starts a trip, without an account, and it can be undone', async () => {
+test('a trip is planned in four steps, from one link', async () => {
+  start('/')
+  await userEvent.click(screen.getByRole('link', { name: 'Plan a Trip' }))
+  expect(localStorage.getItem(KEY)).toBeNull()
+  await userEvent.type(screen.getByRole('combobox', { name: 'Which city do you want to visit?' }), 'Pittsb')
+  await userEvent.click(await screen.findByRole('option', { name: 'Pittsburgh, PA' }))
+  expect(screen.getByRole('heading', { name: 'Pittsburgh trip' })).toBeTruthy()
+  expect(screen.getByRole('link', { current: 'step' }).textContent).toBe('1Where')
+  await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Nights in Pittsburgh, PA' }), '2 nights')
+  await userEvent.click(screen.getByRole('link', { name: 'Next: choose museums' }))
+  expect(document.activeElement).toBe(screen.getByRole('heading', { name: 'Choose museums' }))
+  expect(await screen.findByText('3 museums within 60 miles of Pittsburgh, PA, nearest first')).toBeTruthy()
+  await userEvent.click(button('In the trip: Big Museum'))
+  await userEvent.click(button('In the trip: Old House'))
+  expect(button('In the trip: Old House').textContent).toBe('✓ Day 2')
+  await userEvent.click(screen.getByRole('link', { name: 'Next: arrange your days' }))
+  expect(within(screen.getByRole('region', { name: 'Day 1 · Pittsburgh, PA' })).getByText('Big Museum')).toBeTruthy()
+  await userEvent.click(screen.getByRole('link', { name: 'Next: take it with you' }))
+  expect(button('Copy link')).toBeTruthy()
+  expect(screen.getByRole('region', { name: 'Day 2 · Pittsburgh, PA' })).toBeTruthy()
+  expect(screen.queryByRole('link', { name: /^Next/ })).toBeNull()
+})
+
+test('a museum starts a trip in its own city', async () => {
+  files['museums/a.json'] = { ...museums[0], city: 'Erie', state_province: 'Pennsylvania' }
   start('/museums/a')
-  await userEvent.click(await screen.findByRole('button', { name: 'In my trip: Old House' }))
-  expect(stored().trips).toMatchObject([{ name: 'My trip', stops: [{ museum_id: 'a', museum_name: 'Old House' }] }])
-  expect(button('In My trip: Old House').getAttribute('aria-pressed')).toBe('true')
-  expect(screen.getByText('Old House is in My trip.')).toBeTruthy()
+  await userEvent.click(await screen.findByRole('button', { name: 'Start a trip with: Old House' }))
+  expect(await screen.findByRole('heading', { name: 'Erie trip' })).toBeTruthy()
+  expect(stored().trips).toMatchObject([{ days: 2, nights: ['Erie, PA', ''], stops: [{ museum_id: 'a', day: 1 }] }])
+  expect(screen.getByRole('combobox', { name: 'Nights in Erie, PA' })).toBeTruthy()
+  files['museums/a.json'] = museums[0]
+})
+
+test('a museum whose city is not known starts a trip that asks for one', async () => {
+  start('/museums/a')
+  await userEvent.click(await screen.findByRole('button', { name: 'Start a trip with: Old House' }))
+  expect(await screen.findByRole('combobox', { name: 'Which city do you want to visit?' })).toBeTruthy()
+  expect(stored().trips).toMatchObject([{ name: 'My trip', stops: [{ museum_id: 'a' }] }])
+})
+
+test('with one trip a museum goes in it, and it can be undone', async () => {
+  store({ trips: [{ ...ohio, stops: [] }] })
+  start('/museums/a')
+  await userEvent.click(await screen.findByRole('button', { name: 'In Ohio weekend: Old House' }))
+  expect(button('In Ohio weekend: Old House').getAttribute('aria-pressed')).toBe('true')
+  expect(screen.getByText('Old House is in Ohio weekend.')).toBeTruthy()
   await userEvent.click(button('Undo'))
   expect(stored().trips[0].stops).toEqual([])
 })
 
-test('a museum goes to the trip last worked on, and can go to another one', async () => {
-  store({ current: 'ohio', trips: [{ ...ohio, id: 'texas', name: 'Texas' }, { ...ohio, stops: [] }] })
+test('with several trips the visitor says which one', async () => {
+  store({ trips: [{ ...ohio, id: 'texas', name: 'Texas' }, { ...ohio, stops: [] }] })
   start('/browse')
-  await userEvent.click(await screen.findByRole('button', { name: 'In Ohio weekend: Big Museum' }))
-  expect(stored().trips[1].stops).toHaveLength(1)
-  await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Put it in another trip' }), 'Texas')
-  expect(stored().trips.map((trip) => trip.stops.map((s) => s.museum_id))).toEqual([['a', 'b', 'gone', 'c'], []])
-  expect(stored().current).toBe('texas')
+  const choice = await screen.findByRole('combobox', { name: 'Add to a trip: Old House' })
+  expect(within(choice).getAllByRole('option').map((option) => option.textContent)).toEqual(['✓ In a trip', 'Remove from Texas', 'Add to Ohio weekend', 'Start a new trip'])
+  await userEvent.selectOptions(choice, 'Add to Ohio weekend')
+  await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Add to a trip: Old House' }), 'Remove from Texas')
+  expect(stored().trips.map((trip) => trip.stops.map((s) => s.museum_id))).toEqual([['b', 'gone'], ['a']])
 })
 
 test('every list of museums can add to a trip', async () => {
   files['index/ranking.json'] = { signals: [], museums: {} }
   files['art/artists.json'] = []
   start('/rank')
-  expect(await screen.findByRole('button', { name: 'In my trip: Big Museum' })).toBeTruthy()
+  expect(await screen.findByRole('button', { name: 'Start a trip with: Big Museum' })).toBeTruthy()
   cleanup()
   start('/search?near=Pittsburgh%2C+PA')
-  expect(await screen.findByRole('button', { name: 'In my trip: Big Museum' })).toBeTruthy()
+  expect(await screen.findByRole('button', { name: 'Start a trip with: Big Museum' })).toBeTruthy()
 })
 
 test('a trip shows its days, directions, hours and removed museums', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   const first = within(await screen.findByRole('region', { name: 'Day 1' }))
   expect(await first.findByText('1 a St, Town, OH')).toBeTruthy()
@@ -91,48 +131,59 @@ test('a trip shows its days, directions, hours and removed museums', async () =>
   expect(screen.getByText('(no longer listed)')).toBeTruthy()
 })
 
-test('a trip goes from town to town, and each day starts where the visitor woke up', async () => {
-  store({ current: 'ohio', trips: [{ ...ohio, days: 3, nights: ['', '', ''], stops: [stop('a', 'Old House', 1), stop('b', 'New Gallery', 3)] }] })
+const west: Trip = { ...ohio, days: 3, nights: ['Pittsburgh, PA', 'Erie, PA', ''], stops: [stop('a', 'Old House', 1), stop('b', 'New Gallery', 3)] }
+
+test('each day starts where the visitor woke up', async () => {
+  store({ trips: [west] })
   start('/trips/ohio')
-  const field = (name: string) => screen.findByRole('combobox', { name })
-  await userEvent.type(await field('Where you sleep after day 2 (optional)'), 'Erie')
-  await userEvent.click(await screen.findByRole('option', { name: 'Erie, PA' }))
-  expect(stored()).toMatchObject({ version: 2, trips: [{ nights: ['', 'Erie, PA', ''], stops: [{ day: 1 }, { day: 3 }] }] })
-  expect(screen.getByRole('region', { name: 'Day 1 · Pittsburgh, PA' })).toBeTruthy()
-  const second = within(screen.getByRole('region', { name: 'Day 2 · Pittsburgh, PA to Erie, PA' }))
-  expect(second.getByText('117 miles between the towns, in a straight line')).toBeTruthy()
+  const second = within(await screen.findByRole('region', { name: 'Day 2 · Pittsburgh, PA to Erie, PA' }))
+  expect(await second.findByText('117 miles between the towns, in a straight line')).toBeTruthy()
   expect(second.getByRole('link', { name: 'Directions from Pittsburgh, PA to Erie, PA' }).getAttribute('href')).toContain('destination=Erie')
   expect(second.getByText('No museums on this travel day.')).toBeTruthy()
   const third = within(screen.getByRole('region', { name: 'Day 3 · Erie, PA' }))
-  expect(third.getByRole('link', { name: 'Directions from Erie, PA' }).getAttribute('href')).toContain('destination=New+Gallery')
+  expect((await third.findByRole('link', { name: 'Directions from Erie, PA' })).getAttribute('href')).toContain('destination=New+Gallery')
   expect(third.getByText('Far from this day’s towns: 78 miles from Erie, PA, in a straight line.')).toBeTruthy()
-  await userEvent.click(button('Back to Pittsburgh, PA'))
-  expect(document.activeElement).toBe(await field('Where the trip ends (optional)'))
-  expect(stored().trips[0].nights).toEqual(['', 'Erie, PA', 'Pittsburgh, PA'])
-  expect(screen.getByText('Pittsburgh, PA to Erie, PA to Pittsburgh, PA')).toBeTruthy()
-  expect(screen.queryByText(/Far from/)).toBeNull()
 })
 
-test('a trip can start with its towns, before it has museums', async () => {
-  store({ current: 'ohio', trips: [{ ...ohio, stops: [] }] })
-  start('/trips/ohio')
-  await userEvent.type(await screen.findByRole('combobox', { name: 'Where you sleep after day 1 (optional)' }), 'Easton{Enter}')
-  expect(await screen.findByRole('region', { name: 'Day 1 · Pittsburgh, PA to Easton, PA' })).toBeTruthy()
-})
-
-test('a shorter trip says which towns it lost, and they can come back', async () => {
-  store({ current: 'ohio', trips: [{ ...ohio, nights: ['', 'Erie, PA'] }] })
-  start('/trips/ohio')
-  await userEvent.selectOptions(await screen.findByRole('combobox', { name: 'Days (optional)' }), '1 day')
-  expect(screen.getByText('Ohio weekend is shorter, without the town of the removed days: Erie, PA.')).toBeTruthy()
-  expect(stored().trips[0].nights).toEqual([''])
+test('cities can be added, moved, removed and brought back, and the trip can go home', async () => {
+  store({ trips: [west] })
+  start('/trips/ohio?step=where')
+  await userEvent.type(screen.getByRole('combobox', { name: 'Add another city (optional)' }), 'Easton')
+  await userEvent.click(await screen.findByRole('option', { name: 'Easton, PA' }))
+  expect(stored().trips[0]).toMatchObject({ days: 4, nights: ['Pittsburgh, PA', 'Erie, PA', 'Easton, PA', ''], stops: [{ day: 1 }, { day: 2 }] })
+  const { stops } = stored().trips[0]
+  await userEvent.click(button('Remove: Pittsburgh, PA'))
+  expect(screen.getByText('Pittsburgh, PA is no longer in the trip. 1 museum has no day now.')).toBeTruthy()
+  expect(document.activeElement).toBe(screen.getByRole('combobox', { name: 'Add another city (optional)' }))
   await userEvent.click(button('Undo'))
-  expect(stored().trips[0]).toEqual({ ...ohio, nights: ['', 'Erie, PA'] })
+  expect(stored().trips[0].stops).toEqual(stops)
+  await userEvent.click(button('Remove: Easton, PA'))
+  await userEvent.click(screen.getByRole('link', { name: '3Days' }))
+  expect(screen.queryByRole('button', { name: 'Undo' })).toBeNull()
+  await userEvent.click(screen.getByRole('link', { name: '1Where' }))
+  await userEvent.click(button('Move earlier: Erie, PA'))
+  expect(stored().trips[0]).toMatchObject({ nights: ['Erie, PA', 'Pittsburgh, PA', ''], stops: [{ museum_id: 'b', day: 1 }, { museum_id: 'a', day: 2 }] })
+  await userEvent.click(button('Back to Pittsburgh, PA'))
+  expect(document.activeElement).toBe(screen.getByRole('combobox', { name: 'Where the trip ends (optional)' }))
+  expect(stored().trips[0].nights.at(-1)).toBe('Pittsburgh, PA')
+})
+
+test('museums can be chosen for each city, or by name', async () => {
+  store({ trips: [{ ...west, stops: [] }] })
+  start('/trips/ohio?step=museums')
+  await userEvent.click(await screen.findByRole('button', { name: 'Erie, PA' }))
+  expect(await screen.findByText('No museums within 60 miles of Erie, PA. These are the nearest.')).toBeTruthy()
+  await userEvent.type(screen.getByRole('searchbox'), 'gallery')
+  expect(screen.getByText('1 museum found')).toBeTruthy()
+  await userEvent.click(button('In the trip: New Gallery'))
+  expect(stored().trips[0].stops).toMatchObject([{ museum_id: 'b', day: 0 }])
+  await userEvent.click(screen.getByRole('link', { name: '3Days' }))
+  expect(screen.getByText(/1 museum has no day yet/)).toBeTruthy()
 })
 
 test('trips from before there were nights are kept, and are the same until a town is chosen', async () => {
   const old = { ...ohio, nights: undefined }
-  const text = JSON.stringify({ version: 1, current: 'ohio', cards: [], trips: [old] })
+  const text = JSON.stringify({ version: 1, cards: [], trips: [old] })
   localStorage.setItem(KEY, text)
   start('/trips/ohio')
   const second = within(await screen.findByRole('region', { name: 'Day 2' }))
@@ -145,7 +196,7 @@ test('trips from before there were nights are kept, and are the same until a tow
 })
 
 test('the keyboard stays on a stop that moves to another day, and the move is announced', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   screen.getByRole('button', { name: 'Move down: New Gallery' }).focus()
   await userEvent.keyboard('{Enter}')
@@ -159,14 +210,14 @@ test('the keyboard stays on a stop that moves to another day, and the move is an
 
 test('an address that is only a street gets its town', async () => {
   files['index/museum-list.json'] = { museums: [{ ...museums[0], street_address: '1 Museum Rd' }] }
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   expect(await screen.findByText('1 Museum Rd, Town, Ohio')).toBeTruthy()
   files['index/museum-list.json'] = { museums }
 })
 
 test('a card says where it is good, with the limits, in every trip', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   await userEvent.click(await screen.findByRole('checkbox', { name: 'NARM' }))
   expect(await screen.findByText('Not for members of a museum within 15 miles')).toBeTruthy()
@@ -175,11 +226,12 @@ test('a card says where it is good, with the limits, in every trip', async () =>
 })
 
 test('changes are still there after a reload', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   await userEvent.click(await screen.findByRole('button', { name: 'Move down: Old House' }))
   await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Day: New Gallery' }), 'Day 2')
   await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Visit length: New Gallery' }), '2 h')
+  await userEvent.click(screen.getByRole('link', { name: '1Where' }))
   const name = screen.getByRole('textbox', { name: 'Name' })
   await userEvent.clear(name)
   expect(stored().trips[0].name).toBe('Ohio weekend')
@@ -193,10 +245,10 @@ test('changes are still there after a reload', async () => {
 })
 
 test('a change in another tab is kept', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start('/trips/ohio')
   await screen.findByRole('region', { name: 'Day 1' })
-  store({ current: 'ohio', trips: [{ ...ohio, note: 'From the other tab' }] })
+  store({ trips: [{ ...ohio, note: 'From the other tab' }] })
   await userEvent.selectOptions(screen.getByRole('combobox', { name: 'Visit length: New Gallery' }), '45 min')
   expect(stored().trips[0]).toMatchObject({ note: 'From the other tab', stops: [{}, { minutes: 45 }, {}] })
   store({ trips: [] })
@@ -205,9 +257,9 @@ test('a change in another tab is kept', async () => {
 })
 
 test('a copied link leaves out the note, the town and the cards, and opens the same trip', async () => {
-  store({ current: 'ohio', cards: ['ROAM'], trips: [ohio] })
+  store({ cards: ['ROAM'], trips: [ohio] })
   const user = userEvent.setup()
-  start('/trips/ohio')
+  start('/trips/ohio?step=take')
   await user.click(await screen.findByRole('button', { name: 'Copy link' }))
   expect(await screen.findByText('Link copied.')).toBeTruthy()
   const link = new URL(await navigator.clipboard.readText())
@@ -224,7 +276,7 @@ test('a copied link leaves out the note, the town and the cards, and opens the s
 })
 
 test('a shared trip is saved beside the trips that are there, and only when asked', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   start(`/trips/shared#${writeLink({ ...ohio, stops: ohio.stops.slice(0, 2) })}`)
   expect(await screen.findByRole('link', { name: 'Old House' })).toBeTruthy()
   expect(screen.getByRole('link', { name: 'New Gallery' })).toBeTruthy()
@@ -238,10 +290,10 @@ test('a shared trip is saved beside the trips that are there, and only when aske
 })
 
 test('opening and sharing a trip sends nothing about it', async () => {
-  store({ current: 'ohio', trips: [ohio] })
+  store({ trips: [ohio] })
   const allowed = ['/data/index/museum-list.json', '/data/places/places.json', '/data/programs/directory.json']
   const user = userEvent.setup()
-  start('/trips/ohio')
+  start('/trips/ohio?step=take')
   await screen.findByText('1 a St, Town, OH')
   await user.click(button('Copy link'))
   expect([...new Set(requests)].sort()).toEqual(allowed)
@@ -262,7 +314,7 @@ test('a damaged link says so and changes nothing', () => {
 test('trips that cannot be read are never overwritten', async () => {
   localStorage.setItem(KEY, '{"version":3}')
   start('/museums/a')
-  await userEvent.click(await screen.findByRole('button', { name: 'In my trip: Old House' }))
+  await userEvent.click(await screen.findByRole('button', { name: 'Start a trip with: Old House' }))
   expect(screen.getByText(/cannot be read, so nothing was changed/)).toBeTruthy()
   expect(localStorage.getItem(KEY)).toBe('{"version":3}')
   await userEvent.click(screen.getByRole('link', { name: 'Trips' }))
@@ -273,7 +325,7 @@ test('trips that cannot be read are never overwritten', async () => {
 test('a browser that keeps nothing says so', async () => {
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new DOMException('full', 'QuotaExceededError') })
   start('/museums/a')
-  await userEvent.click(await screen.findByRole('button', { name: 'In my trip: Old House' }))
+  await userEvent.click(await screen.findByRole('button', { name: 'Start a trip with: Old House' }))
   expect(screen.getByText(/could not save this change/)).toBeTruthy()
   cleanup()
   vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => { throw new DOMException('no', 'SecurityError') })
@@ -282,7 +334,7 @@ test('a browser that keeps nothing says so', async () => {
 })
 
 test('a deleted trip can be brought back', async () => {
-  store({ current: 'ohio', trips: [{ ...ohio, id: 'x', name: 'First' }, ohio] })
+  store({ trips: [{ ...ohio, id: 'x', name: 'First' }, ohio] })
   start('/trips/ohio')
   await userEvent.click(await screen.findByRole('button', { name: 'Delete trip' }))
   expect(address()).toBe('/trips')

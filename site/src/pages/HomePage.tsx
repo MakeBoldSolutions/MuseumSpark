@@ -10,25 +10,24 @@ export default function HomePage() {
             Discover Art with <span className="text-ember">Precision</span>
           </h1>
           <p className="mx-auto max-w-2xl text-lg text-on-footer sm:text-xl">
-            MuseumSpark is a travel prioritization system designed to help you plan the perfect museum visit. 
-            Find the art you love, rank museums your way, and put the best ones in a trip.
+            Pick a city, pick museums, arrange your days and take the plan with you.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-4">
             <Link
-              to="/search"
+              to="/trips/new"
               className="inline-flex items-center justify-center rounded-md bg-white px-8 py-3 text-base font-medium text-ink shadow-lg transition-colors hover:bg-soft"
-            >
-              Find Art Near You
-            </Link>
-            <Link
-              to="/trips"
-              className="inline-flex items-center justify-center rounded-md border border-white px-8 py-3 text-base font-medium text-white transition-colors hover:bg-white/10"
             >
               Plan a Trip
             </Link>
             <Link
+              to="/search"
+              className="inline-flex items-center justify-center rounded-md border border-white px-8 py-3 text-base font-medium text-white transition-colors hover:bg-white/10"
+            >
+              Find Art Near You
+            </Link>
+            <Link
               to="/browse"
-              className="inline-flex items-center justify-center rounded-md bg-brand px-8 py-3 text-base font-medium text-white shadow-lg transition-colors hover:bg-brand-deep"
+              className="inline-flex items-center justify-center rounded-md border border-white px-8 py-3 text-base font-medium text-white transition-colors hover:bg-white/10"
             >
               Browse the Collection
             </Link>

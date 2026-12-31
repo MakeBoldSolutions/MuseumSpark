@@ -31,7 +31,7 @@ export default function TripProvider({ children }: { children: ReactNode }) {
     return () => window.removeEventListener('storage', follow)
   }, [])
 
-  const update = useCallback((change: (saved: Saved) => Saved, done?: TripNotice) => {
+  const update = useCallback((change: (saved: Saved) => Saved, done?: TripNotice | ((saved: Saved) => TripNotice | null)) => {
     const now = readStored()
     if (now.problem) {
       setStored(now)
@@ -42,7 +42,8 @@ export default function TripProvider({ children }: { children: ReactNode }) {
       const saved = change(now.saved)
       if (saved !== now.saved) localStorage.setItem(KEY, JSON.stringify(saved))
       setStored({ saved, problem: '' })
-      if (done) setNotice(done)
+      const notice = typeof done === 'function' ? done(saved) : done
+      if (notice) setNotice(notice)
       return true
     } catch (error) {
       setStored(now)

@@ -30,6 +30,7 @@ function Heart({ name, path, saved, compact, save }: Props) {
       type="button"
       aria-pressed={saved}
       aria-label={`Favorite: ${name}`}
+      title={saved ? 'Saved for later' : 'Save for later'}
       disabled={busy || status === 'checking'}
       onClick={() => void click()}
       className={compact
@@ -37,7 +38,7 @@ function Heart({ name, path, saved, compact, save }: Props) {
         : 'inline-flex items-center gap-2 rounded-md border border-brand/30 bg-panel px-4 py-2 text-sm font-medium text-brand hover:bg-tint disabled:opacity-50'}
     >
       <span aria-hidden="true">{saved ? '♥' : '♡'}</span>
-      {!compact && (saved ? 'Saved' : 'Save to favorites')}
+      {!compact && (saved ? 'Saved for later' : 'Save for later')}
     </button>
   )
 }

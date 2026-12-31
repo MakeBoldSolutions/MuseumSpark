@@ -3,24 +3,18 @@ import { Link } from 'react-router-dom'
 import ProgramBadges from '../components/ProgramBadges'
 import { External } from '../components/PageParts'
 import { describeLimits, PROGRAM_GUIDE } from '../lib/programs'
-import { findPlaces, formatDistance, milesBetween, type Place, type Point } from '../lib/search'
+import { formatDistance, milesBetween, type Place, type Point } from '../lib/search'
 import type { MuseumListItem, ProgramLimits } from '../lib/types'
-import Combobox from '../search/Combobox'
-import { dayTitle, daysOf, directions, duration, move, moves, noTown, townsOf, visits, type Day, type Stop, type Trip } from './trips'
+import { dayTitle, daysOf, directions, duration, move, moves, NEAR_MILES, townsOf, visits, type Stop, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 
 export type StopActions = {
   move: (id: string, step: 1 | -1) => void
   setDay: (id: string, day: number) => void
   setMinutes: (id: string, minutes: number | null) => void
-  setNight: (day: number, town: string) => void
-  /** The list of towns is needed. */
-  openTowns: () => void
   remove: (id: string) => void
 }
 
-/** In a straight line, from every town of the day. */
-const FAR_MILES = 60
 const LENGTHS = [30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 420, 480]
 const control = 'rounded-md border border-line bg-panel px-2 py-1.5 text-sm text-ink aria-disabled:opacity-40'
 
@@ -80,8 +74,7 @@ export default function TripStops({ trip, facts, cards, places, actions }: {
             {heading && <h2 className="text-xl font-semibold text-ink">{heading}</h2>}
             {moves(part) && <Move from={from} to={to} towns={towns} />}
             <p className="mb-3 text-sm text-muted">{visits(stops)}</p>
-            {day > 0 && actions && <Night part={part} trip={trip} places={places} actions={actions} />}
-            {stops.length === 0 ? <p className="rounded-lg border border-dashed border-line p-4 text-sm text-muted">{moves(part) ? 'No museums on this travel day.' : 'No museums on this day yet.'}</p> : (
+              {stops.length === 0 ? <p className="rounded-lg border border-dashed border-line p-4 text-sm text-muted">{moves(part) ? 'No museums on this travel day.' : 'No museums on this day yet.'}</p> : (
               <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
                 {stops.map((stop, index) => {
                   const before = facts?.get(stops[index - 1]?.museum_id)?.museum
@@ -112,32 +105,11 @@ function Move({ from, to, towns }: { from: string; to: string; towns: Map<string
   )
 }
 
-/** Where the visitor sleeps after a day. After the last day it is where the trip ends. */
-function Night({ part: { day, from, to }, trip, places, actions }: { part: Day; trip: Trip; places: Place[] | null; actions: StopActions }) {
-  const field = useRef<HTMLInputElement>(null)
-  const last = day === trip.days
-  const chosen = trip.nights[day - 1]
-  return (
-    <div className="mb-3 flex flex-wrap items-end gap-3 print:hidden">
-      <div className="w-full max-w-sm">
-        <Combobox label={last ? 'Where the trip ends (optional)' : `Where you sleep after day ${day} (optional)`} placeholder={to && from ? `Still in ${from}` : 'City or town'}
-          chosen={chosen} loading={!places} onOpen={actions.openTowns} inputRef={field}
-          find={(text) => findPlaces(places ?? [], text)} show={({ label }) => ({ key: label, label })}
-          onChoose={(place) => actions.setNight(day, place?.label ?? '')} nothing={noTown} />
-      </div>
-      {last && trip.town && to && to !== trip.town && (
-        // The button goes away once it is used, so the focus moves to what it filled in.
-        <button type="button" onClick={() => { field.current?.focus(); actions.setNight(day, trip.town) }} className={control}>Back to {trip.town}</button>
-      )}
-    </div>
-  )
-}
-
 /** The distance to the closest town of the day, when all of them are far away. Null when it is not, or not known. */
 function farFrom(near: { name: string; point?: Point }[], museum: Point | null): { name: string; miles: number } | null {
   if (!museum || !near.length) return null
   const all = near.map(({ name, point }) => ({ name, miles: point ? milesBetween(point, museum) : 0 })).sort((a, b) => a.miles - b.miles)
-  return all[0].miles > FAR_MILES ? all[0] : null
+  return all[0].miles > NEAR_MILES ? all[0] : null
 }
 
 function StopRow({ number, stop, trip, facts, cards, from, near, actions }: {
