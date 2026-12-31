@@ -232,7 +232,7 @@ export default function MuseumDetailPage() {
   const reputation = levelOf(museum, 'reputation_level')
   const collection = levelOf(museum, 'collection_level')
   const exhibitions = scoreOf(museum, 'eca_score')
-  const hasScores = museum.art_from_paintings || museum.user_scores || reputation || collection || museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
+  const hasScores = museum.art_from_paintings || museum.user_scores || museum.suggested_scores || reputation || collection || museum.is_scored || museum.is_scoreable || (museum.priority_score !== null && museum.priority_score !== undefined)
   const hasContent = museum.content_summary || museum.content_description || museum.content_highlights
   const hasPlannerData = museum.planner_priority_score || museum.planner_outcome_tier || museum.planner_notes
 
@@ -379,7 +379,7 @@ export default function MuseumDetailPage() {
             </Section>
           )}
 
-          {hasScores && (isArt || museum.user_scores) && (
+          {hasScores && (isArt || museum.user_scores || museum.suggested_scores) && (
             <Section title="Artistic Profile (MRD v3)">
               <div className="grid gap-8 md:grid-cols-2">
                 <div>

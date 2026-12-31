@@ -1,6 +1,7 @@
 /**
- * Which score counts when several sources gave one: the owner of this site first, then users, then AI. The ranking, the museum
- * page and scripts/phases/phase3_priority.py use the same order. The script site/scripts/ranking-signals.mjs reads this file too.
+ * Which score counts when several sources gave one: the owner of this site first, then users, then AI. Suggestions of our small
+ * model that the owner accepted come last, as AI. A score that the owner put in place of a suggestion is the owner's. The ranking, the
+ * museum page and scripts/phases/phase3_priority.py use the same order. The script site/scripts/ranking-signals.mjs reads this file too.
  */
 import type { Museum } from './types'
 
@@ -31,7 +32,10 @@ const olderLevels = {
 
 /** The number that counts, and who gave it. */
 export function scoreOf(museum: Partial<Museum>, name: NumberName): Score<number> | null {
-  const given: [number | null | undefined, Source][] = [[museum[ownerField[name]], 'owner'], [museum.user_scores?.[name], 'user'], [museum[name], 'ai']]
+  const given: [number | null | undefined, Source][] = [
+    [museum[ownerField[name]], 'owner'], [museum.suggested_scores?.by_owner?.[name], 'owner'], [museum.user_scores?.[name], 'user'], [museum[name], 'ai'],
+    [museum.suggested_scores?.by_ai?.[name], 'ai'],
+  ]
   for (const [value, by] of given) if (value != null) return { value, by }
   return null
 }
@@ -41,7 +45,8 @@ export function levelOf(museum: Partial<Museum>, name: LevelName): Score<string>
   const [older, words] = olderLevels[name]
   const number = museum[older]
   const given: [string | null | undefined, Source][] = [
-    [museum[ownerField[name]], 'owner'], [museum.user_scores?.[name], 'user'], [museum[name], 'ai'], [number == null ? null : words[number], 'ai'],
+    [museum[ownerField[name]], 'owner'], [museum.suggested_scores?.by_owner?.[name], 'owner'], [museum.user_scores?.[name], 'user'], [museum[name], 'ai'],
+    [number == null ? null : words[number], 'ai'], [museum.suggested_scores?.by_ai?.[name], 'ai'],
   ]
   for (const [value, by] of given) if (value && levels[name].includes(value)) return { value, by }
   return null

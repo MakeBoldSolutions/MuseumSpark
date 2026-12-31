@@ -1,13 +1,14 @@
 """Turns the answers of steps.py into scores. For each score: a weighted sum of the answers, and limits between the steps of its scale.
 
     python .devspark.work/research/local-model-scoring/rules.py check TUNE.json OUT.json          # fair test on the tuning museums
-    python .devspark.work/research/local-model-scoring/rules.py fix TUNE.json                     # writes rules.json from all of them
-    python .devspark.work/research/local-model-scoring/rules.py score ANSWERS.json OUT.json       # uses rules.json
+    python .devspark.work/research/local-model-scoring/rules.py fix TUNE.json                     # writes the rules from all of them
+    python .devspark.work/research/local-model-scoring/rules.py score ANSWERS.json OUT.json       # uses those rules
 
 "check" learns from four fifths of the museums and scores the last fifth, five times. So no museum helps to make its own score.
 OUT.json goes to mark.py.
 """
 import json, random, sys
+from datetime import date
 from pathlib import Path
 
 import numpy as np
@@ -17,7 +18,7 @@ sys.path.insert(0, str(ROOT))
 from scripts.phases.phase1_95_user_scores import SCORES  # noqa: E402
 from scripts.phases.phase2_scoring_impl import LEVELS  # noqa: E402
 
-RULES = Path(__file__).with_name("rules.json")
+RULES = ROOT / "scripts/sources/score-suggestions/rules.json"
 PAINTINGS = ("impressionist_strength", "modern_contemporary_strength", "hat_strength")
 STRICT = (3, 10, 30, 100)   # How strongly to keep the weights small. The best one is chosen inside the museums that a rule learns from
 scale = lambda name: list(reversed(LEVELS[name])) if name in LEVELS else list(range(6))
@@ -63,7 +64,9 @@ def make(x, y):
         cost = [(np.where(said > c, y <= step, y > step)).sum() + 0.01 * abs(c - step - 0.5) for c in options]
         low = options[int(np.argmin(cost))]
         limits.append(round(float(low), 2))
-    return {**learn(x, y, strict), "limits": limits}
+    rule = {**learn(x, y, strict), "limits": limits}
+    # A value closer to a limit than the middle museum is "less sure"
+    return {**rule, "sure": round(float(np.median(np.abs(value(rule, x)[:, None] - np.array(limits)).min(1))), 4)}
 
 
 def steps(rule, x):
@@ -79,7 +82,7 @@ def main():
     x = np.array([facts(r) for r in rows], float)
     owner = {n: np.array([scale(n).index(r["owner"][n]) for r in rows], float) for n in SCORES}
     if sys.argv[1] == "fix":
-        RULES.write_text(json.dumps({"facts": [*rows[0]["answers"], *(f"paintings: {n}" for n in PAINTINGS)], "scores": {n: make(x, owner[n]) for n in SCORES}}, indent=1) + "\n",
+        RULES.write_text(json.dumps({"version": date.today().isoformat(), "facts": [*rows[0]["answers"], *(f"paintings: {n}" for n in PAINTINGS)], "scores": {n: make(x, owner[n]) for n in SCORES}}, indent=1) + "\n",
                          encoding="utf-8", newline="\n")
         return
     said = {n: np.zeros(len(rows)) for n in SCORES}

@@ -1,6 +1,6 @@
 # Can a local model score museums?
 
-What we learned on 2026-12-31. The next step is [ps-012](../../roadmap/specs/ps-012-local-model-scores.md).
+What we learned on 2026-12-31. The next step is [ps-012](../../roadmap/specs/complete/ps-012-local-model-scores.md).
 
 **Yes for suggesting scores, no for finding wrong ones.** A model of 4 billion parameters failed with one long prompt. The same model passed
 with 25 small Yes/No questions and fixed rules: 7 of 7 scores on museums that were never used before. It still misses too many wrong scores
@@ -116,7 +116,8 @@ python .devspark.work/research/local-model-scoring/rules.py check answers.json s
 python .devspark.work/research/local-model-scoring/mark.py scores.json
 ```
 
-`answers-tuning.json` and `answers-final.json` have the answers of the test above.
+The questions are now in `scripts/phases/museum_questions.py` and the rules in `scripts/sources/score-suggestions/rules.json`, because the
+suggestions use them. `answers-tuning.json` and `answers-final.json` have the answers of the test above.
 
 ## Running the test on the server
 

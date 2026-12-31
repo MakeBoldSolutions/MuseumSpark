@@ -14,7 +14,8 @@ appliesTo:
 A user, someone with an account, scores museums in a CSV file and sends it to the owner. The owner checks and saves it with
 `phase1_95_user_scores.py`. Users do not send files through the site.
 
-For each score the order is: the owner's spreadsheet, then users, then a language model. The formula is the same for all.
+For each score the order is: the owner's spreadsheet, then users, then a language model. A [suggestion](score-suggestions.md) that the owner
+accepted comes last, and one that the owner changed counts as the owner's. The formula is the same for all.
 
 ## Steps
 

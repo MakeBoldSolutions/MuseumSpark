@@ -1,11 +1,11 @@
 ---
 id: ps-012
 title: Score suggestions from a small model of our own
-status: proposed
+status: complete
 order: 80
 depends_on: [ps-009]
 blockers: []
-delivery: []
+delivery: ["Commit 842451b on 007-work-ps-012-score-suggestions"]
 ---
 
 # ps-012: Score suggestions from a small model of our own
@@ -24,7 +24,7 @@ A small model of our own suggests scores for art museums that have none. The own
 - The 204 museums take about 25 minutes on the owner's computer.
 - The weekly refresh may not use language models, and its container is too small.
 - The numbers, the pass marks, the test and the way to run it are in
-  [the research note](../../research/local-model-scoring/README.md).
+  [the research note](../../../research/local-model-scoring/README.md).
 
 ## Scope and Independence
 
@@ -50,8 +50,8 @@ to another company.
 - Decided: a model may only suggest and flag, and only after it passes a test against the owner's scores. Basis: owner, 2026-12-31.
 - Decided: small questions that a frontier model writes, and different ones by type of museum where that helps. Basis: owner, 2026-12-31.
 - Decided: pass marks are set before a test. Basis: owner, 2026-12-31.
-- Open: where does the owner see the list? Recommended: a CSV file with the columns of a user's file, so that the script of ps-009 can check it.
-- Open: does an accepted suggestion count as a score by AI? Recommended: yes, so that the order of sources stays the same.
+- Decided: the owner sees the list as a CSV file. Basis: the recommendation here, 2026-12-31.
+- Decided: an accepted suggestion counts as a score by AI, and one that the owner changed counts as the owner's. Basis: the recommendation here, 2026-12-31.
 - Decided: known paintings are an input, and different rules by type of museum are not used. Basis: the test of 2026-12-31.
 
 ## Completion Expectations

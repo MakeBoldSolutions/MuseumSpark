@@ -145,6 +145,9 @@ export type Museum = {
   /** Everything that users gave: who (a label), when, why and how they know. */
   user_scores_given?: { by: string; on: string; reason: string; source: string; scores: UserScores }[];
 
+  /** Suggestions of a small model that the owner accepted, and scores that the owner put in their place. Phase 1.96 writes it. */
+  suggested_scores?: { model: string; rules: string; on: string; by_ai?: UserScores; by_owner?: UserScores };
+
   /** Overall depth/authority across all art categories */
   collection_based_strength?: 0 | 1 | 2 | 3 | 4 | 5 | null;
 
