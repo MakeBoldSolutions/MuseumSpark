@@ -8,7 +8,7 @@ import type { MuseumListItem, ProgramLimits } from '../lib/types'
 import type { Kind, Note } from './notes'
 import DayOrder from './DayOrder'
 import { AddNote, NoteGroup, type Ticks } from './NoteParts'
-import { dayTitle, daysOf, directions, duration, move, moves, NEAR_MILES, townsOf, visits, type Stop, type Trip } from './trips'
+import { addressOf, dayTitle, daysOf, destination, directions, duration, move, moves, NEAR_MILES, townsOf, visits, type Stop, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 
 export type StopActions = {
@@ -19,6 +19,8 @@ export type StopActions = {
   /** A new order for the stops of one day. */
   setOrder: (day: number, ids: string[]) => void
 }
+
+type Day = { day: number; /** Museum IDs. */ done: string[]; toggle: (id: string) => void }
 
 /** The visitor's own notes in a trip. */
 export type StopNotes = {
@@ -36,11 +38,6 @@ export type StopNotes = {
 const LENGTHS = [30, 45, 60, 90, 120, 150, 180, 240, 300, 360, 420, 480]
 const control = 'rounded-md border border-line bg-panel px-2 py-1.5 text-sm text-ink aria-disabled:opacity-40'
 
-/** Some addresses are only a street, which many towns have. */
-function addressOf({ street_address: street, city, state_province: state }: MuseumListItem): string {
-  return street?.toLowerCase().includes(city.toLowerCase()) ? street : [street, city, state].filter(Boolean).join(', ')
-}
-const destination = (museum: MuseumListItem) => `${museum.museum_name}, ${addressOf(museum)}`
 const pointOf = (museum?: MuseumListItem) => (museum?.latitude != null && museum.longitude != null ? { lat: museum.latitude, lon: museum.longitude } : null)
 function pointsOf(stops: Stop[], facts: MuseumFacts): Map<string, Point> {
   return new Map(stops.flatMap(({ museum_id }) => {
@@ -52,7 +49,7 @@ function pointsOf(stops: Stop[], facts: MuseumFacts): Map<string, Point> {
 const webAddress = (url?: string | null) => (url && /^https?:\/\//i.test(url) ? url : null)
 
 /** The stops of a trip by day. Without `actions` it can only be read. A shared trip has no `notes`. */
-export default function TripStops({ trip, facts, cards, places, actions, notes }: {
+export default function TripStops({ trip, facts, cards, places, actions, notes, today }: {
   trip: Trip
   /** Null while loading. */
   facts: MuseumFacts | null
@@ -61,6 +58,8 @@ export default function TripStops({ trip, facts, cards, places, actions, notes }
   places: Place[] | null
   actions?: StopActions
   notes?: StopNotes
+  /** Only this day, with a button for each stop that is done. */
+  today?: Day
 }) {
   // A stop that goes to another day is drawn again, so the control that moved it needs the focus back.
   const used = useRef<{ control: string; id: string } | null>(null)
@@ -90,7 +89,7 @@ export default function TripStops({ trip, facts, cards, places, actions, notes }
   return (
     <div className="space-y-8">
       <p ref={status} role="status" className="sr-only" />
-      {daysOf(trip).map((part) => {
+      {daysOf(trip).filter(({ day }) => !today || day === today.day).map((part) => {
         const { day, title, stops, from, to } = part
         const heading = [title, townsOf(part)].filter(Boolean).join(' · ')
         const ends = [...new Set([from, to])].filter(Boolean)
@@ -104,7 +103,7 @@ export default function TripStops({ trip, facts, cards, places, actions, notes }
                 {stops.map((stop, index) => {
                   const before = facts?.get(stops[index - 1]?.museum_id)?.museum
                   return (
-                    <StopRow key={stop.museum_id} number={index + 1} stop={stop} trip={trip} facts={facts} cards={cards} actions={following} notes={notes}
+                    <StopRow key={stop.museum_id} number={index + 1} stop={stop} trip={trip} facts={facts} cards={cards} actions={following} notes={notes} today={today}
                       near={to ? ends.map((name) => ({ name, point: towns.get(name) })) : []}
                       from={before ? { name: before.museum_name, address: destination(before), point: pointOf(before) }
                         : index === 0 && from ? { name: from, address: from, point: towns.get(from) ?? null } : null} />
@@ -141,7 +140,7 @@ function farFrom(near: { name: string; point?: Point }[], museum: Point | null):
   return all[0].miles > NEAR_MILES ? all[0] : null
 }
 
-function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes }: {
+function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes, today }: {
   number: number
   stop: Stop
   trip: Trip
@@ -152,13 +151,17 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes 
   near: { name: string; point?: Point }[]
   actions?: StopActions
   notes?: StopNotes
+  today?: Day
 }) {
+  const done = today?.done.includes(stop.museum_id)
   const { museum_id: id, minutes } = stop
   const found = facts?.get(id)
   const museum = found?.museum
   const name = museum?.museum_name ?? stop.museum_name
   const hours = webAddress(museum?.open_hours_url)
   const website = webAddress(museum?.website)
+  // An extension cannot be dialed for the visitor
+  const phone = museum?.phone?.replace(/ext.*/i, '').replace(/[^\d+]/g, '')
   const point = pointOf(museum)
   const far = farFrom(near, point)
   const mine = notes?.list.filter((note) => note.museum_id === id && (!notes.only || note.kind === notes.only)) ?? []
@@ -179,6 +182,7 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes 
             <p className="text-muted">{addressOf(museum)}</p>
             <p className="flex flex-wrap gap-x-4 gap-y-1 print:hidden">
               <External href={directions(destination(museum), from?.address)}>Directions from {from?.name ?? 'where you are'}</External>
+              {phone && <a href={`tel:${phone}`} aria-label={`Call ${name}`} className="text-brand hover:underline">{museum.phone}</a>}
               {hours ? <External href={hours}>Opening hours</External> : website && <External href={website}>Museum website</External>}
               {actions && point && <Link to={`?step=museums&near=${id}`} aria-label={`Museums nearby: ${name}`} className="text-brand hover:underline">Museums nearby</Link>}
             </p>
@@ -209,6 +213,7 @@ function StopRow({ number, stop, trip, facts, cards, from, near, actions, notes 
         ) : minutes != null && <p className="text-ink">Visit: {duration(minutes)}</p>}
         {actions && minutes != null && <p className="hidden print:block">Visit: {duration(minutes)}</p>}
         {actions && notes && <AddNote museum={{ museum_id: id, museum_name: name }} onSaved={notes.onSaved} />}
+        {today && <button type="button" aria-pressed={done} aria-label={`Done: ${name}`} onClick={() => today.toggle(id)} className={`${control} mt-2 font-medium ${done ? 'border-success text-success' : ''}`}>{done ? '✓ Done' : 'Done'}</button>}
         {group('nearby')}
       </div>
     </li>

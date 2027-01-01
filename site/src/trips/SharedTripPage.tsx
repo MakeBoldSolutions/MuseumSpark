@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { loadPlaces } from '../lib/api'
 import type { Place } from '../lib/search'
+import { useSavedSite } from '../offline/offline'
 import { useTrips } from './context'
 import TripStops from './TripStops'
 import { addTrip, readLink, route, summary } from './trips'
@@ -16,6 +17,7 @@ export default function SharedTripPage() {
   const [places, setPlaces] = useState<Place[] | null>(null)
   const trip = useMemo(() => readLink(hash), [hash])
 
+  useSavedSite(Boolean(trip))
   const hasTown = Boolean(trip?.town || trip?.nights.some(Boolean))
   useEffect(() => {
     // Without them only distances from the towns are missing.

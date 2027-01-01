@@ -1,12 +1,15 @@
 import { Link } from 'react-router-dom'
+import { useSavedSite } from '../offline/offline'
 import Backup from './Backup'
 import { useTrips } from './context'
 import { route, summary } from './trips'
+import { RunningTrips } from './Today'
 import YourNotes from './YourNotes'
 
 /** All trips in this browser. */
 export default function TripsPage() {
   const { saved, problem, startOver } = useTrips()
+  const savedSite = useSavedSite(saved.trips.length > 0)
 
   return (
     <div className="space-y-6">
@@ -17,6 +20,8 @@ export default function TripsPage() {
         </div>
         {!problem && <Link to="/trips/new" className="rounded-md bg-brand px-5 py-2.5 font-medium text-white hover:bg-brand-deep">Plan a trip</Link>}
       </header>
+
+      <RunningTrips />
 
       {problem === 'blocked' && <p role="alert" className="rounded-md bg-warning-tint p-4 text-warning">Your browser does not let this site keep anything, so trips cannot be saved. Allow site data for this site, or use another browser.</p>}
       {problem === 'unreadable' && (
@@ -41,6 +46,7 @@ export default function TripsPage() {
           ))}
         </ul>
       ))}
+      {savedSite && <p className="text-sm text-muted">Your trips also open without a signal.</p>}
 
       <YourNotes />
       {problem !== 'blocked' && (

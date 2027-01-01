@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { download } from '../lib/download'
+import { useSavedSite } from '../offline/offline'
 import Cards from './Cards'
 import { useNotes, useTrips } from './context'
 import { doneIn, KINDS, type Kind } from './notes'
@@ -8,7 +10,10 @@ import StepMuseums from './StepMuseums'
 import StepWhere from './StepWhere'
 import TripStops from './TripStops'
 import { addStop, addTrip, changeTrip, move, museumCount, removeStop, removeTrip, route, setDay, setMinutes, setOrder, staysOf, summary, writeLink, type Trip } from './trips'
-import { useMuseumFacts } from './useMuseumFacts'
+import Today from './Today'
+import { calendarOf } from './calendar'
+import { dayOn, useToday } from './running'
+import { useMuseumFacts, type MuseumFacts } from './useMuseumFacts'
 import { useTowns } from './useTowns'
 
 const STEPS = [
@@ -41,28 +46,35 @@ const firstStep = (trip: Trip): StepId => (trip.stops.length ? 'days' : staysOf(
 /** A trip in four steps. The visitor can go to any of them at any time. */
 function Plan({ trip }: { trip: Trip }) {
   const { saved, update, setNotice } = useTrips()
-  const { facts, failed } = useMuseumFacts()
+  const { facts, failed, from } = useMuseumFacts()
+  const savedSite = useSavedSite(true)
   const { saved: notes, problem: notesProblem } = useNotes()
   const [only, setOnly] = useState<Kind | ''>('')
   const [printNotes, setPrintNotes] = useState(true)
   const navigate = useNavigate()
   const [params] = useSearchParams()
-  const [opened] = useState(() => firstStep(trip))
-  const at = Math.max(0, STEPS.findIndex(({ id }) => id === (params.get('step') ?? opened)))
+  const today = useToday()
+  const day = dayOn(trip, today)
+  const [opened] = useState(() => (day ? 'today' : firstStep(trip)))
+  const asked = params.get('step') ?? opened
+  const onRoad = asked === 'today' && day > 0
+  // A link to today is also opened after the trip.
+  const at = Math.max(0, STEPS.findIndex(({ id }) => id === (asked === 'today' ? firstStep(trip) : asked)))
   const step = STEPS[at]
+  const view = onRoad ? 'today' : step.id
   const { towns, failed: townsFailed } = useTowns(Boolean(trip.town) || trip.nights.some(Boolean))
 
   // Another step is another page to someone who does not see it.
   const heading = useRef<HTMLHeadingElement>(null)
-  const last = useRef(step.id)
+  const last = useRef<string>(view)
   useEffect(() => {
-    if (last.current === step.id) return
-    last.current = step.id
+    if (last.current === view) return
+    last.current = view
     // Its Undo would also undo what is done in this step.
     setNotice(null)
     heading.current?.focus()
     heading.current?.scrollIntoView?.({ block: 'center' })
-  }, [step.id, setNotice])
+  }, [view, setNotice])
 
   const change = (edit: (trip: Trip) => Trip | null) => update((now) => changeTrip(now, trip.id, edit))
   const remove = () => {
@@ -86,7 +98,12 @@ function Plan({ trip }: { trip: Trip }) {
         {trip.note && <p className="mt-3 hidden whitespace-pre-wrap print:block">{trip.note}</p>}
       </header>
 
-      <nav aria-label="Steps" className="print:hidden">
+      {day > 0 && (
+        <p className="print:hidden">
+          <Link to={onRoad ? `?step=${firstStep(trip)}` : '?step=today'} className="inline-flex rounded-md border border-brand bg-tint px-4 py-2 text-sm font-medium text-brand hover:bg-soft">{onRoad ? 'Whole trip' : 'Today'}</Link>
+        </p>
+      )}
+      {!onRoad && <nav aria-label="Steps" className="print:hidden">
         <ol className="grid grid-cols-4 gap-1 rounded-lg border border-line bg-panel p-1">
           {STEPS.map(({ id, label }, index) => (
             <li key={id}>
@@ -97,18 +114,19 @@ function Plan({ trip }: { trip: Trip }) {
             </li>
           ))}
         </ol>
-      </nav>
+      </nav>}
 
       <section aria-labelledby="step-title" className="space-y-4">
-        <h2 id="step-title" ref={heading} tabIndex={-1} className="text-2xl font-semibold text-ink focus:outline-none print:hidden">{step.title}</h2>
+        <h2 id="step-title" ref={heading} tabIndex={-1} className="text-2xl font-semibold text-ink focus:outline-none print:hidden">{onRoad ? 'Today' : step.title}</h2>
         {townsFailed && <p className="text-sm text-danger">The list of towns could not be loaded. Check your connection and reload the page.</p>}
-        {failed && step.id !== 'where' && <p className="text-danger">Museum details could not be loaded. Your trip is safe. Check your connection and reload the page.</p>}
+        {failed && view !== 'where' && <p className="text-danger">Museum details could not be loaded. Your trip is safe. Check your connection and reload the page.</p>}
 
-        {notesProblem === 'unreadable' && step.id !== 'where' && <p className="text-warning print:hidden">Your museum notes cannot be read, so they are not shown. We have not changed them. <Link to="/trips" className="text-brand hover:underline">See what you can do</Link></p>}
+        {notesProblem === 'unreadable' && view !== 'where' && <p className="text-warning print:hidden">Your museum notes cannot be read, so they are not shown. We have not changed them. <Link to="/trips" className="text-brand hover:underline">See what you can do</Link></p>}
 
-        {step.id === 'where' && <StepWhere trip={trip} towns={towns} />}
-        {step.id === 'museums' && <StepMuseums trip={trip} facts={facts} places={towns.places} />}
-        {step.id === 'days' && (
+        {onRoad && <Today trip={trip} day={day} today={today} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only: '', className: noPrint }} />}
+        {view === 'where' && <StepWhere trip={trip} towns={towns} />}
+        {view === 'museums' && <StepMuseums trip={trip} facts={facts} places={towns.places} />}
+        {view === 'days' && (
           <>
             {!trip.stops.length && <Empty>No museums yet. <Link to="?step=museums" className="text-brand hover:underline">Choose museums</Link></Empty>}
             {loose > 0 && <p className="rounded-md bg-warning-tint p-3 text-sm text-warning">{museumCount(loose)} {loose === 1 ? 'has' : 'have'} no day yet. You find {loose === 1 ? 'it' : 'them'} at the end. Choose a day there.</p>}
@@ -141,25 +159,51 @@ function Plan({ trip }: { trip: Trip }) {
             <Cards />
           </>
         )}
-        {step.id === 'take' && (
+        {view === 'take' && (
           <>
+            <Calendar trip={trip} facts={facts} ready={Boolean(facts) || failed} />
             <Share trip={trip} notes={mine.some(({ kind }) => kind !== 'memory') && <Include label="Print my museum notes" checked={printNotes} onChange={setPrintNotes} />} />
             <Checklist notes={mine.filter(({ kind }) => kind === 'todo')} ticks={ticks} className={noPrint} />
             {trip.stops.length ? <TripStops trip={trip} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only: '', apart: true, className: noPrint }} />
               : <Empty>No museums yet. <Link to="?step=museums" className="text-brand hover:underline">Choose museums</Link></Empty>}
           </>
         )}
+        {from && view !== 'where' && <Age from={from} today={today} />}
       </section>
 
-      {next && (
+      {next && !onRoad && (
         <p className="print:hidden">
           <Link to={`?step=${next.id}`} className="inline-flex rounded-md bg-brand px-5 py-2.5 font-medium text-white hover:bg-brand-deep">Next: {next.title.toLowerCase()}</Link>
         </p>
       )}
       <div className="flex flex-wrap items-center gap-4 border-t border-line pt-4 text-sm print:hidden">
-        <p className="mr-auto text-muted">Saved as you go, in this browser only. Directions open Google Maps, which then sees the two places.</p>
-        <button type="button" onClick={remove} className="font-medium text-danger hover:underline">Delete trip</button>
+        <p className="mr-auto text-muted">Saved as you go, in this browser only. Directions open Google Maps, which then sees the two places.{savedSite && ' This trip also opens without a signal. Some browsers delete what a site keeps after a week without a visit, so open it again shortly before you leave.'}</p>
+        {!onRoad && <button type="button" onClick={remove} className="font-medium text-danger hover:underline">Delete trip</button>}
       </div>
+    </div>
+  )
+}
+
+/** How old the facts about the museums are. They are made again about every week. */
+function Age({ from, today }: { from: string; today: string }) {
+  const old = Date.parse(today) - Date.parse(from) > 30 * 86_400_000
+  return (
+    <p className={`text-sm ${old ? 'text-warning' : 'text-muted'}`}>
+      Museum details are from {new Date(from).toLocaleDateString('en-US', { dateStyle: 'medium' })}.{old && ' That is more than a month ago, so check them before you go.'}
+    </p>
+  )
+}
+
+function Calendar({ trip, facts, ready }: { trip: Trip; facts: MuseumFacts | null; /** Nothing more will be known about the museums. */ ready: boolean }) {
+  const loose = trip.stops.filter(({ day }) => !day).length
+  return (
+    <div className="space-y-3 rounded-lg border border-line bg-panel p-4 shadow-sm print:hidden">
+      {!trip.start || !trip.days ? <p className="text-sm text-muted">To put this trip in your calendar, give it a start date in <Link to="?step=where" className="text-brand hover:underline">Where and when</Link>.</p> : (
+        <>
+          <p className="text-sm text-muted">A calendar file has an entry for each day, with its museums and their addresses. It has no times and none of your notes. After a change to the trip, download it again.{loose > 0 && ` ${museumCount(loose)} without a day ${loose === 1 ? 'is' : 'are'} not in it.`}</p>
+          <button type="button" aria-disabled={!ready} onClick={() => { if (ready) download(`${trip.name.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'trip'}.ics`, 'text/calendar', calendarOf(trip, facts)) }} className="rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft aria-disabled:opacity-40">Download for my calendar</button>
+        </>
+      )}
     </div>
   )
 }

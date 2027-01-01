@@ -4,6 +4,9 @@
 
 ### Added
 
+- During a trip, the phone opens on today: the stops in order, what comes next, and tomorrow's first stop. You can mark stops as done for the day, and call a museum from the plan.
+- Trips, with their addresses and notes, open without a signal once you have opened one in that browser. The page says when it cannot reach the site and how old the museum details are.
+- A calendar file of a trip, with an all-day entry for each day. Your notes are not in it.
 - Each score has a rubric in `data/rubrics/`: what it measures, what each step means, and example museums. The prompt for the language model, the instructions for users and the methodology page all come from these files. On a museum page, the name of a score leads to its rubric.
 - Users can score museums on one rubric at a time, with a file and instructions for that rubric. Loading it leaves the user's other scores alone.
 - Choosing museums for a trip starts with the best art near each city, and each museum says why. A ranking saved in "My ranking" gives the order instead, and "Nearest first" is still there. From a museum in the trip you can see what is close to it. For each day the site can suggest a shorter order, in straight lines, which you accept or refuse.

@@ -2,6 +2,8 @@
  * Trips: museums in order, by day. A trip is kept in this browser only. A link can hold a copy of it, after the "#", which
  * browsers never send.
  */
+import type { MuseumListItem } from '../lib/types'
+
 export type Stop = {
   museum_id: string
   /** The name when it was added, for when the site no longer has the museum. */
@@ -382,6 +384,12 @@ export function visits(stops: Stop[]): string {
 
 /** Said when no town has the typed name. */
 export const noTown = (text: string) => `We found no town called "${text}" in the US or Canada. Try a larger one nearby.`
+
+/** Some addresses are only a street, which many towns have. */
+export function addressOf({ street_address: street, city, state_province: state }: MuseumListItem): string {
+  return street?.toLowerCase().includes(city.toLowerCase()) ? street : [street, city, state].filter(Boolean).join(', ')
+}
+export const destination = (museum: MuseumListItem) => `${museum.museum_name}, ${addressOf(museum)}`
 
 /** Google Maps, without a key. It starts where the visitor is when `from` is not given. */
 export function directions(to: string, from?: string): string {
