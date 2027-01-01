@@ -1,11 +1,11 @@
 ---
 id: ps-007
 title: Today screen and offline use
-status: proposed
+status: complete
 order: 50
 depends_on: [ps-001, ps-005, ps-008]
 blockers: []
-delivery: []
+delivery: ["Commit d4d0cef on 010-work-ps-007-today-screen"]
 ---
 
 # ps-007: Today screen and offline use

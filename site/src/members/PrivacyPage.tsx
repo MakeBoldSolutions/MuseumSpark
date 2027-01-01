@@ -15,6 +15,7 @@ export default function PrivacyPage() {
           <li>One cookie that keeps you signed in for up to 30 days, and a note in your browser that you signed in. Neither is used to follow you.</li>
           <li>If you save a ranking, it stays in your browser. We do not receive it.</li>
           <li>Trips and the membership cards you choose stay in your browser too. A link to a trip holds a copy of it, in a part that browsers do not send to us. Anyone with the link can read that copy.</li>
+          <li>Once you have a trip, your browser keeps a copy of this site’s pages and lists of museums and towns, so that trips open without a signal. Everyone gets the same copy, so it does not tell us what is in your trips. It also keeps which stops you marked as done today.</li>
           <li>Your notes on museums stay in your browser. We do not receive them, and they are never in the link of a trip.</li>
           <li>If you send us scores for museums, the scores, your reasons and your sources are public. Your name is not: we use a label such as “user-1”. We never use your notes for scores.</li>
           <li>Without an account, the museums and artworks you save stay in your browser too. We do not receive them. If you sign in later, we ask before adding them to your account.</li>

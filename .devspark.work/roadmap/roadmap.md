@@ -6,13 +6,13 @@
 
 ## Current Reality
 
-Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked at `842451b`, and rubrics at `8bc8f41`.
+Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked at `842451b`, rubrics at `8bc8f41`, and offline use at `d4d0cef`.
 
 | Capability | State | Evidence |
 |---|---|---|
 | Find by painter and distance, rank, browse, memberships | Verified in code | Routes in `site/src/App.tsx` |
 | Save and share a ranking without an account | Verified in code | `site/src/ranking/RankingPage.tsx`, `CHANGELOG.md` |
-| Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. The best art or the visitor's own ranking comes first, and a day can get a shorter order. No check against opening hours, no offline use |
+| Plan a trip in four steps, without an account | Verified in code and on the live site | `site/src/trips/`. Several cities with nights, museums within 60 miles, days, directions, a private link and print. The best art or the visitor's own ranking comes first, and a day can get a shorter order. A running trip opens on today, trips open without a signal, and there is a calendar file; these are tested in Chrome, not yet on a phone. No check against opening hours |
 | Accounts and favorites | Partial | Built in `site/src/members/` and ApiSpark. An administrator approves each account. The members spec still lists response time and restore from backup as unchecked |
 | Private notes on museums, used in every trip | Verified in code and on the live site | `site/src/trips/notes.ts`. In the browser only |
 | Favorites without an account, and one backup file for trips, notes and favorites | Verified in code | `site/src/members/browserFavorites.ts`, `site/src/trips/Backup.tsx` |
@@ -29,12 +29,11 @@ Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked 
 |---|---|---|---|
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | The same plan on every device | Add | Accounts keep favorites only | [ps-003](specs/ps-003-trips-and-notes-in-account.md) |
-| Using the plan on the road | Improve | Without a signal, the site does not load | [ps-007](specs/ps-007-today-and-offline.md) |
 | Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
 | Knowing how a score is made | Improve | Each score has a rubric that everyone can read. Users cannot add one yet: a new score needs a developer | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
-| Finding, ranking, memberships, planning a trip, museum notes, saving for later | Keep | | |
+| Finding, ranking, memberships, planning a trip, using it on the road, museum notes, saving for later | Keep | | |
 
 ## Strategy
 
@@ -106,8 +105,7 @@ The site has no usage tracking, so these answers come from asking people.
 
 1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
    the items below do not wait for it.
-2. [ps-007: Today screen and offline use](specs/ps-007-today-and-offline.md)
-3. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
+2. [ps-003: Trips and notes in an account](specs/ps-003-trips-and-notes-in-account.md)
 
 **Complete**
 
@@ -119,6 +117,7 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-009: Scores from users](specs/complete/ps-009-scores-from-users.md)
 - [ps-012: Score suggestions from a small model of our own](specs/complete/ps-012-local-model-scores.md)
 - [ps-004: Fill the trip](specs/complete/ps-004-fill-the-trip.md)
+- [ps-007: Today screen and offline use](specs/complete/ps-007-today-and-offline.md)
 
 **Medium term**
 

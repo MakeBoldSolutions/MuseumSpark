@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
+import { RunningTrips } from '../trips/Today'
 
 export default function HomePage() {
   return (
     <div className="space-y-16 pb-12">
+      <RunningTrips />
       {/* Hero Section */}
       <section className="relative overflow-hidden rounded-2xl bg-footer px-6 py-16 text-center text-white shadow-xl sm:px-12 sm:py-24">
         <div className="relative z-10 mx-auto max-w-4xl space-y-6">

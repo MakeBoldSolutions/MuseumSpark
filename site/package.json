@@ -11,7 +11,7 @@
     "dev": "vite",
     "prebuild": "npm run sync-data",
     "build": "npm run lint && tsc --noEmit && vite build",
-    "postbuild": "node -e \"fs.copyFileSync('dist/index.html', 'dist/art-institute.html')\"",
+    "postbuild": "node -e \"fs.copyFileSync('dist/index.html', 'dist/art-institute.html')\" && node scripts/offline.mjs --write",
     "preview": "vite preview"
   },
   "dependencies": {

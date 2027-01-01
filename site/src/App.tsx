@@ -23,6 +23,7 @@ import { useMembers } from './members/context'
 import { CollectionPage, PicksPage } from './artic/CollectionPages'
 import ArtworkPage from './artic/ArtworkPage'
 import TripProvider from './trips/TripProvider'
+import OfflineSign from './offline/OfflineSign'
 import TripNotice from './trips/TripNotice'
 import TripsPage from './trips/TripsPage'
 import NewTripPage from './trips/NewTripPage'
@@ -61,6 +62,7 @@ function Site() {
     <div className="flex min-h-dvh flex-col bg-page text-ink">
       <Navigation />
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 md:py-10">
+        <OfflineSign />
         <OfferFavorites />
         <Routes>
           <Route path="/" element={<HomePage />} />

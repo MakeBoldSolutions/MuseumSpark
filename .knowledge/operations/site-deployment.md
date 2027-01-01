@@ -6,6 +6,7 @@ source_of_truth:
   - .github/workflows/pages.yml
   - site/package.json
   - site/vite.config.ts
+  - site/scripts/offline.mjs
   - site/public/CNAME
 aliases:
   - github pages
@@ -51,4 +52,8 @@ npm run preview
 - To work on accounts, run ApiSpark with `MuseumSpark__Enabled=true`, `ConnectionStrings__MuseumSpark` and
   `MuseumSpark__DevelopmentOrigins__0=http://localhost:5173`. Then start the site with `VITE_ACCOUNTS=on`, an empty
   `VITE_API_BASE_URL` and `API_PROXY` set to ApiSpark's address.
+- Browsers of people with a trip keep a copy of the site (`sw.js`). To switch that off, set `VITE_OFFLINE: 'off'` in the build step of `pages.yml` and
+  push. Each browser deletes its copy at its next visit; trips and notes stay. **Do not just remove `sw.js`**: browsers would then keep the old copy.
+- After a change to `site/scripts/service-worker.js`, try it in a browser with `npm run build` and `npm run preview`. The development server has no
+  saved copy.
 - To undo a bad deployment, revert the commit on `main`; the workflow publishes the previous state again.

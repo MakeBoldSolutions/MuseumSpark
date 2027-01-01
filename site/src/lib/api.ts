@@ -25,9 +25,17 @@ async function fetchJson<T>(pathname: string): Promise<T> {
   }
 }
 
+declare const __LIST_SUMS__: Record<string, string>;
+
+/** One of the lists that the browser can keep for trips. Its address has its content in it. See scripts/service-worker.js. */
+function fetchList<T>(pathname: string): Promise<T> {
+  const sum = __LIST_SUMS__[pathname];
+  return fetchJson<T>(sum ? `${pathname}?v=${sum}` : pathname);
+}
+
 /** Every museum, with only the fields the browse page needs. Made by scripts/sync-data.mjs. */
 export function loadMuseumList(): Promise<MuseumList> {
-  return fetchJson<MuseumList>("data/index/museum-list.json");
+  return fetchList<MuseumList>("data/index/museum-list.json");
 }
 
 /** Every artist in the art facts, for the search page. Made by scripts/sync-data.mjs. */
@@ -52,7 +60,7 @@ export function loadRanking(): Promise<RankingFile> {
 
 /** US and Canadian towns, to search from. */
 export async function loadPlaces(): Promise<Place[]> {
-  return readPlaces(await fetchJson<PlacesFile>("data/places/places.json"));
+  return readPlaces(await fetchList<PlacesFile>("data/places/places.json"));
 }
 
 /** The reciprocal membership programs. */
@@ -62,7 +70,7 @@ export function loadPrograms(): Promise<ProgramsFile> {
 
 /** Every place in any program, for the directory. */
 export function loadDirectory(): Promise<DirectoryEntry[]> {
-  return fetchJson<DirectoryEntry[]>("data/programs/directory.json");
+  return fetchList<DirectoryEntry[]>("data/programs/directory.json");
 }
 
 /** The full index, over 14 MB. Use loadMuseumList for lists. */

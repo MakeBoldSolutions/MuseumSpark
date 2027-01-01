@@ -10,6 +10,7 @@ source_of_truth:
   - site/src/trips/trip-pages.test.tsx
   - site/src/trips/note-pages.test.tsx
   - site/src/members/members.test.tsx
+  - site/scripts/service-worker.js
   - .github/workflows/pages.yml
 appliesTo:
   - site/**
@@ -73,6 +74,17 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
   ones.** A tab that still runs the old site then refuses the new format instead of erasing what it does not know.
 - A trip is planned in four steps on `/trips/:id` (`?step=where`, `museums`, `days`, `take`). `/trips/new` asks for the first city and saves nothing before
   it is chosen. A museum's "Add to trip" starts a trip or names the trip it goes to; the site never picks one of several by itself.
+- While a trip runs, it opens on that day (`?step=today`, `Today.tsx`), by the date of the device. The first page and `/trips` link to it. The stops
+  marked as done are kept for one date only (`running.ts`). **They are not a record of visited museums.**
+- Once someone opens a trip, the browser keeps a copy of the site, and trips open without a signal. `site/scripts/offline.mjs` makes `sw.js` from
+  `service-worker.js` after each build, with five files: the script, the styles, and the lists of museums, programs and towns.
+  - **A page never gets files from two versions.** The lists are asked for with a part of their SHA-256 in the address (`?v=`), and the worker refuses other
+    content. A version is used only when it is complete. A new list that trips need belongs in `LISTS` in `offline.mjs` and in `fetchList` in `api.ts`.
+  - With a signal the newest page opens. The saved one opens when the site does not answer within four seconds, and says so.
+  - The saved page comes from the build, not from the server, because Cloudflare adds a script to every page.
+  - The saved files are the same for every visitor. Saving a file because of what is in a trip would show the web server what is in it.
+  - The site does not invite people to put it on a home screen: on an iPhone that copy has a storage of its own, without the trips made in Safari.
+- The calendar file (`calendar.ts`) has one all-day entry for each day. It has no times, because trips have none, and no notes, because calendars are shared.
 - `/trips/shared#…` opens a copy of a trip. The trip is after the `#`, which browsers do not send. The link leaves out membership
   cards, and has the towns and the note only when the sender includes them, each with its own choice.
 - **Trip pages must load only files that are the same for every trip.** A saved ranking with painters also loads their files, as `/rank` does. A file for each museum would tell the web server which

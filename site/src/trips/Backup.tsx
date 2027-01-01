@@ -1,4 +1,5 @@
 import { useRef, type ChangeEvent } from 'react'
+import { download } from '../lib/download'
 import { addFavorites, countOf, favoriteCount, type BrowserFavorites } from '../members/browserFavorites'
 import { useMembers } from '../members/context'
 import { useNotes, useTrips } from './context'
@@ -10,15 +11,8 @@ const button = 'rounded-md border border-line bg-panel px-4 py-2 text-sm font-me
 
 const tripCount = (count: number) => `${count} ${count === 1 ? 'trip' : 'trips'}`
 
-function download(notes: Notes, favorites: BrowserFavorites, trips: Trip[]) {
-  const url = URL.createObjectURL(new Blob([writeBackup(notes, favorites, trips)], { type: 'application/json' }))
-  const link = document.createElement('a')
-  link.href = url
-  link.download = `museumspark-backup-${new Date().toLocaleDateString('sv')}.json`
-  link.click()
-  // The browser may still be reading it.
-  setTimeout(() => URL.revokeObjectURL(url), 10_000)
-}
+const save = (notes: Notes, favorites: BrowserFavorites, trips: Trip[]) =>
+  download(`museumspark-backup-${new Date().toLocaleDateString('sv')}.json`, 'application/json', writeBackup(notes, favorites, trips))
 
 /** One file with the trips, notes and favorites of this browser. Favorites of an account are not in it. */
 export default function Backup() {
@@ -67,7 +61,7 @@ export default function Backup() {
     <div className="space-y-3">
       <p className="max-w-3xl text-sm text-muted">A backup is one file with the trips, museum notes and favorites in this browser. Restoring adds what is missing and replaces nothing.</p>
       <div className="flex flex-wrap gap-3">
-        {some && whole && <button type="button" onClick={() => download(notes.saved, browser.saved, trips.saved.trips)} className={button}>Download a backup</button>}
+        {some && whole && <button type="button" onClick={() => save(notes.saved, browser.saved, trips.saved.trips)} className={button}>Download a backup</button>}
         <button type="button" onClick={() => file.current?.click()} className={button}>Restore a backup</button>
         <input ref={file} type="file" accept=".json,application/json" aria-label="Backup file" onChange={(event) => void open(event)} className="hidden" />
       </div>
