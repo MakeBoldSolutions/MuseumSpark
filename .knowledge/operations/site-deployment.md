@@ -53,7 +53,9 @@ npm run preview
   `MuseumSpark__DevelopmentOrigins__0=http://localhost:5173`. Then start the site with `VITE_ACCOUNTS=on`, an empty
   `VITE_API_BASE_URL` and `API_PROXY` set to ApiSpark's address.
 - Browsers of people with a trip keep a copy of the site (`sw.js`). To switch that off, set `VITE_OFFLINE: 'off'` in the build step of `pages.yml` and
-  push. Each browser deletes its copy at its next visit; trips and notes stay. **Do not just remove `sw.js`**: browsers would then keep the old copy.
+  push. Each browser deletes its copy at its next visit to a trip; trips and notes stay. **Do not just remove `sw.js`**: browsers would then keep the old copy.
+- Cloudflare keeps `.js` files for four hours, `sw.js` too. So each build asks for `sw.js?v=<build time>` (`site/src/offline/offline.ts`). Without that,
+  saved copies would stay a version behind for hours after a release.
 - After a change to `site/scripts/service-worker.js`, try it in a browser with `npm run build` and `npm run preview`. The development server has no
   saved copy.
 - To undo a bad deployment, revert the commit on `main`; the workflow publishes the previous state again.

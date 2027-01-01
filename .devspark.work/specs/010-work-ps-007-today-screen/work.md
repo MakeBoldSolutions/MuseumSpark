@@ -121,6 +121,9 @@ Checks in Chrome, with three real builds and a server that answers like GitHub P
 trips; a typed address without a signal; changing a trip without a signal; a slow site (4.1 seconds); a release whose script is slow; saving that stops
 halfway; the new version after a release, saved about 3 seconds after the visit; the switch-off. The live script and styles are the same bytes as in the build.
 
+After the release, on 2027-01-01: the live site opens a trip without a signal in Chrome. Cloudflare kept `sw.js` for four hours, which our test server
+did not do, so saved copies would update late. Fixed on `011-work-saved-copy-update`: each build asks for its own `sw.js`.
+
 ## Next useful action
 
 Commit, merge and release. Then the check on a real phone under Verification, and opening a calendar file in the owner's calendar.
