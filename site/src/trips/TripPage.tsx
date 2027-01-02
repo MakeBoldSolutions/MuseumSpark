@@ -12,6 +12,7 @@ import StepWhere from './StepWhere'
 import TripStops from './TripStops'
 import { addStop, addTrip, changeTrip, move, museumCount, removeStop, removeTrip, route, setDay, setMinutes, setOrder, staysOf, summary, writeLink, type Trip } from './trips'
 import Today from './Today'
+import { PastStops } from './VisitParts'
 import { calendarOf } from './calendar'
 import { dayOn, useToday } from './running'
 import { useMuseumFacts, type MuseumFacts } from './useMuseumFacts'
@@ -130,6 +131,7 @@ function Plan({ trip }: { trip: Trip }) {
         {notesProblem === 'unreadable' && view !== 'where' && <p className="text-warning print:hidden">Your museum notes cannot be read, so they are not shown. We have not changed them. <Link to="/trips" className="text-brand hover:underline">See what you can do</Link></p>}
 
         {onRoad && <Today trip={trip} day={day} today={today} facts={facts} cards={saved.cards} places={towns.places} notes={{ list: mine, ticks, only: '', className: noPrint }} />}
+        {!onRoad && view === 'days' && <PastStops trip={trip} today={today} />}
         {view === 'where' && <StepWhere trip={trip} towns={towns} />}
         {view === 'museums' && <StepMuseums trip={trip} facts={facts} places={towns.places} />}
         {view === 'days' && (

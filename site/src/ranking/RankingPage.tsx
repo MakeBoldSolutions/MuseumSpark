@@ -11,6 +11,8 @@ import { findArtists, formatDistance, type Artist, type ArtistHoldings } from '.
 import type { MuseumListItem } from '../lib/types'
 import FavoriteButton from '../members/FavoriteButton'
 import AddToTrip from '../trips/AddToTrip'
+import { useHideVisited } from '../trips/hideVisited'
+import { HideVisited, VisitButton, VisitedText } from '../trips/VisitParts'
 import { useMembers } from '../members/context'
 import Combobox from '../search/Combobox'
 import { usePlace } from '../search/usePlace'
@@ -66,7 +68,10 @@ export default function RankingPage() {
   const holdings = chosen.flatMap(({ id }) => loaded[id] ?? [])
 
   const { from } = place
-  const results = museums && file ? rank(museums, file, rules, { from, holdings }) : null
+  const hiding = useHideVisited()
+  const all = museums && file ? rank(museums, file, rules, { from, holdings }) : null
+  // Afterwards, so that the others keep their place
+  const results = all && hiding.hide ? all.filter(({ museum }) => !hiding.visited.has(museum.museum_id)) : all
 
   const custom = hasWeights(rules.weights)
   const style = STYLES.find(({ weights, program }) => sameWeights(weights, rules.weights) && (program ?? '') === rules.program)
@@ -74,7 +79,7 @@ export default function RankingPage() {
   const key = `${address}|${from?.lat},${from?.lon}`
   const count = shown.key === key ? shown.count : PER_PAGE
   const broken = failed || place.failed
-  const unscored = custom && !results?.some(({ score }) => score != null)
+  const unscored = custom && !all?.some(({ score }) => score != null)
 
   const choosePainter = (artist: Artist | null) => {
     if (!artist || rules.artists.includes(artist.id)) return
@@ -190,7 +195,8 @@ export default function RankingPage() {
               {message || `${number(results.length)} ${results.length === 1 ? 'museum' : 'museums'}${place.name ? `, distances from ${place.name}` : ''}. ${custom
                 ? 'Arrows compare with our pick.' : 'Only museums that we have scored. The sliders also rank others.'}`}
             </p>
-            {results.length === 0 && <p>No museum fits. Try a larger distance or another membership.</p>}
+            <HideVisited hiding={hiding} hidden={(all?.length ?? 0) - results.length} />
+            {all?.length === 0 && <p>No museum fits. Try a larger distance or another membership.</p>}
             <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm empty:hidden">
               {results.slice(0, count).map((result) => <Row key={result.museum.museum_id} result={result} favorite={open} />)}
             </ol>
@@ -233,7 +239,7 @@ function Row({ result: { museum, place, score, moved, miles, reasons, missing },
           {score != null && <Move moved={moved} />}
           <span className="ml-auto text-sm font-medium text-ink">{score != null ? <>{score}<span className="text-muted"> of 100</span></> : null}</span>
         </div>
-        <p className="text-sm text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`}</p>
+        <p className="text-sm text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`} <VisitedText id={museum.museum_id} /></p>
         {reasons.length > 0 && <p className="mt-1 text-sm text-ink">{reasons.map(({ text }) => text).join(' · ')}</p>}
         {missing.length > 0 && <p className="text-xs text-muted">Not known: {missing.join(', ')}</p>}
         <ProgramBadges programs={museum.programs} />
@@ -241,6 +247,7 @@ function Row({ result: { museum, place, score, moved, miles, reasons, missing },
       <div className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center">
         <AddToTrip museum={museum} compact />
         {favorite && <FavoriteButton museum={museum} compact />}
+        <VisitButton museum={museum} compact />
       </div>
     </li>
   )

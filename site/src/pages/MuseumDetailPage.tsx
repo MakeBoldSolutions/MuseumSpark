@@ -5,6 +5,7 @@ import MuseumArtists from '../components/MuseumArtists'
 import MuseumPrograms from '../components/MuseumPrograms'
 import FavoriteButton from '../members/FavoriteButton'
 import AddToTrip from '../trips/AddToTrip'
+import { MuseumVisit, VisitButton } from '../trips/VisitParts'
 import { usePlan } from '../trips/context'
 import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
@@ -257,7 +258,9 @@ export default function MuseumDetailPage() {
             <div className="flex flex-wrap gap-2">
               <AddToTrip museum={museum} />
               <FavoriteButton museum={museum} />
+              <VisitButton museum={museum} />
             </div>
+            <MuseumVisit museum={museum} />
             {museum.alternate_names && museum.alternate_names.length > 0 && (
               <p className="text-sm text-muted">Also known as: {museum.alternate_names.join(', ')}</p>
             )}

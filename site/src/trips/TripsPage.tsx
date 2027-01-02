@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom'
 import { useSavedSite } from '../offline/offline'
 import Backup from './Backup'
 import { useMembers } from '../members/context'
-import { usePlan, useTrips } from './context'
-import { route, summary } from './trips'
+import { usePlan, useTrips, useVisits } from './context'
+import { museumCount, route, summary } from './trips'
 import { RunningTrips } from './Today'
 import YourNotes from './YourNotes'
 
@@ -12,6 +12,7 @@ export default function TripsPage() {
   const { saved, problem, startOver } = useTrips()
   const { place } = usePlan()
   const { status } = useMembers()
+  const { saved: { visits } } = useVisits()
   const savedSite = useSavedSite(saved.trips.length > 0)
 
   return (
@@ -52,11 +53,15 @@ export default function TripsPage() {
       {savedSite && <p className="text-sm text-muted">Your trips also open without a signal.</p>}
 
       <YourNotes />
+      <section aria-labelledby="visited-title" className="space-y-3">
+        <h2 id="visited-title" className="text-2xl font-semibold text-ink">Visited museums</h2>
+        <p className="max-w-3xl text-muted">{visits.length ? `You have been to ${museumCount(visits.length)}.` : 'Mark where you have been, and lists of museums can leave those out.'} <Link to="/visited" className="text-brand hover:underline">See your visits</Link></p>
+      </section>
       {problem !== 'blocked' && (
         <section aria-labelledby="backup-title" className="space-y-3">
           <h2 id="backup-title" className="text-2xl font-semibold text-ink">Backup</h2>
-          <p className="max-w-3xl text-muted">{place === 'browser' ? 'Trips and notes are kept in this browser only. If you clear its data, they are gone, so download a backup now and then.'
-            : 'Your trips and notes are in your account. A backup on your own device is an extra copy.'}</p>
+          <p className="max-w-3xl text-muted">{place === 'browser' ? 'Trips, notes and visits are kept in this browser only. If you clear its data, they are gone, so download a backup now and then.'
+            : 'Your trips, notes and visits are in your account. A backup on your own device is an extra copy.'}</p>
           <Backup />
         </section>
       )}

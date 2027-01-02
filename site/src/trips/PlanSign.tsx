@@ -5,6 +5,7 @@ import type { Choice } from './account'
 import { usePlan } from './context'
 import { noteCount } from './notes'
 import { tripCount } from './trips'
+import { visitCount } from './visits'
 
 const main = 'rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-deep disabled:opacity-50'
 const other = 'rounded-md border border-line bg-panel px-4 py-2 font-medium text-ink hover:bg-soft disabled:opacity-50'
@@ -17,11 +18,12 @@ function Box({ label, warn, children }: { label: string; warn?: boolean; childre
   )
 }
 
-/** What a member must know or decide about the trips and notes in the account. */
+/** What a member must know or decide about the trips, notes and visits in the account. */
 export default function PlanSign() {
   const { status, plan, reload } = useMembers()
   const { place, account, state: { choices, unknown }, leftover, take, leave } = usePlan()
-  const onTrips = useLocation().pathname.startsWith('/trips')
+  const { pathname } = useLocation()
+  const onTrips = pathname.startsWith('/trips') || pathname === '/visited'
   const [moving, setMoving] = useState(false)
   const unreachable = status === 'unavailable' || plan === 'unreachable'
   const move = async () => {
@@ -29,7 +31,7 @@ export default function PlanSign() {
     await take()
     setMoving(false)
   }
-  const these = leftover && [leftover.trips > 0 && tripCount(leftover.trips), leftover.notes > 0 && noteCount(leftover.notes), leftover.cards > 0 && 'the membership cards you chose'].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1')
+  const these = leftover && [leftover.trips > 0 && tripCount(leftover.trips), leftover.notes > 0 && noteCount(leftover.notes), leftover.visits > 0 && visitCount(leftover.visits), leftover.cards > 0 && 'the membership cards you chose'].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1')
 
   return (
     <>
@@ -37,7 +39,7 @@ export default function PlanSign() {
       <div role="status">
         {onTrips && unreachable && (
           <Box label="Account" warn>
-            <p className="mr-auto">{place === 'copy' ? 'Your account cannot be reached right now. These are your trips and notes from the last time. You can read them, but not change them.'
+            <p className="mr-auto">{place === 'copy' ? 'Your account cannot be reached right now. These are your trips, notes and visits from the last time. You can read them, but not change them.'
               : 'Your account cannot be reached right now. You see what is in this browser.'}</p>
             <button type="button" onClick={() => void reload()} className={other}>Try again</button>
           </Box>
@@ -50,7 +52,7 @@ export default function PlanSign() {
         </div>
       )}
       {leftover && (leftover.ask || onTrips) && (
-        <Box label="Trips and notes in this browser">
+        <Box label="Trips, notes and visits in this browser">
           <p className="mr-auto max-w-3xl">
             This browser also has {these}, apart from your account.{' '}
             {leftover.ask && 'Move them to your account? Then you see them on every device. Without a signal you can read them there, but not change them. If someone else uses this browser, they may not be yours.'}

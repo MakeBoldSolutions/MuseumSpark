@@ -29,6 +29,7 @@ import TripNotice from './trips/TripNotice'
 import TripsPage from './trips/TripsPage'
 import NewTripPage from './trips/NewTripPage'
 import TripPage from './trips/TripPage'
+import VisitedPage from './trips/VisitedPage'
 import SharedTripPage from './trips/SharedTripPage'
 
 /** What happened to something the visitor did, wherever they are on the site. */
@@ -76,6 +77,7 @@ function Site() {
           <Route path="/trips/shared" element={<SharedTripPage />} />
           <Route path="/trips/new" element={<NewTripPage />} />
           <Route path="/trips/:tripId" element={<TripPage />} />
+          <Route path="/visited" element={<VisitedPage />} />
           <Route path="/memberships" element={<MembershipsPage />} />
           <Route path="/memberships/directory" element={<DirectoryPage />} />
           <Route path="/memberships/how-the-list-is-made" element={<ListMethodPage />} />

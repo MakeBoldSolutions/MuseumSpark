@@ -7,6 +7,8 @@ import ProgramBadges from '../components/ProgramBadges'
 import { useMembers } from '../members/context'
 import FavoriteButton from '../members/FavoriteButton'
 import AddToTrip from '../trips/AddToTrip'
+import { useHideVisited } from '../trips/hideVisited'
+import { HideVisited, VisitButton, VisitedText } from '../trips/VisitParts'
 
 type SortKey = 'state_province' | 'city' | 'museum_name' | 'museum_type' | 'time_needed' | 'reputation' | 'collection_based_strength' | 'overall_quality_score' | 'priority_score' | 'nearby_museum_count' | 'eca_score'
 
@@ -91,7 +93,9 @@ export default function BrowsePage() {
     }
   }, [museums])
 
-  const filtered = useMemo(() => {
+  const hiding = useHideVisited()
+  const { hide, visited } = hiding
+  const matching = useMemo(() => {
     const qn = q.trim().toLowerCase()
 
     const out: MuseumListItem[] = []
@@ -115,6 +119,8 @@ export default function BrowsePage() {
     }
     return out
   }, [museums, q, stateFilter, domainFilter, programFilter, showScoredOnly])
+
+  const filtered = useMemo(() => (hide ? matching.filter(({ museum_id }) => !visited.has(museum_id)) : matching), [matching, hide, visited])
 
   const sorted = useMemo(() => {
     const arr = [...filtered]
@@ -163,7 +169,7 @@ export default function BrowsePage() {
   // Reset to page 1 when filters change - this is intentional UX behavior
   useEffect(() => {
     setPage(1) // eslint-disable-line react-hooks/set-state-in-effect
-  }, [q, stateFilter, domainFilter, programFilter, showScoredOnly])
+  }, [q, stateFilter, domainFilter, programFilter, showScoredOnly, hide])
 
   const handleDownloadCSV = () => {
     // Define the columns we want to export
@@ -343,7 +349,7 @@ export default function BrowsePage() {
       </div>
 
       {/* Results Summary */}
-      <div className="flex items-center justify-between text-sm text-muted">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-muted">
         <div className="flex items-center gap-4">
           <span>
             Showing {((page - 1) * pageSize) + 1}–{Math.min(page * pageSize, sorted.length)} of {sorted.length.toLocaleString()} museums
@@ -379,8 +385,10 @@ export default function BrowsePage() {
         )}
       </div>
 
+      <HideVisited hiding={hiding} hidden={matching.length - filtered.length} />
+
       {/* Table */}
-      <div className="overflow-x-auto rounded-lg border border-line bg-panel shadow-sm">
+      <div className="relative overflow-x-auto rounded-lg border border-line bg-panel shadow-sm">
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr className="border-b border-line bg-page">
@@ -404,6 +412,7 @@ export default function BrowsePage() {
                   <div className="flex items-center gap-1">
                     <AddToTrip museum={museum} compact />
                     {open && <FavoriteButton museum={museum} compact />}
+                    <VisitButton museum={museum} compact />
                   </div>
                 </td>
                 <td className="px-4 py-3 text-ink">{museum.state_province}</td>
@@ -416,6 +425,7 @@ export default function BrowsePage() {
                     {museum.museum_name}
                     {museum.must_see_candidate && <span className="ml-1 text-brand" title="Must-See Candidate">★</span>}
                   </Link>
+                  <span className="block"><VisitedText id={museum.museum_id} /></span>
                   <ProgramBadges programs={museum.programs} />
                 </td>
                 <td className="px-4 py-3 text-muted">{museum.museum_type || '—'}</td>

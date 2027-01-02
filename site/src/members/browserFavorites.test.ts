@@ -29,7 +29,7 @@ test('adding keeps the newest first and repeats nothing, and asks again at the n
 test('a backup holds favorites, an older one without them still works, and a damaged part refuses all of it', () => {
   const text = writeBackup(NO_NOTES, some)
   expect(readBackup(text)?.favorites).toEqual({ ...some, stay: false })
-  expect(readBackup(JSON.stringify(NO_NOTES))).toEqual({ notes: NO_NOTES, favorites: NO_FAVORITES, trips: [] })
+  expect(readBackup(JSON.stringify(NO_NOTES))).toEqual({ notes: NO_NOTES, favorites: NO_FAVORITES, trips: [], visits: { version: 1, visits: [] } })
   expect(readBackup(text.replace('"museums"', '"other"'))).toBeNull()
   expect(readBackup(text.slice(0, -5))).toBeNull()
 })

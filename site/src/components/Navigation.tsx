@@ -6,7 +6,7 @@ type Section = { label: string; pages: [to: string, label: string][]; also?: str
 /** The site in four parts. The first page of a section is where its link goes. */
 const SECTIONS: Section[] = [
   { label: 'Explore', pages: [['/search', 'Find art'], ['/rank', 'My ranking'], ['/browse', 'All museums'], ['/art-institute', 'Art Institute']], also: ['/museums/', '/art-institute/'] },
-  { label: 'Trips', pages: [['/trips', 'My trips']], also: ['/trips/'] },
+  { label: 'Trips', pages: [['/trips', 'My trips'], ['/visited', 'Visited museums']], also: ['/trips/'] },
   {
     label: 'Memberships',
     pages: [['/memberships', 'How it works'], ['/memberships/directory', 'Directory'], ['/memberships/how-the-list-is-made', 'About the list']],

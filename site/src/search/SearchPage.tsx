@@ -9,6 +9,8 @@ import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
 import type { MuseumListItem } from '../lib/types'
 import ProgramBadges from '../components/ProgramBadges'
 import FavoriteButton from '../members/FavoriteButton'
+import { useHideVisited } from '../trips/hideVisited'
+import { HideVisited, VisitButton, VisitedText } from '../trips/VisitParts'
 import AddToTrip from '../trips/AddToTrip'
 import { useMembers } from '../members/context'
 import Combobox from './Combobox'
@@ -94,6 +96,9 @@ export default function SearchPage() {
     })
   }, [museums, owned, from, strongOnly, within, unit, state, type, name, program])
 
+  const hiding = useHideVisited()
+  const results = (found?.results ?? []).filter(({ museum }) => !hiding.hide || !hiding.visited.has(museum.museum_id))
+
   // An artist or town that was in the address but is not in the lists. Nothing is shown as if it matched.
   const unknown =
     artistId && artists && !artist ? 'The artist in this address is not in our list. Choose another one.'
@@ -172,7 +177,7 @@ export default function SearchPage() {
           : (
             <>
               <h2 className="text-xl font-semibold">
-                {found.results.length.toLocaleString('en-US')} {found.results.length === 1 ? 'museum' : 'museums'}
+                {results.length.toLocaleString('en-US')} {results.length === 1 ? 'museum' : 'museums'}
                 {owned && (strongOnly ? ` with a strong ${owned.name} collection` : ` with paintings by ${owned.name}`)}
                 {placeName && `, nearest to ${placeName} first`}
               </h2>
@@ -184,28 +189,30 @@ export default function SearchPage() {
 
       {!broken && !unknown && !loading && found && found.results.length > 0 && (
         <>
-          <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm">
-            {found.results.slice(0, count).map((result) => (
+          <HideVisited hiding={hiding} hidden={found.results.length - results.length} />
+          <ol className="divide-y divide-line rounded-lg border border-line bg-panel shadow-sm empty:hidden">
+            {results.slice(0, count).map((result) => (
               <li key={result.museum.museum_id} className="flex items-start gap-3 p-4">
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4">
                     {museumLink(result.museum)}
                     {from && <span className="text-sm font-medium text-ink">{distance(result)}</span>}
                   </div>
-                  <p className="text-sm text-muted">{result.museum.city}, {result.museum.state_province}</p>
+                  <p className="text-sm text-muted">{result.museum.city}, {result.museum.state_province} <VisitedText id={result.museum.museum_id} /></p>
                   <ProgramBadges programs={result.museum.programs} />
                   {owned && <Owned result={result} holdings={owned} />}
                 </div>
                 <div className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center">
                   <AddToTrip museum={result.museum} compact />
                   {open && <FavoriteButton museum={result.museum} compact />}
+                  <VisitButton museum={result.museum} compact />
                 </div>
               </li>
             ))}
           </ol>
-          {found.results.length > count && (
+          {results.length > count && (
             <button type="button" onClick={() => setShown({ key, count: count + PER_PAGE })} className="rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft">
-              Show more ({(found.results.length - count).toLocaleString('en-US')} left)
+              Show more ({(results.length - count).toLocaleString('en-US')} left)
             </button>
           )}
         </>

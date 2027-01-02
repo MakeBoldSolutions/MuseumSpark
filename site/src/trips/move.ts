@@ -3,18 +3,22 @@ import { noteBody, tripBody, type Account } from './account'
 import type { Stored } from './context'
 import { doneIn, noteCount, type Note, type Notes } from './notes'
 import { tripCount, type Saved, type Trip } from './trips'
+import { visitCount, type Visits } from './visits'
 
-type Browser = { trips: Stored<Saved>; notes: Stored<Notes> }
+type Browser = { trips: Stored<Saved>; notes: Stored<Notes>; /** Null when the account does not keep them. */ visits: Stored<Visits> | null }
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
+
+/** Names a visit in the list of what stays in the browser. */
+export const visitKey = (museumId: string) => `visit/${museumId}`
 
 /**
  * Moves what is in the browser to the account. Each part leaves the browser only after the account has it, and only as it was sent. What is in the
  * account already with the same ID stays there as it is. Gives the message for the visitor, and the IDs that must stay in the browser.
  */
-export async function moveToAccount({ trips, notes }: Browser, account: Account): Promise<{ text: string; stay: string[]; signedOut: boolean }> {
+export async function moveToAccount({ trips, notes, visits }: Browser, account: Account): Promise<{ text: string; stay: string[]; signedOut: boolean }> {
   const { saved } = trips
   const stay: string[] = []
-  const moved = { trips: 0, notes: 0 }
+  const moved = { trips: 0, notes: 0, visits: 0 }
   let problem = ''
   let signedOut = false
   const settle = (kept: Note[]) => {
@@ -47,6 +51,17 @@ export async function moveToAccount({ trips, notes }: Browser, account: Account)
         problem = error.message
       }
     }
+    // The first one saved goes first, because the account shows the newest first.
+    const mine = [...(visits?.saved.visits ?? [])].reverse()
+    for (let at = 0; at < mine.length; at += 100) {
+      const batch = mine.slice(at, at + 100)
+      const answer = await memberApi.addVisits(batch)
+      // A visit without a date says nothing more than the one in the account.
+      const kept = batch.filter(({ museum_id, date }) => answer.some((now) => now.museum_id === museum_id && (!date || now.visited_on === date)))
+      visits?.update((now) => ({ ...now, visits: now.visits.filter((other) => !kept.some((visit) => same(visit, other))) }))
+      moved.visits += kept.length
+      stay.push(...batch.filter((visit) => !kept.includes(visit)).map(({ museum_id }) => visitKey(museum_id)))
+    }
     if (saved.cards.length) {
       const { cards } = await memberApi.plan()
       await memberApi.saveCards([...new Set([...cards, ...saved.cards])])
@@ -57,7 +72,7 @@ export async function moveToAccount({ trips, notes }: Browser, account: Account)
     problem = signedOut ? 'You were signed out.' : error instanceof Error ? error.message : 'Something went wrong.'
   }
   if (!signedOut) await account.refresh()
-  const count = [moved.trips && tripCount(moved.trips), moved.notes && noteCount(moved.notes)].filter(Boolean).join(' and ')
+  const count = [moved.trips && tripCount(moved.trips), moved.notes && noteCount(moved.notes), moved.visits && visitCount(moved.visits)].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1')
   return {
     stay, signedOut,
     text: [
