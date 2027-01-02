@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
 import { useMembers } from '../members/context'
 import { Account } from './account'
-import { NoteContext, PlanContext, TripContext, type Leftover, type PlanState, type Stored, type TripNotice, type TripState } from './context'
-import { moveToAccount } from './move'
+import { NoteContext, PlanContext, TripContext, VisitContext, type Leftover, type PlanState, type Stored, type TripNotice, type TripState, type VisitState } from './context'
+import { moveToAccount, visitKey } from './move'
 import { NO_NOTES, readNotes, type Notes } from './notes'
 import { NOTHING, readSaved, type Saved } from './trips'
 import { useStored } from './useStored'
+import { NO_VISITS, readStoredVisits } from './visits'
 
 const TRIPS = {
   key: 'museumspark.trips', read: readSaved, nothing: NOTHING,
@@ -19,6 +20,13 @@ const NOTES = {
   refusals: {
     blocked: 'Your browser does not let this site keep notes, so nothing was saved.',
     unreadable: 'Your saved notes cannot be read, so nothing was changed. Open Trips to see what you can do.',
+  },
+}
+const VISITS = {
+  key: 'museumspark.visits', read: readStoredVisits, nothing: NO_VISITS,
+  refusals: {
+    blocked: 'Your browser does not let this site keep visits, so nothing was saved.',
+    unreadable: 'Your saved visits cannot be read, so nothing was changed. Open “Visited museums” to see what you can do.',
   },
 }
 /** What a member chose to leave in this browser, by ID, so that they are not asked again. */
@@ -39,12 +47,13 @@ const STAY = {
 const OLD = 15_000
 const nothing = () => undefined
 
-/** Gives every page the trips and the notes on museums: those of the account for a member who is signed in, and otherwise those in this browser. */
+/** Gives every page the trips, the notes on museums and the visits: those of the account for a member who is signed in, and otherwise those in this browser. */
 export default function TripProvider({ children }: { children: ReactNode }) {
   const { status, member, plan, left, forget, reload } = useMembers()
   const [notice, setNotice] = useState<TripNotice | null>(null)
   const browserTrips = useStored(TRIPS, setNotice)
   const browserNotes = useStored(NOTES, setNotice)
+  const browserVisits = useStored(VISITS, setNotice)
   const { saved: leftHere, update: updateLeft } = useStored(STAY, setNotice)
   const [account] = useState(() => new Account())
   const state = useSyncExternalStore(account.subscribe, account.getState)
@@ -87,34 +96,42 @@ export default function TripProvider({ children }: { children: ReactNode }) {
     if (place !== 'account') return null
     const { saved: { trips, cards } } = browserTrips
     const { saved: { notes } } = browserNotes
+    const visits = state.keepsVisits ? browserVisits.saved.visits : []
     const missing = cards.filter((card) => !state.saved.cards.includes(card))
-    const ids = [...trips, ...notes].map(({ id }) => id)
+    const ids = [...[...trips, ...notes].map(({ id }) => id), ...visits.map(({ museum_id }) => visitKey(museum_id))]
     if (!ids.length && !missing.length) return null
-    return { trips: trips.length, notes: notes.length, cards: missing.length, ask: [...ids, ...missing].some((id) => !leftHere.includes(id)) }
-  }, [place, browserTrips, browserNotes, state.saved.cards, leftHere])
+    return { trips: trips.length, notes: notes.length, visits: visits.length, cards: missing.length, ask: [...ids, ...missing].some((id) => !leftHere.includes(id)) }
+  }, [place, browserTrips, browserNotes, browserVisits, state.saved.cards, state.keepsVisits, leftHere])
 
   const leave = useCallback(() => {
-    updateLeft(() => [...[...browserTrips.saved.trips, ...browserNotes.saved.notes].map(({ id }) => id), ...browserTrips.saved.cards])
-  }, [updateLeft, browserTrips, browserNotes])
+    updateLeft(() => [...[...browserTrips.saved.trips, ...browserNotes.saved.notes].map(({ id }) => id), ...browserVisits.saved.visits.map(({ museum_id }) => visitKey(museum_id)), ...browserTrips.saved.cards])
+  }, [updateLeft, browserTrips, browserNotes, browserVisits])
+  const { keepsVisits } = state
   const take = useCallback(async () => {
-    const { text, stay, signedOut } = await moveToAccount({ trips: browserTrips, notes: browserNotes }, account)
+    const { text, stay, signedOut } = await moveToAccount({ trips: browserTrips, notes: browserNotes, visits: keepsVisits ? browserVisits : null }, account)
     if (stay.length) updateLeft((now) => [...new Set([...now, ...stay])])
     if (signedOut) forget()
     setNotice({ text })
-  }, [browserTrips, browserNotes, account, updateLeft, forget])
+  }, [browserTrips, browserNotes, browserVisits, keepsVisits, account, updateLeft, forget])
 
-  const { saved, notes: savedNotes } = state
+  const { saved, notes: savedNotes, visits: savedVisits } = state
   const trips = useMemo<TripState>(() => {
     const stored: Stored<Saved> = place === 'browser' ? browserTrips : { saved, problem: '', update: account.updateTrips, startOver: nothing }
     return { ...stored, notice, setNotice }
   }, [place, browserTrips, saved, account, notice])
   const notes = useMemo<Stored<Notes>>(() => (place === 'browser' ? browserNotes : { saved: savedNotes, problem: '', update: account.updateNotes, startOver: nothing }),
     [place, browserNotes, savedNotes, account])
+  const visits = useMemo<VisitState>(() => (place === 'browser' ? { ...browserVisits, available: true } : {
+    saved: savedVisits, problem: '', startOver: nothing, available: keepsVisits,
+    update: keepsVisits ? account.updateVisits : () => { setNotice({ text: 'Your account does not keep visits yet, so they were not saved.' }); return false },
+  }), [place, browserVisits, savedVisits, keepsVisits, account])
   const planState = useMemo<PlanState>(() => ({ place, account, state, leftover, take, leave }), [place, account, state, leftover, take, leave])
   return (
     <PlanContext.Provider value={planState}>
       <TripContext.Provider value={trips}>
-        <NoteContext.Provider value={notes}>{children}</NoteContext.Provider>
+        <NoteContext.Provider value={notes}>
+          <VisitContext.Provider value={visits}>{children}</VisitContext.Provider>
+        </NoteContext.Provider>
       </TripContext.Provider>
     </PlanContext.Provider>
   )

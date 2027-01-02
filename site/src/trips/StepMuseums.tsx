@@ -9,6 +9,8 @@ import { noteCount, type Note } from './notes'
 import { addStop, museumCount, NEAR_MILES, openDay, removeStop, staysOf, type Stop, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 import { useRanking } from './useRanking'
+import { useHideVisited } from './hideVisited'
+import { HideVisited, VisitedText } from './VisitParts'
 
 const PAGE = 15
 /** Museums within this distance count as close to a museum. In a straight line. */
@@ -49,11 +51,14 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
   const mine = useMemo(() => new Set([...favorites, ...notes].map(({ museum_id }) => museum_id)), [favorites, notes])
   const museums = useMemo(() => [...(facts?.values() ?? [])].map(({ museum }) => museum).filter(({ status }) => status !== 'closed'), [facts])
 
-  const { rows, near } = useMemo((): { rows: Row[]; near: boolean } => {
+  const hiding = useHideVisited()
+  const { rows: all, near } = useMemo((): { rows: Row[]; near: boolean } => {
     const others = museums.filter(({ museum_id }) => museum_id !== besideId)
     if (typed) return { rows: findByName(museums, typed, point), near: true }
     return point ? museumsNear(others, point, limit, { order, ranking, mine }) : { rows: [], near: true }
   }, [museums, besideId, typed, point, limit, order, ranking, mine])
+
+  const rows = hiding.hide ? all.filter(({ museum }) => !hiding.visited.has(museum.museum_id)) : all
 
   const has = (name: Group) => rows.some(({ group }) => group === name)
   const named = near && !typed && order !== 'nearest'
@@ -127,8 +132,11 @@ export default function StepMuseums({ trip, facts, places }: { trip: Trip; facts
               </p>
             </div>
           )}
-          <p role="status" className="text-sm text-muted">{status()}</p>
-          {named && !rows.some(({ reasons }) => reasons.length) && <p className="text-sm text-ink">We know of no museum here that stands out{order === 'own' ? ' in your ranking' : ' for its art'}. That can also mean that we know too little.</p>}
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <p role="status" className="text-sm text-muted">{status()}</p>
+            <HideVisited hiding={hiding} hidden={all.length - rows.length} />
+          </div>
+          {named && rows.length > 0 && !rows.some(({ reasons }) => reasons.length) && <p className="text-sm text-ink">We know of no museum here that stands out{order === 'own' ? ' in your ranking' : ' for its art'}. That can also mean that we know too little.</p>}
           {lists.map(({ title, rows }) => (
             <section key={title} aria-label={title || 'Museums'} className="space-y-2">
               {title && <h3 className="text-lg font-semibold text-ink">{title}</h3>}
@@ -154,7 +162,7 @@ function MuseumRow({ row: { museum, miles, reasons }, favorite, notes, stop, onT
     <li className="flex items-start gap-3 p-4">
       <div className="mr-auto min-w-0 space-y-1 text-sm">
         <p className="text-base"><Link to={`/museums/${museum.museum_id}`} className="font-medium text-brand hover:underline">{museum.museum_name}</Link></p>
-        <p className="text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`}{favorite && ' · ♥ Saved'}{notes.length > 0 && ` · ✎ ${noteCount(notes.length)}`}</p>
+        <p className="text-muted">{museum.city}, {museum.state_province}{miles != null && ` · ${formatDistance(miles, 'mi')}`}{favorite && ' · ♥ Saved'}{notes.length > 0 && ` · ✎ ${noteCount(notes.length)}`} <VisitedText id={museum.museum_id} /></p>
         {reasons.length > 0 && <p className="text-ink">{reasons.map(({ text }) => text).join(' · ')}{museum.priority_score == null && <span className="text-muted"> · No priority score yet</span>}</p>}
         {notes.filter(({ kind }) => kind === 'memory').map(({ id, text }) => <p key={id} className="whitespace-pre-wrap wrap-anywhere border-l-2 border-brand/40 pl-3 text-ink"><span className="font-medium text-muted">Memory:</span> {text}</p>)}
         <ProgramBadges programs={museum.programs ?? []} />

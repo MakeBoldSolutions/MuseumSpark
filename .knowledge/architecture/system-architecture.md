@@ -70,7 +70,7 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - `TripProvider` gives every page the trips and notes: those of the account for a member who is signed in, otherwise those in the browser. Pages use
   `useTrips` and `useNotes` and do not know which. The two are only mixed when the member agrees (`move.ts`), and each part leaves the browser only after the
   account has it.
-- `account.ts` holds the account's trips and notes. **A change is a function.** It shows at once, is sent, and is made again when the server answers 409 with a
+- `account.ts` holds the account's trips, notes and visits. **A change is a function.** It shows at once, is sent, and is made again when the server answers 409 with a
   newer version. When both changed the same text, the member chooses. What could not be saved stays on the page.
   - A copy for reading without a signal has its own place in the browser, and nothing can be changed in it. Signing out deletes it, with drafts and what was
     done today. Something new that holds data of an account must be deleted there too (`Account.close`).
@@ -85,7 +85,8 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - A trip is planned in four steps on `/trips/:id` (`?step=where`, `museums`, `days`, `take`). `/trips/new` asks for the first city and saves nothing before
   it is chosen. A museum's "Add to trip" starts a trip or names the trip it goes to; the site never picks one of several by itself.
 - While a trip runs, it opens on that day (`?step=today`, `Today.tsx`), by the date of the device. The first page and `/trips` link to it. The stops
-  marked as done are kept for one date only (`running.ts`). **They are not a record of visited museums.**
+  marked as done are kept for one date only (`running.ts`). "Done" also marks the visit,
+  which stays, and taking it back removes only the visit that it marked.
 - Once someone opens a trip, the browser keeps a copy of the site, and trips open without a signal. `site/scripts/offline.mjs` makes `sw.js` from
   `service-worker.js` after each build, with five files: the script, the styles, and the lists of museums, programs and towns.
   - **A page never gets files from two versions.** The lists are asked for with a part of their SHA-256 in the address (`?v=`), and the worker refuses other
@@ -111,12 +112,17 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
   their own place in the browser's storage, with the to-dos that are done for each trip. Trips do not hold them, so a link cannot
   either. **Only the visitor deletes a note**: removing a trip, a stop or a museum never does. `/trips` lists all notes, also those on museums that
   are gone. A note that is not saved yet is a draft in the tab's session storage (`drafts.ts`).
+- Visits belong to a museum, one for each, with a date or none (`visits.ts`). They are in the browser or the account like notes, and deleting a trip leaves
+  them. **The site never adds a visit by itself**: "Done" says that it does, and a day that is over only asks (`VisitParts.tsx`).
+  - "Hide visited" is one choice for all lists, kept in the browser (`hideVisited.ts`). It never takes a stop out of a trip.
+  - Visits have no versions on the server: the last date counts. A move or a backup adds what is missing and changes no date.
+  - With a server that has no visits, the account says so and everything else works.
 - Favorites of someone who is not signed in stay in the browser (`site/src/members/browserFavorites.ts`). `MemberProvider` gives pages
   one list: the account's when signed in, otherwise the browser's. **The two are only mixed when the member agrees**, because several
   people can use one browser. After sign-in the member is asked once.
-- The backup file (`site/src/trips/Backup.tsx`) has the trips and the notes with what is done, of the account or of the browser, and the browser's
+- The backup file (`site/src/trips/Backup.tsx`) has the trips, the visits and the notes with what is done, of the account or of the browser, and the browser's
   favorites. Files from before it had all of them still work. Restoring never replaces anything.
-- `useStored.ts` keeps trips, notes and these favorites: use it for anything else that stays in the browser.
+- `useStored.ts` keeps trips, notes, visits and these favorites: use it for anything else that stays in the browser.
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions
   change; the weekly refresh does not. `site/scripts/moods.mjs` leaves out a museum whose text has changed since.
 - `/roadmap` shows the plan and how complete the data is. Its numbers come from `data/index/coverage.json`, made on every build.

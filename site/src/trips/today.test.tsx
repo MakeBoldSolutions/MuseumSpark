@@ -80,7 +80,7 @@ test('what is done moves the next stop, and is forgotten the next day', async ()
   expect(next()).toBe('Next: Big Museum')
   on('2026-12-31')
   fireEvent.click(screen.getByRole('button', { name: 'Done: Big Museum' }))
-  expect(JSON.parse(localStorage.getItem('museumspark.today')!)).toEqual({ date: '2027-01-01', stops: ['pa2/c'] })
+  expect(JSON.parse(localStorage.getItem('museumspark.today')!)).toEqual({ date: '2027-01-01', stops: ['pa2/c'], before: {} })
 })
 
 test('the last day, a day without museums, and the days around the trip', async () => {

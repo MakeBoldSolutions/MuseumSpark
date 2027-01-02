@@ -2,21 +2,23 @@ import { useRef, type ChangeEvent } from 'react'
 import { download } from '../lib/download'
 import { addFavorites, countOf, favoriteCount, type BrowserFavorites } from '../members/browserFavorites'
 import { useMembers } from '../members/context'
-import { useNotes, usePlan, useTrips } from './context'
+import { useNotes, usePlan, useTrips, useVisits } from './context'
 import { noteCount, readBackup, restore, writeBackup, type Notes } from './notes'
 import { addTrip, tripCount, type Trip } from './trips'
+import { addVisits, visitCount, type Visits } from './visits'
 
 const MAX_FILE = 20_000_000
 const button = 'rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft'
 
-const save = (notes: Notes, favorites: BrowserFavorites, trips: Trip[]) =>
-  download(`museumspark-backup-${new Date().toLocaleDateString('sv')}.json`, 'application/json', writeBackup(notes, favorites, trips))
+const save = (notes: Notes, favorites: BrowserFavorites, trips: Trip[], visits: Visits) =>
+  download(`museumspark-backup-${new Date().toLocaleDateString('sv')}.json`, 'application/json', writeBackup(notes, favorites, trips, visits))
 
-/** One file with the trips and notes on the page, of this browser or of the account, and the favorites in this browser. Favorites of an account are not in it. */
+/** One file with the trips, notes and visits on the page, of this browser or of the account, and the favorites in this browser. Favorites of an account are not in it. */
 export default function Backup() {
   const notes = useNotes()
   const { browser } = useMembers()
   const trips = useTrips()
+  const visits = useVisits()
   const { setNotice } = trips
   const { place } = usePlan()
   const file = useRef<HTMLInputElement>(null)
@@ -46,6 +48,9 @@ export default function Backup() {
     })) && (!countOf(backup.favorites) || browser.update((now) => { before = countOf(now); return addFavorites(now, backup.favorites) }, (now) => {
       if (countOf(now) > before) added.push(favoriteCount(countOf(now) - before))
       return null
+    })) && (!backup.visits.visits.length || visits.update((now) => { before = now.visits.length; return addVisits(now, backup.visits.visits) }, (now) => {
+      if (now.visits.length > before) added.push(visitCount(now.visits.length - before))
+      return null
     }))
     if (back.length) added.unshift(tripCount(back.length))
     const rest = kept ? ` ${tripCount(kept)} that you changed since ${kept === 1 ? 'was' : 'were'} left as ${kept === 1 ? 'it is' : 'they are'}.` : ''
@@ -53,14 +58,14 @@ export default function Backup() {
     else if (done) setNotice({ text: `Everything in this file is already here.${rest}` })
   }
 
-  const some = notes.saved.notes.length + countOf(browser.saved) + trips.saved.trips.length > 0
+  const some = notes.saved.notes.length + countOf(browser.saved) + trips.saved.trips.length + visits.saved.visits.length > 0
   // A file without the part that cannot be read would look complete.
-  const whole = !notes.problem && !browser.problem && !trips.problem
+  const whole = !notes.problem && !browser.problem && !trips.problem && !visits.problem
   return (
     <div className="space-y-3">
-      <p className="max-w-3xl text-sm text-muted">A backup is one file with the trips{place === 'browser' ? ', museum notes and favorites in this browser' : ' and museum notes of your account. The favorites of your account are not in it'}. Restoring adds what is missing and replaces nothing.</p>
+      <p className="max-w-3xl text-sm text-muted">A backup is one file with the trips{place === 'browser' ? ', museum notes, visits and favorites in this browser' : ', museum notes and visits of your account. The favorites of your account are not in it'}. Restoring adds what is missing and replaces nothing.</p>
       <div className="flex flex-wrap gap-3">
-        {some && whole && <button type="button" onClick={() => save(notes.saved, browser.saved, trips.saved.trips)} className={button}>Download a backup</button>}
+        {some && whole && <button type="button" onClick={() => save(notes.saved, browser.saved, trips.saved.trips, visits.saved)} className={button}>Download a backup</button>}
         <button type="button" onClick={() => file.current?.click()} className={button}>Restore a backup</button>
         <input ref={file} type="file" accept=".json,application/json" aria-label="Backup file" onChange={(event) => void open(event)} className="hidden" />
       </div>

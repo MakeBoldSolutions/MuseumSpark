@@ -1,6 +1,7 @@
 import type { Kind, Note } from '../trips/notes'
+import type { Visit } from '../trips/visits'
 
-// Accounts, favorites, trips and notes live in ApiSpark. Its contract is .knowledge/system/contracts/museumspark-members.yaml there.
+// Accounts, favorites, trips, notes and visits live in ApiSpark. Its contract is .knowledge/system/contracts/museumspark-members.yaml there.
 const SERVER = import.meta.env.VITE_API_BASE_URL ?? 'https://makeboldspark.com'
 const ROOT = '/api/members/museumspark'
 
@@ -18,7 +19,9 @@ export type PlanTrip = {
   stops: { type: string; museum_id: string; museum_name: string; day: number; minutes: number | null }[]; done: string[]; updated_at: string
 }
 export type PlanNote = { id: string; version: number; museum_id: string; museum_name: string; kind: Kind; text: string }
-export type Plan = { trips: PlanTrip[]; notes: PlanNote[]; cards: string[] }
+export type PlanVisit = { museum_id: string; museum_name: string; visited_on: string | null; saved_at: string }
+/** An older server has no visits. */
+export type Plan = { trips: PlanTrip[]; notes: PlanNote[]; cards: string[]; visits?: PlanVisit[] }
 /** `saved` is false when the version was old. `now` is how it is in the account. */
 export type PlanAnswer<T> = { saved: boolean; now: T }
 
@@ -64,6 +67,8 @@ async function saveVersion<T>(path: string, body: object): Promise<PlanAnswer<T>
   return { saved: response.ok, now: (await response.json()) as T }
 }
 
+const visited = ({ museum_name, date }: Visit) => ({ museum_name, visited_on: date || null })
+const visit = (museumId: string) => `/plan/visits/${encodeURIComponent(museumId)}`
 const favorite = (museumId: string) => `/favorites/${encodeURIComponent(museumId)}`
 
 export const memberApi = {
@@ -84,6 +89,9 @@ export const memberApi = {
   saveNote: (id: string, note: object) => saveVersion<PlanNote>(`/plan/notes/${id}`, note),
   removeNote: (id: string) => send(`/plan/notes/${id}`, 'DELETE'),
   saveCards: (cards: string[]) => send('/plan/cards', 'PUT', { cards }),
+  addVisits: (visits: Visit[]) => read<PlanVisit[]>('/plan/visits', 'POST', { visits: visits.map((visit) => ({ ...visited(visit), museum_id: visit.museum_id, saved_at: visit.saved_at })) }),
+  saveVisit: (saved: Visit) => read<PlanVisit>(visit(saved.museum_id), 'PUT', visited(saved)),
+  removeVisit: (museumId: string) => send(visit(museumId), 'DELETE'),
   artworks: () => read<FavoriteArtwork[]>('/art/favorites'),
   addArtwork: (id: number) => send(`/art/favorites/${id}`, 'PUT'),
   removeArtwork: (id: number) => send(`/art/favorites/${id}`, 'DELETE'),

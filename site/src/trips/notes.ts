@@ -4,6 +4,7 @@
  */
 import { NO_FAVORITES, readFavorites, type BrowserFavorites } from '../members/browserFavorites'
 import { readTrip, Refused, type Trip } from './trips'
+import { NO_VISITS, readVisits, type Visits } from './visits'
 
 export const KINDS = [
   { id: 'see', label: 'See', hint: 'What you want to look at' },
@@ -86,21 +87,22 @@ export function setDone(saved: Notes, tripId: string, id: string, done: boolean)
 
 // --- Backup ---
 
-export type Backup = { notes: Notes; favorites: BrowserFavorites; trips: Trip[] }
+export type Backup = { notes: Notes; favorites: BrowserFavorites; trips: Trip[]; visits: Visits }
 
 /** Everything of the visitor in this browser as a file, with what is done in the trips. */
-export const writeBackup = (notes: Notes, { museums, artworks }: Pick<BrowserFavorites, 'museums' | 'artworks'> = NO_FAVORITES, trips: Trip[] = []): string =>
-  JSON.stringify({ ...notes, favorites: { version: 1, museums, artworks }, trips }, null, 2)
+export const writeBackup = (notes: Notes, { museums, artworks }: Pick<BrowserFavorites, 'museums' | 'artworks'> = NO_FAVORITES, trips: Trip[] = [], visits: Visits = NO_VISITS): string =>
+  JSON.stringify({ ...notes, favorites: { version: 1, museums, artworks }, trips, visits }, null, 2)
 
 /** Null when any part cannot be read. The first backup files had only notes. */
 export function readBackup(text: string): Backup | null {
   const notes = readNotes(text)
   if (!notes) return null
-  const parts = JSON.parse(text) as { favorites?: unknown; trips?: unknown }
+  const parts = JSON.parse(text) as { favorites?: unknown; trips?: unknown; visits?: unknown }
   const favorites = parts.favorites === undefined ? NO_FAVORITES : readFavorites(parts.favorites)
   const trips = parts.trips === undefined ? [] : Array.isArray(parts.trips) ? parts.trips.map(readTrip) : [null]
-  if (!favorites || !trips.every((trip) => trip !== null) || new Set(trips.map(({ id }) => id)).size < trips.length) return null
-  return { notes, favorites, trips }
+  const visits = parts.visits === undefined ? NO_VISITS : readVisits(parts.visits)
+  if (!favorites || !visits || !trips.every((trip) => trip !== null) || new Set(trips.map(({ id }) => id)).size < trips.length) return null
+  return { notes, favorites, trips, visits }
 }
 
 const same = (a: Note, b: Note) => a.museum_id === b.museum_id && a.kind === b.kind && a.text === b.text

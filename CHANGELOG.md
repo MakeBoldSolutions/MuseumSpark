@@ -4,6 +4,7 @@
 
 ### Added
 
+- Visited museums. Mark where you have been, with a date if you want, on a museum's page, in lists and after a day of a trip. "Done" during a trip marks the museum too. Lists say "Visited", and "Hide visited" leaves those museums out. One page shows all visits. They stay in the browser without an account, and in the account of someone who signs in. They are in the backup file and never in the link of a trip.
 - Trips and notes in your account. Someone who signs in sees the same trips, notes and membership cards on every device, and is asked first whether to move the ones in this browser. Changes from two devices are combined; when both changed the same text, you choose. Without a signal they can be read, not changed. Signing out removes them from the browser. Without an account everything works as before.
 - During a trip, the phone opens on today: the stops in order, what comes next, and tomorrow's first stop. You can mark stops as done for the day, and call a museum from the plan.
 - Trips, with their addresses and notes, open without a signal once you have opened one in that browser. The page says when it cannot reach the site and how old the museum details are.

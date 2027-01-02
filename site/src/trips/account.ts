@@ -1,13 +1,14 @@
 /**
- * The trips, notes and membership cards of a signed-in member. A change shows at once and is then sent. Changes are functions, so they can be made
+ * The trips, notes, visits and membership cards of a signed-in member. A change shows at once and is then sent. Changes are functions, so they can be made
  * again on a newer version that another device saved. What was not saved stays on the page until it is saved or the member drops it.
  */
-import { memberApi, MemberError, type Plan, type PlanNote, type PlanTrip } from '../members/api'
+import { memberApi, MemberError, type Plan, type PlanNote, type PlanTrip, type PlanVisit } from '../members/api'
 import type { Stored, TripNotice } from './context'
 import { forgetDrafts } from './drafts'
 import { NO_NOTES, readNotes, type Note, type Notes } from './notes'
 import { forgetToday } from './running'
 import { NOTHING, readSaved, readTrip, Refused, type Saved, type Trip } from './trips'
+import { NO_VISITS, readVisits, visitOf, type Visit, type Visits } from './visits'
 
 /** The only format of trips that this version can save. */
 const FORMAT = 1
@@ -17,7 +18,7 @@ const WAIT = 400
 const TRIES = 5
 
 type Data = {
-  saved: Saved; notes: Notes
+  saved: Saved; notes: Notes; visits: Visits
   /** By key. Without one, it is not in the account yet. */
   versions: Record<string, number>
 }
@@ -34,7 +35,7 @@ export type Choice = {
   mine: string
 } & ({ why: 'changed'; field: Field; label: string; theirs: string } | { why: 'deleted'; item: Item })
 
-export type AccountState = Pick<Data, 'saved' | 'notes'> & {
+export type AccountState = Pick<Data, 'saved' | 'notes' | 'visits'> & {
   /** "copy": what was loaded before, to read while the account cannot be reached. "none": there is nothing of an account to show. */
   mode: 'none' | 'copy' | 'live'
   /** Why the last changes are not saved, or ''. */
@@ -43,9 +44,11 @@ export type AccountState = Pick<Data, 'saved' | 'notes'> & {
   choices: Choice[]
   /** Trips that only a newer version of this site can read. */
   unknown: number
+  /** False for a server that does not keep visits. */
+  keepsVisits: boolean
 }
 
-const NONE: Data = { saved: NOTHING, notes: NO_NOTES, versions: {} }
+const NONE: Data = { saved: NOTHING, notes: NO_NOTES, visits: NO_VISITS, versions: {} }
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 const tripKey = (id: string) => `trip/${id}`
 const noteKey = (id: string) => `note/${id}`
@@ -66,14 +69,16 @@ function readPlanTrip(value: PlanTrip): { trip: Trip; done: string[] } | null {
   return trip && { trip, done }
 }
 const readPlanNote = ({ id, museum_id, museum_name, kind, text }: PlanNote): Note => ({ id, museum_id, museum_name, kind, text })
+const readPlanVisit = ({ museum_id, museum_name, visited_on, saved_at }: PlanVisit): Visit => ({ museum_id, museum_name, date: visited_on ?? '', saved_at })
 
-function dataOf({ trips, notes, cards }: Plan): { data: Data; unknown: number } {
+function dataOf({ trips, notes, cards, visits = [] }: Plan): { data: Data; unknown: number } {
   const read = trips.flatMap((trip) => { const known = readPlanTrip(trip); return known ? [{ ...known, version: trip.version }] : [] })
   return {
     unknown: trips.length - read.length,
     data: {
       saved: { version: 2, cards, trips: read.map(({ trip }) => trip) },
       notes: { version: 1, notes: notes.map(readPlanNote), done: Object.fromEntries(read.filter(({ done }) => done.length).map(({ trip, done }) => [trip.id, done])) },
+      visits: { version: 1, visits: visits.map(readPlanVisit) },
       versions: Object.fromEntries([...read.map(({ trip, version }) => [tripKey(trip.id), version]), ...notes.map(({ id, version }) => [noteKey(id), version])]),
     },
   }
@@ -100,12 +105,12 @@ function withItem(data: Data, key: string, item: Item | null, version?: number):
   const versions = { ...data.versions }
   if (version) versions[key] = version
   else if (!item) delete versions[key]
-  const { saved, notes } = data
+  const { saved, notes, visits } = data
   if (!item) {
-    return { versions, saved: { ...saved, trips: saved.trips.filter((trip) => tripKey(trip.id) !== key) }, notes: { ...notes, notes: notes.notes.filter((note) => noteKey(note.id) !== key) } }
+    return { visits, versions, saved: { ...saved, trips: saved.trips.filter((trip) => tripKey(trip.id) !== key) }, notes: { ...notes, notes: notes.notes.filter((note) => noteKey(note.id) !== key) } }
   }
-  if (item.note) return { versions, saved, notes: { ...notes, notes: put(notes.notes, item.note, false) } }
-  return { versions, saved: { ...saved, trips: put(saved.trips, item.trip, true) }, notes: { ...notes, done: { ...notes.done, [id]: item.done } } }
+  if (item.note) return { visits, versions, saved, notes: { ...notes, notes: put(notes.notes, item.note, false) } }
+  return { visits, versions, saved: { ...saved, trips: put(saved.trips, item.trip, true) }, notes: { ...notes, done: { ...notes.done, [id]: item.done } } }
 }
 
 const keysOf = ({ saved, notes }: Data) => [...notes.notes.map(({ id }) => noteKey(id)), ...saved.trips.map(({ id }) => tripKey(id)).reverse()]
@@ -126,6 +131,17 @@ function index({ saved, notes }: Data) {
     ...saved.trips.map((trip): [string, Item] => [tripKey(trip.id), { trip, done: notes.done[trip.id] ?? [] }]),
   ])
   return (key: string) => items.get(key)
+}
+
+/** The museums whose visit is different. */
+function visitDifferences({ visits: from }: Data, { visits: to }: Data): string[] {
+  const dates = ({ visits }: Visits) => new Map(visits.map(({ museum_id, date }) => [museum_id, date]))
+  const [was, is] = [dates(from), dates(to)]
+  return [...new Set([...was.keys(), ...is.keys()])].filter((id) => was.get(id) !== is.get(id))
+}
+function withVisit(data: Data, id: string, visit?: Visit): Data {
+  const others = data.visits.visits.filter(({ museum_id }) => museum_id !== id)
+  return { ...data, visits: { version: 1, visits: visit ? [visit, ...others] : others } }
 }
 
 /** Makes the changes one after the other. One that cannot be made any more is left out. */
@@ -149,20 +165,20 @@ const nameOf = (item: Item) => (item.trip ? item.trip.name : item.note.museum_na
 
 // --- The copy for reading without a signal ---
 
-function readCopy(): Pick<Data, 'saved' | 'notes'> | null {
+function readCopy(): Omit<Data, 'versions'> | null {
   try {
-    const value = JSON.parse(localStorage.getItem(COPY) ?? 'null') as { saved?: unknown; notes?: unknown } | null
+    const value = JSON.parse(localStorage.getItem(COPY) ?? 'null') as { saved?: unknown; notes?: unknown; visits?: unknown } | null
     if (!value) return null
     const [saved, notes] = [readSaved(JSON.stringify(value.saved ?? 0)), readNotes(JSON.stringify(value.notes ?? 0))]
-    return saved && notes ? { saved, notes } : null
+    return saved && notes ? { saved, notes, visits: readVisits(value.visits) ?? NO_VISITS } : null
   } catch {
     return null
   }
 }
 
-function keepCopy({ saved, notes }: Data) {
+function keepCopy({ saved, notes, visits }: Data) {
   try {
-    if (saved.trips.length || notes.notes.length) localStorage.setItem(COPY, JSON.stringify({ saved, notes }))
+    if (saved.trips.length || notes.notes.length || visits.visits.length) localStorage.setItem(COPY, JSON.stringify({ saved, notes, visits }))
     else localStorage.removeItem(COPY)
   } catch {
     // Full or blocked. An older copy would be wrong.
@@ -199,7 +215,7 @@ export class Account {
   /** Raised when the account is closed, so an answer to an older request is dropped. */
   private session = 0
   private readonly listeners = new Set<() => void>()
-  private state: AccountState = { mode: 'none', saved: NOTHING, notes: NO_NOTES, unsaved: '', busy: false, choices: [], unknown: 0 }
+  private state: AccountState = { mode: 'none', saved: NOTHING, notes: NO_NOTES, visits: NO_VISITS, unsaved: '', busy: false, choices: [], unknown: 0, keepsVisits: true }
   /** A refresh was asked for while something was being saved. */
   private stale = false
   private say: (notice: TripNotice) => void = () => undefined
@@ -218,8 +234,8 @@ export class Account {
   readonly getState = () => this.state
 
   private show(change: Partial<AccountState> = {}) {
-    const { saved, notes } = make(this.goal ?? this.base, this.queue)
-    this.state = { ...this.state, saved, notes, busy: this.waiting, ...change }
+    const { saved, notes, visits } = make(this.goal ?? this.base, this.queue)
+    this.state = { ...this.state, saved, notes, visits, busy: this.waiting, ...change }
     this.listeners.forEach((listener) => listener())
   }
 
@@ -232,7 +248,7 @@ export class Account {
     const copy = readCopy()
     if (!copy) { this.hide(); return }
     this.base = { ...copy, versions: {} }
-    this.show({ mode: 'copy' })
+    this.show({ mode: 'copy', keepsVisits: true })
   }
 
   open(member: string, plan: Plan) {
@@ -253,7 +269,7 @@ export class Account {
     this.base = data
     this.loaded = Date.now()
     keepCopy(data)
-    this.show({ mode: 'live', unknown })
+    this.show({ mode: 'live', unknown, keepsVisits: Boolean(plan.visits) })
   }
 
   /** Shows nothing of the account. What is not saved stays in memory, for when the same member signs in again. */
@@ -303,14 +319,14 @@ export class Account {
 
   private change(change: Change): Data | null {
     if (this.state.mode !== 'live' || this.state.unsaved) {
-      this.say({ text: this.state.mode === 'copy' ? 'Trips and notes in your account can only be read while it cannot be reached. Nothing was changed.'
+      this.say({ text: this.state.mode === 'copy' ? 'Trips, notes and visits in your account can only be read while it cannot be reached. Nothing was changed.'
         : 'Your last changes are not saved yet, so nothing more was changed. Try saving them again first.' })
       return null
     }
-    const now: Data = { ...(this.goal ?? this.base), saved: this.state.saved, notes: this.state.notes }
+    const now: Data = { ...(this.goal ?? this.base), saved: this.state.saved, notes: this.state.notes, visits: this.state.visits }
     try {
       const next = change(now)
-      if (next.saved === now.saved && next.notes === now.notes) return now
+      if (next.saved === now.saved && next.notes === now.notes && next.visits === now.visits) return now
       this.queue.push(change)
       this.show()
       clearTimeout(this.timer)
@@ -340,6 +356,7 @@ export class Account {
   }
   readonly updateTrips = this.updater((data) => data.saved, (data, saved) => ({ ...data, saved }))
   readonly updateNotes = this.updater((data) => data.notes, (data, notes) => ({ ...data, notes }))
+  readonly updateVisits = this.updater((data) => data.visits, (data, visits) => ({ ...data, visits }))
 
   /** Sends what is not saved yet, now. */
   readonly save = async (): Promise<void> => {
@@ -408,6 +425,27 @@ export class Account {
       if (key === CARDS) await this.sendCards(session)
       else await this.sendItem(key, session)
       if (session !== this.session) return
+    }
+    await this.sendVisits(session)
+  }
+
+  /** A visit has no version: the last date counts. Many new ones, as from a backup, go together and then change none that is there. */
+  private async sendVisits(session: number) {
+    const confirm = (id: string, visit?: Visit) => {
+      this.base = withVisit(this.base, id, visit)
+      this.goal = withVisit(this.goal!, id, visit)
+    }
+    const fresh = visitDifferences(this.base, this.goal!).filter((id) => !visitOf(this.base.visits, id))
+    for (let at = 0; fresh.length > 1 && at < fresh.length; at += 100) {
+      const answer = await memberApi.addVisits(fresh.slice(at, at + 100).map((id) => visitOf(this.goal!.visits, id)!))
+      if (session !== this.session) return
+      for (const visit of answer) confirm(visit.museum_id, readPlanVisit(visit))
+    }
+    for (const id of visitDifferences(this.base, this.goal!)) {
+      const visit = visitOf(this.goal!.visits, id)
+      const now = visit ? readPlanVisit(await memberApi.saveVisit(visit)) : void await memberApi.removeVisit(id)
+      if (session !== this.session) return
+      confirm(id, now)
     }
   }
 

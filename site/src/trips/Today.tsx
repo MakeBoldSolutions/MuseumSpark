@@ -3,7 +3,8 @@ import { External } from '../components/PageParts'
 import type { Place } from '../lib/search'
 import TripStops, { type StopNotes } from './TripStops'
 import { dayOn, useDone, useToday } from './running'
-import { useTrips } from './context'
+import { usePlan, useTrips, useVisits } from './context'
+import { PastStops } from './VisitParts'
 import { addressOf, dayTitle, daysOf, destination, directions, museumCount, townsOf, type Trip } from './trips'
 import type { MuseumFacts } from './useMuseumFacts'
 
@@ -18,6 +19,8 @@ export default function Today({ trip, day, today, facts, cards, places, notes }:
   notes: StopNotes
 }) {
   const { done, toggle } = useDone(trip, today)
+  const { available } = useVisits()
+  const { place } = usePlan()
   const days = daysOf(trip)
   const { stops } = days[day - 1]
   const next = stops.find(({ museum_id }) => !done.includes(museum_id))
@@ -31,7 +34,9 @@ export default function Today({ trip, day, today, facts, cards, places, notes }:
         )}
       </div>
       {museum && <p className="text-sm"><External href={directions(destination(museum))}>Directions from where you are</External></p>}
+      {stops.length > 0 && available && <p className="text-sm text-muted print:hidden">{place === 'copy' ? '“Done” works without your account, but does not mark a visit now. This trip asks about it once your account can be reached.' : '“Done” also marks the museum as visited today.'}</p>}
       <TripStops trip={trip} facts={facts} cards={cards} places={places} notes={notes} today={{ day, done, toggle }} />
+      <PastStops trip={trip} today={today} done={done} />
       <Tomorrow trip={trip} day={day + 1} facts={facts} />
       {loose > 0 && <p className="text-sm text-muted">{museumCount(loose)} {loose === 1 ? 'has' : 'have'} no day yet. <Link to="?step=days" className="text-brand hover:underline">See the whole trip</Link></p>}
     </>

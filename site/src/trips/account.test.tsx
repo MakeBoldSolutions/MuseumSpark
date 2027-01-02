@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import App from '../App'
-import type { Plan, PlanNote, PlanTrip } from '../members/api'
+import type { Plan, PlanNote, PlanTrip, PlanVisit } from '../members/api'
 import { readNotes, type Notes } from './notes'
 import { readSaved, type Saved, type Trip } from './trips'
 
@@ -52,6 +52,21 @@ function respond(method: string, path: string, body: never): Response {
   if (!server.routes) return answer(404)
   const [, , kind, id] = path.split('/')
   if (!kind) return answer(200, plan)
+  if (kind === 'visits') {
+    // Like a server that does not have them yet
+    if (!plan.visits) return answer(404)
+    const now = (museum_id: string) => plan.visits!.find((visit) => visit.museum_id === museum_id)
+    const put = (visit: PlanVisit) => { plan.visits = [visit, ...plan.visits!.filter(({ museum_id }) => museum_id !== visit.museum_id)] }
+    if (method === 'POST') {
+      const { visits } = body as { visits: PlanVisit[] }
+      expect(visits.length).toBeLessThanOrEqual(100)
+      for (const visit of visits) if (!now(visit.museum_id)) put(visit)
+      return answer(200, visits.map(({ museum_id }) => now(museum_id)))
+    }
+    if (method === 'DELETE') { plan.visits = plan.visits.filter(({ museum_id }) => museum_id !== id); return answer(204) }
+    put({ museum_id: id, saved_at: '2027-01-01T00:00:00Z', ...(body as Pick<PlanVisit, 'museum_name' | 'visited_on'>) })
+    return answer(200, now(id))
+  }
   if (kind === 'cards') { plan.cards = (body as { cards: string[] }).cards; return answer(204) }
   if (method === 'POST') {
     const { notes } = body as { notes: PlanNote[] }
@@ -244,7 +259,7 @@ test('moving asks first, takes everything, and twice makes no second one', async
   keep([trip({ id: 't2', name: 'Second' }), trip({ stops: [{ museum_id: 'not-known', museum_name: 'Unknown', day: 2, minutes: 45 }] })], { notes, done: { t1: ['n3'] } }, ['NARM'])
   server.plan.cards = ['ROAM']
   open('/trips')
-  const box = await screen.findByRole('region', { name: 'Trips and notes in this browser' })
+  const box = await screen.findByRole('region', { name: 'Trips, notes and visits in this browser' })
   expect(box.textContent).toContain('2 trips, 230 notes and the membership cards you chose')
   expect(changes()).toEqual([])
   // It stops halfway
@@ -260,7 +275,7 @@ test('moving asks first, takes everything, and twice makes no second one', async
   expect(server.plan.trips[1]).toEqual({ ...serverTrip(trip({ stops: [{ museum_id: 'not-known', museum_name: 'Unknown', day: 2, minutes: 45 }] }), 1, ['n3']), updated_at: '' })
   expect(server.plan.notes.map(({ text }) => text)).toEqual(notes.map(({ text }) => text))
   expect(server.plan.cards).toEqual(['ROAM', 'NARM'])
-  expect(screen.queryByRole('region', { name: 'Trips and notes in this browser' })).toBeNull()
+  expect(screen.queryByRole('region', { name: 'Trips, notes and visits in this browser' })).toBeNull()
   expect(await screen.findByRole('link', { name: 'Second' })).toBeTruthy()
 })
 
@@ -285,7 +300,7 @@ test('what stays in the browser is not asked about again, and shows after signin
   expect(await screen.findByRole('link', { name: 'In the account' })).toBeTruthy()
   expect(screen.queryByRole('link', { name: 'Steel' })).toBeNull()
   await userEvent.click(await button('No, leave them here'))
-  expect(screen.getByRole('region', { name: 'Trips and notes in this browser' }).textContent).toContain('also has 1 trip')
+  expect(screen.getByRole('region', { name: 'Trips, notes and visits in this browser' }).textContent).toContain('also has 1 trip')
   page.unmount()
   open('/account')
   await userEvent.click(await button('Sign out'))
@@ -327,7 +342,7 @@ test.each([['does not have the routes yet', () => { server.routes = false }], ['
   await waitFor(() => expect(server.calls.length).toBeGreaterThan(3))
   await userEvent.click(await button('Remove: Warhol'))
   expect(inBrowser().trips.trips[0].stops).toHaveLength(1)
-  expect(screen.queryByRole('region', { name: 'Trips and notes in this browser' })).toBeNull()
+  expect(screen.queryByRole('region', { name: 'Trips, notes and visits in this browser' })).toBeNull()
   expect(changes()).toEqual([])
 })
 
@@ -366,4 +381,121 @@ test('another member on the same browser sees nothing of the first', async () =>
   open('/trips')
   await screen.findByText(/No trips in your account yet/)
   expect(copy()).toBeNull()
+})
+
+const visited = (museum_id: string, visited_on: string | null = null, museum_name = museum_id): PlanVisit => ({ museum_id, museum_name, visited_on, saved_at: '2026-12-01T00:00:00Z' })
+const keepVisits = (...visits: PlanVisit[]) => localStorage.setItem('museumspark.visits', JSON.stringify({
+  version: 1, visits: visits.map(({ visited_on, ...visit }) => ({ ...visit, date: visited_on ?? '' })),
+}))
+const visitsInBrowser = () => (JSON.parse(localStorage.getItem('museumspark.visits')!) as { visits: { museum_id: string }[] }).visits.map(({ museum_id }) => museum_id)
+const visitsInAccount = () => server.plan.visits!.map(({ museum_id, visited_on }) => [museum_id, visited_on])
+
+test('visits are saved in the account, can be read without a signal, and go when signing out', async () => {
+  signedIn()
+  server.plan.visits = [visited('warhol', '2026-05-05', 'Warhol')]
+  const page = open('/visited')
+  await userEvent.click(await button('Visited: Warhol'))
+  await waitFor(() => expect(visitsInAccount()).toEqual([]))
+  await userEvent.click(await button('Undo'))
+  await waitFor(() => expect(visitsInAccount()).toEqual([['warhol', '2026-05-05']]))
+  expect(changes()).toEqual(['DELETE /plan/visits/warhol', 'PUT /plan/visits/warhol'])
+  expect(localStorage.getItem('museumspark.visits')).toBeNull()
+  page.unmount()
+  server.down = true
+  open('/visited')
+  expect((await screen.findByRole('region', { name: 'Account' })).textContent).toContain('You can read them, but not change them')
+  await userEvent.click(await button('Visited: Warhol'))
+  await screen.findByText(/can only be read while it cannot be reached/)
+  expect((await button('Visited: Warhol')).getAttribute('aria-pressed')).toBe('true')
+  cleanup()
+  server.down = false
+  open('/account')
+  await userEvent.click(await button('Sign out'))
+  await waitFor(() => expect(copy()).toBeNull())
+  expect(JSON.stringify({ ...localStorage, ...sessionStorage })).not.toMatch(/warhol/i)
+})
+
+test('a visit that cannot be saved stays on the page and is saved later', async () => {
+  signedIn()
+  server.plan.visits = [visited('warhol', null, 'Warhol')]
+  server.fail['DELETE /plan/visits/warhol'] = 0
+  open('/visited')
+  await userEvent.click(await button('Visited: Warhol'))
+  await screen.findByRole('region', { name: 'Not saved' })
+  expect(visitsInAccount()).toHaveLength(1)
+  server.fail = {}
+  await userEvent.click(await button('Save again'))
+  await waitFor(() => expect(visitsInAccount()).toEqual([]))
+})
+
+test('moving visits asks first, keeps another date in the account, and leaves that one in the browser', async () => {
+  signedIn()
+  const many = Array.from({ length: 130 }, (_, n) => visited(`m${n}`))
+  server.plan.visits = [visited('warhol', '2026-05-05'), visited('frick', '2020-02-02')]
+  keepVisits(visited('carnegie', '2026-06-06'), visited('warhol', '2001-01-01'), visited('frick'), ...many)
+  open('/visited')
+  expect((await screen.findByRole('region', { name: 'Trips, notes and visits in this browser' })).textContent).toContain('also has 133 visits, apart')
+  expect(changes()).toEqual([])
+  server.fail['POST /plan/visits'] = 0
+  await userEvent.click(await button('Move to my account'))
+  await screen.findByText(/Nothing was moved/)
+  expect(visitsInBrowser()).toHaveLength(133)
+  server.fail = {}
+  await userEvent.click(await button('Move to my account'))
+  await screen.findByText(/132 visits moved to your account. 1 is in your account already with other content/)
+  expect(visitsInBrowser()).toEqual(['warhol'])
+  expect(visitsInAccount()).toHaveLength(133)
+  expect(visitsInAccount()).toEqual(expect.arrayContaining([['carnegie', '2026-06-06'], ['warhol', '2026-05-05'], ['frick', '2020-02-02']]))
+  expect(screen.queryByRole('button', { name: 'No, leave them here' })).toBeNull()
+  // Once more changes nothing
+  await userEvent.click(await button('Move to my account'))
+  await screen.findByText(/Nothing was moved/)
+  expect(visitsInAccount()).toHaveLength(133)
+})
+
+test('"Done" works without a signal, and the trip asks about the visit when there is one', async () => {
+  vi.useFakeTimers({ toFake: ['Date'] })
+  try {
+    vi.setSystemTime(new Date('2027-03-01T10:00:00'))
+    signedIn()
+    server.plan = { trips: [serverTrip(trip({ start: '2027-03-01' }))], notes: [], cards: [], visits: [] }
+    const page = open('/trips/t1')
+    await userEvent.click(await button('Done: Carnegie'))
+    await waitFor(() => expect(visitsInAccount()).toEqual([['carnegie', '2027-03-01']]))
+    page.unmount()
+    server.down = true
+    open('/trips/t1')
+    await screen.findByText(/does not mark a visit now/)
+    await userEvent.click(await button('Done: Warhol'))
+    expect((await button('Done: Warhol')).getAttribute('aria-pressed')).toBe('true')
+    expect(screen.queryByText(/can only be read while/)).toBeNull()
+    cleanup()
+    server.down = false
+    // The same day, when the account can be changed again
+    open('/trips/t1')
+    await screen.findByRole('region', { name: 'Did you visit this museum?' })
+    cleanup()
+    vi.setSystemTime(new Date('2027-03-02T10:00:00'))
+    open('/trips/t1')
+    const asked = within(await screen.findByRole('region', { name: 'Did you visit this museum?' }))
+    await userEvent.click(asked.getByRole('button', { name: 'Visited: Warhol' }))
+    await waitFor(() => expect(visitsInAccount()).toEqual([['warhol', '2027-03-01'], ['carnegie', '2027-03-01']]))
+  } finally {
+    vi.useRealTimers()
+  }
+})
+
+test('with a server that has no visits, trips go on and visits stay in the browser', async () => {
+  signedIn()
+  server.plan.trips = [serverTrip(trip({ start: '2020-01-01' }))]
+  keepVisits(visited('frick'))
+  open('/trips/t1?step=days')
+  await userEvent.click(await button('Remove: Warhol'))
+  await waitFor(() => expect(server.plan.trips[0].stops).toHaveLength(1))
+  expect(screen.queryByRole('region', { name: /^Did you visit|in this browser$/ })).toBeNull()
+  cleanup()
+  open('/visited')
+  expect((await screen.findByRole('alert')).textContent).toContain('does not keep visits yet')
+  expect(visitsInBrowser()).toEqual(['frick'])
+  expect(server.calls.some((call) => call.includes('visits'))).toBe(false)
 })
