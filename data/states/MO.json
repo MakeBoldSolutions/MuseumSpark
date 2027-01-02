@@ -72,9 +72,7 @@
       "content_generated_at": "2026-01-25T02:34:11Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(660) 616-4676",
-      "website_google": "http://www.aprhf.org/",
-      "business_status": "OPERATIONAL"
+      "phone": "(660) 616-4676"
     },
     {
       "museum_id": "usa-mo-unknown-boone-county-history-culture-center",
@@ -134,65 +132,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(573) 443-8936",
-      "website_google": "http://boonehistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 143,
       "is_scoreable": false,
       "content_summary": "Discover the rich history and vibrant culture of Boone County at the Boone County History & Culture Center, where local stories come to life through engaging exhibits and community programs. This center is a treasure trove of artifacts and narratives that showcase the unique heritage of Columbia, Missouri, making it a must-visit for history enthusiasts and curious travelers alike.",
       "content_description": "**Boone County History & Culture Center** invites you to explore the unique tapestry of life in Boone County through an extensive collection of artifacts, photographs, and documents that tell the story of this vibrant community. Housed in a beautifully restored historic building, the center offers **interactive exhibits** and engaging programs that connect visitors with Columbia's past and present. From early settlers to modern-day culture, every corner of the center provides a glimpse into the rich history that has shaped this region. The center plays a vital role in preserving the stories that bind the community together, making it a hub for local culture and heritage.  \n\nVisitors can dive deeper into the past with exhibitions featuring *local art*, *photographs*, and personal histories that paint a picture of life in Boone County. An experience at the Boone County History & Culture Center is not just about viewing artifacts; it’s an interactive journey through time that encourages visitors to engage with history through events, workshops, and lectures. Whether you're a history buff or simply looking to connect with the local culture, this center provides a welcoming environment to learn and reflect on the stories that define Columbia and its people. Come and discover the vibrant historical narrative waiting for you at this community gem!",
@@ -266,75 +205,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(314) 535-4660",
-      "website_google": "https://camstl.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 664,
       "is_scoreable": true,
       "content_summary": "Contemporary Art Museum St. Louis is a must for travelers who like their art immediate, challenging, and conversation-starting. Admission is free, the galleries are easy to navigate, and the museum’s exhibition program brings cutting-edge contemporary artists into sharp focus—often in dialogue with St. Louis’s broader arts ecosystem. Come for immersive installations, incisive thematic shows, and the pleasure of seeing new work in a purpose-built space that rewards repeat visits.",
       "content_description": "**Contemporary Art Museum St. Louis (CAM)** is one of the city’s most rewarding stops for art lovers who want to encounter the present tense of art—work that thinks through today’s images, politics, technologies, and materials. Rather than functioning as a “greatest hits” collection museum, CAM’s strength is its **rotating exhibitions**: tightly curated shows that can range from conceptually rigorous painting and sculpture to room-scale installation, video, and performance. Expect an experience shaped by curatorial intelligence—projects that provide context without over-explaining, and galleries that encourage slow looking.\n\nA major part of CAM’s appeal is its **architecture**: the museum is known for a crisp, contemporary building by **Brad Cloepfil/Allied Works Architecture**, a confident presence in the Grand Center arts district. Clean lines, carefully controlled light, and flexible gallery volumes make it an excellent setting for *site-specific installation* and materially adventurous work. The building itself feels like an argument for contemporary art—precise, urban, and quietly dramatic.\n\nFor visitors, CAM is best approached as an *exhibition-driven* destination: check what’s on view and plan to spend time with the installations and time-based media. Because the museum is compact and thoughtfully laid out, it’s easy to pair with nearby cultural venues, making it ideal for an art-focused afternoon. If you enjoy discovering artists you may not yet know—and seeing ambitious work presented with care—**CAM** is well worth the visit.",
@@ -417,10 +287,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(314) 615-5278",
-      "website_google": "http://www.laumeiersculpturepark.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 3287,
       "is_scoreable": false,
       "content_summary": "Laumeier Sculpture Park is an extraordinary fusion of art and nature, offering visitors a unique open-air museum experience. Spanning over 105 acres, the park features an impressive collection of over 60 large-scale sculptures, inviting you to interact with art amidst the serene Missouri landscape. It's a destination that inspires creativity and promotes exploration for art lovers and families alike.",
       "content_description": "**Laumeier Sculpture Park** is a captivating destination that bridges the divide between nature and contemporary art. Nestled in the charming community of Sappington, Missouri, this 105-acre open-air museum showcases a dynamic range of over 60 large-scale sculptures from both renowned and emerging artists. Visitors are encouraged to wander and explore, transforming a simple stroll into a dialogue with *public art* within an idyllic natural setting. The park's layout promotes an immersive experience, allowing guests to engage with each artwork through various perspectives and interpretations. Art and nature harmoniously intertwine as visitors encounter stunning installations amidst lush greenery and serene walking paths. The park not only emphasizes *sculptural forms* but also seamlessly integrates its pieces into the land, creating an evolving landscape of artistic expression.  The area's history as a former estate for the Laumeier family adds a layer of intrigue and charm, enhancing the visitor experience through its picturesque backdrop.  Additionally, **Laumeier Sculpture Park** frequently hosts rotating exhibitions, offering fresh perspectives on contemporary art trends and themes, ensuring that every visit presents something new and exciting to discover. Visitors can also enjoy various events and programming, including family-friendly activities and educational workshops, making it a perfect destination for art enthusiasts, families, and anyone seeking inspiration in a beautifully crafted setting. Experience the blend of creativity and nature at **Laumeier Sculpture Park** and discover a world where art reverberates in the great outdoors.",
@@ -504,86 +370,7 @@
       "content_generated_at": "2026-01-25T02:34:42Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(573) 882-3591",
-      "website_google": "http://maa.missouri.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 198
+      "phone": "(573) 882-3591"
     },
     {
       "museum_id": "usa-mo-unknown-robidoux-row-museum",
@@ -642,75 +429,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(816) 232-5861",
-      "website_google": "https://www.robidouxrowmuseum.net/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 82,
       "is_scoreable": false,
       "content_summary": "Step into the past at the Robidoux Row Museum in Saint Joseph, where history enthusiasts will discover the rich local heritage and unique architectural charm of early 19th-century life. This hidden gem offers a fascinating glimpse into a vital era of American history, making it a must-visit for those seeking to explore regional narratives.",
       "content_description": "**Robidoux Row Museum** invites visitors to journey back to the heart of Saint Joseph's vibrant history. Nestled in the city's historic district, this museum is housed within a series of meticulously restored buildings that exemplify early American frontier architecture. Each room is thoughtfully curated, showcasing a wide variety of artifacts that tell the story of the area's pioneers, settlers, and the cultural evolution of this bustling small town during the 1800s. Guests will marvel at the intricate detailing of the architecture, reflecting the fusion of styles from different periods, creating a visually captivating experience. The museum stands as a testament to the community's commitment to preserving its heritage for future generations.  \n\nVisitors to **Robidoux Row Museum** will not only witness an impressive collection of historical items, including period furnishings, personal memorabilia, and agricultural tools, but they will also gain insights from knowledgeable docents who share captivating tales of life on the frontier. The museum often hosts special events, including educational programs and local history lectures, providing engaging opportunities to dive deeper into the stories that shaped the region. A visit to this museum is an enriching experience, ideal for history lovers, families, and anyone eager to uncover the intricate tapestry of Saint Joseph's past.",
@@ -795,96 +513,7 @@
       ],
       "content_generated_at": "2026-01-25T02:34:55Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.stjosephmuseum.org/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=17516477331079936225",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 41
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-mo-unknown-saint-louis-art-museum",
@@ -960,85 +589,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.slam.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 8924,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 2,
@@ -1115,11 +665,7 @@
       ],
       "content_generated_at": "2026-01-25T02:35:17Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.sgfmuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 838
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-mo-fulton-national-churchill-museum",
@@ -1192,96 +738,7 @@
       "content_generated_at": "2026-01-25T02:35:26Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(573) 592-5369",
-      "website_google": "http://www.nationalchurchillmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:30 PM",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: 10:00 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 424
+      "phone": "(573) 592-5369"
     },
     {
       "museum_id": "usa-mo-kansas-city-american-jazz-museum",
@@ -1354,86 +811,7 @@
       ],
       "content_generated_at": "2026-01-25T02:35:33Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://americanjazzmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 822
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-mo-kansas-city-kemper-museum-of-contemporary-art",
@@ -1513,76 +891,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://www.kemperart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1357
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-mo-kansas-city-nelson-atkins-museum-of-art",
@@ -1655,75 +964,6 @@
       "content_model": null,
       "content_source": "manual",
       "phone": "(816) 751-1278",
-      "website_google": "https://www.nelson-atkins.org/?utm_source=gmb&utm_medium=organic&utm_campaign=gmb-listing",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 15055,
       "art_from_paintings": {
         "impressionist_strength": 3,
         "modern_contemporary_strength": 3,
@@ -1879,85 +1119,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.kemperartmuseum.wustl.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 219,
       "art_from_paintings": {
         "modern_contemporary_strength": 3,
         "hat_strength": 2
@@ -2031,96 +1192,7 @@
       "content_generated_at": "2026-01-25T02:36:17Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(314) 367-9243",
-      "website_google": "http://www.worldchesshof.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 822
+      "phone": "(314) 367-9243"
     },
     {
       "museum_id": "usa-mo-kansas-city-kansas-city-museum",

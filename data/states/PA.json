@@ -61,55 +61,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(717) 334-4723",
-      "website_google": "https://gettysburghistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 119,
       "is_scoreable": false,
       "content_summary": "The Adams County Historical Society in Gettysburg offers a captivating journey through history, showcasing the region's rich past and its pivotal role in American heritage. With captivating exhibits and a wealth of local artifacts, this museum invites visitors to dive deep into the stories that shaped the nation.",
       "content_description": "**Adams County Historical Society** stands as a beacon of preservation and education, highlighting the diverse history of Gettysburg and its surrounding areas. Visitors will find themselves immersed in exhibitions that explore not only the infamous Battle of Gettysburg but also the broader tapestry of life in Adams County through the centuries. From everyday artifacts to significant documents, the collection provides a comprehensive snapshot of local life, making it an essential stop for history enthusiasts and casual visitors alike. Did you know? The artifacts on display reflect personal stories that are intertwined with the larger strokes of American history, creating a deeply personal experience for all who enter.   \n\nThe architecture of the **Adams County Historical Society** itself is noteworthy, showcasing elements reminiscent of the area’s historical buildings, thus enriching the overall visitor experience. The museum often hosts special events and educational programs designed for all ages, making it an interactive space where learning meets engagement. Families can dive into hands-on activities and workshops, while adults might enjoy thought-provoking lectures on regional history. Each element of the museum is designed to encourage a deeper understanding of the historical context that shaped this revered battlefield and its community. Overall, a visit to the **Adams County Historical Society** promises a fulfilling encounter with the past, leaving guests inspired by the legacies of those who came before.",
@@ -182,65 +133,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(215) 574-0380",
-      "website_google": "http://aampmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 1422,
       "is_scoreable": false,
       "content_summary": "The African American Museum in Philadelphia provides an unparalleled exploration of the rich cultural heritage and contributions of African Americans throughout history. With its immersive exhibitions, engaging narratives, and historical significance, this museum is a must-visit destination for anyone seeking to understand the depth of African American culture and its impact on the broader American landscape.",
       "content_description": "**The African American Museum in Philadelphia** stands as a vibrant testament to the pivotal role that African Americans have played in shaping not only Philadelphia, but the entire nation. Established in 1976, the museum was the first of its kind in the United States, making it a landmark destination for both education and inspiration. Visitors will be captivated by its *dynamic exhibitions* that range from the artistic to the historical, showcasing the resilience and creativity of African Americans through various media and eras. The focus is on telling important stories—from those of freedom fighters and artists to everyday individuals who have made significant contributions to society. This unique perspective invites all who enter to engage deeply with the content, sparking dialogue and reflection on both past and present issues.  In addition to its *captivating exhibits*, the museum's architecture itself is noteworthy; the building is a symbol of cultural strength and identity, offering a welcoming space for exploration and celebration.  As you journey through the museum, expect to discover artifacts, photographs, and art pieces that collectively create a rich tapestry of African American heritage. The museum not only serves as a repository of history but also functions as a community hub, offering programs, workshops, and events aimed at fostering dialogue and collaboration among diverse groups.  With a commitment to education and empowerment, your visit to **The African American Museum in Philadelphia** promises an engaging experience that both informs and inspires, urging each visitor to appreciate the complexities and triumphs of African American culture.",
@@ -312,65 +204,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(610) 432-4333",
-      "website_google": "http://www.allentownartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 808,
       "is_scoreable": true,
       "content_summary": "A cultural anchor in downtown Allentown, the Allentown Art Museum rewards art lovers with a thoughtfully scaled visit that still spans big ideas—from European painting and American art to global traditions and contemporary work. It’s an ideal stop for travelers who want strong collections without the fatigue of a mega-museum, with galleries designed for close looking and an experience that pairs well with a day exploring the Lehigh Valley’s revitalized arts district.",
       "content_description": "In the heart of downtown, the **Allentown Art Museum** offers the kind of visit art travelers cherish: focused, approachable, and rich in discovery. As a local institution with broad ambitions, it invites you to move from intimate works on paper and painting to sculpture and decorative arts, building a satisfying narrative across centuries and cultures. Expect a curated cross-section of European and American traditions alongside objects that widen the lens beyond the usual canon—ideal for visitors who enjoy making connections between *portraiture*, *landscape*, and modern experiments in form.\n\nThe museum’s galleries emphasize looking closely—where brushwork, material, and technique are easy to study—rather than racing past “greatest hits.” For architecture-minded visitors, the building’s clean museum layout supports a calm flow between rooms, making it especially pleasant for repeat visits or slow afternoons spent comparing stylistic shifts from classical representation to more contemporary approaches. \n\nPlan to linger: the experience shines when you give yourself time to read labels, circle back to a favorite room, and take in how the museum balances regional identity with a wider art-historical reach. It’s a rewarding choice for art enthusiasts seeking a well-edited survey, a quieter viewing environment, and a cultural stop that pairs naturally with nearby restaurants, theaters, and the walkable streetscape of Allentown’s arts corridor.",
@@ -454,76 +287,7 @@
       "content_generated_at": "2026-01-25T03:21:22Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(724) 652-2882",
-      "website_google": "http://hoytartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "2000"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 8:00 PM",
-          "Wednesday: 11:00 AM – 8:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 169
+      "phone": "(724) 652-2882"
     },
     {
       "museum_id": "usa-pa-unknown-baldwin-reynolds-house-museum",
@@ -595,45 +359,7 @@
       ],
       "content_generated_at": "2026-01-25T03:21:30Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 160
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-barnes-foundation",
@@ -713,75 +439,6 @@
       "collection_based_pas": 5,
       "effective_pas": 5,
       "outcome_tier": "Must-See",
-      "website_google": "https://www.barnesfoundation.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4512,
       "art_from_paintings": {
         "impressionist_strength": 4,
         "modern_contemporary_strength": 4,
@@ -857,86 +514,7 @@
       "content_generated_at": "2026-01-25T03:21:50Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(412) 622-3131",
-      "website_google": "https://carnegiemnh.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 4492
+      "phone": "(412) 622-3131"
     },
     {
       "museum_id": "usa-pa-unknown-chester-county-historical-society",
@@ -1006,66 +584,7 @@
       ],
       "content_generated_at": "2026-01-25T03:21:57Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://mycchc.org/?utm_source=organic&utm_medium=gmb&utm_campaign=1seo_gmb",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 124
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-demuth-museum",
@@ -1125,75 +644,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(717) 299-9940",
-      "website_google": "https://www.demuth.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 84,
       "is_scoreable": false,
       "content_summary": "The **Demuth Museum** in Lancaster offers a unique glimpse into the life and works of American artist Charles Demuth, showcasing his contributions to the *Precisionist* movement. This intimate space celebrates the intersection of art and history, making it a must-visit for art lovers and history buffs alike.",
       "content_description": "**Demuth Museum** is a hidden gem nestled in the heart of Lancaster, Pennsylvania, dedicated to the legacy of renowned artist Charles Demuth. The museum occupies the historic home of Demuth, allowing visitors to step into the very environment that inspired much of his work. With vibrant examples of *Precisionism*, a movement characterized by clean lines and sharp forms, the museum houses an impressive collection showcasing some of Demuth's most significant pieces. Each artwork offers insight into the intersection of modernist aesthetics and the daily life of early 20th-century America, creating a rich narrative that engages the viewer’s imagination. The intimate setting of the house enhances the experience, making you feel connected to the artist's personal journey and creative process. The museum's architecture itself is noteworthy, reflecting the modest charm of Lancaster’s historic district, providing a beautiful backdrop for the artistic masterpieces it holds. The gardens surrounding the museum further enhance the tranquil atmosphere, inviting visitors to reflect and immerse themselves in art and nature. Visitors can explore various temporary exhibitions, guided tours, and events that encourage a deeper appreciation of Demuth's work and artistic legacy.**",
@@ -1276,96 +726,7 @@
       ],
       "content_generated_at": "2026-01-25T03:22:13Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.easternstate.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2239
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-erie-art-museum",
@@ -1426,75 +787,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(814) 459-5477",
-      "website_google": "https://erieartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 587,
       "is_scoreable": true,
       "content_summary": "Set in the heart of downtown Erie, the Erie Art Museum rewards art lovers who enjoy discovering regional gems. Its intimate scale makes for an unrushed visit, with rotating exhibitions that spotlight contemporary work and Western Pennsylvania creativity alongside thoughtful selections from a modest permanent collection. Housed in a character-rich historic building, the museum pairs accessible galleries with a welcoming, community-minded atmosphere—ideal for travelers who want a concentrated dose of art, architecture, and local culture without the crowds.",
       "content_description": "**Erie Art Museum** is a refreshing stop for travelers who prefer museums where you can linger, look closely, and feel the pulse of a region’s creative life. With a **local reputation** and a **modest but carefully presented collection**, the museum shines through its exhibition program—frequently rotating shows that tend to foreground **contemporary practice**, regional makers, and timely themes. For art enthusiasts, the pleasure is in the mix: you’ll often encounter painting, photography, and mixed-media work presented at a human scale, with interpretive text that supports close looking rather than overwhelming it.\n\nThe setting enhances the experience. Housed in a **historic downtown building**, the museum’s architectural character adds texture to the visit—think period details and intimate gallery proportions that make each room feel purposeful. This isn’t a marathon museum; it’s the kind of place where you can revisit a favorite piece, watch the light change in the galleries, and leave feeling you’ve actually *seen* what’s on the walls.\n\nPlan your visit around the changing exhibitions, which are typically the main draw for repeat visitors. The overall experience is approachable and neighborly: a calm, walkable destination that pairs well with an afternoon exploring Erie’s waterfront or downtown. For dedicated museum-goers, **Erie Art Museum** offers the rewarding sensation of discovery—art presented with care, in a space that feels rooted in its city.",
@@ -1566,75 +858,6 @@
       "notes": "CSV: museum type 'ARBORETUM, BOTANICAL GARDEN, OR NATURE CENTER' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(814) 734-6699",
-      "website_google": "http://goodellgardens.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 212,
       "is_scoreable": false,
       "content_summary": "Goodell Gardens & Homestead in Edinboro, Pennsylvania, is a hidden gem that invites visitors to explore a beautiful blend of nature and history. With its stunning botanical gardens and engaging homestead, it's a perfect haven for nature lovers, history buffs, and families looking for a day of fun and learning.",
       "content_description": "**Goodell Gardens & Homestead** offers a unique escape into the splendor of nature set against a backdrop of rich history. Established on a historic homestead site, the gardens feature a variety of beautifully curated floral displays, native plants, and serene walking trails, all designed to immerse visitors in the beauty of the natural world. The gardens not only showcase intricate plant collections but also educate guests about sustainable gardening practices and local ecosystems, making it both an aesthetic and an educational experience. From blooming flowers to lush landscapes, every corner of the gardens presents a new discovery. Visitors can stroll through the *perennial borders*, marvel at the *shade gardens*, or relax by the *pond area*, ensuring a moment of tranquility.  As you wander, don’t forget to visit the historic homestead, where you can glimpse the architectural style typical of the period and learn about the day-to-day life of past residents in this charming setting.  The homestead adds a fascinating layer, connecting you to the region's agricultural heritage and providing a contrast to the colorful botanical offerings outside.  Families can enjoy seasonal events and workshops, making it a destination where memories are created. Experience the interplay of history and horticulture at **Goodell Gardens & Homestead**, where every visit promises beauty and education in equal measure.",
@@ -1706,35 +929,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(215) 843-4820",
-      "website_google": "https://www.philalandmarks.org/grumblethorpe",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 64,
       "is_scoreable": false,
       "content_summary": "Grumblethorpe Historic House and Garden is a hidden gem in Philadelphia that offers an immersive glimpse into colonial life. Explore the beautifully restored Georgian-style home and its enchanting gardens, a perfect blend of history and serenity. Visitors will appreciate the rich stories of the past and the authentic representations of 18th-century daily living, making it a unique stop for history enthusiasts and garden lovers alike.",
       "content_description": "**Grumblethorpe Historic House and Garden** is a remarkable destination that transports visitors back to the 18th century. Nestled in the heart of Philadelphia, this Georgian-style historic house embodies the charm and elegance of its era. Originally built by the historic Wister family in 1730, the house has been meticulously restored, showcasing period-appropriate furnishings, antiques, and decorative arts that provide a rare glimpse into colonial domestic life. Each room tells a story, inviting visitors to immerse themselves in the daily rhythms and traditions of early American existence. The guided tours reveal fascinating anecdotes about the Wister family, including their connections to key historical events and figures. The painted ceilings, *wainscoting*, and elaborate *woodwork* will captivate design enthusiasts as well.  The scenic gardens surrounding the house are equally enchanting. Designed in the period style, the gardens feature a variety of heirloom plants and flowers that reflect the botanical knowledge of the time. Wandering through the verdant pathways, visitors can admire the carefully curated landscapes and experience tranquility that stands in contrast to the bustling city life just outside the gates. With seasonal programming, including workshops and events that celebrate colonial gardening practices, Grumblethorpe continues to engage and educate visitors of all ages about its rich heritage. Whether you're a history buff or simply looking for a picturesque escape, **Grumblethorpe** is an essential stop that promises a memorable journey through time.",
@@ -1807,10 +1001,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(717) 632-3207",
-      "website_google": "http://hanoverpahistory.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4,
-      "google_reviews_count": 4,
       "is_scoreable": false,
       "content_summary": "The Hanover Area Historical Society is a gem for history enthusiasts, offering a captivating glimpse into the rich heritage of the Hanover region. With a dedication to historic preservation, this museum showcases unique artifacts and engaging stories that reveal the community's past and its impact on the present.",
       "content_description": "**Hanover Area Historical Society** stands as a beacon of the local heritage, inviting visitors to explore the compelling narratives that have shaped this charming community. Located in Hanover, Pennsylvania, this museum not only preserves the region's history but also plays an essential role in fostering an understanding of the historical forces that have influenced the area. As you step through its doors, you are greeted by a stunning array of artifacts that range from *colonial times* to the *Industrial Revolution*, each telling its own story of life in Hanover and beyond. The immersive exhibits cater to history buffs and casual visitors alike, making it a must-see destination for anyone interested in the evolution of American society.  \n\nOne of the standout aspects of the **Hanover Area Historical Society** is its *commitment to community engagement*. Visitors can participate in various programs and projects that not only educate but also celebrate local culture. Picture yourself participating in a reenactment event, exploring the archives filled with meticulously preserved letters, photographs, and memorabilia, or simply enjoying a guided tour led by passionate volunteers who bring the past to life. The architectural character of the museum itself enhances the experience, as it reflects historical styles, adding an extra layer of authenticity as you wander through its historic spaces. Embrace the opportunity to step back in time and discover what makes Hanover’s history vibrantly enduring.",
@@ -1894,66 +1084,7 @@
       "content_generated_at": "2026-01-25T03:22:53Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(215) 925-7866",
-      "website_google": "http://www.philalandmarks.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 3:00 PM",
-          "Friday: 11:00 AM – 3:00 PM",
-          "Saturday: 11:00 AM – 3:00 PM",
-          "Sunday: 12:00 – 3:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 81
+      "phone": "(215) 925-7866"
     },
     {
       "museum_id": "usa-pa-unknown-historic-waynesborough",
@@ -2013,10 +1144,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(610) 647-1779",
-      "website_google": "https://historicwaynesborough.com/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.6,
-      "google_reviews_count": 139,
       "is_scoreable": false,
       "content_summary": "Discover the rich history and architectural beauty at **Historic Waynesborough** in Paoli, where the legacy of 18th-century America comes alive. This meticulously preserved estate allows visitors to step back in time and explore the lives of those who shaped our nation.",
       "content_description": "**Historic Waynesborough** is a remarkable testament to the history and heritage of Pennsylvania, offering visitors a unique glimpse into the 18th century. This historic preservation site is the former home of General Anthony Wayne, a key figure in the American Revolutionary War known for his leadership and military tactics. As you walk through the inviting rooms of this Georgian-style mansion, you will be captivated by the stunning architecture, which features *ornate moldings*, *original woodwork*, and *elegant furnishings* that reflect the era's aesthetic charm. The mansion's historic landscape, complete with picturesque gardens, complements the immersive experience, transporting you to a time when life was different yet fascinatingly intricate.  \n\nThe museum's collection is not just confined to its physical space; it also encompasses engaging exhibits that illuminate the life and times of General Wayne, highlighting his contributions to American independence and governance. Guided tours provide in-depth stories and insights, allowing visitors to understand the significance of the home and its original owners. Throughout the year, **Historic Waynesborough** hosts special events, reenactments, and educational programs that enhance your visit, making it an exciting destination for history buffs and casual visitors alike. You'll leave with a profound appreciation for America's past and its enduring legacy, making this museum a must-see during your travels in Pennsylvania.",
@@ -2101,76 +1228,7 @@
       "content_generated_at": "2026-01-25T03:23:06Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(814) 539-1889",
-      "website_google": "https://heritagejohnstown.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.2,
-      "google_reviews_count": 21
+      "phone": "(814) 539-1889"
     },
     {
       "museum_id": "usa-pa-unknown-lancaster-museum-of-art",
@@ -2243,76 +1301,7 @@
       ],
       "content_generated_at": "2026-01-25T03:23:18Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "https://www.demuth.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.5,
-      "google_reviews_count": 91
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-lancasterhistory",
@@ -2370,85 +1359,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(717) 392-4633",
-      "website_google": "http://www.lancasterhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:30 AM – 5:00 PM",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 153,
       "is_scoreable": false,
       "content_summary": "Discover the rich history of Lancaster County at **LancasterHistory**, a historic preservation gem that invites visitors to engage with the past through dynamic exhibits and immersive storytelling. The museum offers a unique blend of history, culture, and community, making it a must-visit destination for anyone wanting to experience the heart of Pennsylvania's heritage.",
       "content_description": "**LancasterHistory** serves as a vital cultural hub that encapsulates the essence of Lancaster County's storied past. As a premier institution focusing on historic preservation, it showcases an extensive array of artifacts, documents, and exhibitions that chronicle the development of this region from its colonial roots to the present day. Visitors are greeted by a warm, inviting atmosphere as they step into a world filled with historical narratives that shape the identity of this vibrant community.  With interactive displays and thoughtful presentations, the museum encourages guests to engage with history in an engaging and meaningful way.  Whether you're peering into period artifacts that reflect daily life or exploring the evolution of local industry, *LancasterHistory* captivates its audience with every step.  Beyond traditional exhibits, the museum offers a variety of programs and events that keep the vibrant history of Lancaster alive and relatable, making history resonate with newer generations.   Architecturally, **LancasterHistory** is a delightful blend of historic charm and modern design, with spaces that boast both functionality and aesthetic appeal, ensuring that visitor comfort complements the rich experiences offered.  The beautifully maintained grounds also invite a leisurely stroll, providing scenic backdrops to your explorations.  The combination of immersive storytelling, engaging programs, and rich heritage makes *LancasterHistory* not just a museum but a thrilling exploration of the past—a place where history is not just preserved but celebrated.  Visit **LancasterHistory** and immerse yourself in the intriguing tapestry of Lancaster County's history.",
@@ -2533,96 +1443,7 @@
       "content_generated_at": "2026-01-25T03:23:31Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(610) 668-9900",
-      "website_google": "http://www.laurelhillphl.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 8:30 AM – 4:30 PM",
-          "Tuesday: 8:30 AM – 4:30 PM",
-          "Wednesday: 8:30 AM – 4:30 PM",
-          "Thursday: 8:30 AM – 4:30 PM",
-          "Friday: 8:30 AM – 4:30 PM",
-          "Saturday: 9:30 AM – 4:30 PM",
-          "Sunday: 9:30 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 147
+      "phone": "(610) 668-9900"
     },
     {
       "museum_id": "usa-pa-unknown-museum-of-the-american-revolution",
@@ -2694,96 +1515,7 @@
       "content_generated_at": "2026-01-25T03:23:39Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(215) 253-6731",
-      "website_google": "https://www.amrevmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 3556
+      "phone": "(215) 253-6731"
     },
     {
       "museum_id": "usa-pa-unknown-national-liberty-museum",
@@ -2853,96 +1585,7 @@
       "content_generated_at": "2026-01-25T03:23:44Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(215) 925-2800",
-      "website_google": "http://libertymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 7:00 PM",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 7:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 312
+      "phone": "(215) 925-2800"
     },
     {
       "museum_id": "usa-pa-unknown-national-museum-of-industrial-history",
@@ -3014,76 +1657,7 @@
       ],
       "content_generated_at": "2026-01-25T03:23:50Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.nmih.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 558
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-northampton-county-historical-genealogical-society",
@@ -3143,65 +1717,6 @@
       "notes": "CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(610) 253-1222",
-      "website_google": "http://sigalmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 124,
       "is_scoreable": false,
       "content_summary": "The Northampton County Historical & Genealogical Society in Easton is a hidden gem for history buffs and genealogy enthusiasts alike. This preservation-focused institution offers a rich tapestry of local history and lineage, inviting visitors to explore the stories that shaped the region. Dive into interactive exhibits and archival collections that make the past come alive.",
       "content_description": "**Northampton County Historical & Genealogical Society** is a treasure trove for those fascinated by local history and ancestral roots. Nestled in the heart of Easton, this historic preservation society showcases the rich heritage of Northampton County, making it an enlightening visit for anyone from casual tourists to serious researchers. The museum's collection includes a wide array of artifacts, documents, and photographs that detail the social, cultural, and economic evolution of the region. Through engaging exhibits, visitors can trace their lineage and discover the legacies of those who came before them. It’s a unique opportunity to step into the past and understand the fabric of the community today.  With a focus on genealogy, the museum also offers resources and workshops tailored to help individuals uncover their family histories.  This aspect makes it not just a museum but a hub for connection and discovery.  The inviting atmosphere fosters interaction among visitors and staff, enriching the experience through personal stories and shared histories.  **The museum's architecture**, with elements reflecting the region's historic character, provides a perfect backdrop for the journey through time that awaits every guest.  Whether you are drawn by history, art, or your own ancestry, the **Northampton County Historical & Genealogical Society** promises an enriching experience that resonates with both the past and your own personal narrative.  Don’t miss the chance to participate in their programs, which can deepen your understanding and appreciation for the unique history of Northampton County.",
@@ -3274,10 +1789,6 @@
       "notes": "CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(215) 545-4302",
-      "website_google": "http://www.uarts.edu/artalliance",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.4,
-      "google_reviews_count": 23,
       "is_scoreable": false,
       "content_summary": "The Philadelphia Art Alliance is a unique cultural gem that showcases the intersection of art and craft through dynamic exhibitions. With its distinctive blend of historical and contemporary art, this museum offers a fresh perspective on visual creativity that you won't want to miss.",
       "content_description": "**Philadelphia Art Alliance** is a distinguished institution that stands at the crossroads of *art and craftsmanship*. Founded in 1915, it is housed in a stunningly preserved *National Historic Landmark* that showcases the elegance of early 20th-century architecture. The charming building envelops visitors in an atmosphere where historic craftsmanship meets contemporary artistic expression, providing a unique backdrop for the diverse exhibitions on display. Each show features a curated selection of art and design that emphasizes innovations in both traditional and modern practices, often highlighting emerging artists alongside established names. This blend allows visitors to experience varying perspectives while appreciating the evolution of artistic expression.  \n\nVisitors to the **Philadelphia Art Alliance** can engage with a range of media, from paintings and sculptures to textiles and ceramics. Each exhibition is designed to offer thought-provoking content that speaks to both the aesthetic and cultural implications of the art presented. As you stroll through the intimate galleries, you will find that the museum not only promotes visual literacy but also sparks conversations about the role of art in society. The experience is further enhanced by participating in various programs and workshops geared towards fostering creativity in the community, making your visit a chance to not only admire but also create. Whether you're an art aficionado or simply curious, the Philadelphia Art Alliance invites all to explore and appreciate diverse artistic forms in a distinctive and inviting environment.",
@@ -3371,75 +1882,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.philamuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2045"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:45 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 22809,
       "art_from_paintings": {
         "impressionist_strength": 4,
         "modern_contemporary_strength": 4,
@@ -3522,85 +1964,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://www.phillymagicgardens.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 6:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 5545,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -3661,10 +2024,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(215) 627-0364",
-      "website_google": "https://www.philalandmarks.org/powel-house",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 104,
       "is_scoreable": false,
       "content_summary": "The Powel House is a captivating gem that immerses visitors in Philadelphia's rich history, showcasing Georgian architecture and original furnishings that bring the colonial era to life. An enchanting blend of art, history, and culture makes this museum a must-see for anyone seeking to understand America's revolutionary past.",
       "content_description": "**Powel House** stands as a testament to the resilience and opulence of 18th-century Philadelphia. Once the residence of prominent merchant and politician Samuel Powel, this exquisite Georgian mansion will transport you back in time. As you enter the house, you’ll be greeted by stunning period decor and lovingly restored rooms that feature original furnishings, paintings, and artifacts, allowing for a glimpse into colonial domestic life. Each space is carefully curated to evoke the essence of the era, from the rich *chinoiserie wallpapers* to the elegant *Federal-style* accents that adorn the home. Visitors are encouraged to explore the parlor, dining room, and gardens, which collectively tell the story of early American society and culture.  A stroll through the expansive gardens offers a welcome respite and a beautiful backdrop for photographs, enhancing the overall experience of the museum.  To enrich your visit, guided tours are available, providing invaluable insights into the significance of the house and its inhabitants during the Revolutionary War. In addition to its architectural beauty, **Powel House** often hosts special events and exhibitions, inviting guests to engage with history in unique and meaningful ways. Don't miss the chance to visit this charming museum where history, culture, and artistry intertwine to create an unforgettable experience for all ages.",
@@ -3820,96 +2179,7 @@
       ],
       "content_generated_at": "2026-01-25T03:24:45Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.readingpublicmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1346
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-sordoni-art-gallery-at-wilkes-university",
@@ -3968,85 +2238,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(570) 408-4325",
-      "website_google": "https://www.wilkes.edu/about-wilkes/arts/sordoni-art-gallery/index.aspx",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 6,
       "is_scoreable": false,
       "content_summary": "The **Sordoni Art Gallery** at Wilkes University is a hidden gem that art enthusiasts will love. With a diverse collection of American and European artwork, it offers visitors a unique opportunity to explore both classic and contemporary pieces in an intimate setting. A visit promises not only to inspire but also to educate, making it a must-see destination in Wilkes-Barre.",
       "content_description": "**Sordoni Art Gallery** is more than just a museum; it’s a vibrant cultural hub that showcases a rich tapestry of artistic expression. The gallery is housed within the scenic grounds of Wilkes University, providing a serene backdrop for the diverse range of artworks on display. Visitors can stroll through its thoughtfully curated exhibitions featuring pieces that span from the 19th century to contemporary art, with a focus on American and European artists. This makes the **Sordoni Art Gallery** a compelling stop for both art lovers and casual visitors alike. Its engaging exhibitions captivate audiences and invite deeper reflection on the themes and techniques of each piece, fostering a greater appreciation for the visual arts.   With a particular emphasis on stellar collections like American Impressionism and contemporary installations, guests will find themselves immersed in a world where creativity knows no bounds.   The gallery’s architecture is equally noteworthy, combining modern design with a welcoming atmosphere where art can be experienced up close and personal, allowing for an interaction that larger museums often lack.   Furthermore, **Sordoni** regularly hosts educational events and community-focused initiatives that aim to inspire and engage visitors of all ages through workshops, lectures, and guided tours. Whether you’re an art novice or a seasoned connoisseur, the **Sordoni Art Gallery** offers something special for everyone, making your visit a memorable addition to your Wilkes-Barre itinerary.",
@@ -4117,85 +2308,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(215) 426-3311",
-      "website_google": "https://tallerpr.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 6:00 PM",
-          "Tuesday: 9:00 AM – 6:00 PM",
-          "Wednesday: 9:00 AM – 6:00 PM",
-          "Thursday: 9:00 AM – 6:00 PM",
-          "Friday: 9:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 54,
       "is_scoreable": false,
       "content_summary": "Visit **Taller Puertorriqueno** in Philadelphia to immerse yourself in the vibrant culture and artistry of Puerto Rico. This unique museum not only celebrates Puerto Rican heritage but also serves as a dynamic community space for education and cultural exchange.",
       "content_description": "**Taller Puertorriqueno** is a beacon of Puerto Rican arts and culture nestled in the heart of Philadelphia. Established as an artistic and educational hub, this museum showcases a diverse range of *visual art, crafts, and cultural exhibits* that emphasize Puerto Rico’s rich history and contemporary issues. Visitors can explore a captivating selection of works from esteemed artists, representing both historical and modern influences in Puerto Rican culture. The museum frequently hosts workshops and events, encouraging visitors to engage directly with the art, from *traditional crafts* to *modern installations*, providing a hands-on experience that enriches understanding and appreciation of Puerto Rican heritage.  With an emphasis on *community engagement*, **Taller Puertorriqueno** serves as a gathering place for cultural performances, lectures, and festivals celebrating the vibrant tapestry of Puerto Rican traditions.  The architecture of the museum itself reflects the spirit of Puerto Rican culture, blending *traditional elements* with contemporary design, creating a welcoming atmosphere for all who enter.  When you visit, be prepared to feel the heartbeat of Puerto Rico, where art and culture meld and thrive in an inspiring environment.  As you walk through the exhibits, you not only observe the art but also connect with the stories and experiences that have shaped Puerto Rican identity.  Make your way to **Taller Puertorriqueno** and let it transport you to the heart of Puerto Rico’s artistic expression and cultural celebration.",
@@ -4266,75 +2378,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(215) 561-8888",
-      "website_google": "http://fabricworkshopandmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 6:00 PM",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 254,
       "is_scoreable": false,
       "content_summary": "The Fabric Workshop and Museum in Philadelphia is a vibrant hub of contemporary textile art, offering a unique blend of exhibitions, artist residencies, and hands-on workshops. Visitors can immerse themselves in the artistry of fabric like never before, making it a must-see destination for art enthusiasts and creatives alike.",
       "content_description": "**The Fabric Workshop and Museum** stands out as a sanctuary for contemporary textile art, inviting visitors into a world where innovation and craftsmanship intersect. Founded in 1977, this museum not only showcases significant collections of contemporary fiber art but also acts as a dynamic studio space, where artists from various disciplines create and collaborate on textile projects. This fusion of art-making and exhibition creates a constantly evolving experience for visitors, ensuring there is always something new to discover. The museum's commitment to pushing the boundaries of textile art through its artist-in-residence program allows guests to witness creative processes in real-time, providing a deeper understanding of the complexities of fabric as an artistic medium. Despite its focus on textiles, the installations often incorporate elements of *multimedia art*, intertwining the tactile with the visual. This interplay enhances the visitor experience, making each exhibit an engaging journey through touch, sight, and imagination. Visitors can also participate in workshops designed to inspire creativity, sparking their own artistic journeys within the fabric arts. **The Fabric Workshop and Museum** is not simply a place to view textiles; it is where art and community flourish, and creativity knows no bounds. Whether exploring the gallery space or participating in hands-on activities, you’ll leave with an enriched appreciation for the world of fabric art and the artists who breathe life into it.",
@@ -4417,96 +2460,7 @@
       ],
       "content_generated_at": "2026-01-25T03:25:14Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.nationalcivilwarmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1748
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-valley-forge-national-historical-park",
@@ -4566,95 +2520,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(610) 783-1000",
-      "website_google": "http://www.nps.gov/vafo",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 8603,
       "is_scoreable": false,
       "content_summary": "Valley Forge National Historical Park is a must-visit for anyone interested in America's revolutionary history. It preserves the site where George Washington's army endured the harsh winter of 1777-78, making it a living testament to resilience and sacrifice. With scenic landscapes, historic structures, and engaging programs, visitors can truly immerse themselves in the spirit of the American Revolution.",
       "content_description": "**Valley Forge National Historical Park** offers a unique journey back in time to a pivotal chapter in American history. Located in King of Prussia, Pennsylvania, this preserved historical site commemorates the winter encampment of the Continental Army under the command of George Washington during the harsh winter of 1777-78. Here, visitors can explore over 3,500 acres of rich landscapes, including rolling hills, fields, and woodlands, all of which provide a stunning backdrop to the stories of resilience and determination that define this era. *Restoration* of historic structures allows guests to step into the shoes of soldiers who bravely fought for freedom, making history come alive right before their eyes.  With several key memorials, the site gives insight into the pivotal moments that shaped the nation.    **  A highlight of your visit is the Washington Memorial Chapel, an architectural jewel inspired by English Gothic influences, which honors the sacrifices of the soldiers during this critical period. This chapel serves as a symbol of commitment and honor, showcasing detailed stained glass and intricate wood work that beautifully captures the era's spirit.  During your visit, take advantage of ranger-led programs, interactive exhibits, and nature trails that invite you to engage with both the natural beauty and historical significance of the park. Whether you are a history buff or simply seeking an inspiring outdoor experience, **Valley Forge National Historical Park** offers something for everyone. Immerse yourself in the tales of courage and explore the very ground where the fight for independence took a definitive stand.",
@@ -4739,66 +2604,7 @@
       ],
       "content_generated_at": "2026-01-25T03:25:31Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.wagnerfreeinstitute.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 4:30 PM",
-          "Wednesday: 9:30 AM – 4:30 PM",
-          "Thursday: 9:30 AM – 4:30 PM",
-          "Friday: 9:30 AM – 4:30 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 132
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-washington-crossing-historic-park",
@@ -4870,96 +2676,7 @@
       ],
       "content_generated_at": "2026-01-25T03:25:39Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.washingtoncrossingpark.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2681
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-unknown-westmoreland-museum-of-american-art",
@@ -5018,75 +2735,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(724) 837-1500",
-      "website_google": "http://thewestmoreland.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 653,
       "is_scoreable": true,
       "content_summary": "In the heart of Greensburg, the Westmoreland Museum of American Art offers an inviting, highly walkable deep-dive into American creativity—from historic portraiture and landscape traditions to modern and contemporary voices. It’s an ideal stop for art lovers who enjoy seeing how regional stories connect to national movements, all in a museum that feels approachable rather than overwhelming. Expect thoughtfully curated galleries, rotating exhibitions that reward repeat visits, and an experience that pairs cultural discovery with the easy pace of a day trip in western Pennsylvania.",
       "content_description": "**The Westmoreland Museum of American Art** is a rewarding destination for travelers who want an intimate, focused encounter with American art—particularly through the lens of western Pennsylvania’s cultural history. While its reputation is primarily local and the collection is modest in size, that scale becomes a strength: you can take your time, look closely, and trace the evolution of American painting and sculpture without the fatigue that comes with mega-museums. Exhibitions typically balance collection-based presentations with rotating shows, so even repeat visitors can expect fresh context and new discoveries.\n\nInside, you’ll encounter a cross-section of American art that often emphasizes the genres that shaped public taste—portraiture, still life, and landscape—alongside later developments in *modern* and *contemporary* work. For art enthusiasts, the pleasure is in the museum’s curatorial clarity: works are generally installed with enough space to read brushwork, compare approaches, and notice how regional subjects and materials can echo broader national movements.\n\nArchitecturally and experientially, the museum aims for accessibility and ease. Galleries are designed for unhurried viewing, making it a strong fit for visitors who like to sketch, take notes, or linger with a single canvas. Plan for a relaxed visit that pairs well with exploring Greensburg’s downtown—an art-centered interlude that feels personal, human-scaled, and quietly memorable.",
@@ -5178,76 +2826,7 @@
       ],
       "content_generated_at": "2026-01-25T03:25:57Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.americaonwheels.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 866
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-bryn-athyn-glencairn-museum",
@@ -5320,86 +2899,7 @@
       ],
       "content_generated_at": "2026-01-25T03:26:03Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.glencairnmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 1:00 – 4:30 PM",
-          "Wednesday: 1:00 – 4:30 PM",
-          "Thursday: 1:00 – 4:30 PM",
-          "Friday: 1:00 – 4:30 PM",
-          "Saturday: 1:00 – 4:30 PM",
-          "Sunday: 1:00 – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 573
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-chadds-ford-brandywine-river-museum",
@@ -5473,86 +2973,7 @@
       ],
       "content_generated_at": "2026-01-25T03:26:10Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.brandywine.org/museum",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 1963
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-doylestown-new-hope-james-a-michener-art-museum",
@@ -5632,86 +3053,7 @@
       "primary_art_focus": "Impressionist",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://michenerartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 692
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-pa-elkins-park-beth-sholom-synagogue-visitor-center",
@@ -5783,32 +3125,7 @@
       ],
       "content_generated_at": "2026-01-25T03:26:29Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.bethsholomcongregation.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "open": {
-              "day": 0,
-              "time": "0000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Open 24 hours",
-          "Tuesday: Open 24 hours",
-          "Wednesday: Open 24 hours",
-          "Thursday: Open 24 hours",
-          "Friday: Open 24 hours",
-          "Saturday: Open 24 hours",
-          "Sunday: Open 24 hours"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 194
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-harrisburg-susquehanna-art-museum",
@@ -5888,76 +3205,7 @@
       "primary_art_focus": "Impressionist",
       "collection_based_pas": 2,
       "effective_pas": 2,
-      "outcome_tier": "Consider",
-      "website_google": "http://www.susquehannaartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 7:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 213
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-pa-lancaster-pennsylvania-guild-of-craftsmen",
@@ -6030,56 +3278,7 @@
       ],
       "content_generated_at": "2026-01-25T03:26:47Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.pacrafts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 50
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-media-tyler-arboretum",
@@ -6152,96 +3351,7 @@
       "content_generated_at": "2026-01-25T03:26:54Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(610) 566-9134",
-      "website_google": "https://tylerarboretum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 4:00 PM",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 9:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 1043
+      "phone": "(610) 566-9134"
     },
     {
       "museum_id": "usa-pa-philadelphia-ebenezer-maxwell-mansion",
@@ -6314,66 +3424,7 @@
       ],
       "content_generated_at": "2026-01-25T03:27:01Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://ebenezermaxwellmansion.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 3:00 PM",
-          "Friday: 12:00 – 3:00 PM",
-          "Saturday: 12:00 – 3:00 PM",
-          "Sunday: 12:00 – 3:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 70
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-institute-of-contemporary-art-university-of-pennsylvania",
@@ -6446,76 +3497,7 @@
       ],
       "content_generated_at": "2026-01-25T03:27:08Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://icaphila.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 6:00 PM",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 6:00 PM",
-          "Sunday: 12:00 – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 241
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-mutter-museum",
@@ -6588,86 +3570,7 @@
       ],
       "content_generated_at": "2026-01-25T03:27:14Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://muttermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 6426
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-national-constitution-center",
@@ -6732,76 +3635,7 @@
       "content_highlights": [],
       "content_generated_at": "2026-01-25T03:27:20Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://constitutioncenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2617
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-national-museum-of-american-jewish-history",
@@ -6872,56 +3706,7 @@
       ],
       "content_generated_at": "2026-01-25T03:27:26Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.theweitzman.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1292
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-pennsylvania-academy-of-fine-arts",
@@ -7000,65 +3785,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.pafa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 380,
       "primary_art_focus": "Modern/Contemporary",
       "art_from_paintings": {
         "impressionist_strength": 2,
@@ -7137,66 +3863,7 @@
       "content_generated_at": "2026-01-25T03:27:45Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(215) 732-1600",
-      "website_google": "http://rosenbach.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1030"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:30 AM – 6:00 PM",
-          "Friday: 10:30 AM – 6:00 PM",
-          "Saturday: 10:30 AM – 6:00 PM",
-          "Sunday: 10:30 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 232
+      "phone": "(215) 732-1600"
     },
     {
       "museum_id": "usa-pa-philadelphia-simeone-automotive-museum",
@@ -7268,86 +3935,7 @@
       "content_generated_at": "2026-01-25T03:27:52Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(215) 365-7233",
-      "website_google": "https://simeonemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.9,
-      "google_reviews_count": 579
+      "phone": "(215) 365-7233"
     },
     {
       "museum_id": "usa-pa-philadelphia-university-of-pennsylvania-museum-of-archaeology-and-anthropology",
@@ -7420,86 +4008,7 @@
       ],
       "content_generated_at": "2026-01-25T03:27:59Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.penn.museum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2831
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-woodmere-art-museum",
@@ -7580,75 +4089,6 @@
       "collection_based_pas": 2,
       "effective_pas": 3,
       "outcome_tier": "Consider",
-      "website_google": "http://www.woodmereartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 599,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -7729,85 +4169,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://www.thefrickpittsburgh.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1518,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -7887,96 +4248,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 5,
       "effective_pas": 5,
-      "outcome_tier": "Must-See",
-      "website_google": "http://mattress.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1100"
-            },
-            "open": {
-              "day": 1,
-              "time": "1045"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1400"
-            },
-            "open": {
-              "day": 1,
-              "time": "1345"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:45 – 11:00 AM, 1:45 – 2:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 2135
+      "outcome_tier": "Must-See"
     },
     {
       "museum_id": "usa-pa-scranton-everhart-museum-of-natural-history-science-art",
@@ -8048,76 +4320,7 @@
       ],
       "content_generated_at": "2026-01-25T03:28:35Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://everhart-museum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 315
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-pa-philadelphia-independence-seaport-museum",

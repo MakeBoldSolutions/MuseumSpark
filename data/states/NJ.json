@@ -59,95 +59,6 @@
       "notes": "CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(856) 966-1652",
-      "website_google": "http://www.battleshipnewjersey.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1730"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1730"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:30 PM",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 5:30 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: 10:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 4147,
       "is_scoreable": false,
       "content_summary": "Step aboard the **Battleship New Jersey Museum & Memorial** and journey through over 80 years of naval history on this majestic floating museum. Explore the life of sailors who served, witness historic battles, and gain insights into the power of the U.S. Navy. This is more than just a museum; it’s an immersive experience that connects visitors with America's military legacy.",
       "content_description": "**Battleship New Jersey Museum & Memorial** serves as a tribute to those who served on this iconic vessel, the most decorated battleship in American history. As you walk the decks of this grand ship, you'll discover an authentic military environment where history comes alive. From the impressive **naval architecture** of the ship, which stretches over 900 feet long, to the detailed exhibits showcasing life at sea, each area of the battleship offers a unique glimpse into the past. The vessel has undergone numerous renovations, ensuring it provides a safe yet evocative experience for all who visit.  \n\nVisitors will find engaging exhibits like the **captain's cabin**, which allows you to step into the shoes of those who commanded this massive ship, and the **fire control and command center**, where you can learn about the tactical operations of a battleship. Every corner of the New Jersey holds stories of bravery and valor—interactive displays and guided tours add layers to your understanding of naval warfare and maritime history.\n\nOne of the highlights is the opportunity to explore the **gun turrets** and even take a seat in the historical **FTS-1 fire control radar** room, providing hands-on experiences that bring the technical prowess of naval artillery to life. The tours are designed not just for history buffs but also for families, ensuring that visitors of all ages can appreciate the significance of this floating museum. With waterfront views of Philadelphia's skyline and the Delaware River, your visit to the **Battleship New Jersey** is both an educational and scenic experience that is bound to leave a lasting impression.",
@@ -230,56 +141,7 @@
       ],
       "content_generated_at": "2026-01-25T02:46:25Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.cchsnj.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 3.8,
-      "google_reviews_count": 21
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-unknown-long-beach-island-foundation-of-the-arts-sciences",
@@ -336,10 +198,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(609) 494-1241",
-      "website_google": "http://www.lbifoundation.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 133,
       "is_scoreable": false,
       "content_summary": "The Long Beach Island Foundation of the Arts & Sciences offers a unique blend of artistic expression and scientific exploration, making it a captivating destination for visitors of all ages. Nestled on Long Beach Island, this foundation showcases local talents and hosts engaging programs that connect community and creativity, making every visit a new experience.",
       "content_description": "**Long Beach Island Foundation of the Arts & Sciences** is a hidden gem located in the heart of Long Beach Island, New Jersey. This multifaceted space serves as both an art gallery and a science center, providing visitors with a unique opportunity to explore the intersection of creativity and discovery. Founded to support local artists and educate the community, this foundation aims to foster appreciation for both the visual arts and the sciences through dynamic exhibits and programs. The welcoming atmosphere encourages visitors to connect with the art on display and actively participate in workshops and classes designed for all ages. Imagine getting your hands messy with clay, painting by the shore, or engaging in fascinating scientific experiments right by the beach!  This is more than just a museum; it's a creative haven.  Its architectural charm, typical of coastal New Jersey, enhances the overall experience, making it an inviting destination steeped in local culture.  Every corner is a nod to creativity, from the art installations dotting the grounds to the engaging community events that unfold throughout the seasons.  Visiting the **Long Beach Island Foundation of the Arts & Sciences** is like stepping into a vibrant community tapestry where art, science, and nature converge. Don’t miss the chance to participate in one of the many workshops or exhibitions that spotlight the brilliance of local talent while enriching your own creative spirit!  Plan your visit and discover why this foundation is a beloved institution on Long Beach Island.",
@@ -422,56 +280,7 @@
       ],
       "content_generated_at": "2026-01-25T02:46:59Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.maccullochhall.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: Closed",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 55
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-unknown-montclair-art-museum",
@@ -545,56 +354,7 @@
       "content_generated_at": "2026-01-25T02:47:11Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 2,
-      "website_google": "https://www.montclairartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 187
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-nj-unknown-morris-county-historical-society",
@@ -666,66 +426,7 @@
       ],
       "content_generated_at": "2026-01-25T02:47:18Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://morriscountyhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 101
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-unknown-new-jersey-state-museum",
@@ -785,85 +486,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(609) 292-6464",
-      "website_google": "http://www.statemuseum.nj.gov/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1645"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1645"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1645"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1645"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1645"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1645"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:45 PM",
-          "Wednesday: 9:00 AM – 4:45 PM",
-          "Thursday: 9:00 AM – 4:45 PM",
-          "Friday: 9:00 AM – 4:45 PM",
-          "Saturday: 9:00 AM – 4:45 PM",
-          "Sunday: 9:00 AM – 4:45 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 998,
       "is_scoreable": false,
       "content_summary": "The **New Jersey State Museum** offers a rich tapestry of history, art, and natural science that reflects the Garden State's diverse heritage. With striking exhibitions that invite visitors to discover the stories woven into New Jersey's past, this museum stands as a testament to the state's unique cultural identity. From ancient artifacts to contemporary art, every corner encourages exploration and discovery.",
       "content_description": "**New Jersey State Museum** is an extraordinary destination in Trenton, where visitors can immerse themselves in the vibrant history and rich cultural narratives of the state. The museum’s architecture itself is a nod to the grandeur of its historical collections, creating a perfect backdrop for the treasures housed within. From *prehistoric fossils* to *artistic treasures*, the museum showcases the dynamic interplay of New Jersey's natural and cultural heritage, making it a must-visit for anyone intrigued by history or the arts. This general museum is dedicated to both educating and inspiring, with rotating exhibitions that often spotlight local artists and themes, encouraging a deep connection to the community.\n\nIn addition to its extensive art collection, which features both historic and contemporary works, the museum also boasts an impressively curated array of artifacts from New Jersey's indigenous peoples to the present day. Each display invites a journey through time, allowing visitors to trace the development of art and culture in the region. The interactive exhibits provide an engaging experience, with opportunities for hands-on learning and participation that cater to all ages. * Ultimately, a visit to the **New Jersey State Museum** is not just about observation; it's about connection — between people, past and present, and their ever-evolving stories.*  * Every visit promises something new, with ongoing educational programs and events that continue to enrich the community's understanding of its own heritage.",
@@ -933,75 +555,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(732) 335-0033",
-      "website_google": "https://njvvmf.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 151,
       "is_scoreable": false,
       "content_summary": "The New Jersey Vietnam Veterans’ Memorial & Museum offers a profound exploration of the Vietnam War experience through a unique blend of memorial and educational resources. Visitors are invited to engage with personal stories, artifacts, and interactive exhibits, making it a must-visit for those seeking to understand the complexities of this pivotal moment in American history.",
       "content_description": "**New Jersey Vietnam Veterans’ Memorial & Museum** is a poignant tribute to the sacrifices made during the Vietnam War, uniquely combined with an educational experience that resonates with visitors of all ages. Located in Holmdel, this site is not just a memorial; it serves as a crucial platform for understanding the human consequences of war through carefully curated exhibits and personal narratives. The striking **memorial**, designed by architect **Maya Lin**, features a stunning wall inscribed with the names of New Jersey’s fallen soldiers, inviting contemplation and remembrance as visitors reflect on the lives lost and the stories behind each name. With its tranquil setting amidst lush greenery, the memorial itself creates a meditative atmosphere perfect for reflection and appreciation. But the experience extends beyond the walls of the memorial. The attached museum houses a diverse array of exhibits that delve deep into the historical, cultural, and personal aspects of the Vietnam War. Here, artifacts, photographs, and memoirs invite visitors to explore the complexities of this era through various lenses, including the soldiers' experiences, the home front, and the impact on society at large. Interactive displays engage younger audiences, ensuring that the lessons of the past resonate with future generations. You'll find yourself absorbed in the real stories of bravery and resilience, as well as the broader narrative of a country grappling with the aftermath of conflict. A visit to **New Jersey Vietnam Veterans’ Memorial & Museum** is more than a mere educational outing; it is an opportunity to connect deeply with history and honor those who served, making it a uniquely impactful experience that will stay with you long after your visit. As the tagline suggests, you truly will ",
@@ -1086,66 +639,7 @@
       "content_generated_at": "2026-01-25T02:47:42Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(973) 596-6550",
-      "website_google": "https://www.newarkmuseumart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2133
+      "phone": "(973) 596-6550"
     },
     {
       "museum_id": "usa-nj-unknown-princeton-university-art-museum",
@@ -1226,95 +720,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://artmuseum.princeton.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 1527,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 3,
@@ -1391,66 +796,7 @@
       ],
       "content_generated_at": "2026-01-25T02:47:58Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.montclairhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1400"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1500"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1400"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 2:00 PM",
-          "Wednesday: 9:00 AM – 3:00 PM",
-          "Thursday: 9:00 AM – 3:00 PM",
-          "Friday: 9:00 AM – 2:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 5,
-      "google_reviews_count": 26
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-unknown-the-trenton-city-museum-at-ellarslie",
@@ -1521,66 +867,7 @@
       "content_generated_at": "2026-01-25T02:48:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(609) 989-1191",
-      "website_google": "http://ellarslie.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: 12:00 – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 141
+      "phone": "(609) 989-1191"
     },
     {
       "museum_id": "usa-nj-clinton-hunterdon-art-museum",
@@ -1661,76 +948,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 2,
       "effective_pas": 2,
-      "outcome_tier": "Consider",
-      "website_google": "https://hunterdonartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 106
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-nj-freehold-monmouth-county-historical-association",
@@ -1802,11 +1020,7 @@
       ],
       "content_generated_at": "2026-01-25T02:48:28Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.monmouthhistory.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.6,
-      "google_reviews_count": 64
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-human-rights-genocide-education-chhange-center-for-holocaust",
@@ -1877,66 +1091,7 @@
       "content_generated_at": "2026-01-25T02:48:34Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(732) 224-1889",
-      "website_google": "http://www.chhange.org",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 5,
-      "google_reviews_count": 5
+      "phone": "(732) 224-1889"
     },
     {
       "museum_id": "usa-nj-lincroft-monmouth-museum",
@@ -2008,86 +1163,7 @@
       "content_generated_at": "2026-01-25T02:48:41Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(732) 747-2266",
-      "website_google": "http://monmouthmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 452
+      "phone": "(732) 747-2266"
     },
     {
       "museum_id": "usa-nj-madison-museum-of-early-trades-crafts",
@@ -2159,76 +1235,7 @@
       ],
       "content_generated_at": "2026-01-25T02:48:48Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://metc.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 90
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-millville-wheaton-arts-and-cultural-center",
@@ -2297,11 +1304,7 @@
       "content_generated_at": "2026-01-18T04:08:40Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(856) 825-6800",
-      "website_google": "http://www.wheatonarts.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 191
+      "phone": "(856) 825-6800"
     },
     {
       "museum_id": "usa-nj-morris-plains-stickley-museum-at-craftsman-farms",
@@ -2372,56 +1375,7 @@
       "content_generated_at": "2026-01-25T02:49:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(973) 540-0311",
-      "website_google": "http://www.stickleymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 11:00 AM – 3:00 PM",
-          "Saturday: 11:00 AM – 3:00 PM",
-          "Sunday: 11:00 AM – 3:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 128
+      "phone": "(973) 540-0311"
     },
     {
       "museum_id": "usa-nj-morristown-morris-museum",
@@ -2494,76 +1448,7 @@
       ],
       "content_generated_at": "2026-01-25T02:49:32Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.morrismuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 874
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-new-brunswick-zimmerli-art-museum",
@@ -2644,76 +1529,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "High Priority",
-      "website_google": "http://zimmerli.rutgers.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 481
+      "outcome_tier": "High Priority"
     },
     {
       "museum_id": "usa-nj-summit-visual-arts-center-of-new-jersey",
@@ -2786,96 +1602,7 @@
       ],
       "content_generated_at": "2026-01-25T02:49:55Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.artcenternj.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2200"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2200"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2200"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2200"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 10:00 PM",
-          "Tuesday: 9:00 AM – 10:00 PM",
-          "Wednesday: 9:00 AM – 10:00 PM",
-          "Thursday: 9:00 AM – 10:00 PM",
-          "Friday: 8:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 34
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nj-ho-ho-kus-the-hermitage",

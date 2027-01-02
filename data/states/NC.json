@@ -60,75 +60,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(828) 253-3227",
-      "website_google": "http://www.ashevilleart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 780,
       "is_scoreable": true,
       "content_summary": "In the heart of downtown Asheville, the Asheville Art Museum offers a focused, art-lover-friendly way to explore the region through American art. Expect thoughtfully curated galleries that connect Western North Carolina’s creative history to wider currents in modern and contemporary practice. It’s an easy add-on to a day of architecture and food in Asheville—compact enough to feel approachable, yet rich enough to reward slow looking. Plan for an inspiring couple of hours that pairs well with the city’s vibrant street-level arts scene.",
       "content_description": "**Asheville Art Museum** is a polished, visitor-friendly stop for art enthusiasts who want a concentrated look at American art with a strong sense of place. In a city known for craft traditions and mountain modernism, the museum’s programming and installations often frame Western North Carolina as more than a scenic backdrop—positioning it as an active contributor to broader narratives in American creativity. With a **modest but purposeful** scale, it’s especially satisfying for travelers who prefer intimate galleries where you can take time with individual works rather than rush through endless rooms.\n\nArchitecturally, the museum experience tends to feel contemporary and clean-lined—an environment that supports close looking and makes the art feel present and immediate. Expect a sequence of manageable gallery spaces with clear sightlines, comfortable pacing, and interpretive text that helps connect objects to context. The museum’s strengths often lie in rotating exhibitions and focused collection presentations: think regional perspectives alongside the languages of *modernism* and *contemporary* art, with an emphasis on how artists translate landscape, identity, and social change into form.\n\nFor visitors, this is an ideal museum for a **high-quality, low-stress** art stop: easy to navigate, rewarding in a single visit, and well suited to pairing with Asheville’s nearby galleries, studios, and the city’s celebrated Art Deco streetscape. If you enjoy traveling with an eye for local culture—how a place looks, remembers, and reinvents itself—this museum offers a thoughtful, visually engaging anchor.",
@@ -214,86 +145,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "collection_based_strength": 3,
-      "website_google": "http://www.blowingrockmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 7:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 337
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-nc-unknown-cam-raleigh",
@@ -349,10 +201,6 @@
       "updated_at": "2026-03-14T19:58:29Z",
       "notes": null,
       "city_tier": 3,
-      "website_google": "http://camraleigh.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 601,
       "is_scoreable": false,
       "content_summary": "CAM Raleigh, the Contemporary Art Museum of Raleigh, is a contemporary art space in Raleigh, North Carolina. It has been reported as temporarily closed since 2026.",
       "content_description": "**CAM Raleigh** has no permanent collection. Instead it has shown changing exhibitions by artists with regional, national and international recognition, including Angel Otero, Marilyn Minter and Leonardo Drew.\n\nCheck its website to see if it has reopened before you plan a visit.",
@@ -422,10 +270,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(910) 798-4370",
-      "website_google": "https://www.nhcgov.com/548/Cape-Fear-Museum",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 244,
       "is_scoreable": false,
       "content_summary": "The Cape Fear Museum of History and Science in downtown Wilmington, founded in 1898, is North Carolina’s oldest history museum.",
       "content_description": "The **Cape Fear Museum of History and Science** explores the history and science of the Wilmington area and the Lower Cape Fear region. Check its website for current exhibits and opening times.",
@@ -497,75 +341,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(252) 758-1946",
-      "website_google": "https://www.gmoa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 82,
       "is_scoreable": true,
       "content_summary": "The Greenville Museum of Art is an art museum in Greenville, North Carolina.",
       "content_description": "The **Greenville Museum of Art** presents art exhibitions in Greenville, in eastern North Carolina. Contact the museum for current exhibitions and opening times.",
@@ -648,76 +423,7 @@
       "content_model": null,
       "content_source": "manual",
       "eca_score": 2,
-      "collection_based_strength": 2,
-      "website_google": "http://gregg.arts.ncsu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 156
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-nc-unknown-hickory-museum-of-art",
@@ -778,10 +484,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(828) 327-8576",
-      "website_google": "http://www.hickoryart.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 364,
       "is_scoreable": true,
       "content_summary": "The Hickory Museum of Art, established in 1944, is known for American art and southern contemporary folk art.",
       "content_description": "The **Hickory Museum of Art** in Hickory, North Carolina has a permanent collection of American art from the 19th to the 21st century. A long-term exhibition shows southern contemporary folk art by self-taught artists from the region.",
@@ -867,76 +569,7 @@
       "content_generated_at": "2026-01-25T02:40:24Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(336) 758-5282",
-      "website_google": "http://lammuseum.wfu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 81
+      "phone": "(336) 758-5282"
     },
     {
       "museum_id": "usa-nc-unknown-levine-museum-of-the-new-south",
@@ -996,10 +629,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(704) 333-1887",
-      "website_google": "http://www.museumofthenewsouth.org/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.6,
-      "google_reviews_count": 938,
       "is_scoreable": false,
       "content_summary": "The **Levine Museum of the New South** stands as a vital cultural institution in Charlotte, dedicated to exploring the rich tapestry of life in the American South after the Civil War. With interactive exhibits and a commitment to education, this museum invites visitors to engage with the diverse stories that shape the region today, making it a must-visit for history enthusiasts and curious travelers alike.",
       "content_description": "**The Levine Museum of the New South** is a unique gem set in the heart of Charlotte, North Carolina. This history museum focuses exclusively on the evolution of the South after the Civil War, offering a compelling journey through time. With its innovative interactive exhibitions, visitors can explore pivotal themes such as migration, urban development, and cultural diversity, depicting how the South has been shaped by its rich history and ongoing change. The museum is not just a collection of artifacts; it is a space of dialogue where the past intersects with contemporary issues, inviting visitors to reflect on the South's complex identity.    \n\nThe architecture of the museum itself is a fusion of contemporary design blended with elements that respect the historical significance of the surrounding community. Inside, the galleries are thoughtfully curated, allowing visitors to immerse themselves in multimedia storytelling that brings to life the narratives of ordinary people alongside significant historical figures. From local history to global connections, each exhibit is carefully designed to foster not only learning but also emotional connections to the experiences of those who have lived in the South. In addition, the museum hosts a variety of engaging programs and family-friendly activities, ensuring a rewarding experience for guests of all ages as they uncover the stories that continue to define the South today.",
@@ -1071,45 +700,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(980) 858-4266",
-      "website_google": "https://newtondepot.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 117,
       "is_scoreable": false,
       "content_summary": "Explore the rich tapestry of rail history at the Southeastern Narrow Gauge & Shortline Museum, an engaging destination that preserves the stories and technology of narrow-gauge railroads. With unique exhibits and interactive displays, this museum is a must-see for history buffs and railroad enthusiasts alike.",
       "content_description": "**The Southeastern Narrow Gauge & Shortline Museum** in Newton, North Carolina, is a hidden gem for those fascinated by the incredible story of railroads. As the only museum dedicated to narrow-gauge and shortline railways in the Southeastern United States, it offers a one-of-a-kind experience that immerses visitors in the history, technology, and cultural significance of these unique rail systems. The museum's collection spans various decades, showcasing artifacts, photographs, and interactive exhibits that tell the story of how these railways shaped local communities, economies, and the very landscape itself. Visitors will appreciate the meticulously restored locomotives and cars, some dating back over a century, that provide a tangible connection to the past.  \n\nArchitecture enthusiasts will admire the museum's charm, set in a historic building that reflects the industrial roots of the region. The layout is thoughtfully designed to guide visitors through a journey of discovery, whether exploring hand-on displays or engaging in captivating storytelling through guided tours. The museum staff are knowledgeable and passionate, often sharing personal anecdotes and insights that bring history to life. Experience the thrill of train whistles and explore the intricate model train setups that captivate both young and old alike, making every visit a memorable adventure. Whether you’re a lifelong train fan or simply curious about local history, the Southeastern Narrow Gauge & Shortline Museum promises an educational and enchanting experience that you won't soon forget.",
@@ -1191,76 +781,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "phone": "(828) 859-8323",
-      "website_google": "http://www.tryonartsandcrafts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1300"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 1:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 38
+      "phone": "(828) 859-8323"
     },
     {
       "museum_id": "usa-nc-boone-turchin-center-for-the-visual-arts-appalachian-state-university",
@@ -1328,76 +849,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "phone": "(828) 262-3017",
-      "website_google": "http://tcva.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 12:00 – 8:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 99
+      "phone": "(828) 262-3017"
     },
     {
       "museum_id": "usa-nc-chapel-hill-ackland-art-museum",
@@ -1471,75 +923,6 @@
       "content_model": null,
       "content_source": "manual",
       "collection_based_strength": 2,
-      "website_google": "http://www.ackland.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 471,
       "art_from_paintings": {
         "hat_strength": 2
       }
@@ -1623,86 +1006,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://bechtler.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 851
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-nc-charlotte-mint-museum",
@@ -1769,86 +1073,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "phone": "(704) 337-2000",
-      "website_google": "http://mintmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 9:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 9:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2457
+      "phone": "(704) 337-2000"
     },
     {
       "museum_id": "usa-nc-durham-nasher-museum-of-art-duke-university",
@@ -1916,86 +1141,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "phone": "(919) 684-5135",
-      "website_google": "http://nasher.duke.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 929
+      "phone": "(919) 684-5135"
     },
     {
       "museum_id": "usa-nc-greensboro-green-hill-center-for-north-carolina-art",
@@ -2069,76 +1215,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "eca_score": 2,
-      "collection_based_strength": 3,
-      "website_google": "http://www.greenhillnc.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 7:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 108
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-nc-highland-bascom-center-for-the-visual-arts",
@@ -2210,76 +1287,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "collection_based_strength": 2,
-      "website_google": "http://www.thebascom.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 232
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-nc-raleigh-joel-lane-museum-house",
@@ -2352,66 +1360,7 @@
       ],
       "content_generated_at": "2026-01-25T02:42:21Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.joellane.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1400"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1400"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1400"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 2:00 PM",
-          "Thursday: 10:00 AM – 2:00 PM",
-          "Friday: 10:00 AM – 2:00 PM",
-          "Saturday: 1:00 – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 105
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nc-raleigh-north-carolina-museum-of-art",
@@ -2491,75 +1440,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "https://ncartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 11091,
       "art_from_paintings": {
         "hat_strength": 3
       }
@@ -2634,86 +1514,7 @@
       ],
       "content_generated_at": "2026-01-25T02:42:46Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.waterworks.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 127
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nc-statesville-iredell-museums",
@@ -2783,66 +1584,7 @@
       ],
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
-      "content_source": "manual",
-      "website_google": "https://www.iredellmuseums.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1500"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 3:00 PM",
-          "Thursday: 10:00 AM – 3:00 PM",
-          "Friday: 10:00 AM – 3:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4,
-      "google_reviews_count": 59
+      "content_source": "manual"
     },
     {
       "museum_id": "usa-nc-wilmington-cameron-art-museum",
@@ -2914,11 +1656,7 @@
       ],
       "content_generated_at": "2026-01-25T02:43:07Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "https://cameronartmuseum.org/?utm_source=google&utm_medium=organic&utm_campaign=website_gbp",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 708
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nc-winston-salem-reynolda-house-museum-of-american-art",
@@ -2998,85 +1736,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://reynolda.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1330"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 4:30 PM",
-          "Wednesday: 9:30 AM – 4:30 PM",
-          "Thursday: 9:30 AM – 4:30 PM",
-          "Friday: 9:30 AM – 4:30 PM",
-          "Saturday: 9:30 AM – 4:30 PM",
-          "Sunday: 1:30 – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 813,
       "primary_art_focus": "Modern/Contemporary"
     },
     {

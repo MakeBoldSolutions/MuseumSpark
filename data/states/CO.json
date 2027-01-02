@@ -159,7 +159,7 @@
       "notes": "Historic Preservation museum focusing on local history. Notable for its community engagement and preservation efforts.",
       "city_tier": 3,
       "phone": "3034493464",
-      "open_hour_notes": "Monday: 9:00 AM – 5:00 PM\nTuesday: Closed\nWednesday: 9:00 AM – 5:00 PM\nThursday: 9:00 AM – 5:00 PM\nFriday: 9:00 AM – 5:00 PM\nSaturday: 9:00 AM – 5:00 PM\nSunday: 9:00 AM – 5:00 PM",
+      "open_hour_notes": null,
       "is_scoreable": false,
       "content_summary": "The Boulder History Museum is a treasure trove of local history that transports visitors back in time, showcasing the rich cultural tapestry of Boulder and its iconic figures. Step into the past and explore the dynamic stories that shaped this vibrant community.",
       "content_description": "**Boulder History Museum** offers a unique glimpse into the lives and legacy of the individuals who helped shape Boulder, Colorado. Nestled in the heart of the city, this museum is dedicated to the historic preservation of the region's narrative, allowing visitors to dive deep into the social, economic, and cultural history of Boulder from the Native American tribes to modern-day influences. The museum hosts a collection of artifacts, photographs, and documents that spellbind history buffs and casual visitors alike, capturing captivating tales that make the city come alive. The interactive displays invite families to engage with history, promising an educational yet enjoyable experience for all ages.  \n\nThe museum's architecture reflects the *historic essence* of Boulder, with its charming façade and thoughtfully designed interior spaces that themselves tell a story of the past. Within its walls, one can find rotating exhibitions that explore specific themes, highlighting everything from pioneer life to the evolution of local industries. A visit to the **Boulder History Museum** is not just a walk through history; it is an enriching journey filled with narratives that resonate deeply with both locals and travelers. Don't miss the chance to explore the museum store, where you can find unique goods that pay homage to Boulder's heritage, perfect for a thoughtful souvenir.  ",
@@ -270,85 +270,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "http://www.bmoca.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 245,
       "eca_score": 3,
       "collection_based_strength": 0,
       "planner_priority_score": 17,
@@ -443,95 +364,6 @@
       "content_generated_at": "2026-01-25T01:28:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://www.snowsportsmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 6:00 PM",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 227,
       "planner_priority_score": 2,
       "planner_outcome_tier": "Must-See",
       "planner_historical_context": 4,
@@ -609,7 +441,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(719) 634-5581",
-      "open_hour_notes": "Monday: Closed\nTuesday: Closed\nWednesday: 10:00 AM – 5:00 PM\nThursday: 10:00 AM – 5:00 PM\nFriday: 10:00 AM – 8:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: Closed",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "Anchoring Colorado Springs’ cultural district, the Colorado Springs Fine Arts Center is a rewarding stop for art lovers who want strong regional stories alongside broader American currents. Expect a museum visit that feels both intimate and ambitious: galleries that foreground the art of the Southwest and the Rockies, rotating exhibitions that keep repeat visits fresh, and an architecturally distinctive campus that blends museum-going with an active performing-arts atmosphere. It’s a smart, satisfying half-day for anyone building an arts-focused itinerary in the Pikes Peak region.",
       "content_description": "The **Colorado Springs Fine Arts Center** is one of the city’s most satisfying cultural experiences for travelers who like their museums rooted in place yet engaged with bigger art-historical conversations. As a regional anchor, it’s at its best when tracing the visual identity of the American West—think landscape traditions shaped by altitude and light, alongside modern and contemporary works that rethink what “the West” means now. While exhibition specifics change, the visitor takeaway is consistent: **well-curated galleries** that reward slow looking, with rotating shows that often spotlight artists connected to Colorado, the Southwest, and wider American art.\n\nArchitecturally, the Fine Arts Center stands out as more than a white-box museum. Its campus character—museum spaces within a broader arts complex—adds a palpable sense of creative energy, especially when performances, classes, or community events are in motion. Look for **distinctive architectural detailing and thoughtfully sequenced gallery rooms** that make the visit feel like a progression rather than a single hall.\n\nFor art enthusiasts planning a museum day, this is a place to come with curiosity and time: check what’s on view, then build in moments to linger. The experience tends to be **approachable yet serious**, ideal for travelers who want both aesthetically compelling objects and a stronger understanding of regional cultural histories, from *American modernism* to contemporary practices responding to land, identity, and heritage.",
@@ -623,65 +455,6 @@
       "content_generated_at": "2026-01-25T01:29:11Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "http://fac.coloradocollege.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 500,
       "planner_priority_score": 18,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Cultural Site",
@@ -780,85 +553,6 @@
       "collection_based_pas": 5,
       "effective_pas": 5,
       "outcome_tier": "Must-See",
-      "website_google": "https://www.denverartmuseum.org/en",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2000"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 8:00 PM",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 16029,
       "eca_score": 1,
       "collection_based_strength": 1,
       "planner_priority_score": 4,
@@ -1030,7 +724,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(970) 259-2606",
-      "open_hour_notes": "Monday: Closed\nTuesday: 12:00 – 6:00 PM\nWednesday: 12:00 – 6:00 PM\nThursday: 12:00 – 6:00 PM\nFriday: 12:00 – 6:00 PM\nSaturday: 12:00 – 6:00 PM\nSunday: Closed",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "In the heart of Durango, the Durango Arts Center is a lively hub for seeing what artists are making right now in the Four Corners. Expect rotating exhibitions that mix regional voices with contemporary trends—painting, photography, ceramics, and mixed media—often with openings and events that make the visit feel like stepping into the town’s creative pulse. It’s an ideal stop between hikes and historic rail adventures: intimate in scale, easy to explore, and designed for art lovers who enjoy discovery and community energy.",
       "content_description": "**Durango Arts Center** offers a distinctly local way to experience Durango: not as a grand, encyclopedic museum, but as a **working cultural crossroads** where new ideas are continuously on view. For travelers who like museums that feel connected to place, the strength here is the **rotation of exhibitions**—you’re likely to encounter contemporary work shaped by the landscapes and cultural intersections of the Southwest, from bold painting and expressive printmaking to photography, ceramics, and inventive mixed media. Because shows change regularly, repeat visits can feel like checking in on the region’s evolving artistic conversation.\n\nArchitecturally and atmospherically, the center reads as a **community-focused gallery space**—welcoming, approachable, and designed for close looking rather than spectacle. The experience is often enhanced by **artist talks, opening receptions, and workshops**, which give context to the work and invite you into the process behind it. If you’re building a Durango itinerary, plan this as a smart “palette cleanser” between outdoor excursions: a compact, stimulating visit where you can slow down, study craft up close, and leave with a sharper sense of the creative life of the Four Corners.\n\nFor art enthusiasts, the best approach is to check what’s on view before you go, then linger: spend time with the wall texts, look for recurring themes of land, identity, and material experimentation, and—when available—catch an event to hear artists discuss technique, influence, and intent. It’s a museum visit that feels personal, current, and unmistakably Durango.",
@@ -1044,75 +738,6 @@
       "content_generated_at": "2026-01-25T01:29:41Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "http://www.durangoarts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 6:00 PM",
-          "Wednesday: 12:00 – 6:00 PM",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 120,
       "planner_priority_score": 17,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 2,
@@ -1190,7 +815,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(970) 482-2787",
-      "open_hour_notes": "Monday: Closed\nTuesday: 11:00 AM – 5:00 PM\nWednesday: 11:00 AM – 5:00 PM\nThursday: 11:00 AM – 5:00 PM\nFriday: 11:00 AM – 5:00 PM\nSaturday: 11:00 AM – 5:00 PM\nSunday: 11:00 AM – 5:00 PM",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "Fort Collins Museum of Contemporary Art (MoCA) is a smart stop for art lovers who want to see what’s happening now in Colorado and beyond. Expect rotating exhibitions that spotlight emerging and mid-career artists, bold ideas, and fresh materials—from painting and photography to installation and time-based work. With an intimate scale and a lively downtown setting, it’s an easy, high-impact visit that rewards close looking and repeat trips.",
       "content_description": "**Fort Collins Museum of Contemporary Art (MoCA)** offers the pleasures of contemporary art at human scale: you’re close to the work, close to the curators’ ideas, and close to the artists shaping today’s conversations. Rather than a fixed “permanent collection” experience, MoCA’s strength is its **rotation of curated exhibitions**, often featuring artists with regional ties alongside broader contemporary practices. For visitors, that means each trip can feel genuinely new—an ideal museum for those who like to track evolving aesthetics, experiment, and the questions art asks right now, from *installation* and *conceptual* strategies to more tactile, material-driven approaches.\n\nArchitecturally, MoCA reads as a **downtown contemporary venue**—clean sightlines, adaptable galleries, and an exhibition layout designed to accommodate everything from intimate works on paper to larger-scale installations. The experience is typically immersive and approachable: you can take your time with wall texts, move through the galleries in under an hour, or linger longer if you’re the type to read and re-read labels while connecting themes across rooms.\n\nFor travel-minded art enthusiasts, the best way to visit is to treat MoCA as a **return-friendly museum**: check what’s currently on view, time your trip around an opening or public program, and pair it with nearby cafés and shops for an easy art-centered afternoon. If you love contemporary work precisely because it’s in motion, MoCA’s changing exhibitions are the point—and the payoff.",
@@ -1207,75 +832,6 @@
       "collection_based_pas": 0,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://www.moafc.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 7:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 205,
       "primary_art_focus": "Modern/Contemporary",
       "planner_priority_score": 16,
       "planner_outcome_tier": "Consider",
@@ -1364,75 +920,6 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "website_google": "http://goldenhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 204,
       "planner_priority_score": 20,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Locally Historic",
@@ -1510,7 +997,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(303) 651-8374",
-      "open_hour_notes": "Monday: 9:00 AM – 5:00 PM\nTuesday: 9:00 AM – 5:00 PM\nWednesday: 9:00 AM – 5:00 PM\nThursday: 9:00 AM – 5:00 PM\nFriday: 9:00 AM – 5:00 PM\nSaturday: Closed\nSunday: Closed",
+      "open_hour_notes": null,
       "is_scoreable": false,
       "content_summary": "The Longmont Museum is a captivating destination that intertwines local history with vibrant contemporary displays, making it a must-visit for anyone exploring Colorado. Its engaging exhibitions and community-focused programs showcase the rich heritage and artistic spirit of Longmont, ensuring a memorable experience for all visitors.",
       "content_description": "**Longmont Museum** serves as a remarkable gateway to the history and culture of Longmont, Colorado. Nestled in a stunning *modernist building*, the museum features dynamic exhibitions that resonate with both locals and tourists alike. You’ll find engaging narratives that offer insight into the region's pioneering spirit, complemented by works from contemporary artists that highlight Longmont’s evolving identity. The architectural blend of old and new creates a stimulating environment that enhances your explorative experience.  Additionally, the museum frequently updates its collections with rotating exhibitions, providing visitors with something fresh to discover on every visit.  For families and those new to the area, the museum offers a warm atmosphere where history comes alive through storytelling and kinesthetic learning.  The engaging programs and workshops make it easy for visitors of all ages to connect with Longmont's culture deeply.  Join in on community events that gather local voices, fostering a sense of belonging and shared heritage.  From art shows to historian-led tours, there’s literally something for everyone.  Don’t forget to stop by the museum store, which supports local artisans, for unique souvenirs to remember your visit!  If you're in Colorado, the Longmont Museum invites you to uncover the heart of this thriving community, making it a highlight of your travel itinerary.",
@@ -1524,75 +1011,6 @@
       "content_generated_at": "2026-01-25T01:30:00Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://www.longmontcolorado.gov/museum",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.5,
-      "google_reviews_count": 482,
       "planner_priority_score": 16,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Locally Historic",
@@ -1669,7 +1087,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(720) 354-4880",
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 5:00 PM\nWednesday: 10:00 AM – 5:00 PM\nThursday: 10:00 AM – 5:00 PM\nFriday: 10:00 AM – 5:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: 10:00 AM – 5:00 PM",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "Denver’s Clyfford Still Museum is a rare chance to step inside the world of a single, fiercely independent pioneer of Abstract Expressionism. Purpose-built to hold nearly the entirety of Still’s artistic legacy, it offers an immersive, chronological journey from early figuration to monumental fields of jagged color. The calm architecture and intimate galleries encourage slow looking, making this a must for modern-art lovers who want depth rather than a greatest-hits stroll.",
       "content_description": "The **Clyfford Still Museum** is one of the most focused and rewarding modern-art destinations in the U.S., devoted to the uncompromising painter Clyfford Still—an early architect of *Abstract Expressionism* who rejected the art-market spotlight to protect the integrity of his work. The museum holds an extraordinary concentration of his output (paintings and works on paper), allowing visitors to trace his evolution from early, moody imagery into the towering, lightning-split expanses of color that became his signature. Instead of sampling one “representative” canvas, you experience Still’s ideas at full scale—his belief that painting could be an arena of raw, existential force.\n\nArchitecturally, the museum is a quiet counterpart to Still’s intensity: a purpose-built, monolithic presence of **board-formed concrete** and controlled natural light that feels almost chapel-like. The galleries are designed for close, sustained viewing—large rooms for monumental canvases, smaller spaces for drawings and studies, and a clear flow that supports a chronological reading of the work. The result is an experience that art lovers often describe as unusually immersive: fewer distractions, more time with each surface, and an almost physical encounter with Still’s palette-knife edges, dense pigment, and ruptured color fields.\n\nPlan to linger. The museum’s scale is intimate, so it pairs beautifully with a day in Denver’s cultural district—yet it stands alone as a deep dive into one artist’s radical vision. If you care about postwar painting, the **Clyfford Still Museum** isn’t optional; it’s foundational.",
@@ -1687,85 +1105,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://clyffordstillmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 839,
       "eca_score": 3,
       "collection_based_strength": 4,
       "planner_priority_score": 5,
@@ -1855,85 +1194,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(303) 832-4092",
-      "website_google": "https://mollybrown.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2826,
       "planner_priority_score": 16,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Locally Historic",
@@ -2011,7 +1271,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 1,
       "phone": "(303) 298-7554",
-      "open_hour_notes": "Monday: Closed\nTuesday: 12:00 – 7:00 PM\nWednesday: 12:00 – 7:00 PM\nThursday: 12:00 – 7:00 PM\nFriday: 12:00 – 7:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: 10:00 AM – 5:00 PM",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "Denver’s Museum of Contemporary Art offers a sharp, ever-changing look at art being made right now—often by voices shaping the Rocky Mountain region alongside national and international names. Expect bold installations, experimental media, and thought-provoking exhibitions that reward repeat visits. The building itself adds to the experience: a contemporary setting designed for immersive viewing, with a lively, urban energy that fits the museum’s forward-looking mission. It’s a standout stop for art lovers who want to feel the pulse of contemporary culture in Denver.",
       "content_description": "**Museum of Contemporary Art Denver (MCA Denver)** is one of the city’s best places to experience art in the present tense—work that’s still testing boundaries, responding to politics, technology, and the everyday realities of life in the West. Rather than a fixed “greatest hits” permanent display, MCA Denver is defined by **rotating exhibitions** across painting, photography, video, performance, and large-scale installation. For visitors, that means each trip can feel distinct: you might encounter an immersive environment one week and a tightly focused exploration of emerging practices the next, with a strong emphasis on ideas, process, and experimentation—hallmarks of *contemporary art*.\n\nThe museum’s **architecture** is part of the draw. Its crisp, modern galleries are designed to accommodate changing exhibition formats—from intimate screen-based works to room-filling sculptural projects—while keeping sightlines clean and the pace of viewing comfortable. The overall feel is intentionally urban and streamlined, a setting that encourages close looking and conversation.\n\nPlan your visit like a traveler who loves discovery: come ready to spend time with wall texts, artist videos, and the museum’s public programs, which often deepen the context of what you’re seeing. MCA Denver’s strengths are its **curatorial agility** and its ability to introduce you to new names and new forms—an essential stop if your idea of a great museum day includes being surprised, challenged, and inspired.",
@@ -2025,85 +1285,6 @@
       "content_generated_at": "2026-01-25T01:30:27Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "https://mcadenver.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1900"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 7:00 PM",
-          "Wednesday: 12:00 – 7:00 PM",
-          "Thursday: 12:00 – 7:00 PM",
-          "Friday: 12:00 – 7:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 2048,
       "primary_art_focus": null,
       "planner_priority_score": 15,
       "planner_outcome_tier": "Consider",
@@ -2195,75 +1376,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(303) 279-3922",
-      "website_google": "http://www.foothillsartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 130,
       "planner_priority_score": 15,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Art Site",
@@ -2345,7 +1457,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(970) 243-7337",
-      "open_hour_notes": "Monday: Closed\nTuesday: 9:00 AM – 4:00 PM\nWednesday: 9:00 AM – 4:00 PM\nThursday: 9:00 AM – 4:00 PM\nFriday: 9:00 AM – 4:00 PM\nSaturday: 9:00 AM – 4:00 PM\nSunday: Closed",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "In the heart of Grand Junction, the Western Colorado Center for the Arts is a rewarding stop for travelers who want to understand the region through its artists. Expect rotating exhibitions that spotlight Western Colorado makers alongside broader contemporary voices, plus a lively calendar of openings and community events. It’s an intimate, regional museum experience—ideal for slowing down, looking closely, and discovering work you won’t see in big-city institutions, often with the chance to meet artists and collect locally made pieces.",
       "content_description": "**Western Colorado Center for the Arts** offers a focused, regional window into the art and visual culture of the Grand Valley—less a “greatest hits” museum and more a place where you can *discover* what’s being made and discussed in Western Colorado right now. For art lovers, the appeal is the sense of immediacy: exhibitions tend to be **rotating and locally rooted**, often featuring Colorado-based artists working across painting, photography, ceramics, and mixed media. The result is a visit that feels current and personal, with works that speak to the area’s landscape, communities, and creative energy.\n\nArchitecturally, the experience is typically that of a **community-centered gallery environment**—approachable, navigable, and designed to keep your attention on the art rather than spectacle. Rather than monumental halls, expect human-scale spaces that encourage close looking and conversation, making it a satisfying stop whether you have 30 minutes or an afternoon.\n\nPlan your visit around an **opening reception or public program** if you can; regional centers often shine when the galleries are animated by artist talks, workshops, and events. If there’s a shop or sales component, it’s a strong place to **support local makers** and take home a piece that feels tied to the trip. For travelers building an arts itinerary in Grand Junction, this museum functions as a cultural anchor—an easy, meaningful way to connect with the region through contemporary visual expression.",
@@ -2359,75 +1471,6 @@
       "content_generated_at": "2026-01-25T01:30:48Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "https://gjartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 223,
       "planner_priority_score": 15,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Art Site",
@@ -2514,45 +1557,6 @@
       "content_model": null,
       "content_source": "manual",
       "phone": "(303) 569-2311",
-      "website_google": "http://hoteldeparismuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 140,
       "planner_priority_score": 16,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Locally Historic",
@@ -2625,7 +1629,7 @@
       "updated_at": "2026-12-30T01:10:35Z",
       "notes": "CSV: museum type 'SCIENCE & TECHNOLOGY MUSEUM OR PLANETARIUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 4:00 PM\nWednesday: 10:00 AM – 4:00 PM\nThursday: 10:00 AM – 4:00 PM\nFriday: 10:00 AM – 4:00 PM\nSaturday: 10:00 AM – 4:00 PM\nSunday: 10:00 AM – 3:00 PM",
+      "open_hour_notes": null,
       "is_scoreable": false,
       "content_summary": "The National Mining Hall of Fame and Museum in Leadville, Colorado, is a captivating tribute to the country's mining history. With its impressive collections and engaging displays, it offers an enlightening perspective on the impact of mining on American culture and economy. Discover the ingenuity and bravery of miners while exploring fascinating exhibits that bring to life this essential aspect of history.",
       "content_description": "**The National Mining Hall of Fame and Museum** is a unique destination that celebrates the rich history of mining in America. Nestled in the historic town of Leadville, this **science museum** offers visitors an immersive experience into the world of mining through exhibits that span the centuries. From the early days of hard rock mining to the technological advancements that have shaped the industry, the museum provides a comprehensive overview of how mining has influenced American society. With **interactive displays**, artifacts, and stories of pioneering miners, guests will gain a deeper appreciation for the hard work and determination that went into the extraction of precious minerals and metals.  \n\nWithin the halls of the museum, visitors can explore an extensive collection, including the **largest underground mine simulation** in the country. This allows guests to experience firsthand the conditions miners faced. Additionally, visitors will admire the stunning **architecture** of the museum itself, which reflects the rugged spirit of the mining era. The engaging exhibits are designed for all ages, making it perfect for families looking to combine fun with learning. Special events and guided tours further enrich the experience, ensuring that no visit is the same. As you wander through the diverse exhibits, you’ll leave with a newfound respect for the mining industry and its profound impact on the United States.  ",
@@ -2640,85 +1644,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(719) 486-1229",
-      "website_google": "http://www.mininghalloffame.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 3:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 782,
       "planner_priority_score": 16,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Specialized Cultural Site",
@@ -2793,7 +1718,7 @@
       "updated_at": "2026-12-30T01:10:36Z",
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
-      "open_hour_notes": "Monday: Closed\nTuesday: 11:00 AM – 6:00 PM\nWednesday: 11:00 AM – 6:00 PM\nThursday: 11:00 AM – 6:00 PM\nFriday: 11:00 AM – 6:00 PM\nSaturday: 12:00 – 5:00 PM\nSunday: Closed",
+      "open_hour_notes": null,
       "is_scoreable": true,
       "content_summary": "Set on the MSU Denver campus, the Center for Visual Art is a compact but energizing stop for art lovers who want to see what’s happening now. Expect rotating exhibitions that spotlight contemporary practices, fresh voices, and ideas in motion—often tied to the university’s art and design community. It’s an easy add-on to a day downtown: approachable galleries, a sense of discovery, and the chance to encounter emerging artists alongside thoughtful curatorial themes.",
       "content_description": "On the MSU Denver campus, the **Center for Visual Art (CVA)** functions like a live studio of ideas—an art museum experience built around **rotating exhibitions** rather than a fixed, encyclopedic collection. For travelers who like to track contemporary culture as it unfolds, CVA’s strength is its responsiveness: shows often spotlight current artistic debates and the kinds of experimental formats associated with *contemporary* and *conceptual* art. Because the museum is closely connected to a university setting, you’ll frequently encounter work by emerging artists and ambitious projects that feel close to the creative process—less “greatest hits,” more discovery.\n\nArchitecturally, the appeal is the **clean, gallery-forward campus setting**: the focus stays on the art, with an atmosphere that encourages slow looking and conversation. Think white-wall clarity, flexible spaces, and an exhibition rhythm that rewards repeat visits—ideal if you’re in Denver for a weekend and want something beyond the major institutions.\n\nFor the visitor experience, plan for a **short, high-impact** stop: come ready to read wall texts, consider curatorial framing, and see how artists use media—from painting and photography to installation and time-based work—to test ideas. It’s also a rewarding place to pair with nearby downtown museums, using CVA as your “what’s next” counterpoint to more collection-driven galleries.",
@@ -2808,75 +1733,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "phone": "(303) 615-0282",
-      "website_google": "https://www.msudenver.edu/cva/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 126,
       "planner_priority_score": 5,
       "planner_outcome_tier": "Must-See",
       "planner_historical_context": 3,

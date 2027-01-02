@@ -73,96 +73,7 @@
       "content_generated_at": "2026-01-25T03:44:19Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(804) 649-1861",
-      "website_google": "http://www.acwm.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 1219
+      "phone": "(804) 649-1861"
     },
     {
       "museum_id": "usa-va-unknown-arlington-historical-museum-arlington-historical-society",
@@ -221,45 +132,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(703) 892-4204",
-      "website_google": "https://arlhist.org/visit/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 40,
       "is_scoreable": false,
       "content_summary": "Nestled in the heart of Arlington, the **Arlington Historical Museum** offers a captivating glimpse into the rich tapestry of local history. Visitors can explore engaging exhibits showcasing the community's past, making it a unique destination for history enthusiasts and curious travelers alike.",
       "content_description": "**Arlington Historical Museum** is a hidden gem that invites visitors to journey through time, uncovering the fascinating stories that shape this vibrant community. The museum features a diverse collection of artifacts, photographs, and documents, each meticulously curated to provide insight into Arlington's heritage. From early settlers to contemporary cultural shifts, the exhibits reveal the intricate tapestry of life in this area, making it not just a visit but an experience of discovery. Visitors will enjoy the opportunity to engage with knowledgeable staff and partake in special events, offering a deeper understanding of Arlington's legacy.  \n\nThe architecture of the museum itself is a testament to the town's history, featuring structures that harken back to earlier centuries. As you stroll through the galleries, you will encounter well-preserved relics that speak volumes about the characters and events that have defined Arlington. Educational programs and interactive displays encourage all ages to explore and connect with the past in meaningful ways. Whether you're a history buff or just looking for a unique outing, the **Arlington Historical Museum** is an enriching stop that will leave you with a newfound appreciation for the local culture.",
@@ -343,76 +215,7 @@
       "content_generated_at": "2026-01-25T03:44:34Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 437-8432",
-      "website_google": "https://awhm.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 170
+      "phone": "(757) 437-8432"
     },
     {
       "museum_id": "usa-va-unknown-danville-museum-of-fine-arts-and-history",
@@ -473,65 +276,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(434) 793-5644",
-      "website_google": "http://www.danvillemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 161,
       "is_scoreable": true,
       "content_summary": "In Danville’s historic riverside mill district, the Danville Museum of Fine Arts and History offers a rewarding, small-scale museum experience where art and local story meet. Set inside a beautifully adapted industrial building, it’s ideal for travelers who like to slow down: browse rotating gallery shows, catch a sense of regional creativity, and connect Danville’s past to its present. Expect an intimate visit—less blockbuster spectacle, more discovery, atmosphere, and community-focused exhibitions.",
       "content_description": "Housed in a landmark industrial structure, the **Danville Museum of Fine Arts and History** turns Danville’s past into an inviting setting for art lovers. The museum’s architectural character—think **brick mill textures, tall windows, and repurposed historic spaces**—adds a palpable sense of place that contemporary “white cube” galleries can’t replicate. It’s a museum best approached as a cultured pause in a trip through southern Virginia: you’re not here for encyclopedic breadth, but for the pleasure of seeing art presented in a building that quietly tells its own story.\n\nOn the fine-arts side, the museum typically emphasizes **rotating exhibitions** and regional perspectives rather than a fixed roster of canonical masterpieces. For visitors, that translates into a more exploratory experience: you might encounter works by local and regional artists across painting, photography, and craft, often curated with an eye toward Danville’s identity and changing cultural landscape. While curatorial authority is modest and the permanent holdings are not extensive, the payoff is the immediacy of a community museum—shows that feel responsive, accessible, and closely tied to the area.\n\nPlan to linger for the **gallery-to-history** rhythm: art viewing followed by context from the museum’s historical displays, plus the simple pleasure of moving through atmospheric old architecture. It’s an especially satisfying stop for travelers who enjoy discovering under-the-radar institutions and pairing museum time with a walk through Danville’s revitalizing historic districts.",
@@ -605,85 +349,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(434) 924-3592",
-      "website_google": "https://uvafralinartmuseum.virginia.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 174,
       "is_scoreable": false,
       "content_summary": "The **Fralin Museum of Art** at the University of Virginia offers a unique blend of diverse art collections and a stunning architectural backdrop that enhances the visitor experience. Its focus on academic enrichment and community engagement makes it a must-visit destination for art enthusiasts and casual visitors alike.",
       "content_description": "**Fralin Museum of Art** invites you to immerse yourself in a diverse array of artistic expressions, ranging from *Renaissance masterpieces* to *contemporary installations*. Nestled within the historic grounds of the University of Virginia, this museum not only showcases an impressive permanent collection but also hosts rotating exhibitions that explore cultural narratives and artistic movements across time and space. The museum serves as a vital resource for both students and the public, embracing its role as a center for *academic inquiry* and artistic appreciation. Visitors will find thought-provoking pieces and engaging displays that highlight the importance of art in understanding the world around us.  \n\nThe museum's architecture is a testament to the innovative vision of its founders, blending seamlessly with the university's iconic landscape. As you explore the galleries, take a moment to appreciate the spacious, light-filled rooms that allow each artwork to shine in its own right. Educational programming, including lectures, workshops, and guided tours, enhances the visitor experience, making art accessible and relevant. Inviting and thoughtfully curated, **Fralin Museum of Art** is more than just a visual feast; it’s a place where discussions blossom and artistic curiosity flourishes. Whether you're an art connoisseur or simply looking for a relaxing afternoon spent in an aesthetically pleasing environment, this museum promises a captivating experience that resonates long after your visit.",
@@ -769,11 +434,7 @@
       ],
       "content_generated_at": "2026-01-25T03:45:04Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://marshallfoundation.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.8,
-      "google_reviews_count": 71
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-va-unknown-greater-reston-arts-center-grace",
@@ -832,65 +493,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(703) 471-9242",
-      "website_google": "https://www.tephraica.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 3:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 28,
       "is_scoreable": false,
       "content_summary": "The Greater Reston Arts Center (GRACE) is a vibrant hub of contemporary art, fostering creativity through diverse exhibitions and community engagement. Visitors can immerse themselves in thought-provoking installations and enjoy a dynamic calendar of events that spark inspiration and creativity.",
       "content_description": "**Greater Reston Arts Center (GRACE)** stands as a beacon of contemporary artistic endeavor in the heart of Reston, Virginia. Established to promote the visual arts, this center creates a space where art lovers and curious minds alike can explore the dynamic work of local, national, and international artists. Its commitment to fostering cultural dialogue and community participation elevates it beyond a typical art venue, making it a must-visit for any traveler interested in the arts. With rotating exhibitions, GRACE showcases a diverse array of *mediums*, from *painting* and *sculpture* to innovative *installations* that challenge conventional perspectives. Visitors to the center can expect an ever-changing gallery experience that reflects the evolving nature of contemporary art. This adaptability keeps the programming fresh and engaging for repeat visits.\n\n**GRACE** enhances the visitor experience by hosting guided tours, educational workshops, and engaging community events. The center actively champions *art education*, encouraging all ages to participate in the creative process. Visitors can also shop for unique, handcrafted items in the on-site store, making every trip a well-rounded experience. Whether you are a seasoned art aficionado or a curious newcomer, **GRACE** welcomes you to explore the transformative power of contemporary art.",
@@ -972,86 +574,7 @@
       "content_generated_at": "2026-01-25T03:45:35Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(804) 828-2823",
-      "website_google": "https://icavcu.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 372
+      "phone": "(804) 828-2823"
     },
     {
       "museum_id": "usa-va-unknown-maier-museum-of-art-at-randolph-college",
@@ -1120,76 +643,7 @@
       "content_generated_at": "2026-01-25T03:45:42Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(434) 947-8136",
-      "website_google": "https://maiermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:00 – 5:00 PM",
-          "Thursday: 1:00 – 5:00 PM",
-          "Friday: 1:00 – 5:00 PM",
-          "Saturday: 1:00 – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 25
+      "phone": "(434) 947-8136"
     },
     {
       "museum_id": "usa-va-unknown-manassas-museum",
@@ -1261,86 +715,7 @@
       ],
       "content_generated_at": "2026-01-25T03:45:48Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.manassasva.gov/things_to_do/manassas_museum/index.php",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 78
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-va-unknown-mary-m-torggler-fine-arts-center",
@@ -1411,86 +786,7 @@
       "content_generated_at": "2026-01-25T03:45:55Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 594-0800",
-      "website_google": "https://thetorggler.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 11
+      "phone": "(757) 594-0800"
     },
     {
       "museum_id": "usa-va-unknown-museum-of-the-shenandoah-valley",
@@ -1548,85 +844,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(888) 556-5799",
-      "website_google": "http://www.themsv.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 1485,
       "is_scoreable": false,
       "content_summary": "The Museum of the Shenandoah Valley in Winchester, Virginia, offers a captivating blend of art, history, and landscape. With its stunning gardens, diverse collections, and engaging exhibitions, it invites visitors to explore the rich cultural heritage of the Shenandoah Valley—making it a must-visit destination for anyone seeking to immerse themselves in the region's past and artistry.",
       "content_description": "**The Museum of the Shenandoah Valley** is truly a gem nestled in the heart of Winchester. Combining a **museum, garden, and historic house**, it provides a comprehensive experience that showcases the rich tapestry of the Shenandoah Valley's history and culture. Visitors will be enchanted not only by the fascinating exhibits but also by the picturesque **gardens** that unfold at every turn, beautifully blending art with nature. This setting invites guests to wander and reflect, making it a perfect retreat for both history buffs and casual visitors alike.  \n\nInside the museum, the diverse collections span from *decorative arts*, including exquisite **18th-century ceramics**, to a notable **collection of American folk art**. Each gallery is designed to engage visitors, allowing them to delve into the region's past through artifacts, visual art, and interactive displays. With temporary exhibitions changing throughout the year, there is always something new to discover. The museum is housed in a striking **modern architectural structure** that complements its natural surroundings, creating a seamless blend between the building and the expansive landscapes outside.  \n\nAs you explore, be sure to visit the *historic Glen Burnie house*, which dates back to the 18th century, offering insight into colonial life and architecture in the Shenandoah Valley. With engaging programs and events for all ages, **The Museum of the Shenandoah Valley** promises an enriching experience that resonates long after your visit. Don't miss the chance to enjoy both the cultural vibrancy and the serene beauty that this museum has to offer.",
@@ -1710,86 +927,7 @@
       "content_generated_at": "2026-01-25T03:46:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 664-1000",
-      "website_google": "http://www.nauticus.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2115
+      "phone": "(757) 664-1000"
     },
     {
       "museum_id": "usa-va-unknown-ral-art-center",
@@ -1863,66 +1001,7 @@
       "content_generated_at": "2026-01-25T03:46:20Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 3,
-      "website_google": "http://www.ralartcenter.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 20
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-va-unknown-south-boston-halifax-county-museum-of-fine-arts-history",
@@ -1994,66 +1073,7 @@
       ],
       "content_generated_at": "2026-01-25T03:46:30Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.sbhcmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1400"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 2:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 85
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-va-unknown-the-hermitage-museum-and-gardens",
@@ -2125,86 +1145,7 @@
       "content_generated_at": "2026-01-25T03:46:36Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 423-2052",
-      "website_google": "https://thehermitagemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 944
+      "phone": "(757) 423-2052"
     },
     {
       "museum_id": "usa-va-unknown-the-mariners-museum-and-park",
@@ -2262,95 +1203,6 @@
       "notes": "CSV: IRS Museum ID 8405100595 CSV: phone from IRS 990 database CSV: museum type 'General Museum' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990 CSV: financial data available (income: 7894776, revenue: 7005605)",
       "city_tier": 2,
       "phone": "(757) 596-2222",
-      "website_google": "http://www.marinersmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 3317,
       "is_scoreable": false,
       "content_summary": "The Mariners’ Museum and Park is a captivating destination that immerses visitors in the rich maritime history and culture. With its stunning exhibitions and picturesque park setting, it offers a unique blend of education and serene outdoor exploration. A must-visit for history buffs and nature lovers alike.",
       "content_description": "**The Mariners’ Museum and Park** in Newport News, Virginia, stands as a testament to humanity's enduring relationship with the sea. Founded in 1930, it boasts the *largest collection of maritime artifacts* in the Western Hemisphere, offering a remarkable journey through naval history and exploration. The museum’s architectural beauty complements its extensive collections, featuring grand galleries and breathtaking views of the surrounding park and Lake Maury. Visitors will not only encounter intricate ship models and poignant artworks but also dive deep into the stories of those who navigated the vast oceans, making it a significant point of interest for maritime enthusiasts and history seekers alike.  \n\nWithin its walls, guests can explore the *exhibition devoted to the USS Monitor*, the famed ironclad warship that fought in the Civil War. This unique exhibit provides a hands-on experience with artifacts that reveal the technological innovations of the era. Moreover, the museum elaborates on various maritime themes, from *exploration and navigation* to the *impact of maritime activities on culture and economy*, all showcased through interactive displays and engaging storytelling. Beyond the museum, the sprawling park offers scenic trails, serene picnic spots, and the natural beauty of the waterways, inviting visitors to relax and reflect on their maritime discoveries. A visit to **The Mariners’ Museum and Park** is not just an educational experience, but a chance to connect with the rich tapestry of maritime heritage nestled in a tranquil setting.",
@@ -2435,86 +1287,7 @@
       "content_generated_at": "2026-01-25T03:46:50Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(276) 628-5005",
-      "website_google": "https://williamkingmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 231
+      "phone": "(276) 628-5005"
     },
     {
       "museum_id": "usa-va-irvington-steamboat-era-museum",
@@ -2583,11 +1356,7 @@
       "content_generated_at": "2026-01-25T03:46:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(804) 438-6888",
-      "website_google": "http://www.steamboateramuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 72
+      "phone": "(804) 438-6888"
     },
     {
       "museum_id": "usa-va-middleburg-national-sporting-library-and-museum",
@@ -2659,66 +1428,7 @@
       ],
       "content_generated_at": "2026-01-25T03:47:05Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.nationalsporting.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 87
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-va-newport-news-peninsula-fine-arts-center",
@@ -2793,11 +1503,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "eca_score": 2,
-      "collection_based_strength": 0,
-      "website_google": "http://www.pfac-va.org/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.5,
-      "google_reviews_count": 174
+      "collection_based_strength": 0
     },
     {
       "museum_id": "usa-va-norfolk-chrysler-museum-of-art",
@@ -2869,85 +1575,6 @@
       "content_generated_at": "2026-01-25T03:47:27Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "http://www.chrysler.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 3036,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "hat_strength": 2
@@ -3020,76 +1647,7 @@
       "content_generated_at": "2026-01-25T03:47:33Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 393-5258",
-      "website_google": "https://childrensmuseumvirginia.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 9:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 2921
+      "phone": "(757) 393-5258"
     },
     {
       "museum_id": "usa-va-richmond-virginia-museum-of-fine-arts",
@@ -3169,95 +1727,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "https://vmfa.museum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 10111,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 3,
@@ -3336,66 +1805,7 @@
       ],
       "content_generated_at": "2026-01-25T03:47:54Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.wiltonhousemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 87
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-va-roanoke-taubman-museum-of-art",
@@ -3475,65 +1885,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Consider",
-      "website_google": "https://www.taubmanmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1203,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -3614,10 +1965,6 @@
       "effective_pas": 2,
       "outcome_tier": "Consider",
       "phone": "(757) 425-0000",
-      "website_google": "http://www.virginiamoca.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 798,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -3689,86 +2036,7 @@
       "content_generated_at": "2026-01-25T03:48:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(757) 221-2700",
-      "website_google": "http://muscarelle.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 181
+      "phone": "(757) 221-2700"
     },
     {
       "museum_id": "usa-va-richmond-black-history-museum-cultural-center-of-virginia",

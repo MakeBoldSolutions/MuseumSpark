@@ -73,76 +73,7 @@
       ],
       "content_generated_at": "2026-01-25T01:35:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.american.edu/museum",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 94
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-unknown-corcoran-gallery-of-art",
@@ -221,10 +152,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "http://corcoran.gwu.edu/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.3,
-      "google_reviews_count": 48,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -295,11 +222,7 @@
       "content_generated_at": "2026-01-25T01:35:33Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(202) 337-2288",
-      "website_google": "http://www.dumbartonhouse.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.3,
-      "google_reviews_count": 207
+      "phone": "(202) 337-2288"
     },
     {
       "museum_id": "usa-dc-unknown-international-arts-and-artists-hillyer-art-space",
@@ -371,86 +294,7 @@
       ],
       "content_generated_at": "2026-01-25T01:35:41Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://athillyer.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 6:00 PM",
-          "Wednesday: 12:00 – 6:00 PM",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 53
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-unknown-jewish-historical-society-of-greater-washington-lilian-albert-small-jewish-museum",
@@ -512,75 +356,6 @@
       "notes": "CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(202) 789-0900",
-      "website_google": "http://www.capitaljewishmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 134,
       "is_scoreable": false,
       "content_summary": "The **Jewish Historical Society of Greater Washington/Lilian & Albert Small Jewish Museum** offers an intimate yet profound exploration of the Jewish experience in the nation's capital. Through its unique collection and engaging exhibitions, visitors gain insights into the cultural, historical, and social contributions of Jewish communities in Washington, DC. This museum promises a meaningful journey through shared stories and heritage that connects the past to the present.",
       "content_description": "**The Jewish Historical Society of Greater Washington/Lilian & Albert Small Jewish Museum** is a hidden gem nestled in the heart of Washington, DC. This captivating museum not only chronicles the rich history of Jewish life in the capital but also highlights the significant contributions of Jewish Americans to the broader American narrative. Visitors are welcomed into an engaging space that beautifully melds historical artifacts, photographs, and oral histories, inviting them to connect deeply with the stories encapsulated within its walls. The museum's collections, including rare documents and photographs, illustrate the vibrancy and resilience of the Jewish community, making it an essential stop for history buffs and cultural enthusiasts alike.   \n\nGuests are often captivated by the museum's exquisite architecture, featuring elements reflective of the early 20th-century design that create a warm and welcoming atmosphere. The exhibits provide a thoughtful commentary on the immigrant experience, anti-Semitism, and the enduring strength of faith and community. Furthermore, the museum offers interactive programming and special events that enrich the visitor experience. Whether you're enjoying a guided tour or participating in a thought-provoking lecture, the museum cultivates an environment where learning and dialogue flourish. Overall, the **Jewish Historical Society of Greater Washington/Lilian & Albert Small Jewish Museum** is more than a place of artifacts; it is a celebration of culture, resilience, and history that inspires all who enter.",
@@ -665,76 +440,7 @@
       ],
       "content_generated_at": "2026-01-25T01:35:55Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.kreegermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 431
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-unknown-national-building-museum",
@@ -806,76 +512,7 @@
       ],
       "content_generated_at": "2026-01-25T01:36:03Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.nbm.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 4239
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-unknown-national-portrait-gallery",
@@ -953,95 +590,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://npg.si.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1900"
-            },
-            "open": {
-              "day": 0,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1900"
-            },
-            "open": {
-              "day": 1,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1900"
-            },
-            "open": {
-              "day": 2,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1130"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1900"
-            },
-            "open": {
-              "day": 6,
-              "time": "1130"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:30 AM – 7:00 PM",
-          "Tuesday: 11:30 AM – 7:00 PM",
-          "Wednesday: 11:30 AM – 7:00 PM",
-          "Thursday: 11:30 AM – 7:00 PM",
-          "Friday: 11:30 AM – 7:00 PM",
-          "Saturday: 11:30 AM – 7:00 PM",
-          "Sunday: 11:30 AM – 7:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 13321,
       "primary_art_focus": null,
       "hat_strength": 4,
       "eca_score": 4,
@@ -1132,85 +680,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.phillipscollection.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2197,
       "art_from_paintings": {
         "impressionist_strength": 3,
         "modern_contemporary_strength": 4,
@@ -1294,95 +763,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://americanart.si.edu/visit/renwick",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1730"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1730"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:30 PM",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 5:30 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: 10:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 5243,
       "primary_art_focus": "Modern/Contemporary",
       "art_from_paintings": {
         "impressionist_strength": 3,
@@ -1460,76 +840,7 @@
       ],
       "content_generated_at": "2026-01-25T01:36:52Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://museum.gwu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 260
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-unknown-tudor-place-historic-house-and-garden",
@@ -1599,86 +910,7 @@
       "content_generated_at": "2026-01-25T01:37:00Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(202) 965-0400",
-      "website_google": "https://www.tudorplace.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 598
+      "phone": "(202) 965-0400"
     },
     {
       "museum_id": "usa-dc-dc-historical-society-of-washington",
@@ -1751,66 +983,7 @@
       ],
       "content_generated_at": "2026-01-25T01:37:06Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.dchistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 6:00 PM",
-          "Sunday: 12:00 – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 28
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-dc-museum-and-gardens-hillwood-estate",
@@ -1882,86 +1055,7 @@
       "content_generated_at": "2026-01-25T01:37:16Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(202) 686-5807",
-      "website_google": "http://www.hillwoodmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 2291
+      "phone": "(202) 686-5807"
     },
     {
       "museum_id": "usa-dc-washington-national-gallery-of-art",

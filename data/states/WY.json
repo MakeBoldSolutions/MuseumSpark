@@ -71,76 +71,7 @@
       ],
       "content_generated_at": "2026-01-25T04:00:53Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.artassociation.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 5,
-      "google_reviews_count": 3
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wy-unknown-buffalo-bill-center-of-the-west",
@@ -200,65 +131,6 @@
       "notes": "CSV: IRS Museum ID 8405600108 CSV: phone from IRS 990 database CSV: museum type 'History Museum' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990 CSV: financial data available (income: 18697668, revenue: 12361666)",
       "city_tier": 3,
       "phone": "(307) 587-4771",
-      "website_google": "https://centerofthewest.org/?utm_source=google&utm_medium=organic&utm_content=main_button&utm_campaign=gmb",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 5531,
       "is_scoreable": false,
       "content_summary": "The **Buffalo Bill Center of the West** is a captivating destination that showcases the rich history of the American West through immersive exhibits and unique artifacts. An essential stop for any traveler, it offers unparalleled insights into the life of Buffalo Bill Cody and the dynamics of the West, making it a historical treasure trove not to be missed.",
       "content_description": "**Buffalo Bill Center of the West** is a remarkable history museum located in Cody, Wyoming, that serves as a vibrant tribute to the American West. Originally founded as a memorial to the legendary showman Buffalo Bill Cody, this center encompasses five distinct museums under one roof, each dedicated to different aspects of Western history and culture. Here, visitors can traverse through *Native American heritage*, *frontier life*, *wildlife conservation*, and the *art* of the region, all while deeply engaging with the stories and legends that shaped this iconic landscape. One of the standout experiences is the immersive presentation of Buffalo Bill’s Wild West show, bringing the excitement of the era to life with photographs, memorabilia, and multimedia displays. Enjoy a closer look at the *traditional crafts* and *modern interpretations* that define the artistry of the West, including impressive collections of *Western art* that capture both the beauty and challenges of frontier life. The museum also features a vast array of artifacts, including a significant assortment of firearms and memorabilia from Western expansion. Each exhibit is designed to be educational and engaging, ensuring that visitors leave with a deeper understanding of this influential history. In addition to captivating indoor installations, the museum's architecture pays homage to the vast landscapes it celebrates, with expansive windows framing the stunning backdrop of Wyoming hills and skies. Visitors can also enjoy presentation experiences, lectures, and workshops throughout the year, providing a dynamic, hands-on way to connect with Western history and artistry.",
@@ -342,66 +214,7 @@
       "content_generated_at": "2026-01-25T04:01:07Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(307) 754-8000",
-      "website_google": "http://www.heartmountain.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 449
+      "phone": "(307) 754-8000"
     },
     {
       "museum_id": "usa-wy-unknown-jackson-hole-historical-society-and-museum",
@@ -471,76 +284,7 @@
       ],
       "content_generated_at": "2026-01-25T04:01:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://jacksonholehistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 152
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wy-unknown-museum-of-the-mountain-man",
@@ -600,10 +344,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(307) 367-4101",
-      "website_google": "http://www.museumofthemountainman.com/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 443,
       "is_scoreable": false,
       "content_summary": "The Museum of the Mountain Man in Pinedale offers a captivating glimpse into the rugged life of early American frontiersmen. With rich exhibits and engaging programming, this museum is an essential stop for history buffs and outdoor enthusiasts alike, showcasing the spirit of exploration and adventure in the American West.",
       "content_description": "**The Museum of the Mountain Man** is not just a museum; it's an immersive journey into the heart of the American frontier. Nestled in scenic Pinedale, Wyoming, this unique institution is dedicated to preserving and celebrating the legacy of the mountain men—those daring individuals who played a crucial role in the exploration of the American West during the 18th and 19th centuries. As visitors step inside, they are greeted by a wealth of artifacts, eye-catching displays, and detailed narratives that bring this rugged era back to life. From intricately designed *trapping gear* to vividly illustrated maps charting uncharted territories, every corner of the museum tells a story of adventure, survival, and profound connection to nature.  While exploring the museum, guests will encounter captivating exhibits featuring original artworks, unique historical documents, and an impressive collection of artifacts that span the lives of the mountain men and the indigenous cultures they interacted with. The collection serves as a tribute not only to the resilience of these early frontiersmen but also to the rich tapestry of history that constitutes the American West. Furthermore, the architectural layout of the museum complements its mission beautifully. The rustic design harmonizes with the surrounding landscape, inviting visitors to step outside and appreciate the breathtaking views of the Wind River Range, which were both a challenge and a beacon for the men it honors. Visitors can engage more deeply through hands-on programs, workshops, and living history events that bring the past alive, allowing them to try their hand at traditional survival skills or enjoy storytelling sessions. Each visit promises to inspire a greater understanding of the connection between humanity and the wilderness.",
@@ -690,76 +430,7 @@
       "content_generated_at": "2026-01-25T04:01:35Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 3,
-      "website_google": "http://www.thenic.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 274
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-wy-unknown-university-of-wyoming-art-museum",
@@ -833,76 +504,7 @@
       "content_generated_at": "2026-01-25T04:01:45Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 2,
-      "website_google": "http://www.uwyo.edu/artmuseum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 97
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-wy-big-horn-brinton-museum",
@@ -972,76 +574,7 @@
       "content_generated_at": "2026-01-25T04:01:50Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(307) 672-3173",
-      "website_google": "http://www.thebrintonmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:30 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: 9:30 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 340
+      "phone": "(307) 672-3173"
     },
     {
       "museum_id": "usa-wy-jackson-national-museum-of-wildlife-art",

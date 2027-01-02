@@ -140,7 +140,7 @@
       "notes": "Focus on American art and regional artists. Beautiful sculpture garden.",
       "city_tier": 2,
       "phone": "3342404333",
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 5:00 PM\nWednesday: 10:00 AM – 5:00 PM\nThursday: 10:00 AM – 5:00 PM\nFriday: 10:00 AM – 5:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: 12:00 – 5:00 PM"
+      "open_hour_notes": null
     },
     {
       "museum_id": "usa-al-unknown-alabama-contemporary-art-center",
@@ -259,7 +259,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "2053289696",
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 5:00 PM\nWednesday: 10:00 AM – 5:00 PM\nThursday: 10:00 AM – 5:00 PM\nFriday: 10:00 AM – 5:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: Closed"
+      "open_hour_notes": null
     },
     {
       "museum_id": "usa-al-unknown-huntsville-museum-of-art",
@@ -319,7 +319,7 @@
       "updated_at": "2026-01-16T22:27:06.343170Z",
       "notes": "CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
-      "open_hour_notes": "Monday: Closed\nTuesday: 10:00 AM – 5:00 PM\nWednesday: 10:00 AM – 5:00 PM\nThursday: 10:00 AM – 8:00 PM\nFriday: 10:00 AM – 5:00 PM\nSaturday: 10:00 AM – 5:00 PM\nSunday: 12:00 – 5:00 PM"
+      "open_hour_notes": null
     },
     {
       "museum_id": "usa-al-unknown-jemison-carnegie-heritage-hall-museum-and-arts-center",
@@ -620,7 +620,7 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ARBORETUM, BOTANICAL GARDEN, OR NATURE CENTER' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "2059331409",
-      "open_hour_notes": "Monday: 10:00 AM – 8:00 PM\nTuesday: 10:00 AM – 8:00 PM\nWednesday: 10:00 AM – 8:00 PM\nThursday: 10:00 AM – 8:00 PM\nFriday: 10:00 AM – 9:00 PM\nSaturday: 10:00 AM – 9:00 PM\nSunday: 10:00 AM – 8:00 PM"
+      "open_hour_notes": null
     },
     {
       "museum_id": "usa-al-birmingham-abroms-engel-institute-for-visual-arts",

@@ -60,75 +60,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(435) 797-0165",
-      "website_google": "https://artmuseum.usu.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 160,
       "is_scoreable": true,
       "content_summary": "Tucked into Utah’s Cache Valley, the Nora Eccles Harrison Museum of Art (NEHMA) rewards art lovers with an intimate, thoughtfully curated museum experience on the Utah State University campus in Logan. Best known for strengths in modern and contemporary art—especially works connected to the American West—NEHMA offers close looking without crowds, rotating exhibitions that keep repeat visits fresh, and an easy, walkable setting that pairs culture with mountain scenery.",
       "content_description": "On the Utah State University campus in Logan, the **Nora Eccles Harrison Museum of Art (NEHMA)** is a regional gem designed for visitors who prefer depth, careful curation, and the pleasure of seeing art up close. While modest in scale, the museum’s ambition shows in its focus on **modern and contemporary art**, often foregrounding voices and themes tied to the Intermountain West. Expect a gallery experience built around *close looking*: works are installed with breathing room, labels are readable and informative, and you can linger without the pressure of crowds.\n\nNEHMA’s rotating exhibitions are a major draw—an approach that makes a smaller collection feel dynamic, with shows frequently engaging *abstraction*, *conceptual* approaches, and contemporary practices alongside more traditional media. The museum’s programming—talks, campus collaborations, and student-driven energy—adds a sense of discovery, as if you’re stepping into an active conversation about what art is doing now, not just what it did then.\n\nArchitecturally, NEHMA reads as a clean, campus-integrated art space: calm galleries, controlled lighting, and a visitor-friendly layout that supports repeat visits and unhurried viewing. Pair your stop with a walk through USU’s grounds and Logan’s compact downtown; for art travelers, it’s an ideal “high-quality hour” museum—small enough to fit any itinerary, strong enough to be the reason you come.",
@@ -219,11 +150,7 @@
       "content_generated_at": "2026-01-25T03:44:01Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(435) 586-5432",
-      "website_google": "https://www.suu.edu/suma/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 379
+      "phone": "(435) 586-5432"
     },
     {
       "museum_id": "usa-ut-unknown-utah-museum-of-contemporary-art",
@@ -294,76 +221,7 @@
       "content_generated_at": "2026-01-25T03:44:07Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(801) 328-4201",
-      "website_google": "http://www.utahmoca.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 9:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 425
+      "phone": "(801) 328-4201"
     },
     {
       "museum_id": "usa-ut-salt-lake-city-utah-museum-of-fine-arts-university-of-utah",
@@ -435,85 +293,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(801) 581-7332",
-      "website_google": "http://umfa.utah.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 970,
       "art_from_paintings": {
         "hat_strength": 2
       }

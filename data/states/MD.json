@@ -82,75 +82,6 @@
       "collection_based_pas": 5,
       "effective_pas": 5,
       "outcome_tier": "Must-See",
-      "website_google": "https://artbma.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2843,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 2,
@@ -213,85 +144,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(410) 727-4808",
-      "website_google": "http://www.thebmi.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 8:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 9:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1455,
       "is_scoreable": false,
       "content_summary": "The Baltimore Museum of Industry invites visitors to explore the rich tapestry of Baltimore's industrial heritage. Engaging exhibits bring history to life, showcasing the vital role of workers and industries in shaping the city. Experience hands-on activities and interactive displays that make the past resonate today.",
       "content_description": "**The Baltimore Museum of Industry (BMI)** stands as a testament to the city’s dynamic industrial past, illustrating the profound impact of the workforce on Baltimore’s development. Nestled on the waterfront, the museum occupies a historic 1860s industrial complex, providing an authentic backdrop that immerses guests in the sights and sounds of yesteryear. From shipbuilding to manufacturing, **BMI** captures the essence of industries that fueled the city’s growth, offering a unique glimpse into the lives of the laborers who contributed to the city’s identity. Visitors will be captivated by the real machinery, tools, and artifacts that fill the exhibits, offering an engaging, tactile experience of Baltimore’s evolving landscape.  In addition to its extensive collections, the museum is renowned for its interactive exhibits, allowing visitors, especially children, to touch and engage with history in a way that sparks curiosity and wonder.  Hands-on activities, such as operating a miniature factory or participating in craft demonstrations, put the industrial process directly into the hands of visitors, ensuring memorable experiences for all.  The museum not only showcases the history of production and labor but also tells the stories of the workers, reinforcing the relationship between the labor force and the industries that spurred growth in the city.  Beyond the exhibitions, the picturesque harbor and historic surroundings create an inviting atmosphere for visitors to reflect on the past while enjoying the vibrant present of Baltimore.  The **Baltimore Museum of Industry** is truly a remarkable destination for anyone ready to see, hear, and touch the intricate history of a city built by its industrious people.",
@@ -375,11 +227,7 @@
       ],
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
-      "content_source": "manual",
-      "website_google": "https://captainaverymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.5,
-      "google_reviews_count": 72
+      "content_source": "manual"
     },
     {
       "museum_id": "usa-md-unknown-hammond-harwood-house",
@@ -449,86 +297,7 @@
       ],
       "content_generated_at": "2026-01-25T02:22:27Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.hammondharwoodhouse.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 12:00 – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 100
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-md-unknown-havre-de-grace-decoy-museum",
@@ -605,95 +374,6 @@
       "collection_based_pas": 1,
       "effective_pas": 1,
       "outcome_tier": "Consider",
-      "website_google": "http://www.decoymuseum.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1030"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:30 AM – 4:30 PM",
-          "Tuesday: 10:30 AM – 4:30 PM",
-          "Wednesday: 10:30 AM – 4:30 PM",
-          "Thursday: 10:30 AM – 4:30 PM",
-          "Friday: 10:30 AM – 4:30 PM",
-          "Saturday: 10:30 AM – 4:30 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 210,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -766,76 +446,7 @@
       ],
       "content_generated_at": "2026-01-25T02:22:50Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.historiclondontown.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 513
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-md-unknown-historic-st-mary-s-city-museum",
@@ -893,65 +504,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(240) 895-4990",
-      "website_google": "https://www.hsmcdigshistory.org/exhibits/st-johns-site-museum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 13,
       "is_scoreable": false,
       "content_summary": "Step back in time at Historic St. Mary’s City Museum, where the rich tapestry of early Maryland history unfolds before you. As the site of Maryland's first capital, this living history museum invites you to engage with the past through immersive experiences that are both educational and entertaining. Discover a treasure trove of artifacts, stunning reconstructions, and interactive exhibits that bring the 17th century to life.",
       "content_description": "**Historic St. Mary’s City Museum** offers a captivating glimpse into Maryland’s early colonial history. Located on the site of the first capital of Maryland, the museum combines history with interactive exploration, allowing visitors to truly *experience* the past. As you wander through the picturesque grounds, you’ll encounter meticulously reconstructed buildings, including homes, a chapel, and a state house that showcase the diverse expressions of early American architecture and community life. Each structure tells its own story, inviting you to immerse yourself in the daily lives of the early settlers and the indigenous peoples they interacted with.  “**The museum's unique exhibit programs**” invite visitors to engage directly with history, providing opportunities to participate in colonial crafts, attend reenactments, and even converse with knowledgeable staff in period costumes. This hands-on approach enhances the educational experience, making history accessible and enjoyable for all ages.  Visitors can also explore a remarkable collection of artifacts, including tools, pottery, and household items, that illustrate the everyday lives of those who shaped the region. *Strolling through the beautiful landscape*, with beautiful gardens and the breathtaking scenery of the coastline, sets the stage for an inspiring day of discovery, making your visit not just informative, but also relaxing and rejuvenating.  Don’t miss the chance to step into the past and witness how the foundational ideologies of America were birthed right here in St. Mary’s City—it's a journey you won't soon forget.",
@@ -1036,76 +588,7 @@
       ],
       "content_generated_at": "2026-01-25T02:23:05Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.mdhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 286
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-md-unknown-piney-point-lighthouse-and-museum",
@@ -1163,95 +646,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(301) 994-1471",
-      "website_google": "https://www.stmarysmd.com/Recreate/Museums/PineyPoint/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 341,
       "is_scoreable": false,
       "content_summary": "The **Piney Point Lighthouse and Museum** offers a captivating blend of maritime history and architectural beauty, showcasing the importance of light in navigation and community. Visitors will enjoy immersive exhibits that highlight the rich stories of the Chesapeake Bay area, making it a must-visit for history buffs and families alike.",
       "content_description": "**Piney Point Lighthouse and Museum** is not just a destination; it is a journey through the illuminating history of maritime navigation along the Chesapeake Bay. Built in 1836, this historical lighthouse stands as a testament to the region's rich maritime legacy. Visitors can **explore the beautifully preserved structure**, take in breathtaking views of the bay from the top, and delve into the stories of the lightkeepers who tended the light for over a century. The lighthouse and its surrounding museum paint a vivid picture of life along the water, showcasing the delicate relationship between man and sea. The museum plays host to a fascinating collection that includes various artifacts related to maritime life, shipwrecks, and the historical significance of the Chesapeake Bay.  As you stroll through the exhibits, you’ll encounter models, photographs, and personal narratives that reveal how this vital waterway shaped the livelihoods and culture of local communities.  The museum's educational programs further enrich the visitor experience, offering hands-on activities that engage all ages.  This focus on *history, preservation,* and *community stories* creates a unique opportunity for guests to immerse themselves in the maritime heritage of the region in a truly captivating way. Visiting the **Piney Point Lighthouse and Museum** is not merely a tour; it is an invitation to connect with the history written by the ebb and flow of the tides, where every artifact unveils a distinct chapter of *Chesapeake* legacy.",
@@ -1335,76 +729,7 @@
       "content_generated_at": "2026-01-25T02:23:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(443) 263-1800",
-      "website_google": "http://www.lewismuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1191
+      "phone": "(443) 263-1800"
     },
     {
       "museum_id": "usa-md-unknown-st-clement-s-island-museum",
@@ -1461,95 +786,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(301) 769-2222",
-      "website_google": "https://www.stmarysmd.com/Recreate/Museums/StClementsIsland/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 212,
       "is_scoreable": false,
       "content_summary": "St. Clement’s Island Museum invites you to explore the rich maritime and cultural heritage of St. Mary's County. Located on the site of Maryland's first European settlement, this museum offers visitors a unique glimpse into the past, showcasing a blend of history, art, and nature that is both educational and inspiring.",
       "content_description": "**St. Clement’s Island Museum** is a captivating destination located in Coltons Point, Maryland, where history and cultural heritage intertwine. As the first site of English settlement in Maryland, visitors can step back in time to explore the roots of the state’s rich history. The museum showcases an impressive collection of artifacts that illustrate the life and times of early settlers, including details about their interactions with Native Americans and the maritime activities that defined the region. Along the picturesque Potomac River, visitors can also learn about the significance of St. Clement's Island, where the initial landing took place, making this site a cornerstone of Maryland's history.  \n\nThe museum is not just about the past—it also emphasizes the natural beauty surrounding it. With stunning views of the river and the nearby island, it fosters a connection between visitors and the environment. Inside, the exhibits draw on interactive elements, encouraging guests to engage, see, hear, and even touch artifacts. This immersive experience makes history come alive and invites people of all ages to participate actively. Additionally, the architecture of the museum itself reflects the area's historical essence, providing a warm and inviting space to learn about this fascinating chapter in Maryland's story.",
@@ -1621,10 +857,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(410) 339-0668",
-      "website_google": "https://www.wardmuseum.org/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.6,
-      "google_reviews_count": 273,
       "is_scoreable": false,
       "content_summary": "The Ward Museum of Wildfowl Art at Salisbury University is a captivating destination for nature enthusiasts and art lovers alike. Renowned for its stunning collection of wildfowl art, this museum immerses visitors in the beauty of nature through the lens of artistic expression, making it a must-visit for anyone interested in the intricacies of wildlife and craftsmanship.",
       "content_description": "**The Ward Museum of Wildfowl Art** is more than just a museum; it is a celebration of nature’s artistry and the conservation of wildlife. Established to honor the artistic legacies of the renowned Ward brothers, this unique institution showcases over 1,000 pieces of wildfowl carvings, many of which are intricately detailed, capturing the essence of various bird species. The museum’s collections range from traditional *decoys* used by hunters to contemporary pieces that reflect a blend of nature and modern artistry, offering a thought-provoking glimpse into the relationship between humans and wildlife. Visitors can immerse themselves in this extraordinary collection while also enjoying rotating exhibitions that highlight contemporary artists and their interpretations of wildfowl art.  \n\nIn addition to the impressive collections, the museum is home to a stunning architectural design that harmonizes with its natural surroundings. The building itself, with its eco-friendly features and beautiful lakeside views, enhances the overall visitor experience, making each encounter with the exhibits feel connected to the environment being celebrated. **Visitor programs**, including workshops and guided tours led by knowledgeable staff, provide engaging insights into the art of wildfowl carving and the importance of conservation. Whether you’re an art aficionado or simply seeking a unique cultural experience, the Ward Museum promises a memorable journey into the world of wildlife and artistic expression.",
@@ -1713,66 +945,7 @@
       "content_generated_at": "2026-01-25T02:23:53Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 2,
-      "website_google": "https://www.sjc.edu/mitchell",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1930"
-            },
-            "open": {
-              "day": 5,
-              "time": "1400"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 2:00 – 7:30 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 37
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-md-cambridge-heritage-museums-and-gardens-of-dorchester",
@@ -1839,76 +1012,7 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "phone": "(410) 228-7953",
-      "website_google": "https://www.dorchesterhistory.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1400"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1400"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 2:00 PM",
-          "Wednesday: 10:00 AM – 2:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 43
+      "phone": "(410) 228-7953"
     },
     {
       "museum_id": "usa-md-easton-academy-of-art-museum",
@@ -1988,85 +1092,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://academyartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1900"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 7:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 203,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -2147,85 +1172,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.wcmfa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 584,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -2297,76 +1243,7 @@
       "content_generated_at": "2026-01-25T02:24:26Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(301) 608-9101",
-      "website_google": "http://www.pyramidatlanticartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 116
+      "phone": "(301) 608-9101"
     },
     {
       "museum_id": "usa-md-baltimore-walters-art-museum",

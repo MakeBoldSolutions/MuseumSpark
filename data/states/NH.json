@@ -72,76 +72,7 @@
       "content_generated_at": "2026-01-25T02:44:55Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(603) 632-4346",
-      "website_google": "http://www.shakermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 157
+      "phone": "(603) 632-4346"
     },
     {
       "museum_id": "usa-nh-unknown-museum-of-the-white-mountains",
@@ -213,76 +144,7 @@
       ],
       "content_generated_at": "2026-01-25T02:45:03Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.plymouth.edu/mwm/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 61
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nh-unknown-new-hampshire-historical-society",
@@ -343,75 +205,6 @@
       "city_tier": 3,
       "phone": "(603) 228-6688",
       "is_scoreable": false,
-      "website_google": "https://www.nhhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.2,
-      "google_reviews_count": 31,
       "content_summary": "The New Hampshire Historical Society in Concord invites visitors to explore the rich tapestry of the state's history through engaging exhibits, artifacts, and immersive educational programs. Discover stories that shaped New Hampshire's identity and connect with its vibrant past in a welcoming environment.",
       "content_description": "**New Hampshire Historical Society** is a treasure trove for those drawn to the narrative of America's past, particularly the unique stories of New Hampshire. Located in Concord, this museum encompasses a dynamic collection of artifacts, documents, and artworks that reveal the state's evolution from its indigenous roots through the American Revolution and into the modern age. Visitors can delve into diverse exhibits that include everything from 19th-century paintings to historical photographs, showcasing the richness of the local heritage. The society also offers an extensive research library, perfect for history buffs and genealogists seeking to uncover their connections to the Granite State.  \n\nThe stunning architecture of the **New Hampshire Historical Society** itself is a sight to behold, with its juxtaposition of classic and contemporary design elements creating a reflective space for learning. Visitors can engage in interactive programs, talks, and workshops that encourage a deep appreciation for local history. Whether you're taking a guided tour or wandering through exhibits at your own pace, you'll leave with a greater understanding of the unique factors that have shaped New Hampshire's character. Don't miss the chance to explore this essential part of the state's cultural landscape!\n",
       "content_highlights": [
@@ -495,46 +288,7 @@
       ],
       "content_generated_at": "2026-01-25T02:45:18Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.nhtelephonemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1400"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 2:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.9,
-      "google_reviews_count": 138
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nh-unknown-portsmouth-historical-society",
@@ -595,95 +349,6 @@
       "city_tier": 3,
       "is_scoreable": false,
       "phone": "(603) 436-8433",
-      "website_google": "https://portsmouthhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 301,
       "content_summary": "Nestled in the heart of Portsmouth, the **Portsmouth Historical Society** offers a unique glimpse into the city's rich heritage and vibrant culture. Visitors are invited to explore engaging exhibits that showcase the evolution of Portsmouth through its historical artifacts and captivating stories, making it a must-visit destination for history enthusiasts and curious travelers alike.",
       "content_description": "**Portsmouth Historical Society** stands as a beacon of preservation in New Hampshire, dedicated to sharing the stories and heritage of this historic seaside town. The museum's thoughtfully curated collections invite visitors to journey through time, exploring artifacts that celebrate Portsmouth's naval history, significant local figures, and its vital role in America's development. Through interactive exhibits and engaging narratives, the museum encourages a profound connection between the past and present, making each visit both informative and inspiring.  \n\nThe museum is housed in a beautifully restored structure, featuring charming architectural details that reflect the *colonial New England* aesthetic. Elegant woodwork, classic *Georgian-style* windows, and historic furnishings create a unique backdrop that enhances the visitor experience. Guests can stroll through carefully designed exhibits, each with a specific focus that highlights different eras—from the town's founding to the bustling maritime economy of the 18th and 19th centuries. The museum also frequently hosts special events, lectures, and workshops, offering an array of opportunities to delve deeper into Portsmouth's heritage. Whether exploring on your own or participating in guided tours, the **Portsmouth Historical Society** promises an immersive experience that resonates with anyone looking to uncover the layers of history that shape this beautiful city.",
       "content_highlights": [
@@ -767,76 +432,7 @@
       "content_generated_at": "2026-01-25T02:45:31Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(603) 448-3117",
-      "website_google": "https://avagallery.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 49
+      "phone": "(603) 448-3117"
     },
     {
       "museum_id": "usa-nh-manchester-currier-museum-of-art",
@@ -918,75 +514,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://currier.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1360,
       "art_from_paintings": {
         "hat_strength": 2
       }
@@ -1060,66 +587,7 @@
       "content_generated_at": "2026-01-25T02:45:49Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(603) 924-4555",
-      "website_google": "http://www.mariposamuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 26
+      "phone": "(603) 924-4555"
     },
     {
       "museum_id": "usa-nh-hanover-hood-museum-of-art",

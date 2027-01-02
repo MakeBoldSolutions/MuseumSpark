@@ -72,46 +72,7 @@
       "content_generated_at": "2026-01-25T02:12:22Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(781) 648-4300",
-      "website_google": "http://www.arlingtonhistorical.org/visit/jason-russell-house/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 1:00 – 4:00 PM",
-          "Friday: 1:00 – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 49
+      "phone": "(781) 648-4300"
     },
     {
       "museum_id": "usa-ma-unknown-berkshire-botanical-garden",
@@ -171,10 +132,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ARBORETUM, BOTANICAL GARDEN, OR NATURE CENTER' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(413) 298-3926",
-      "website_google": "http://www.berkshirebotanical.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 878,
       "is_scoreable": false,
       "content_summary": "Nestled in the scenic Berkshires, the **Berkshire Botanical Garden** is an enchanting oasis that showcases an extraordinary array of plants and gardens. With its stunning landscapes, educational programs, and seasonal events, the garden is a serene retreat for nature lovers and families alike, offering a unique opportunity to engage with the beauty of horticulture year-round.",
       "content_description": "**Berkshire Botanical Garden** is a testament to nature’s artistry, sprawled across 15 acres of meticulously curated gardens that blend creativity with conservation. Established in 1934, this garden not only nurtures diverse plant collections but also embodies the rich horticultural heritage of the Berkshires. Visitors are greeted by an impressive array of *perennials, annuals, and ever-blooming flowers*, offering an ever-changing canvas that reflects the seasons. Each garden area is thoughtfully designed, encouraging exploration and offering inspiration for home gardeners and landscape enthusiasts alike. The tranquil pathways meander through collections like the enchanting *Herb Garden*, the serene *Japanese Garden*, and the vibrant *Dahlia Garden*, showcasing both native and exotic species that captivate the senses.  \n\nAs you wander through this living museum, take part in seasonal programs and workshops aimed at gardeners of all skill levels. The garden serves as an educational hub, hosting lectures, art exhibitions, and family-friendly events such as the popular *Garden Festival*, ensuring there's always something new to experience. The historic buildings, including the charming *Garden Center and Gift Shop*, provide a nostalgic context that enhances your visit, making **Berkshire Botanical Garden** not just a museum of plants, but a celebration of the connection between nature and community. Whether you're seeking inspiration, knowledge, or simple tranquility, this botanical haven is an essential stop on your journey through the Berkshires.",
@@ -247,65 +204,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(978) 922-1186",
-      "website_google": "https://historicbeverly.net/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 9:30 AM – 4:00 PM",
-          "Thursday: 12:00 – 8:00 PM",
-          "Friday: 9:30 AM – 4:00 PM",
-          "Saturday: 9:30 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 10,
       "is_scoreable": false,
       "content_summary": "The **Beverly Historical Society** invites visitors to journey through time, showcasing the rich heritage of Beverly. With its unique commitment to historic preservation, this museum offers a fascinating glimpse into local history through captivating exhibits and engaging community events. Don’t miss the chance to discover Beverly's storied past and architectural treasures.",
       "content_description": "**Beverly Historical Society** stands as a beacon of local heritage, dedicated to preserving the annals of Beverly's fascinating history. Nestled in a historic building itself, the Society invites visitors to explore a treasure trove of artifacts and stories that reveal the evolution of this charming community. It houses exhibits that delve into significant moments in Beverly's past, from *colonial times* through to the present day, emphasizing its role in *American history* and *cultural development* in New England. Visitors will find interactive displays and thoughtfully curated collections that provide a hands-on experience with history, making it accessible and engaging for all ages.",
@@ -382,86 +280,7 @@
       ],
       "content_generated_at": "2026-01-25T02:13:05Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.bostonathenaeum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "2000"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2000"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 8:00 PM",
-          "Tuesday: 9:00 AM – 8:00 PM",
-          "Wednesday: 9:00 AM – 8:00 PM",
-          "Thursday: 9:00 AM – 8:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 147
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-cahoon-musuem-of-american-art",
@@ -540,10 +359,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "http://www.cahoonmuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 158,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -675,85 +490,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(508) 385-4477",
-      "website_google": "http://www.ccmoa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 241,
       "is_scoreable": true,
       "content_summary": "The Cape Cod Museum of Art in Dennis is the Cape’s essential stop for anyone curious about how this landscape shaped American artists. With a strong regional focus, the museum spotlights Cape Cod’s creative communities through rotating exhibitions, local masters, and contemporary voices. It’s intimate enough to feel personal yet ambitious in programming, making it an easy, rewarding visit—especially if you want to connect beach-town beauty with the art it inspired.",
       "content_description": "**Cape Cod Museum of Art** is a focused, welcoming art museum that treats the Cape not just as a vacation setting, but as a living artistic subject. Its exhibitions and collection lean into the region’s creative legacy—think seascapes, dunes, village life, and the distinct Cape light—while also giving space to contemporary artists working in painting, photography, printmaking, and mixed media. For art lovers, the appeal is the museum’s **strong regional emphasis**: you’re not getting a generic survey, but a concentrated view of how artists have interpreted (and been transformed by) this place over time.\n\nThe building itself is designed for an unhurried visit: **gallery spaces sized for close looking**, with frequent rotation that rewards repeat trips. Expect a programming-forward experience—special exhibitions, artist spotlights, and community-rooted shows that often connect fine art to the Cape’s wider cultural history. The overall feel is approachable rather than monumental, which makes it ideal for travelers who want depth without fatigue.\n\nPlan to give yourself time to move slowly through the galleries and read the wall texts; this is a museum where context matters, and where seeing multiple interpretations of the same coastline or town scene sharpens your eye. Pair the visit with a drive through Dennis and nearby beaches to compare the real landscape with its painted and photographed counterparts—an especially satisfying way to experience the museum’s *place-based* strength.",
@@ -833,85 +569,6 @@
       "notes": "CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(413) 458-2303",
-      "website_google": "https://www.clarkart.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 608,
       "is_scoreable": true,
       "content_summary": "Set in the Berkshire hills, the Clark Art Institute pairs a world-class art collection with a serene, design-forward campus. Best known for its exceptional holdings of French Impressionism and American painting, the Clark rewards close looking—quiet galleries, scholarly exhibitions, and an atmosphere that feels contemplative rather than crowded. Between gallery visits, art lovers can step onto walking trails and reflective pools, making the museum a rare blend of masterworks, architectural elegance, and restorative landscape.",
       "content_description": "In Williamstown, **the Clark Art Institute** is a destination that feels purpose-built for art lovers who value time, light, and careful looking. Founded from the collection of Sterling and Francine Clark, the museum has earned national standing for the depth of its paintings and works on paper—especially **French *Impressionism*** and late 19th-century European art. Expect to encounter key figures such as **Renoir** (a particular strength), alongside artists like **Degas**, **Monet**, and **Toulouse-Lautrec**, plus **American painting** that anchors the collection’s regional and national story. The Clark’s curatorial voice is notably strong, with exhibitions that tend to be research-driven and visually rewarding rather than blockbuster-only.",
@@ -1008,66 +665,7 @@
       ],
       "content_generated_at": "2026-01-25T02:13:59Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "https://www.concordmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 519
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-davis-museum-at-wellesley-college",
@@ -1136,86 +734,7 @@
       "content_generated_at": "2026-01-25T02:14:07Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(781) 283-2051",
-      "website_google": "http://www.davismuseum.wellesley.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 85
+      "phone": "(781) 283-2051"
     },
     {
       "museum_id": "usa-ma-unknown-duxbury-rural-historical-society",
@@ -1287,66 +806,7 @@
       ],
       "content_generated_at": "2026-01-25T02:14:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://duxburyhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1430"
-            },
-            "open": {
-              "day": 1,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1430"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1430"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1430"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:30 AM – 2:30 PM",
-          "Tuesday: 9:30 AM – 2:30 PM",
-          "Wednesday: 9:30 AM – 2:30 PM",
-          "Thursday: 9:30 AM – 2:30 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 8
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-fall-river-historical-society",
@@ -1406,10 +866,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(508) 679-1071",
-      "website_google": "http://fallriverhistorical.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 31,
       "is_scoreable": false,
       "content_summary": "The Fall River Historical Society is a hidden gem that offers an engaging glimpse into the rich history of Fall River and its role in America's industrial past. With its captivating exhibits and unique collections, this museum is a must-visit for history enthusiasts and anyone eager to discover the local heritage of this vibrant city.",
       "content_description": "**Fall River Historical Society** invites visitors to step back in time and explore the unique tapestry of Fall River’s rich history. Established in 1921, this museum is dedicated to preserving and honoring the city's legacy, stemming from its robust textile industry to its captivating stories of notable residents, including the infamous Lizzie Borden. As you wander through its halls, you’ll discover rare artifacts and detailed exhibits that illuminate the lives of the people who shaped this community. Each piece tells a story, inviting visitors to engage with local history in a meaningful way. The museum's exhibitions include a captivating reconstruction of a Victorian parlor, which showcases the elegance and artistry of the era through *period furnishings* and *decorative arts* that immerse you in the time's opulence.  Instead of simply reading about history, you’ll feel as if you've walked right into it.  Visually stunning displays weave narratives together, while informative placards guide you thoroughly through the rich tapestry of Fall River’s past.  With a keen focus on engagement, visitors are encouraged to ask questions and connect with the knowledgeable staff, creating a friendly atmosphere that enriches the experience.  The architecture of the museum itself is noteworthy, as it is housed in a historic building replete with *character and charm*, reflecting the architectural styles prevalent in the early 20th century. Come discover the stories waiting for you at the **Fall River Historical Society**—an invitation to explore, learn, and immerse yourself in the vibrant history of this remarkable city. Ambitious research and dedication to local history have created a treasure trove for you to uncover, offering enriching experiences for all ages.",
@@ -1483,75 +939,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(978) 345-4207",
-      "website_google": "http://www.fitchburgartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 4:00 PM",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: 12:00 – 4:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 278,
       "is_scoreable": true,
       "content_summary": "The Fitchburg Art Museum is a rewarding stop for art lovers exploring north-central Massachusetts, pairing an approachable, locally rooted collection with the pleasures of a well-scaled museum visit. Expect thoughtfully curated galleries that mix American and European works with prints, photography, and regional artists—ideal for close looking without big-city crowds. Set in an elegant campus setting, it’s a museum where you can slow down, follow your curiosity across mediums, and leave feeling like you discovered something personal rather than checked a box.",
       "content_description": "**Fitchburg Art Museum** offers the kind of intimate, discovery-driven museum experience that seasoned art travelers appreciate: a **modest but well-chosen collection**, rotating exhibitions, and galleries that invite lingering. Rather than overwhelming you with sheer scale, the museum rewards close attention—works on paper, paintings, and photography often take center stage, making it a satisfying visit for anyone who loves the immediacy of prints and the craft of draftsmanship. The curatorial approach typically balances broadly accessible themes with moments of connoisseurship, so you can move easily from familiar touchstones to unexpected finds by regional and lesser-known artists.\n\nArchitecturally, the museum’s appeal lies in its **human-scale gallery sequence** and the calm rhythm of moving room to room—an environment that suits looking carefully and returning to favorite pieces. For travelers, this is a museum that fits beautifully into a half-day: arrive with time to read labels, compare techniques across mediums, and enjoy the way changing shows keep repeat visits fresh.\n\nFor art enthusiasts, the experience is less about blockbuster checklists and more about *seeing well*: studying brushwork up close, noticing paper textures and printing techniques, and catching the dialogue between historical works and contemporary exhibitions. If you enjoy museums where you can actually spend time with the art—without crowds pressing you onward—**Fitchburg Art Museum** is an especially satisfying detour.",
@@ -1637,11 +1024,7 @@
       ],
       "content_generated_at": "2026-01-25T02:14:46Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.forbeshousemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.6,
-      "google_reviews_count": 44
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-house-of-the-seven-gables",
@@ -1713,96 +1096,7 @@
       ],
       "content_generated_at": "2026-01-25T02:14:58Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://7gables.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 4848
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-isabella-stewart-gardner-museum",
@@ -1881,85 +1175,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.gardnermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 9:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 10613,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 2,
@@ -2036,86 +1251,7 @@
       ],
       "content_generated_at": "2026-01-25T02:15:18Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.larzanderson.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1500"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1500"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 3:00 PM",
-          "Wednesday: 10:00 AM – 3:00 PM",
-          "Thursday: 10:00 AM – 3:00 PM",
-          "Friday: 10:00 AM – 3:00 PM",
-          "Saturday: 10:00 AM – 3:00 PM",
-          "Sunday: 10:00 AM – 3:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 929
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-lexington-arts-crafts-society",
@@ -2174,85 +1310,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(781) 862-9696",
-      "website_google": "https://www.lexart.org/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=16621475966505394301",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 28,
       "is_scoreable": false,
       "content_summary": "The **Lexington Arts & Crafts Society** is a hidden gem that champions the beauty of handmade craftsmanship. Visitors will find a vibrant community dedicated to promoting local artisans through exhibitions, workshops, and events that celebrate creativity and skill. It's a must-visit destination for anyone interested in the intersection of art and craft.",
       "content_description": "**Lexington Arts & Crafts Society** is a unique nonprofit organization nestled in a charming setting that serves as a bastion for local artisans. Founded in the early 20th century, this museum not only showcases the rich tradition of *handcrafted art* but also fosters a dynamic hub for creative expression through a variety of workshops and exhibitions. Visitors are immersed in a world where the fundamental connections between community and creativity thrive. Sculptures, textiles, pottery, and more adorn the space, reflecting a diverse tapestry of artistic talent. Each piece carries with it a story, a touch of history, and the creator's spirit. \n\nThe architecture of the *Society* building itself is a blend of classic and contemporary styles, providing a warm and inviting atmosphere that encourages exploration and interaction. As you walk through the gallery, you may encounter impromptu demonstrations by artists at work, allowing guests to connect directly with the creative process. With a calendar full of emerging artists’ showcases and opportunities to participate in hands-on workshops, **Lexington Arts & Crafts Society** offers an engaging and enriching experience for both art enthusiasts and casual visitors alike. The commitment to preserving and promoting traditional craft techniques is evident, making it a must-visit for those seeking an authentic taste of local artistry in a welcoming environment.",
@@ -2325,85 +1382,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(781) 862-1703",
-      "website_google": "https://www.lexingtonhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 62,
       "is_scoreable": false,
       "content_summary": "The **Lexington Historical Society** offers a captivating glimpse into the rich tapestry of American history, particularly focusing on the pivotal role that Lexington played during the Revolutionary War. With its engaging exhibits and expertly curated artifacts, this museum is a must-visit for history enthusiasts and casual visitors alike.",
       "content_description": "**Lexington Historical Society** is not just a museum; it is a living testament to the echoes of the past that shaped a nation. Nestled in the heart of historic Lexington, Massachusetts, this museum focuses on preserving the heritage of a place famously known as the birthplace of American liberty. Visitors step into the very sites where history was made, including the **Buckman Tavern** and the **Hancock-Clarke House**, both of which are staples in understanding the town's storied past. The architecture of these buildings reflects the colonial style of the 18th century, offering an immersive experience in both history and craftsmanship. Each structure is a portal to a time when every brick carried the weight of revolutionary ideals.   \n\nVisitors can explore a diverse collection of artifacts that narrate the saga of Lexington's role in the American Revolution. Featuring items such as period furniture, military uniforms, and personal belongings of historical figures, the museum presents these exhibits through engaging storytelling and thoughtful presentation. Educational programs, reenactments, and family-friendly events further enrich the visitor experience, making history accessible and relevant. The **Lexington Historical Society** not only serves as a repository of artifacts but also as a vibrant community hub that invites travelers to engage with their past in meaningful ways.",
@@ -2476,9 +1454,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(781) 631-1768",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 12,
       "is_scoreable": false,
       "content_summary": "The Marblehead Museum & Historical Society offers a captivating glimpse into the rich maritime history and cultural heritage of this charming coastal town. With its unique collections and historic artifacts, visitors can explore the legacy of Marblehead during pivotal moments in American history, making it a must-visit for history enthusiasts and casual travelers alike.",
       "content_description": "**Marblehead Museum & Historical Society** stands as a testament to the intriguing past of this picturesque New England town. Situated along the ocean's edge, the museum showcases a wealth of artifacts that illuminate the lives of Marblehead's residents from the 17th century to the present. Each exhibit tells a story of maritime adventure, local craftsmanship, and the rich tapestry of community life that has unfolded over the centuries. From naval battles to shipbuilding, the museum immerses visitors in the essence of this historic seaport.  With its intimate scale, every corner of the museum offers a new discovery, allowing guests to connect deeply with the region's narrative.  In addition to the artifacts, the museum’s carefully preserved architecture itself is a highlight, presenting a glimpse into colonial New England life. The building's charming period details enhance the storytelling experience and invite visitors to imagine life in Marblehead during its formative years.  Visitors can enjoy guided tours that offer deeper insights into the significance of various displays, along with engaging programs that highlight local traditions and crafts. **Marblehead Museum** provides a colorful and educational experience, suitable for all ages. As you wander through its thoughtfully curated collections, you will find yourselves transported to a time when Marblehead was a bustling center of trade and culture, leaving with a richer understanding of its unique heritage.",
@@ -2570,85 +1545,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://www.amherst.edu/mead",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 74,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -2706,65 +1602,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(774) 284-4729",
-      "website_google": "https://nbdmhc.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1900"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:00 – 5:00 PM",
-          "Thursday: 1:00 – 5:00 PM",
-          "Friday: 1:00 – 7:00 PM",
-          "Saturday: 1:00 – 7:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 10,
       "is_scoreable": false,
       "content_summary": "The National Black Doll Museum of History & Culture is a captivating destination that celebrates the beauty and diversity of Black dolls. This unique museum showcases the artistry and history behind these toys, offering a rich narrative that connects culture, heritage, and identity. A visit here promises an enlightening and heartfelt experience for all ages.",
       "content_description": "**The National Black Doll Museum of History & Culture** stands as a testament to the significance of dolls in reflecting the societal narratives and cultural identities of the African American community. Nestled in North Attleborough, this one-of-a-kind museum features an extensive collection that spans over 400 years of African American history, highlighting the intricate artistry and personal stories behind each doll. Visitors are invited to explore not only the craftsmanship but also the cultural implications these dolls carry, making this museum a heartfelt journey through time and heritage. With each display, one encounters a rich tapestry of stories that connect the past to the present. Each doll is a piece of art, representing a facet of Black culture that has often been overlooked in traditional narratives. This unique perspective makes the museum an essential stop for understanding the significance of representation and identity in the world of toys.  <br><br>  In addition to the impressive doll collection, the museum offers engaging programs and workshops that delve into storytelling and creativity, allowing guests to create their own unique dolls, while fostering discussions around culture and identity. The intimate setting encourages personal connections, making visitors feel like part of a larger community narrative, often highlighted by the stories shared by knowledgeable staff and passionate volunteers. Whether you are a parent, educator, or simply curious, **The National Black Doll Museum of History & Culture** offers a unique opportunity to engage with history, art, and cultural storytelling through the beloved medium of dolls, making it a meaningful visit for everyone.",
@@ -2837,55 +1674,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(781) 455-8860",
-      "website_google": "https://needhamhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 4:00 PM",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 5,
-      "google_reviews_count": 5,
       "is_scoreable": false,
       "content_summary": "The Needham Historical Society offers a captivating journey into the rich history of Needham, Massachusetts. This hidden gem showcases unique artifacts, documents, and exhibitions that tell the story of the town's heritage, making it an essential stop for history enthusiasts and curious travelers alike.",
       "content_description": "**The Needham Historical Society** invites visitors to explore the vibrant past of this charming New England town. Nestled in a historic building, this museum is dedicated to preserving and sharing the unique stories that have shaped Needham since its incorporation. Guests can delve into a treasure trove of artifacts, photographs, and documents that span centuries, illuminating the lives of the townspeople and the evolution of the community itself. From early farming equipment to *local crafts*, each piece serves as a portal to the everyday experiences of those who once called Needham home. Here, history is not merely displayed; it is brought to life through fascinating narratives woven into each exhibit.  \n\nIn addition to its rich collections, the architecture of the museum itself is noteworthy, as it reflects the town's historical roots. Visitors will appreciate the preserved space that has been thoughtfully maintained to showcase the beauty of Needham's past. The society also hosts engaging programs and events, offering a chance to participate in lively discussions or workshops that connect the community to its history. Whether you're a history buff or simply seeking a quaint afternoon experience, **the Needham Historical Society** truly provides a unique perspective on the charm and character of this historic town.",
@@ -2959,65 +1747,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(508) 961-3072",
-      "website_google": "http://newbedfordart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 122,
       "is_scoreable": true,
       "content_summary": "In the heart of historic New Bedford, the New Bedford Art Museum/ArtWorks rewards art lovers with a focused, locally rooted museum experience. Expect an inviting mix of rotating exhibitions, regional strengths, and a lively gallery atmosphere that connects the city’s whaling-era prosperity and maritime identity to contemporary creative life. It’s the kind of museum where you can slow down, discover artists with deep ties to the South Coast, and leave with a sharper sense of place—through painting, photography, and craft-driven work.",
       "content_description": "**New Bedford Art Museum/ArtWorks** offers a satisfying deep-dive into the creative DNA of New Bedford and Massachusetts’ South Coast—perfect for travelers who love seeing how a city’s history and working waterfront culture shape its visual arts. Rather than a “greatest hits” encyclopedic collection, you’ll find **thoughtfully curated rotating exhibitions** that foreground **regional artists and themes**, often linking the area’s maritime heritage, industry, immigration stories, and contemporary community life to the present day. For art enthusiasts, the pleasure here is the museum’s *close-looking* scale: shows are approachable, conversations with staff and fellow visitors feel natural, and you can give real attention to technique, material, and local iconography.\n\nThe building’s appeal is part of the experience: as a downtown art stop, **the galleries feel integrated into New Bedford’s walkable historic streetscape**, making the visit as much about context as about objects on walls. Expect a **gallery-forward layout**—clean sightlines, frequent rehangs, and an emphasis on works that read strongly in person, from painterly surfaces to printmaking and photography.\n\nFor a day of art-led exploring, pair the museum with New Bedford’s nearby cultural landmarks and harbor views; it’s an ideal anchor for a weekend itinerary. Come for the **regional authority** and curated discoveries, and stay for the sense of place—an art museum experience that feels distinctly New Bedford, not imported from elsewhere.",
@@ -3095,85 +1824,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(508) 997-0046",
-      "website_google": "http://www.whalingmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 1797,
       "is_scoreable": false,
       "content_summary": "The New Bedford Whaling Museum offers a captivating glimpse into the whaling industry's history, showcasing the rich maritime heritage of New Bedford and its profound impact on American culture. Visitors can explore fascinating exhibits, including impressive whaling artifacts and striking works of art, making it a must-visit destination for anyone interested in maritime history and the whaling legacy.",
       "content_description": "**The New Bedford Whaling Museum** stands as a testament to the city’s storied past, where the whaling industry flourished in the 19th century. As the largest museum dedicated to this theme in the United States, it features an extensive collection of over 750,000 items. Among these are remarkable whaling artifacts, *historic manuscripts*, and *vintage photographs* that unveil the stories of those who ventured into the deep blue. The museum captivates visitors not only with its diverse collections but also through its swirling narratives depicting the lives of sailors and their families on land and sea. \n\nThe architecture of **The New Bedford Whaling Museum** is equally impressive. The museum itself houses a beautifully restored 19th-century candle factory, which provides a striking contrast to the modern galleries designed to accommodate its vast collection. Event spaces and freshly curated exhibitions invite visitors to step into the maritime world, allowing them to appreciate the artistry involved in whalebone carvings and scrimshaw works. The visitor experience is enriched by interactive exhibits, educational programs, and seasonal events that foster a deeper understanding of the impact of whaling on global culture and environment. A visit here is not just an excursion into history; it is an invitation to explore the intricate connections between humanity and the ocean itself.",
@@ -3246,10 +1896,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(617) 227-6993",
-      "website_google": "http://www.nicholshousemuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 103,
       "is_scoreable": false,
       "content_summary": "The **Nichols House Museum** offers a unique glimpse into 19th-century Boston life through the lens of its fascinating architectural style and personal artifacts. Nestled in the picturesque Beacon Hill neighborhood, this history museum invites visitors to step back in time and experience the rich history of a prominent Boston family. A visit here is an enriching journey through time that is truly unforgettable.",
       "content_description": "**Nichols House Museum** is a hidden gem located in the heart of Boston’s historic Beacon Hill, housed in a stunning Federal-style brownstone built in 1804. This history museum provides an intimate look at the lives of the Nichols family, especially that of Rose Standish Nichols, an early 20th-century landscape architect and women’s rights advocate. Here, visitors will marvel at the museum's stunning collection of personal artifacts, including period furnishings, fine art, and a captivating selection of decorative arts, all carefully curated to tell the story of family and friendships over generations. The rich tapestry of history comes alive through well-preserved items that illustrate the social and cultural contexts of the time.  \n\nAs you wander through the museum's inviting rooms, you'll find yourself surrounded by the blend of *Georgian* and *Federal* architecture. The museum’s notable architectural features, like the grand staircase and original crown moldings, reflect the artistic craftsmanship of the era. A knowledgeable staff shares insights into the daily life of the Nichols family, enriching your understanding of Boston's evolution. Various guided tours and themed events enhance the visitor experience, making it easy to engage with the rich narratives embedded within the décor and artifacts. The **Nichols House Museum** not only transports you to a bygone era but also invites reflection on the historical impact of women like Rose Nichols during a transformative period in Massachusetts history.",
@@ -3322,75 +1968,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(508) 822-1622",
-      "website_google": "http://www.oldcolonyhistorymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 137,
       "is_scoreable": false,
       "content_summary": "The **Old Colony History Museum** in Taunton invites visitors to delve into the rich tapestry of local history. Featuring collections that span centuries, this museum showcases the unique heritage of the region, making it an essential stop for history enthusiasts and curious travelers alike.",
       "content_description": "**Old Colony History Museum** stands as a beacon of local heritage, inviting visitors to explore the diverse stories that shaped Taunton and its surroundings. Established in 1886, this museum not only preserves significant artifacts but also tells the narrative of an area that played a pivotal role in the establishment of America’s early industry. Step into the past as you wander through well-curated exhibitions showcasing everything from colonial artifacts to industrial relics that highlight the town’s history in ceramics and manufacturing. The museum acts as a time capsule, revealing the intricate relationships between the community and its evolving environment over the centuries.   \n\nThough not large, the charm of the **Old Colony History Museum** lies in its intimate setting. Visitors can expect to find well-documented exhibits filled with personal stories, diaries, and photographs that create a vivid image of daily life over the years. The architecture itself reflects the area's history, providing an inviting backdrop for an engaging exploration. Whether you're examining the detailed displays of local Native American heritage or engaging with the interactive community-focused events held throughout the year, each visit promises to deepen your understanding of Taunton’s role in American history. With educational programs for all ages, special collections, and rotating exhibitions, the museum fosters a sense of connection, making each visit personal and informative.",
@@ -3481,66 +2058,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 2,
       "effective_pas": 2,
-      "outcome_tier": "Consider",
-      "website_google": "http://www.paam.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 166
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-ma-unknown-sandwich-glass-museum",
@@ -3599,95 +2117,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(508) 888-0251",
-      "website_google": "http://www.sandwichglassmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:30 AM – 5:00 PM",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: 9:30 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1530,
       "is_scoreable": false,
       "content_summary": "Explore the enchanting world of glass craftsmanship at the **Sandwich Glass Museum**, where visitors can witness the rich heritage of America’s first glass manufacturing industry. This unique gem showcases beautiful glass art and offers engaging demonstrations that capture the imagination of both art aficionados and casual visitors alike.",
       "content_description": "**Sandwich Glass Museum** is a captivating destination nestled in Sandwich, Massachusetts, heralded as the birthplace of American glassmaking. Established in 1825, this museum is dedicated to preserving the artistry and history of the Sandwich Glass Company, which produced exquisite glassware cherished by collectors worldwide. Visitors can immerse themselves in the *intricate designs* and *masterful techniques* that define New England's glassmaking tradition. The museum showcases an impressive collection of both historic and contemporary glass pieces, illustrating the evolution of glass artistry over the centuries.  \n\nAs you wander through the museum, you'll encounter meticulously crafted displays ranging from delicate glass tableware to stunning decorative art, each piece telling a story of craftsmanship and creativity. Engaging demonstrations by skilled artisans offer a rare glimpse into the glassmaking process, as visitors can watch molten glass transformed into beautiful shapes. Whether you're captivated by the *elegance* of Victorian glass or the *vibrancy* of modern designs, the **Sandwich Glass Museum** has something for everyone. With its charming architecture echoing the history of the region, this museum invites visitors to appreciate not just the art of glass but the passion and innovation that shaped an industry.",
@@ -3770,76 +2199,7 @@
       ],
       "content_generated_at": "2026-01-25T02:17:07Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.srmml.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 4:00 PM",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 144
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-unknown-smith-college-museum-of-art",
@@ -3920,85 +2280,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://scma.smith.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 357,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 2,
@@ -4074,86 +2355,7 @@
       "content_generated_at": "2026-01-25T02:17:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(413) 263-6800",
-      "website_google": "https://springfieldmuseums.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2858
+      "phone": "(413) 263-6800"
     },
     {
       "museum_id": "usa-ma-unknown-the-institute-of-contemporary-art-boston",
@@ -4214,85 +2416,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(617) 478-3100",
-      "website_google": "https://www.icaboston.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 4366,
       "is_scoreable": true,
       "content_summary": "Boston’s Institute of Contemporary Art (ICA) is where the city’s creative pulse feels loudest—an ambitious, idea-driven museum on the harbor that favors the urgent and the experimental. Its collection may be modest, but its exhibitions and performance programs are nationally noticed, often introducing new work before it becomes canonical. Come for cutting-edge shows, striking waterfront architecture, and a visitor experience that pairs art with big skies, city views, and lively cultural energy.",
       "content_description": "**The Institute of Contemporary Art, Boston (ICA)** is one of New England’s essential destinations for art lovers who want to see what’s happening *now*. Founded in 1936, the ICA has built its reputation less on encyclopedic holdings and more on **curatorial boldness**—the kind that champions emerging voices alongside established names in contemporary art. Expect a program that leans into *installation*, *video*, *conceptual art*, and new forms that blur boundaries between studio practice, design, and social critique. Even with a relatively **modest permanent collection**, the ICA’s rotating exhibitions often feel like a national conversation—timely, visually inventive, and intellectually bracing.\n\nArchitecturally, the ICA’s 2006 waterfront building in the Seaport District is a destination in itself. Designed by **Diller Scofidio + Renfro**, it’s celebrated for its crisp modern lines and dramatic harbor-facing presence, including a standout **cantilevered form** that seems to project over the water. Inside, galleries are airy and flexible—ideal for large-scale contemporary work—while the museum’s theater and event spaces underscore the ICA’s cross-disciplinary strengths, from artist talks to performance.\n\nFor visitors, the experience is as much about atmosphere as objects: daylight, waterfront views, and the feeling of moving through a museum built for the present tense. Plan time to linger—between exhibitions, architecture, and the Seaport’s walkable promenade, the ICA rewards unhurried looking and thoughtful pauses.",
@@ -4383,96 +2506,7 @@
       "content_generated_at": "2026-01-25T02:17:41Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(978) 356-4351",
-      "website_google": "https://www.thetrustees.org/place/castle-hill-on-the-crane-estate/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 4:00 PM",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 9:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2112
+      "phone": "(978) 356-4351"
     },
     {
       "museum_id": "usa-ma-unknown-trustees-old-manse",
@@ -4543,76 +2577,7 @@
       "content_generated_at": "2026-01-25T02:17:51Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(978) 369-3909",
-      "website_google": "https://thetrustees.org/place/the-old-manse/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 310
+      "phone": "(978) 369-3909"
     },
     {
       "museum_id": "usa-ma-unknown-trustees-william-cullen-bryant-homestead",
@@ -4683,11 +2648,7 @@
       "content_generated_at": "2026-01-25T02:18:00Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(617) 542-7696",
-      "website_google": "https://thetrustees.org/place/william-cullen-bryant-homestead/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 45
+      "phone": "(617) 542-7696"
     },
     {
       "museum_id": "usa-ma-unknown-worcester-art-museum",
@@ -4768,75 +2729,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.worcesterart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1480,
       "art_from_paintings": {
         "impressionist_strength": 3,
         "modern_contemporary_strength": 2,
@@ -4914,86 +2806,7 @@
       ],
       "content_generated_at": "2026-01-25T02:18:21Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.discoveryacton.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:30 PM",
-          "Wednesday: 9:00 AM – 4:30 PM",
-          "Thursday: 9:00 AM – 4:30 PM",
-          "Friday: 9:00 AM – 4:30 PM",
-          "Saturday: 9:00 AM – 4:30 PM",
-          "Sunday: 9:00 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1883
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-adams-susan-b-anthony-birthplace-museum",
@@ -5066,56 +2879,7 @@
       ],
       "content_generated_at": "2026-01-25T02:18:28Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.susanbanthonybirthplace.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 89
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-andover-addison-gallery-of-american-art",
@@ -5195,85 +2959,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.addisongallery.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 245,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -5354,45 +3039,6 @@
       "collection_based_pas": 1,
       "effective_pas": 1,
       "outcome_tier": "Consider",
-      "website_google": "http://www.dallin.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 43,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -5472,85 +3118,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.mfa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2200"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2200"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 10:00 PM",
-          "Friday: 10:00 AM – 10:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 19318,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 4,
@@ -5631,96 +3198,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "eca_score": 2,
-      "collection_based_strength": 2,
-      "website_google": "https://mcmullenmuseum.bc.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 80
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-ma-brockton-fuller-craft-museum",
@@ -5793,86 +3271,7 @@
       ],
       "content_generated_at": "2026-01-25T02:19:18Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://fullercraft.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 320
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-cambridge-harvard-art-museum-the-fogg-busch-reisinger-and-arthur-m-sackler-museums",
@@ -5943,10 +3342,6 @@
       "content_generated_at": "2026-01-25T02:19:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://harvardartmuseums.org/tag/Busch-Reisinger%20Museum",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.4,
-      "google_reviews_count": 16,
       "art_from_paintings": {
         "impressionist_strength": 3,
         "modern_contemporary_strength": 3,
@@ -6029,65 +3424,6 @@
       "collection_based_pas": 1,
       "effective_pas": 1,
       "outcome_tier": "Consider",
-      "website_google": "http://iconmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 313,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -6160,86 +3496,7 @@
       ],
       "content_generated_at": "2026-01-25T02:19:42Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.mvmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 414
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-falmouth-highfield-hall-gardens",
@@ -6310,11 +3567,7 @@
       "content_generated_at": "2026-01-25T02:19:49Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(508) 495-1878",
-      "website_google": "https://highfieldhallandgardens.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 361
+      "phone": "(508) 495-1878"
     },
     {
       "museum_id": "usa-ma-falmouth-museums-on-the-green",
@@ -6386,11 +3639,7 @@
       "content_generated_at": "2026-01-25T02:19:56Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(508) 548-4857",
-      "website_google": "http://museumsonthegreen.org/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.7,
-      "google_reviews_count": 55
+      "phone": "(508) 548-4857"
     },
     {
       "museum_id": "usa-ma-framingham-danforth-museum-of-art",
@@ -6469,85 +3718,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "http://danforth.framingham.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 98,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -6621,66 +3791,7 @@
       ],
       "content_generated_at": "2026-01-25T02:20:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://fruitlands.thetrustees.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 619
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-inc-westford-museum-of-the-westford-historical-society",
@@ -6752,66 +3863,7 @@
       ],
       "content_generated_at": "2026-01-25T02:20:22Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://museum.westford.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1500"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1300"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1300"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1300"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 1:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 9:00 AM – 1:00 PM",
-          "Thursday: Closed",
-          "Friday: 9:00 AM – 1:00 PM",
-          "Saturday: Closed",
-          "Sunday: 1:00 – 3:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 14
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-lenox-mount",
@@ -6956,76 +4008,7 @@
       "content_generated_at": "2026-01-25T02:20:35Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(781) 259-8355",
-      "website_google": "https://thetrustees.org/place/decordova/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2000
+      "phone": "(781) 259-8355"
     },
     {
       "museum_id": "usa-ma-newton-jackson-homestead-museum-and-durant-kenrick-house",
@@ -7094,56 +4077,7 @@
       "content_generated_at": "2026-01-25T02:20:43Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(617) 796-1450",
-      "website_google": "http://www.historicnewton.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: Closed",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 49
+      "phone": "(617) 796-1450"
     },
     {
       "museum_id": "usa-ma-north-andover-museum-of-printing",
@@ -7215,36 +4149,7 @@
       ],
       "content_generated_at": "2026-01-25T02:20:51Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://museumofprinting.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 147
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-pittsfield-berkshire-museum",
@@ -7317,11 +4222,7 @@
       ],
       "content_generated_at": "2026-01-25T02:20:58Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.berkshiremuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.4,
-      "google_reviews_count": 728
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-pittsfield-hancock-shaker-village",
@@ -7465,76 +4366,7 @@
       ],
       "content_generated_at": "2026-01-25T02:21:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.pem.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4334
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-ma-sandwich-heritage-museums-gardens",
@@ -7605,11 +4437,7 @@
       "content_generated_at": "2026-01-25T02:21:24Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(508) 888-3300",
-      "website_google": "http://heritagemuseumsandgardens.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 2125
+      "phone": "(508) 888-3300"
     },
     {
       "museum_id": "usa-ma-stockbridge-norman-rockwell-museum",
@@ -7690,85 +4518,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.nrm.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 3261,
       "primary_art_focus": "Modern/Contemporary",
       "art_from_paintings": {
         "modern_contemporary_strength": 2
@@ -7851,76 +4600,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://artmuseum.williams.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 179
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-ma-waltham-rose-art-museum",

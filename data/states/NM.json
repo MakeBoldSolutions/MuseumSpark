@@ -62,75 +62,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(505) 242-1445",
-      "website_google": "https://www.516arts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 75,
       "is_scoreable": true,
       "content_summary": "516 ARTS is Albuquerque’s nimble contemporary art hub—small in scale, big in ideas. Known for thoughtfully curated exhibitions rather than a permanent collection, it’s a rewarding stop for art lovers who want to see what’s being made and debated right now in the Southwest and beyond. Expect fresh installations, photography, video, and socially engaged projects presented in an intimate gallery setting that encourages close looking—and often, conversation.",
       "content_description": "**516 ARTS** is a contemporary art space in downtown Albuquerque that rewards travelers who like their museum-going current, experimental, and locally rooted. Rather than focusing on encyclopedic holdings, this nonprofit spot is driven by **rotating exhibitions**—a format that keeps visits feeling new and lets curators respond to urgent themes in art and culture. You’ll typically encounter work spanning *contemporary installation*, *new media*, and *conceptual practice*, often with artists connected to New Mexico and the broader Southwest alongside national and international voices.\n\nThe experience is intentionally up-close: galleries are scaled for **slow viewing**, making it easy to study material choices, read wall texts, and follow the curatorial argument from room to room. For art enthusiasts, that intimacy can feel like a studio visit translated into exhibition form—where process, experimentation, and ideas are foregrounded. If you’re planning a broader Albuquerque art itinerary, 516 ARTS pairs well with larger institutions by offering a complementary lens: **what’s happening now** rather than what’s canonized.\n\nArchitecturally, expect a straightforward, contemporary gallery environment designed to let the artworks lead—clean sightlines, flexible walls, and lighting suited to works on paper, photography, and time-based media. Check the current show before you go, then give yourself time to linger; the payoff here is less about blockbuster scale and more about the pleasure of discovering artists in an active, evolving scene.",
@@ -204,85 +135,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(505) 243-7255",
-      "website_google": "http://albuquerquemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 9:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2593,
       "is_scoreable": true,
       "content_summary": "Set on Albuquerque’s historic Museum Row near Old Town, the Albuquerque Museum of Art and History is the city’s essential stop for understanding New Mexico through art. Its strengths lie in regional storytelling—Southwestern painting, printmaking, and sculpture—paired with compelling history galleries that ground the work in place. Expect a thoughtfully curated, easily navigable visit with standout rotating exhibitions, a handsome modern building, and a calm, gallery-first atmosphere ideal for art lovers who want depth without crowds.",
       "content_description": "**Albuquerque Museum of Art and History** offers one of the most rewarding ways to “read” New Mexico—through images, materials, and the lived histories behind them. As a **regional art museum with competent curatorial authority**, it excels at contextualizing Southwestern creativity rather than trying to be encyclopedic. You’ll encounter a focused mix of painting, prints, photography, and sculpture that illuminates how artists have responded to the state’s light, land, and layered cultural narratives—often through *regionalism*, *modernism*, and contemporary approaches that rethink the myths of the West. Rotating exhibitions keep the experience fresh, and the museum’s modest scale makes it easy to see a lot without fatigue.\n\nArchitecturally, the museum reads as a crisp, contemporary counterpoint to nearby Old Town: clean lines, generous gallery volumes, and **carefully controlled natural light** that suits works on paper and photography as well as larger-format pieces. The **sculpture garden/outdoor areas** (when open) add a welcome rhythm to the visit—ideal for a pause between galleries.\n\nFor travelers, the pleasure is in the pacing: you can move from art galleries into history displays that sharpen your eye for local iconography—adobe forms, religious imagery, rail-era modernity, and the evolution of Albuquerque itself. Plan to linger, then step outside to continue your day on Museum Row; the museum’s location makes it an easy anchor for an art-focused afternoon in the city.",
@@ -361,75 +213,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(575) 355-2573",
-      "website_google": "http://www.nmhistoricsites.org/bosque-redondo",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 220,
       "is_scoreable": false,
       "content_summary": "The Bosque Redondo Memorial at Fort Sumner offers a profound and reflective experience, honoring the complex history of the Navajo Long Walk and the challenges faced by indigenous peoples. Visiting this unique museum allows travelers to engage with a pivotal moment in American history through thoughtful exhibits and memorials.",
       "content_description": "**Bosque Redondo Memorial at Fort Sumner** stands as a testament to resilience and remembrance. This museum commemorates the tragic events surrounding the 1860s Navajo Long Walk, a forced relocation that profoundly impacted the Navajo Nation and shaped the course of American history. Located in the serene landscape of Fort Sumner, the memorial invites visitors to explore a dynamic narrative that intertwines personal stories and historical accounts, ensuring that the voices of those affected are heard and acknowledged. The thoughtfully curated exhibits provide insight into the hardships endured during this tumultuous period, fostering a deeper understanding of indigenous struggles and cultural perseverance. Discover artifacts, personal testimonies, and historic documents that illuminate the Long Walk's significance and legacy.  Through these exhibits, visitors gain invaluable knowledge about the cultural heritage of the Navajo people and their ongoing journey. With its informative displays and contemplative atmosphere, this memorial extends beyond mere education to become an essential space for reflection and dialogue about history and its implications for the present and future.  Immerse yourself in an experience that is not only educational but also deeply moving, as you walk through the serene grounds that honor the memory of those who lived through these trying times. Ultimately, the **Bosque Redondo Memorial** provides a vital opportunity for visitors to engage with the past and contribute to the ongoing narrative of healing and reconciliation. ",
@@ -582,76 +365,7 @@
       "content_generated_at": "2026-01-25T02:50:39Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(505) 599-1425",
-      "website_google": "http://www.farmingtonnm.gov/E3",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 242
+      "phone": "(505) 599-1425"
     },
     {
       "museum_id": "usa-nm-unknown-el-rancho-de-las-golondrinas",
@@ -723,11 +437,7 @@
       ],
       "content_generated_at": "2026-01-25T02:50:46Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.golondrinas.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 1024
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-farmington-museum",
@@ -799,86 +509,7 @@
       ],
       "content_generated_at": "2026-01-25T02:50:53Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://farmingtonmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 213
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-iaia-museum-of-contemporary-native-arts",
@@ -950,86 +581,7 @@
       ],
       "content_generated_at": "2026-01-25T02:51:00Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://iaia.edu/mocna",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 275
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-lincoln-historic-site",
@@ -1100,76 +652,7 @@
       "content_generated_at": "2026-01-25T02:51:08Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(575) 653-4025",
-      "website_google": "http://nmhistoricsites.org/lincoln",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 668
+      "phone": "(575) 653-4025"
     },
     {
       "museum_id": "usa-nm-unknown-los-alamos-history-museum",
@@ -1241,86 +724,7 @@
       ],
       "content_generated_at": "2026-01-25T02:51:14Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://losalamoshistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 851
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-los-luceros-historic-property",
@@ -1391,76 +795,7 @@
       "content_generated_at": "2026-01-25T02:51:20Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(505) 476-1165",
-      "website_google": "http://nmhistoricsites.org/los-luceros",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 98
+      "phone": "(505) 476-1165"
     },
     {
       "museum_id": "usa-nm-unknown-maxwell-museum-of-anthropology",
@@ -1532,76 +867,7 @@
       ],
       "content_generated_at": "2026-01-25T02:51:25Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://maxwellmuseum.unm.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 189
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-national-hispanic-cultural-center",
@@ -1673,86 +939,7 @@
       ],
       "content_generated_at": "2026-01-25T02:51:32Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.nhccnm.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 370
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-unknown-riverside-nature-center",
@@ -1811,85 +998,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(505) 599-1422",
-      "website_google": "https://www.farmingtonnm.gov/naturecenter",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 69,
       "is_scoreable": false,
       "content_summary": "Nestled in the heart of Farmington, the **Riverside Nature Center** is a unique haven that beautifully merges education with the natural world. Visitors will be captivated by its interactive exhibits and stunning trails, making it an ideal destination for families, nature lovers, and curious minds alike.",
       "content_description": "**Riverside Nature Center** is not just a museum; it’s a vibrant gateway to the rich biodiversity of the region. With a focus on local flora and fauna, visitors here will enjoy hands-on exhibits and educational programs that emphasize the importance of preserving our natural habitats. As you wander through the center, you'll encounter exhibits that highlight various ecosystems, providing insight into our environment’s delicate balance. The interactive displays encourage engagement from visitors of all ages, making learning an adventure rather than a chore. Notably, the center also emphasizes sustainable practices and conservation efforts, inspiring guests to reflect on their environmental impact.  \n\nThe architecture of the **Riverside Nature Center** harmoniously blends with its surrounding landscapes. Designed to complement the natural beauty of Farmington, the center features spacious exhibits filled with natural light, promoting a sense of tranquility that further enhances the visitor experience. Outside, well-marked trails wind through scenic views and native plant gardens, providing ample opportunity for peaceful reflection or active exploration. Whether you are participating in a guided nature walk, enjoying a wildlife watching session, or simply soaking in the tranquil environment, the center offers a unique experience that goes beyond the traditional museum visit. The **Riverside Nature Center** invites you to connect with nature in an engaging, educational setting.",
@@ -1963,10 +1071,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(575) 624-6744",
-      "website_google": "https://roswell-nm.gov/1259/Roswell-Museum",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 235,
       "is_scoreable": true,
       "content_summary": "Set in a handsome historic building in Roswell, the Roswell Museum and Art Center is a rewarding stop for art lovers drawn to the American Southwest. Its strength lies in regional art and visual culture—think New Mexico landscapes, Western narratives, and local artists in dialogue with broader American modernism. Beyond galleries, the museum’s art center programming and community energy make it feel alive, offering an intimate, unhurried museum visit with a distinct sense of place.",
       "content_description": "**Roswell Museum and Art Center** offers an art-focused way into southeastern New Mexico’s cultural identity—less blockbuster, more deeply *regional* and rewarding. Expect galleries that foreground the **art of the Southwest**: paintings and works on paper attentive to New Mexico light, land, and community life, alongside rotating exhibitions that often spotlight **regional artists** and themes of place-making and Western visual storytelling. For travelers, it’s the kind of museum where you can slow down, look closely, and feel the conversation between local art histories and broader American currents, from *modernism* to contemporary practices rooted in landscape and memory.\n\nThe building itself is part of the experience: a **historic, civic-scale structure** that lends gravity to the collection and creates a calm, focused atmosphere for viewing art. Moving through the galleries feels approachable rather than overwhelming—ideal if you like to read labels, track stylistic shifts, and spend real time with a few standout works.\n\nWhat sets the visit apart is the “and Art Center” part of the name. **Educational and studio-oriented programming** (when offered) reinforces the museum’s role as a living cultural hub, not just a display space. Plan on pairing your visit with time in Roswell’s historic core; the museum’s regional emphasis makes it an excellent anchor for understanding the area’s visual culture beyond the usual roadside myths.",
@@ -2041,95 +1145,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(505) 989-1199",
-      "website_google": "https://sitesantafe.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 4:00 PM",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 264,
       "is_scoreable": true,
       "content_summary": "SITE Santa Fe is the city’s essential stop for contemporary art—small in scale but big in ideas. Known for ambitious, conversation-starting exhibitions rather than a permanent collection, it offers an intimate way to experience what’s happening in art now, often with work made specifically for the space. If you love discovery—emerging artists, experimental installations, and the energy of a living, evolving program—this is where Santa Fe feels most current.",
       "content_description": "**SITE Santa Fe** is Santa Fe’s contemporary-art engine: a museum-sized platform with a curatorially sharp, internationally aware exhibition program that keeps the experience fresh for repeat visitors. Rather than relying on a vast permanent collection, SITE is prized for **temporary exhibitions**—often installation-driven and conceptually bold—where you can move from immersive environments to video, photography, and experimental sculpture in one visit. For art travelers, it’s a chance to encounter the present tense of art-making in a city celebrated for its deep historical and Indigenous traditions.\n\nHoused in a repurposed industrial building, the museum’s architecture delivers a **clean, adaptable gallery layout**—the kind contemporary artists need for large-scale works, complex lighting, and time-based media. Expect a rhythm of compact rooms and open spans that can shift dramatically from show to show, making the building feel like part of the curatorial argument. The experience is especially satisfying if you enjoy close looking: exhibitions are typically concentrated enough that you can take them in thoughtfully without “museum fatigue.”\n\nVisitor-wise, SITE Santa Fe rewards planning: check what’s on view and consider timing your trip around a major exhibition opening or public program. The museum’s approachable footprint encourages return visits—ideal for travelers balancing Santa Fe’s many galleries, architectural landmarks, and high-desert landscapes, but still wanting a **serious contemporary-art fix**.",
@@ -2227,85 +1242,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "http://www.taosartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 4:00 PM",
-          "Wednesday: 12:00 – 4:00 PM",
-          "Thursday: 12:00 – 4:00 PM",
-          "Friday: 12:00 – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 306,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -2378,11 +1314,7 @@
       ],
       "content_generated_at": "2026-01-25T02:52:17Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://artmuseum.unm.edu/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 75
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-bernalillo-coronado-historic-site",
@@ -2453,86 +1385,7 @@
       "content_generated_at": "2026-01-25T02:52:24Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(505) 867-5351",
-      "website_google": "http://www.nmhistoricsites.org/coronado",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 538
+      "phone": "(505) 867-5351"
     },
     {
       "museum_id": "usa-nm-bernalillo-jemez-historic-site",
@@ -2603,76 +1456,7 @@
       "content_generated_at": "2026-01-25T02:52:33Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(575) 829-3530",
-      "website_google": "http://www.nmhistoricsites.org/jemez",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 537
+      "phone": "(575) 829-3530"
     },
     {
       "museum_id": "usa-nm-bonito-river-fort-stanton",
@@ -2743,76 +1527,7 @@
       "content_generated_at": "2026-01-25T02:52:40Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(575) 354-8032",
-      "website_google": "http://www.nmhistoricsites.org/fort-stanton",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 640
+      "phone": "(575) 354-8032"
     },
     {
       "museum_id": "usa-nm-radium-springs-fort-selden",
@@ -2883,76 +1598,7 @@
       "content_generated_at": "2026-01-25T02:52:47Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(575) 526-8911",
-      "website_google": "http://www.nmhistoricsites.org/fort-selden",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0830"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0830"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 8:30 AM – 4:00 PM",
-          "Thursday: 8:30 AM – 4:00 PM",
-          "Friday: 8:30 AM – 4:00 PM",
-          "Saturday: 8:30 AM – 4:00 PM",
-          "Sunday: 8:30 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 221
+      "phone": "(575) 526-8911"
     },
     {
       "museum_id": "usa-nm-san-antonio-el-comino-real-historic-trail-site",
@@ -3091,96 +1737,7 @@
       ],
       "content_generated_at": "2026-01-25T02:53:02Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://ccasantafe.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2100"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2100"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2100"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2100"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 9:00 PM",
-          "Tuesday: 9:00 AM – 9:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 9:00 PM",
-          "Sunday: 10:00 AM – 9:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 252
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-santa-fe-georgia-o-keeffe-museum",
@@ -3261,96 +1818,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://okeeffemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 3804
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-nm-santa-fe-museum-of-indian-arts-culture",
@@ -3422,86 +1890,7 @@
       ],
       "content_generated_at": "2026-01-25T02:53:24Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.indianartsandculture.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 989
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-santa-fe-museum-of-international-folk-art",
@@ -3574,86 +1963,7 @@
       ],
       "content_generated_at": "2026-01-25T02:53:30Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.moifa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1297
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nm-santa-fe-new-mexico-history-museum-palace-of-governors",
@@ -3724,76 +2034,7 @@
       "content_generated_at": "2026-01-25T02:53:38Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(505) 476-5100",
-      "website_google": "http://www.nmhistorymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 119
+      "phone": "(505) 476-5100"
     },
     {
       "museum_id": "usa-nm-santa-fe-new-mexico-museum-of-art",
@@ -3873,85 +2114,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.nmartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 768,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -4023,76 +2185,7 @@
       "content_generated_at": "2026-01-25T02:53:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(575) 758-9826",
-      "website_google": "http://harwoodmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 231
+      "phone": "(575) 758-9826"
     },
     {
       "museum_id": "usa-nm-el-prado-millicent-rogers-museum",

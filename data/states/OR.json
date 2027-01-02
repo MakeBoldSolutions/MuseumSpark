@@ -67,76 +67,7 @@
       "content_highlights": [],
       "content_generated_at": "2026-01-25T03:17:59Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.armuseum.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 84
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-benton-county-historical-society",
@@ -196,65 +127,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(541) 929-6230",
-      "website_google": "http://www.bentoncountymuseums.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 57,
       "is_scoreable": false,
       "content_summary": "The Benton County Historical Society in Philomath is a captivating destination for history enthusiasts. With its commitment to preserving local heritage, it offers visitors a glimpse into the region's rich past through engaging exhibits and community events. Don't miss your chance to explore the stories that shaped Benton County and resonate with its vibrant culture.",
       "content_description": "**Benton County Historical Society** is a gem of historic preservation that invites visitors to step back in time and explore the unique tapestry of life in Benton County. Located in the charming town of Philomath, this museum is dedicated to the conservation of local history and culture, making it an ideal stop for those eager to connect with the area's past. The museum houses a diverse collection of artifacts, photographs, and documents that illuminate the stories of early settlers, indigenous peoples, and pivotal events that have shaped the community over the decades. Visitors can expect to find curated exhibits that rotate to showcase different aspects of Benton County's history, ensuring that each visit offers a fresh perspective on its heritage. \n\nThe museum's architecture also contributes to its unique charm. The building itself is a historical landmark, designed to reflect the area's *architectural* heritage while providing a welcoming space for guests. In addition to the captivating exhibits, the Benton County Historical Society hosts a variety of events, including artist talks and receptions. Whether you're a history buff or a casual visitor, the museum’s dedication to preserving the local narrative is evident in every exhibit, creating a rich visitor experience that is both enlightening and enjoyable.",
@@ -336,76 +208,7 @@
       ],
       "content_generated_at": "2026-01-25T03:18:14Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.cooshistory.org/?utm_source=google-gmb-maps&utm_medium=gmb-website-button&utm_campaign=locl.io&utm_content=406367ab-57f9-4a9c-9e81-8f36817b8d71",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 432
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-crossroads-carnegie-art-center",
@@ -475,76 +278,7 @@
       "content_generated_at": "2026-01-25T03:18:21Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(541) 523-5369",
-      "website_google": "http://www.crossroads-arts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 14
+      "phone": "(541) 523-5369"
     },
     {
       "museum_id": "usa-or-unknown-deepwood-museum-gardens",
@@ -614,66 +348,7 @@
       "content_generated_at": "2026-01-25T03:18:29Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(503) 363-1825",
-      "website_google": "http://www.deepwoodmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1300"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1300"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1300"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1300"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 9:00 AM – 1:00 PM",
-          "Thursday: 9:00 AM – 1:00 PM",
-          "Friday: 9:00 AM – 1:00 PM",
-          "Saturday: 9:00 AM – 1:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 586
+      "phone": "(503) 363-1825"
     },
     {
       "museum_id": "usa-or-unknown-four-rivers-cultural-center-museums",
@@ -731,85 +406,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(541) 889-8191",
-      "website_google": "http://4rcc.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1400"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 5:00 PM",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 2:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 540,
       "is_scoreable": false,
       "content_summary": "The Four Rivers Cultural Center & Museums in Ontario, Oregon, is a vibrant cultural hub that celebrates the rich heritage of the region. With its engaging exhibits and community events, it offers visitors a unique opportunity to explore local history and diverse artistic expressions that span both the past and present.",
       "content_description": "**Four Rivers Cultural Center & Museums** is a treasure trove of cultural exploration nestled in the heart of Ontario, Oregon. This unique institution not only showcases the heritage of the Four Rivers region—including the Snake River, Malheur River, and the surrounding areas—but also fosters a dynamic space for art and community engagement. The museum features an impressive range of exhibitions that highlight local history, Native American culture, and contemporary arts, providing a comprehensive look at the area's diverse narratives. Visitors can enjoy a fusion of visual art and cultural conversations that breed thought-provoking dialogue and inspiration. Each exhibition invites you to immerse yourself in unique stories and perspectives that are integral to understanding the region’s identity. A particular highlight is the architecture of the museum itself—a seamless blend of contemporary design and traditional motifs that reflects the vibrant culture of the surrounding landscape. When visiting, you can expect a warm welcome from friendly staff who are eager to guide you through the exhibits and share fascinating insights into the collections. The multicultural events and workshops make it a lively destination for families, artists, and history enthusiasts alike. Explore **Four Rivers Cultural Center & Museums**, and discover a space where art, history, and community unite in unexpected ways.",
@@ -890,126 +486,7 @@
       ],
       "content_generated_at": "2026-01-18T04:28:16Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://warmsprings-nsn.gov/program/the-museum-at-warm-springs/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1200"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1200"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1200"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1200"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1200"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 12:00 PM, 1:00 – 5:00 PM",
-          "Wednesday: 9:00 AM – 12:00 PM, 1:00 – 5:00 PM",
-          "Thursday: 9:00 AM – 12:00 PM, 1:00 – 5:00 PM",
-          "Friday: 9:00 AM – 12:00 PM, 1:00 – 5:00 PM",
-          "Saturday: 9:00 AM – 12:00 PM, 1:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 225
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-oregon-coast-council-for-the-arts",
@@ -1081,66 +558,7 @@
       ],
       "content_generated_at": "2026-01-25T03:19:20Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.coastarts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1500"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1500"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 3:00 PM",
-          "Wednesday: 10:00 AM – 3:00 PM",
-          "Thursday: 10:00 AM – 3:00 PM",
-          "Friday: 10:00 AM – 3:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 4
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-portland-art-museum",
@@ -1199,85 +617,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(503) 226-2811",
-      "website_google": "https://portlandartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 6137,
       "is_scoreable": true,
       "content_summary": "Portland Art Museum is the Pacific Northwest’s essential art stop—an inviting, idea-rich museum where global masterworks meet the region’s creative identity. With a central downtown location and an easy-to-navigate layout, it’s a rewarding visit for both first-timers and repeat travelers looking for focused, high-quality encounters with art.",
       "content_description": "**Portland Art Museum** anchors Portland’s cultural core with a visitor-friendly mix of **major exhibitions** and collection-driven galleries that illuminate both the wider art world and the Pacific Northwest’s distinct visual history. Art lovers will find particular strength in **Native American art**—a crucial lens on the region’s deeper histories—alongside robust presentations of **Northwest and American art**, as well as rotating shows that spotlight modern and contemporary practices.\n\nArchitecturally, the museum rewards slow looking: **well-scaled galleries**, controlled lighting, and a clear circulation pattern support everything from intimate works on paper to larger, immersive installations. Expect a calm, contemplative rhythm—rooms designed for sustained viewing rather than quick pass-throughs—plus the energy of an active urban museum where new ideas are regularly introduced.\n\nFor travelers, the best approach is to alternate between collection galleries and special exhibitions, pausing for details: brushwork, materials, and curatorial juxtapositions that make *art history* feel immediate. Plan to arrive early to enjoy quieter galleries, then stay later for programs—an especially satisfying way to experience Portland’s art scene as both **heritage and living practice**.",
@@ -1353,75 +692,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(541) 552-6245",
-      "website_google": "https://sma.sou.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 91,
       "is_scoreable": true,
       "content_summary": "Tucked into the cultural heart of Ashland, the Schneider Museum of Art is a rewarding stop for visitors who want to see contemporary and regionally rooted art in a focused, thoughtfully curated setting. Expect rotating exhibitions that spotlight Pacific Northwest voices alongside broader national conversations, plus an intimate gallery experience that pairs beautifully with a day in Southern Oregon. Come for the shows, stay for the campus energy, and time your visit to catch an artist talk or opening reception.",
       "content_description": "Located on the Southern Oregon University campus in Ashland, **Schneider Museum of Art** offers art lovers a concentrated, exhibition-driven museum experience—ideal between theater performances, hikes, and downtown gallery browsing. While the museum’s reputation is **regional**, its programming often reads like a sharp snapshot of contemporary practice, with an emphasis on artists connected to the Pacific Northwest and the wider West. The result is a visit that feels current and human-scaled: you’re not racing through encyclopedic holdings—you’re spending time with ideas, materials, and voices.\n\nThe museum’s strength lies in its **rotating exhibitions** and community-facing events. For travelers, the openings are particularly memorable: an **artist talk and reception** can turn a quiet museum stop into a direct encounter with artists and curators.\n\nArchitecturally, expect a clean, purposeful museum environment that prioritizes viewing conditions—clear sightlines, controlled light, and galleries that reward slow attention. The visitor experience is relaxed and approachable: you can take in a full exhibition without fatigue, then step back into Ashland’s café-and-theater rhythm. If you’re planning a museum-forward weekend in Southern Oregon, the Schneider is a smart anchor for contemporary art with a distinct regional pulse.",
@@ -1506,86 +776,7 @@
       ],
       "content_generated_at": "2026-01-25T03:19:45Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.smjhouse.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1300"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1300"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1300"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1300"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 1:00 PM",
-          "Wednesday: 10:00 AM – 1:00 PM",
-          "Thursday: 10:00 AM – 1:00 PM",
-          "Friday: 10:00 AM – 1:00 PM",
-          "Saturday: 1:00 – 4:00 PM",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 273
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-tam-stslikt-cultural-institute",
@@ -1645,75 +836,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(541) 429-7700",
-      "website_google": "http://www.tamastslikt.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 330,
       "is_scoreable": false,
       "content_summary": "The **Tamástslikt Cultural Institute** in Pendleton offers a profound journey into the heart of Native American culture, art, and history. Visitors will find immersive exhibits and authentic artifacts that tell the stories of the Confederated Tribes of the Umatilla Indian Reservation, making it a must-visit for anyone interested in indigenous heritage.",
       "content_description": "**Tamástslikt Cultural Institute** serves as a vibrant bridge between the past and present, showcasing the rich heritage of the Confederated Tribes of the Umatilla Indian Reservation. This unique museum invites visitors to explore the interconnected narratives of history, culture, and art through a variety of engaging exhibits. Featuring both contemporary and traditional art, the institute provides an authentic view of the vibrant spirit of the Umatilla, Cayuse, and Walla Walla tribes, creating an unforgettable visitor experience. The exhibits are thoughtfully curated to encourage reflection and dialogue about the indigenous experience, making it an educational hub for all ages. This event is a perfect opportunity to engage directly with artists and understand the inspiration behind their work. The rich storytelling of the exhibits, coupled with opportunities for interaction, offers a uniquely immersive experience. The striking architecture of the building itself is inspired by traditional motifs and local landscape, further enhancing the cultural dialogue within its walls. Visitors are not merely spectators but participants in a living narrative that continues to evolve and inspire. Whether you are a traveler passionate about learning, an art aficionado, or simply someone eager to understand the depth of Native American culture, **Tamástslikt Cultural Institute** will leave you with a lasting impression and a deeper appreciation for the stories that shape our collective history.",
@@ -1796,11 +918,7 @@
       ],
       "content_generated_at": "2026-01-25T03:19:59Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://fiveoaksmuseum.org/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.2,
-      "google_reviews_count": 13
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-unknown-world-of-speed-motorsports-museum",
@@ -1860,9 +978,6 @@
       "notes": "CSV: IRS Museum ID 8404100527 CSV: museum type 'General Museum' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(503) 563-6444",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.7,
-      "google_reviews_count": 1039,
       "is_scoreable": false,
       "content_summary": "The World of Speed Motorsports Museum in Wilsonville is a thrilling tribute to motorsports culture, featuring an impressive array of vehicles and memorabilia that celebrate the rich history of racing. Whether you're a die-hard racing fan or just curious about the world of speed, this museum offers an exhilarating experience that ignites the passion for automotive enthusiasts of all ages.",
       "content_description": "**World of Speed Motorsports Museum** is not just a museum; it's an immersive journey through the world of racing that excites and educates. Located in Wilsonville, this unique museum is home to a stunning collection of over 100 vehicles, showcasing everything from iconic race cars to classic models. As you explore the exhibits, you'll be transported through racing history, from early automobiles to modern-day machines that have broken records and captured hearts. The museum also highlights the culture surrounding speed, featuring memorabilia that gives context to the evolution of motorsports and its impact on society. Whether it’s through documentaries, informative displays, or captivating artifacts, visitors can delve deep into this exhilarating world of competition and innovation. \n\nThe architecture of the **World of Speed** both complements and enhances the energy of its exhibits, featuring sleek lines and vibrant designs that echo the theme of motion. The gallery spaces are thoughtfully arranged to allow an unobstructed view of the vehicles while promoting an interactive experience. Travelers can engage with interactive displays and participate in educational programs and events, which makes every visit a new adventure. This is where autosport meets creativity—making it a destination where enthusiasts and families alike can experience the thrill of the sport's history in a captivating setting.",
@@ -2009,76 +1124,7 @@
       "content_generated_at": "2026-01-25T03:20:32Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(541) 346-3027",
-      "website_google": "http://jsma.uoregon.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 8:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 147
+      "phone": "(541) 346-3027"
     },
     {
       "museum_id": "usa-or-eugene-university-of-oregon-museum-of-natural-and-cultural-history",
@@ -2149,76 +1195,7 @@
       ],
       "content_generated_at": "2026-01-25T03:20:39Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://mnch.uoregon.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 604
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-or-willamette-university-hallie-ford-museum-of-art",
@@ -2297,75 +1274,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://www.willamette.edu/arts/hfma/index.html",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 265,
       "primary_art_focus": "Modern/Contemporary"
     },
     {

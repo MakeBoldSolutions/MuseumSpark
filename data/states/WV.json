@@ -60,9 +60,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(304) 522-1244",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 629,
       "is_scoreable": false,
       "content_summary": "Nestled in the heart of Huntington, the Heritage Farm Museum & Village offers a unique glimpse into West Virginia's agricultural history and rural heritage. With hands-on exhibits, beautiful landscapes, and interactive programs, this destination invites visitors to connect with the past in an engaging and memorable way.",
       "content_description": "**Heritage Farm Museum & Village** is not just a museum; it's an immersive experience that brings the rich agricultural history of West Virginia to life. Set on a picturesque property, this *living history* museum showcases the evolution of farming, featuring a variety of historic buildings, exhibits, and demonstrations that transport visitors back in time to understand the roots of rural life in the region. Guests can wander through the scenic village, explore the restored farmhouse, and witness traditional crafts and farming techniques in action, making it an unparalleled educational experience for all ages.  \n\nThe museum emphasizes the importance of community and sustainability, offering workshops that engage visitors in hands-on learning about *permaculture*, *heirloom gardening*, and other vital aspects of *rural culture*. The beautifully landscaped grounds not only provide a stunning backdrop for exploration but also feature a variety of plants native to West Virginia. Whether you're curious about the *handcrafted artifacts* within the museum or are looking to connect with the local heritage through interactive activities, **Heritage Farm Museum & Village** fosters a sense of discovery and appreciation for the traditions that shape our communities. \n\nWith regular events such as seasonal festivals, farm-to-table dinners, and children’s educational programs, this museum provides a continually evolving experience that highlights the cultural significance of farming and community in West Virginia's history. A visit here is not just about observing; it's about engaging with the past and envisioning a sustainable future.",
@@ -155,85 +152,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://www.hmoa.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2000"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 8:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 146,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -294,85 +212,6 @@
       "notes": "CSV: IRS Museum ID 8409500340 CSV: museum type 'Science Museum' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(304) 561-3570",
-      "website_google": "http://www.theclaycenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 836,
       "is_scoreable": false,
       "content_summary": "Located in Charleston, the **Clay Center for the Arts & Sciences** is a vibrant hub where creativity intersects with scientific exploration. Visitors will find an engaging blend of performing and visual arts alongside immersive scientific exhibits, making it a perfect destination for families and curious minds.",
       "content_description": "***The Clay Center for the Arts & Sciences*** stands as a beacon of inspiration in Charleston, inviting visitors to delve into a world where the arts and sciences seamlessly intertwine. This innovative institution is home to a stunning array of exhibits that showcase the wonders of the natural world, while also celebrating the creative spirit through art. The center's architecture, a *modernist marvel*, features expansive galleries and inviting performance spaces that create an atmosphere conducive to discovery and creativity. Here, the lines between observation and imagination blur, inviting every guest to engage in both educational and artistic experiences.  \n\nInside, you can explore hands-on exhibits that delve into scientific concepts, engage with live demonstrations, and experience the thrill of discovery in the *Kidspace*, a special area designed for younger learners. Meanwhile, the *Art Gallery* showcases rotating exhibitions of contemporary art that encourage dialogue and inspire. Throughout the year, the **Clay Center** hosts live performances, ranging from theatrical productions to musical concerts that further enrich the cultural landscape of Charleston. With so much to see and do, your visit promises to be both enlightening and enjoyable, a true celebration of human creativity and scientific inquiry.",
