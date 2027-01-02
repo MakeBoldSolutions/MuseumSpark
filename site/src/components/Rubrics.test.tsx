@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen, within } from '@testing-library/react'
+import { cleanup, render, screen, waitFor, within } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import { afterEach, expect, test, vi } from 'vitest'
 import App from '../App'
@@ -37,7 +37,8 @@ test('the page shows the rules of every rubric, with examples', async () => {
 test('a link opens one rubric and puts the keyboard there', async () => {
   start('/roadmap/scoring#eca_score')
   const text = await screen.findByText(/^Exhibitions$/)
-  expect((document.getElementById('eca_score') as HTMLDetailsElement).open).toBe(true)
+  // The page opens it just after showing it.
+  await waitFor(() => expect((document.getElementById('eca_score') as HTMLDetailsElement).open).toBe(true))
   expect((document.getElementById('hat_strength') as HTMLDetailsElement).open).toBe(false)
   expect(document.activeElement).toBe(text.closest('summary') ?? text)
 })
@@ -56,7 +57,7 @@ test('rubrics by users have their own heading, and what they wrote is text', asy
   const heading = await screen.findByRole('heading', { name: 'Rubrics by users' })
   rubrics.pop()
   const shown = document.getElementById('extra_gardens') as HTMLDetailsElement
-  expect(shown.open).toBe(true)
+  await waitFor(() => expect(shown.open).toBe(true))
   expect(heading.compareDocumentPosition(shown) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   expect(shown.textContent).toContain('<img src=x> and “$& gardens”')
   expect(shown.textContent).toContain('Rules by user-1, from 2027-01-02.')
