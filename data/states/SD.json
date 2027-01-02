@@ -61,75 +61,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(605) 578-1714",
-      "website_google": "https://www.deadwoodhistory.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 859,
       "is_scoreable": false,
       "content_summary": "Discover the heart of the Black Hills at the **Adams Museum** in Deadwood. Established by pioneering businessman W.E. Adams, this fascinating history museum showcases the rich tapestry of the region's past, making it a must-visit for history buffs and curious travelers alike.",
       "content_description": "**Adams Museum** stands as a testament to the pioneering spirit of the Black Hills, capturing the essence of a bygone era and inviting visitors to immerse themselves in the captivating history of Deadwood. Founded in 1930 by W.E. Adams, the museum offers a unique glimpse into the lives of those who shaped this historic mining town. With its charming architecture reminiscent of the gold rush days, the museum itself feels like a step back in time, creating an engaging backdrop for your journey through history.  \n\nThe rich collections housed within the **Adams Museum** range from the infamous “Deadwood Dick” memorabilia to the gold and artifacts that tell the story of the area’s mining boom. Noteworthy exhibits include the famous *Black Hills Gold* jewelry, and items related to notable figures such as Wild Bill Hickok and Calamity Jane, providing an intimate look at their lives and legends. Visitors can expect well-curated displays alongside engaging narratives that bring the past to life, as experienced museum guides share local lore and fascinating anecdotes.  \n\nCompleting the experience is the museum's friendly atmosphere, where families and solo travelers can enjoy educational programs and interactive displays that cater to all ages. A visit to the **Adams Museum** is not just an exploration of artifacts; it's a journey through the legacy of the Black Hills and an opportunity to connect with the colorful history that continues to shape the region today.",
@@ -213,11 +144,7 @@
       "content_generated_at": "2026-01-25T03:31:34Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(605) 578-3724",
-      "website_google": "https://www.deadwoodhistory.com/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 571
+      "phone": "(605) 578-3724"
     },
     {
       "museum_id": "usa-sd-unknown-south-dakota-art-museum",
@@ -292,86 +219,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "eca_score": 1,
-      "collection_based_strength": 2,
-      "website_google": "http://sdstate.edu/south-dakota-art-museum",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 137
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-sd-unknown-the-days-of-76-museum",
@@ -443,76 +291,7 @@
       ],
       "content_generated_at": "2026-01-25T03:31:53Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.deadwoodhistory.com/about-us/properties/days-of-76-museum.html",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 787
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-sd-rapid-city-journey-museum",
@@ -584,76 +363,7 @@
       "content_generated_at": "2026-01-25T03:32:02Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(605) 394-6923",
-      "website_google": "http://www.journeymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 743
+      "phone": "(605) 394-6923"
     },
     {
       "museum_id": "usa-sd-vermillion-national-music-museum",
@@ -726,76 +436,7 @@
       "content_generated_at": "2026-01-25T03:32:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(605) 658-3450",
-      "website_google": "https://nmmusd.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 191
+      "phone": "(605) 658-3450"
     }
   ],
   "updated_at": "2026-03-14T20:10:59Z"

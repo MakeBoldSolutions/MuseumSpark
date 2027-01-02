@@ -60,75 +60,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 2,
       "phone": "(330) 376-9186",
-      "website_google": "http://akronartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 9:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 622,
       "is_scoreable": true,
       "content_summary": "In downtown Akron, the Akron Art Museum offers an art-lover’s blend of modern and contemporary creativity in a striking architectural setting. It’s a rewarding stop for travelers who enjoy discovering regional voices alongside nationally recognized names, with thoughtfully curated exhibitions that change often. Expect an experience that feels approachable yet visually ambitious—excellent for a couple of hours of gallery-hopping, architecture-spotting, and catching fresh perspectives on art from the 19th century to today.",
       "content_description": "**Akron Art Museum** is one of Northeast Ohio’s most satisfying small-city art stops: compact enough to feel navigable in a single visit, yet ambitious in its programming and presentation. As a regional museum with **competent curatorial authority**, it shines through **rotating exhibitions** and carefully selected works that introduce visitors to modern and contemporary ideas without requiring an all-day marathon. For art enthusiasts, the pleasure is in the pacing—clean sightlines, digestible galleries, and frequent opportunities to encounter new shows that keep repeat visits worthwhile.\n\nA major part of the appeal is the building itself. The museum is widely recognized for its **bold contemporary architecture** paired with an earlier historic structure, creating a dialogue between old Akron and new Akron as you move from gallery to gallery. Even if you arrive for the art, you’ll likely stay a little longer to appreciate the museum as an object of design—its dramatic volumes and light-filled interior spaces heighten the experience of viewing painting, photography, and contemporary media.\n\nVisitor-wise, this is an ideal museum for travelers who want a focused, aesthetically rewarding outing: come for **modern and contemporary** strengths, linger with works that echo *American modernism* and today’s experimental practices, then step back out into downtown Akron with that “just saw something unexpected” feeling. Check the calendar before you go—special exhibitions are often the main event here and can define the day’s narrative.",
@@ -207,75 +138,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(513) 541-6366",
-      "website_google": "http://www.americansignmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 3286,
       "is_scoreable": false,
       "content_summary": "The American Sign Museum is a vibrant tribute to the art and history of signage. With an extraordinary collection of neon and electric signs from various eras, this museum provides a unique visual journey through America's commercial landscape, making it a must-visit destination for art lovers and history buffs alike.",
       "content_description": "**The American Sign Museum** offers visitors a unique glimpse into the colorful and often overlooked world of signage. This museum showcases the *craftsmanship*, *design*, and cultural significance of signs throughout American history, featuring an impressive collection that spans over 100 years. As you wander through its vibrant halls, you'll encounter everything from mid-century neon signs to hand-painted wooden advertisements, all of which tell stories of their time and place in American society. With bold colors and intricate designs, these signs capture the essence of various *artistic styles*, from the playful curves of Art Deco to the sleek lines of modern design.  \n\nThe museum is housed in a contemporary space that contrasts beautifully with the vintage signs it displays, offering a fascinating juxtaposition of past and present. As you explore, you'll come across interactive exhibits that encourage deeper engagement, allowing you to learn about the *engineering and artistry* behind sign-making. Special events and workshops further enhance the visitor experience, providing opportunities to create your own signage and dive deeper into the history of this quintessential aspect of American culture. A visit to the **American Sign Museum** isn't just a lesson in signage; it's a celebration of visual communication and its enduring impact on our everyday lives.  ",
@@ -347,54 +209,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(216) 227-9507",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1330"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1330"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1330"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:30 – 5:00 PM",
-          "Thursday: 1:30 – 5:00 PM",
-          "Friday: 1:30 – 5:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 5,
-      "google_reviews_count": 3,
       "is_scoreable": false,
       "content_summary": "Discover the rich tapestry of Northeast Ohio's artistic expression at **ARTneo**, an inspiring museum that champions local creativity and cultural heritage. With an impressive collection and dynamic exhibitions, it's a must-visit destination for art enthusiasts and curious travelers alike.",
       "content_description": "**ARTneo: The Museum of Northeast Ohio Art** stands as a vibrant testament to the region's artistic vitality. Nestled in Cleveland, this museum focuses on showcasing the exceptional works of local artists and the unique narratives they express. From contemporary pieces to historical works, the collection is a reflection of Northeast Ohio's evolving art scene, offering visitors a portal into the creative minds that shape its culture. Art lovers will appreciate the emphasis on regional and national significance, as the museum curates a diverse range of artworks that foster a deeper understanding of *local artistic movements* and *styles* over the decades. \n\nThe architecture of **ARTneo** itself is a blend of modernity and tradition, providing an inviting atmosphere for exploration and reflection. Inside, the thoughtfully designed galleries allow for an intimate engagement with the artworks, enhancing the visitor's experience as they delve into the narratives behind each piece. Throughout the year, **ARTneo** hosts a variety of educational programs, workshops, and community events that encourage dialogue and participation, making it not only a museum but a cultural hub for the community. Whether you're an art aficionado or a casual visitor, **ARTneo** promises a rich experience that ignites creativity and appreciation for Northeast Ohio's artistic heritage.",
@@ -468,85 +282,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(330) 453-7666",
-      "website_google": "http://www.cantonart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2000"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 8:00 PM",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 522,
       "is_scoreable": true,
       "content_summary": "In the heart of Canton, the Canton Museum of Art offers an intimate, rewarding stop for art lovers who enjoy seeing strong regional work up close. Think of it as a community-scale museum where exhibitions change regularly, spotlighting Ohio-connected artists, contemporary practices, and accessible education programs. It’s an easy, low-stress visit—ideal for travelers who like discovering local art scenes, catching rotating shows, and spending unhurried time with works you might not encounter in big-city encyclopedic museums.",
       "content_description": "Set in Canton, **Canton Museum of Art** functions as a lively cultural hub—part exhibition space, part classroom, part community living room. While its reputation is primarily local and its collection is modest, that scale is a strength for visitors: you can take in the museum without fatigue, then return for new installations and themed shows. Expect an emphasis on **regional and contemporary exhibitions**, often connecting the area’s creative history with current artistic voices. For art enthusiasts, the appeal is the chance to see artists at closer range—where *process*, technique, and material choices feel immediate rather than distant behind blockbuster crowds.\n\nArchitecturally, the experience typically leans toward **clean, gallery-forward spaces** designed to keep attention on the work: straightforward sightlines, flexible walls, and well-lit rooms that adapt to changing exhibitions. This kind of museum often excels at presenting *works on paper*, photography, small-scale painting, and mixed-media projects with a sense of intimacy.\n\nPlan to visit with a “what’s on now” mindset: rotating exhibitions, educational programming, and community events are central to the museum’s identity. For travelers, it’s a satisfying stop between larger destinations—an opportunity to understand Canton through its artists, browse thoughtfully curated displays, and leave with a sharper sense of the region’s visual culture.",
@@ -632,76 +367,7 @@
       ],
       "content_generated_at": "2026-01-25T03:09:58Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.champaignaviationmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 369
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-cincinnati-art-museum",
@@ -774,85 +440,6 @@
       "content_generated_at": "2026-01-25T03:10:06Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://www.cincinnatiartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 7022,
       "art_from_paintings": {
         "impressionist_strength": 3,
         "modern_contemporary_strength": 3,
@@ -936,85 +523,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://www.clevelandart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 13302,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 3,
@@ -1092,56 +600,7 @@
       "content_generated_at": "2026-01-25T03:10:22Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(614) 224-0822",
-      "website_google": "https://www.columbushistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1400"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1400"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 2:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: Closed",
-          "Friday: 10:00 AM – 2:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 13
+      "phone": "(614) 224-0822"
     },
     {
       "museum_id": "usa-oh-unknown-columbus-museum-of-art",
@@ -1215,85 +674,6 @@
       "content_generated_at": "2026-01-25T03:10:31Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "http://www.columbusmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4271,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 2,
@@ -1375,75 +755,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.daytonartinstitute.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2395,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "hat_strength": 2
@@ -1519,46 +830,7 @@
       ],
       "content_generated_at": "2026-01-25T03:10:51Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://dunhamtavern.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:00 – 4:00 PM",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 31
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-hower-house-museum-the-university-of-akron",
@@ -1617,45 +889,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(330) 972-6909",
-      "website_google": "https://www.uakron.edu/howerhousemuseum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 12:00 – 3:00 PM",
-          "Saturday: 12:00 – 3:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 58,
       "is_scoreable": false,
       "content_summary": "The Hower House Museum at The University of Akron offers a unique blend of art, architecture, and history, making it a captivating destination for anyone interested in discovering the legacy of the local community. With its stunning gardens and eclectic collection, visitors leave inspired and enriched.",
       "content_description": "**Hower House Museum** is a hidden gem located in Akron, Ohio, that serves as a testament to the area’s rich history and cultural heritage. This stunning mansion, built in the late 19th century, is a prime example of the **Italianate architectural style**. The museum is not just about the house itself; it embodies the story of the Hower family, prominent figures in Ohio’s industrial development. As you stroll through its well-preserved rooms, you will witness a blend of *ornate furnishings*, *period art*, and a deep appreciation for local history that breathes life into every corner of the estate. It offers an immersive experience that transports visitors to a different era.  \n\nThe collections at **Hower House Museum** are just as captivating. Featuring a diverse array of artworks, antique furniture, and personal artifacts, the museum showcases items that reflect not only the family's personal taste but also the broader artistic movements of the time, such as *Victorian and Edwardian aesthetics*. One can marvel at the meticulously kept gardens surrounding the house, perfect for a leisurely stroll or an outdoor respite. Whether you're an art aficionado or a history enthusiast, the museum offers well-curated tours that provide insightful narratives about the collections and the families who shaped the region. Discover the legacy of Akron through the eyes of the Hower family and immerse yourself in a unique cultural corner of Ohio.",
@@ -1741,86 +974,7 @@
       ],
       "content_generated_at": "2026-01-25T03:11:11Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.ohio.edu/museum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 1:00 – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 163
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-mansfield-art-center",
@@ -1894,86 +1048,7 @@
       "content_generated_at": "2026-01-25T03:11:22Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 2,
-      "website_google": "http://mansfieldartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 243
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-oh-unknown-ohio-designer-craftsmen-ohio-craft-museum",
@@ -2031,85 +1106,6 @@
       "notes": "CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(614) 486-4402",
-      "website_google": "http://ohiocraft.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 175,
       "is_scoreable": false,
       "content_summary": "Discover the unique artistry of the **Ohio Craft Museum**, where craftsmanship meets creativity. This gem in Columbus celebrates the rich tradition of handmade crafts, offering visitors an immersive experience that showcases the talents of Ohio-based artisans. Don't miss your chance to witness extraordinary works of art that blend tradition with innovation.",
       "content_description": "**Ohio Designer Craftsmen/Ohio Craft Museum** stands as a testament to the enduring power of handmade artistry. Housed in a contemporary space that mirrors the creativity within, this museum is dedicated to promoting and preserving fine craft. Through a dynamic collection that includes textiles, pottery, glass, woodwork, and metalwork, visitors can explore the intricate stories each piece tells, reflecting both the artist’s vision and Ohio's rich craft heritage. The museum frequently features rotating exhibitions, highlighting emerging and established artisans, which makes each visit a fresh experience. From delicate blown glass sculptures to intricately woven tapestries, there’s a variety of tactile and visual inspiration awaiting every visitor.  With its blend of modern design and the warmth of craftsmanship, the **Ohio Craft Museum** invites guests to engage deeply with the artworks.  Throughout the year, the museum hosts workshops and events, providing opportunities for hands-on learning and interaction with the artists themselves, making it not just a place to observe, but to create and connect.  In visiting the **Ohio Designer Craftsmen**, you will not only witness the craftsmanship that thrives in Ohio but also become part of a vibrant community that values the art of making. ",
@@ -2180,75 +1176,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(614) 297-2300",
-      "website_google": "https://www.ohiohistory.org/visit/ohio-history-center/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 463,
       "is_scoreable": false,
       "content_summary": "The Ohio History Center & Ohio Village is a unique destination that offers visitors a fascinating glimpse into Ohio's past, combining immersive historical experiences with a rich array of artifacts. This engaging museum is perfect for history enthusiasts and curious travelers alike.",
       "content_description": "**Ohio History Center** and **Ohio Village** are indeed a treasure trove of history waiting to be discovered. Situated in Columbus, this dynamic dual-site museum preserves and interprets Ohio's rich heritage through engaging exhibits and immersive experiences. Step back in time as you explore the reconstructed 19th-century Ohio Village, where you can stroll down a bustling street, interact with costumed interpreters, and witness daily life from a bygone era. This hands-on approach makes history come alive, allowing visitors to not just observe but participate in the past.  \n\nThe **Ohio History Center** houses a vast collection of over 250,000 artifacts that tell the story of Ohio from its early indigenous peoples to its pivotal role in the industrial revolution and beyond. Here, you can marvel at *militaria*, *folk art*, and even historic vehicles. Don't miss the engaging exhibitions that encourage you to dig deeper into significant Ohio events, as well as the richly detailed dioramas representing key periods in the state's evolution. With rotating exhibits and educational programs, there's always something new to explore, ensuring that every visit holds surprises for history buffs and families alike. Whether you're wandering through the village or delving into the center's galleries, the **Ohio History Center & Ohio Village** provides a memorable, interactive experience that immerses you fully in the story of Ohio's past.",
@@ -2332,76 +1259,7 @@
       "content_generated_at": "2026-01-25T03:11:49Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(614) 431-0329",
-      "website_google": "http://www.mcconnellarts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "2100"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 9:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 7:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 215
+      "phone": "(614) 431-0329"
     },
     {
       "museum_id": "usa-oh-unknown-rock-and-roll-hall-of-fame-and-museum",
@@ -2471,96 +1329,7 @@
       ],
       "content_generated_at": "2026-01-25T03:11:57Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.rockhall.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 26504
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-society-for-photographic-education",
@@ -2617,8 +1386,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(216) 622-2733",
-      "website_google": "http://www.spenational.org/",
-      "business_status": "CLOSED_PERMANENTLY",
       "is_scoreable": false,
       "content_summary": "The Society for Photographic Education in Cleveland is a must-visit destination for photography enthusiasts and art lovers alike. With a dedication to fostering dialogue about photographic art, it offers a unique blend of exhibitions, workshops, and lectures that inspire creativity and appreciation for the medium.",
       "content_description": "**The Society for Photographic Education** serves as a vibrant hub for photography, engaging both professionals and hobbyists through a variety of programs that elevate the art form. Established to promote understanding and dialogue about photographic practices, the society hosts exhibitions that showcase contemporary photographers alongside historical works, making it an invaluable resource for anyone interested in the evolution of photography. Visitors can explore diverse topics in the photographic arts, from *documentary photography* to *abstract experiments*, ensuring that there's something for everyone to appreciate. The exhibitions are often accompanied by workshops and lectures led by esteemed photographers, fostering an engaging community atmosphere. This interactive experience allows visitors not only to enjoy stunning visuals but also to actively participate in discussions that challenge and inspire artistic thought.  **The Society for Photographic Education** provides a space where critical engagement with photography is not only encouraged but celebrated.  Whether you are a seasoned photographer or just starting your journey, the society offers a welcoming environment where you can deepen your understanding of the medium and its implications in today's visual culture.  Plan your visit to immerse yourself in a world where images speak louder than words, and be part of an artistic conversation that transcends time and technique.",
@@ -2704,76 +1471,7 @@
       ],
       "content_generated_at": "2026-01-25T03:12:15Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.springfieldart.net/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1230"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 5:00 PM",
-          "Sunday: 12:30 – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 255
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-the-contemporary-dayton",
@@ -2853,66 +1551,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Consider",
-      "website_google": "http://codayton.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 32
+      "outcome_tier": "Consider"
     },
     {
       "museum_id": "usa-oh-unknown-the-gund-gallery-at-kenyon-college",
@@ -2971,75 +1610,6 @@
       "notes": null,
       "city_tier": 2,
       "phone": "(740) 427-5972",
-      "website_google": "http://thegund.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 7:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 24,
       "is_scoreable": false,
       "content_summary": "The **Gund Gallery at Kenyon College** is a vibrant nexus of art and education, set within a stunning modern architectural masterpiece. Visitors can explore diverse exhibitions, participate in enriching programming, and engage with community initiatives, making it a must-visit destination for art enthusiasts of all ages.",
       "content_description": "**The Gund Gallery at Kenyon College** serves as a dynamic cultural hub that intertwines the realms of art, education, and community engagement. Nestled in the picturesque landscapes of Gambier, Ohio, the gallery unfurls its engaging exhibitions in a contemporary building that reflects the innovative spirit of Kenyon College. This architectural gem offers an inviting space where art lovers and casual visitors alike can immerse themselves in thought-provoking visual experiences. With interiors designed to promote interaction, the gallery beckons you to explore its carefully curated displays that evolve throughout the seasons, showcasing both local and international artists.  \n\nThe collection at **Gund Gallery** is particularly noteworthy for its *commitment to academic inquiry* and *artistic dialogue*. Exhibitions often blend traditional mediums with modern interpretations, inviting reflective conversations about the role of art in society today. Beyond visual arts, the gallery hosts a variety of programs that encourage hands-on engagement through workshops, lectures, and discussions. As you stroll through its well-lit spaces, you'll find yourself inspired not only by the works on display but also by the sense of community fostered through shared experiences. Whether you’re here to appreciate the art, engage in a workshop, or simply enjoy the serene surroundings, **Gund Gallery** promises an enriching visit that adds depth and perspective to your journey.",
@@ -3110,75 +1680,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(937) 324-0657",
-      "website_google": "http://www.heritage.center/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: 9:00 AM – 3:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 74,
       "is_scoreable": false,
       "content_summary": "The Heritage Center: Clark County Historical Society is a captivating destination for history enthusiasts and curious travelers alike. With its rich collection of artifacts and stories that span decades, this museum offers a deep dive into the cultural fabric of Springfield, making it a must-visit for anyone wanting to understand the roots of the community.",
       "content_description": "**The Heritage Center: Clark County Historical Society** serves as a vital link to the rich tapestry of Springfield's past, showcasing a unique blend of artifacts and narratives that chronicle the area's history from its founding to the present day. Visitors are greeted by an impressive collection of over 20,000 items, each telling a story of local significance, including original documents, photographs, and personal belongings that have shaped Clark County’s identity. The museum's dedication to historic preservation goes beyond mere exhibits; it actively engages the community through workshops and educational programs that highlight the importance of local history in understanding contemporary society.  \n\nThe **Heritage Center's** architecture mirrors the town's historical charm, inviting guests to explore its multi-layered past. Stroll through thoughtfully curated displays that detail significant events, noteworthy residents, and the evolution of Springfield over time. This museum isn't just an archive; it's a vibrant storytelling space where visitors can connect emotionally with the people and events that have contributed to the region's legacy. Whether you are delving into the stories of early settlers or learning about pivotal moments in Springfield's development, every corner of the museum brims with *historical significance* and *local pride*.",
@@ -3270,75 +1771,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "High Priority",
-      "website_google": "http://www.toledomuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2000"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 8:00 PM",
-          "Saturday: 11:00 AM – 8:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 5618,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 2,
@@ -3416,86 +1848,7 @@
       ],
       "content_generated_at": "2026-01-25T03:12:59Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.westcotthouse.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: 9:30 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 448
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-western-reserve-historical-society",
@@ -3565,66 +1918,7 @@
       ],
       "content_generated_at": "2026-01-25T03:13:08Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.wrhs.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 8:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.3,
-      "google_reviews_count": 79
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-unknown-zanesville-museum-of-art",
@@ -3699,66 +1993,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "eca_score": 0,
-      "collection_based_strength": 0,
-      "website_google": "http://www.zanesvilleart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1930"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 7:30 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 121
+      "collection_based_strength": 0
     },
     {
       "museum_id": "usa-oh-akron-stan-hywet-hall-gardens",
@@ -3831,11 +2066,7 @@
       ],
       "content_generated_at": "2026-01-25T03:13:29Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://stanhywet.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 3912
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-art-technology-the-works-ohio-center-for-history",
@@ -3907,76 +2138,7 @@
       "content_generated_at": "2026-01-25T03:13:35Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(740) 349-9277",
-      "website_google": "https://attheworks.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 263
+      "phone": "(740) 349-9277"
     },
     {
       "museum_id": "usa-oh-beachwood-maltz-museum-of-jewish-heritage",
@@ -4049,86 +2211,7 @@
       ],
       "content_generated_at": "2026-01-25T03:13:40Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.maltzmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 9:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 404
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-cincinnati-contemporary-arts-center-lois-and-richard-rosenthal-center-for-contempory-art",
@@ -4197,66 +2280,7 @@
       "content_generated_at": "2026-01-25T03:13:49Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(513) 345-8400",
-      "website_google": "http://contemporaryartscenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 7:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 1275
+      "phone": "(513) 345-8400"
     },
     {
       "museum_id": "usa-oh-cincinnati-national-underground-railroad-freedom-center",
@@ -4327,76 +2351,7 @@
       ],
       "content_generated_at": "2026-01-25T03:13:56Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.freedomcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 3581
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-cincinnati-taft-museum-of-art",
@@ -4472,85 +2427,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "collection_based_strength": 2,
-      "website_google": "https://www.taftmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1000,
       "art_from_paintings": {
         "hat_strength": 2
       }
@@ -4629,65 +2505,6 @@
       "content_source": "openai",
       "overall_quality_score": null,
       "collection_based_strength": null,
-      "website_google": "http://www.mocacleveland.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 1:00 – 8:00 PM",
-          "Friday: 1:00 – 8:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 893,
       "primary_art_focus": null
     },
     {
@@ -4760,86 +2577,7 @@
       ],
       "content_generated_at": "2026-01-25T03:14:29Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.wexarts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 9:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 230
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-oberlin-allen-memorial-art-museum",
@@ -4919,85 +2657,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://amam.oberlin.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 256,
       "primary_art_focus": "Impressionist",
       "art_from_paintings": {
         "impressionist_strength": 2,
@@ -5076,76 +2735,7 @@
       "content_model": null,
       "content_source": "manual",
       "eca_score": 2,
-      "collection_based_strength": 3,
-      "website_google": "https://miamioh.edu/cca/art-museum/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 82
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-oh-portsmouth-southern-ohio-museum-and-cultural-center",
@@ -5218,11 +2808,7 @@
       ],
       "content_generated_at": "2026-01-25T03:14:55Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.southernohiomuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 73
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-oh-youngstown-butler-institute-of-american-art",
@@ -5303,86 +2889,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 3,
       "effective_pas": 3,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://www.butlerart.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 432
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-oh-lima-allen-county-museum",

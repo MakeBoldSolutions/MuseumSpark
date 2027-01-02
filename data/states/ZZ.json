@@ -72,76 +72,7 @@
       "content_generated_at": "2026-01-25T04:01:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(441) 295-9428",
-      "website_google": "https://bng.bm/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1400"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 2:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 25
+      "phone": "(441) 295-9428"
     },
     {
       "museum_id": "bermuda-zz-paget-the-masterworks-museum-of-bermuda-art",
@@ -281,76 +212,7 @@
       "content_generated_at": "2026-01-25T04:02:14Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(21) 3883-5600",
-      "website_google": "http://www.mam.rio/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1730"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:30 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: 11:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 19392
+      "phone": "(21) 3883-5600"
     },
     {
       "museum_id": "canada-zz-unknown-art-gallery-of-alberta",
@@ -421,76 +283,7 @@
       "content_generated_at": "2026-01-25T04:02:22Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(780) 422-6223",
-      "website_google": "https://www.youraga.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 7:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 2122
+      "phone": "(780) 422-6223"
     },
     {
       "museum_id": "canada-zz-unknown-art-gallery-of-southwestern-manitoba",
@@ -561,86 +354,7 @@
       "content_generated_at": "2026-01-25T04:02:29Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(204) 727-1036",
-      "website_google": "http://www.agsm.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "2100"
-            },
-            "open": {
-              "day": 1,
-              "time": "1600"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 4:00 – 9:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 51
+      "phone": "(204) 727-1036"
     },
     {
       "museum_id": "canada-zz-unknown-beaverbrook-art-gallery",
@@ -711,86 +425,7 @@
       "content_generated_at": "2026-01-25T04:02:36Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(506) 458-2028",
-      "website_google": "http://beaverbrookartgallery.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 774
+      "phone": "(506) 458-2028"
     },
     {
       "museum_id": "canada-zz-unknown-confederation-centre-of-the-arts",
@@ -861,96 +496,7 @@
       "content_generated_at": "2026-01-25T04:02:44Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(800) 565-0278",
-      "website_google": "http://www.confederationcentre.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2030"
-            },
-            "open": {
-              "day": 2,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2030"
-            },
-            "open": {
-              "day": 3,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2030"
-            },
-            "open": {
-              "day": 4,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "0800"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "0800"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 8:00 AM – 6:00 PM",
-          "Tuesday: 8:00 AM – 8:30 PM",
-          "Wednesday: 8:00 AM – 8:30 PM",
-          "Thursday: 8:00 AM – 8:30 PM",
-          "Friday: 8:00 AM – 6:00 PM",
-          "Saturday: 8:00 AM – 6:00 PM",
-          "Sunday: 8:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 208
+      "phone": "(800) 565-0278"
     },
     {
       "museum_id": "canada-zz-unknown-judith-norman-alix-art-gallery",
@@ -1021,66 +567,7 @@
       "content_generated_at": "2026-01-25T04:02:50Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(519) 336-8127",
-      "website_google": "http://www.jnaag.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2030"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 8:30 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 118
+      "phone": "(519) 336-8127"
     },
     {
       "museum_id": "canada-zz-unknown-kamloops-art-gallery",
@@ -1151,76 +638,7 @@
       "content_generated_at": "2026-01-25T04:02:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(250) 377-2400",
-      "website_google": "http://www.kag.bc.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 95
+      "phone": "(250) 377-2400"
     },
     {
       "museum_id": "canada-zz-unknown-mackenzie-art-gallery",
@@ -1291,86 +709,7 @@
       "content_generated_at": "2026-01-25T04:03:05Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(306) 584-4250",
-      "website_google": "http://mackenzie.art/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1730"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 5:30 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 11:00 AM – 5:30 PM",
-          "Sunday: 11:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 644
+      "phone": "(306) 584-4250"
     },
     {
       "museum_id": "canada-zz-unknown-museum-of-contemporary-art-toronto-canada",
@@ -1439,76 +778,7 @@
       "content_generated_at": "2026-01-25T04:03:12Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 530-2500",
-      "website_google": "https://moca.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 12:00 – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 3.9,
-      "google_reviews_count": 1476
+      "phone": "(416) 530-2500"
     },
     {
       "museum_id": "canada-zz-unknown-new-brunswick-museum",
@@ -1579,11 +849,7 @@
       "content_generated_at": "2026-01-25T04:03:20Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(506) 643-2300",
-      "website_google": "http://www.nbm-mnb.ca/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.2,
-      "google_reviews_count": 476
+      "phone": "(506) 643-2300"
     },
     {
       "museum_id": "canada-zz-unknown-textile-museum-of-canada",
@@ -1654,76 +920,7 @@
       "content_generated_at": "2026-01-25T04:03:26Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 599-5321",
-      "website_google": "http://www.textilemuseum.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.2,
-      "google_reviews_count": 628
+      "phone": "(416) 599-5321"
     },
     {
       "museum_id": "canada-zz-unknown-vernon-public-art-gallery",
@@ -1782,75 +979,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(250) 545-3173",
-      "website_google": "https://www.vernonpublicartgallery.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 88,
       "is_scoreable": false,
       "content_summary": "The Vernon Public Art Gallery is a vibrant hub of creativity nestled in the heart of Vernon, British Columbia. With its diverse array of contemporary and historical art, enchanting exhibitions, and engaging community events, this gallery is a must-visit destination for art lovers and casual visitors alike, offering a unique glimpse into the local and regional art scene.",
       "content_description": "**Vernon Public Art Gallery** is not just a museum; it is a dynamic cultural space that celebrates the rich tapestry of artistic expression. Established to promote and enhance the visual arts in the region, the gallery hosts a range of exhibitions that feature both contemporary and historical works. Visitors can explore a rotating showcase of local artists, providing an opportunity to engage with the community's creative talent while also discovering pieces from renowned artists across Canada. The gallery's dedication to fostering art education and appreciation makes it a vital part of the cultural landscape in Vernon.  \n\nThe architecture of the **Vernon Public Art Gallery** complements its artistic mission, with spacious exhibition areas that allow for immersive viewing experiences. Visitors can stroll through thoughtfully curated collections, each designed to provoke thought and inspire emotion. With interactive installations and educational programs, the gallery invites visitors of all ages to not only observe but engage with art in meaningful ways. Whether participating in hands-on workshops or attending insightful talks by artists, the gallery ensures a rich visitor experience that cultivates a deeper understanding of art and its relevance in today’s society. *Art has the power to connect*, and at the **Vernon Public Art Gallery**, this connection is palpable.  ",
@@ -1934,76 +1062,7 @@
       "content_generated_at": "2026-01-25T04:03:42Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(204) 786-6641",
-      "website_google": "https://www.wag.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 9:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1960
+      "phone": "(204) 786-6641"
     },
     {
       "museum_id": "canada-zz-a-centre-for-contemporary-art-mercer-union",
@@ -2074,76 +1133,7 @@
       "content_generated_at": "2026-01-25T04:03:48Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 536-1519",
-      "website_google": "http://www.mercerunion.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 48
+      "phone": "(416) 536-1519"
     },
     {
       "museum_id": "canada-zz-ab-esker-foundation-calgary",
@@ -2214,76 +1204,7 @@
       "content_generated_at": "2026-01-25T04:03:54Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(403) 930-2490",
-      "website_google": "http://www.eskerfoundation.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 482
+      "phone": "(403) 930-2490"
     },
     {
       "museum_id": "canada-zz-ab-glenbow-museum-calgary",
@@ -2352,11 +1273,7 @@
       "content_generated_at": "2026-01-25T04:04:02Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(403) 268-4100",
-      "website_google": "https://www.glenbow.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 1933
+      "phone": "(403) 268-4100"
     },
     {
       "museum_id": "canada-zz-ab-hangar-flight-museum-calgary",
@@ -2427,86 +1344,7 @@
       "content_generated_at": "2026-01-25T04:04:09Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(403) 250-3752",
-      "website_google": "http://www.thehangarmuseum.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1590
+      "phone": "(403) 250-3752"
     },
     {
       "museum_id": "canada-zz-bc-art-gallery-of-greater-victoria",
@@ -2577,86 +1415,7 @@
       "content_generated_at": "2026-01-25T04:04:17Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(250) 384-4171",
-      "website_google": "https://aggv.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 644
+      "phone": "(250) 384-4171"
     },
     {
       "museum_id": "canada-zz-bc-kelowna-art-gallery",
@@ -2725,86 +1484,7 @@
       "content_generated_at": "2026-01-25T04:04:24Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(250) 762-2226",
-      "website_google": "http://kelownaartgallery.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 423
+      "phone": "(250) 762-2226"
     },
     {
       "museum_id": "canada-zz-bc-robert-bateman-centre-victoria",
@@ -2874,10 +1554,7 @@
       ],
       "content_generated_at": "2026-01-25T04:04:30Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.5,
-      "google_reviews_count": 266
+      "content_source": "openai"
     },
     {
       "museum_id": "canada-zz-bc-vancouver-art-gallery",
@@ -2948,86 +1625,7 @@
       "content_generated_at": "2026-01-25T04:04:37Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(604) 662-4700",
-      "website_google": "https://www.vanartgallery.bc.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 9032
+      "phone": "(604) 662-4700"
     },
     {
       "museum_id": "canada-zz-halifax-art-gallery-of-nova-scotia",
@@ -3098,86 +1696,7 @@
       "content_generated_at": "2026-01-25T04:04:45Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(902) 424-5280",
-      "website_google": "https://agns.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.5,
-      "google_reviews_count": 1252
+      "phone": "(902) 424-5280"
     },
     {
       "museum_id": "canada-zz-mb-canadian-museum-for-human-rights-winnipeg",
@@ -3246,86 +1765,7 @@
       "content_generated_at": "2026-01-25T04:04:52Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(877) 877-6037",
-      "website_google": "https://humanrights.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 5337
+      "phone": "(877) 877-6037"
     },
     {
       "museum_id": "canada-zz-mb-plug-in-institute-of-contemporary-art-winnipeg",
@@ -3396,66 +1836,7 @@
       "content_generated_at": "2026-01-25T04:04:59Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(204) 942-1043",
-      "website_google": "http://www.plugin.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.3,
-      "google_reviews_count": 32
+      "phone": "(204) 942-1043"
     },
     {
       "museum_id": "canada-zz-nova-scotia-shelburne-s-historic-waterfront-museums-by-the-sea",
@@ -3526,11 +1907,7 @@
       "content_generated_at": "2026-01-25T04:05:06Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(902) 875-3219",
-      "website_google": "http://www.shelburnemuseums.com/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 79
+      "phone": "(902) 875-3219"
     },
     {
       "museum_id": "canada-zz-on-aga-kahn-toronto",
@@ -3601,86 +1978,7 @@
       "content_generated_at": "2026-01-25T04:05:14Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 646-4677",
-      "website_google": "http://www.agakhanmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: 10:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 6833
+      "phone": "(416) 646-4677"
     },
     {
       "museum_id": "canada-zz-on-art-gallery-of-guelph",
@@ -3751,86 +2049,7 @@
       "content_generated_at": "2026-01-25T04:05:20Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(519) 837-0010",
-      "website_google": "http://artgalleryofguelph.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 135
+      "phone": "(519) 837-0010"
     },
     {
       "museum_id": "canada-zz-on-art-gallery-of-hamilton",
@@ -3901,66 +2120,7 @@
       "content_generated_at": "2026-01-25T04:05:26Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(905) 527-6610",
-      "website_google": "http://www.artgalleryofhamilton.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 9:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1182
+      "phone": "(905) 527-6610"
     },
     {
       "museum_id": "canada-zz-on-art-gallery-of-mississauga",
@@ -4029,86 +2189,7 @@
       "content_generated_at": "2026-01-25T04:05:35Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(905) 276-3200",
-      "website_google": "http://artgalleryofmississauga.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.2,
-      "google_reviews_count": 240
+      "phone": "(905) 276-3200"
     },
     {
       "museum_id": "canada-zz-on-art-gallery-of-ontario-toronto",
@@ -4180,85 +2261,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(416) 979-6648",
-      "website_google": "https://ago.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1030"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1030"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:30 AM – 5:00 PM",
-          "Wednesday: 10:30 AM – 9:00 PM",
-          "Thursday: 10:30 AM – 5:00 PM",
-          "Friday: 10:30 AM – 9:00 PM",
-          "Saturday: 10:30 AM – 5:30 PM",
-          "Sunday: 10:30 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 18704,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 2,
@@ -4334,76 +2336,7 @@
       "content_generated_at": "2026-01-25T04:05:50Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(705) 921-6666",
-      "website_google": "http://artsudbury.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.2,
-      "google_reviews_count": 88
+      "phone": "(705) 921-6666"
     },
     {
       "museum_id": "canada-zz-on-bata-shoe-museum-toronto",
@@ -4474,96 +2407,7 @@
       "content_generated_at": "2026-01-25T04:06:00Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 979-7799",
-      "website_google": "http://www.batashoemuseum.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 2712
+      "phone": "(416) 979-7799"
     },
     {
       "museum_id": "canada-zz-on-canadian-clay-glass-gallery-waterloo",
@@ -4634,85 +2478,7 @@
       "content_generated_at": "2026-01-25T04:06:09Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(519) 746-1882",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 6:00 PM",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 554
+      "phone": "(519) 746-1882"
     },
     {
       "museum_id": "canada-zz-on-gardiner-museum-of-ceramic-art-toronto",
@@ -4783,96 +2549,7 @@
       "content_generated_at": "2026-01-25T04:06:18Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 586-8080",
-      "website_google": "https://www.gardinermuseum.on.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 6:00 PM",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 523
+      "phone": "(416) 586-8080"
     },
     {
       "museum_id": "canada-zz-on-grimsby-museum",
@@ -4943,76 +2620,7 @@
       "content_generated_at": "2026-01-25T04:06:24Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(905) 945-5292",
-      "website_google": "https://www.grimsby.ca/en/parks-recreation-culture/museum.aspx",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 54
+      "phone": "(905) 945-5292"
     },
     {
       "museum_id": "canada-zz-on-mcmichael-canadian-art-collection-kleinburg",
@@ -5081,86 +2689,7 @@
       "content_generated_at": "2026-01-25T04:06:30Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(905) 893-1121",
-      "website_google": "http://www.mcmichael.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2994
+      "phone": "(905) 893-1121"
     },
     {
       "museum_id": "canada-zz-on-mississippi-valley-textile-museum",
@@ -5229,76 +2758,7 @@
       "content_generated_at": "2026-01-25T04:06:37Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(613) 256-3754",
-      "website_google": "http://www.mvtm.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:00 – 4:00 PM",
-          "Thursday: 1:00 – 4:00 PM",
-          "Friday: 1:00 – 4:00 PM",
-          "Saturday: 1:00 – 4:00 PM",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 135
+      "phone": "(613) 256-3754"
     },
     {
       "museum_id": "canada-zz-on-national-gallery-of-canada",
@@ -5371,85 +2831,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(613) 990-1985",
-      "website_google": "https://www.gallery.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 8:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: 9:30 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 10324,
       "art_from_paintings": {
         "impressionist_strength": 4,
         "modern_contemporary_strength": 4,
@@ -5525,86 +2906,7 @@
       "content_generated_at": "2026-01-25T04:06:57Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(416) 586-8000",
-      "website_google": "https://www.rom.on.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1730"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1730"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 5:30 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: 10:00 AM – 5:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 42009
+      "phone": "(416) 586-8000"
     },
     {
       "museum_id": "canada-zz-on-station-gallery",
@@ -5673,96 +2975,7 @@
       "content_generated_at": "2026-01-25T04:07:04Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(905) 668-4185",
-      "website_google": "http://www.stationgallery.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:30 PM",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 168
+      "phone": "(905) 668-4185"
     },
     {
       "museum_id": "canada-zz-qc-canadian-centre-for-architecture-montreal",
@@ -5833,66 +3046,7 @@
       "content_generated_at": "2026-01-25T04:07:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(514) 939-7026",
-      "website_google": "https://www.cca.qc.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 9:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.2,
-      "google_reviews_count": 937
+      "phone": "(514) 939-7026"
     },
     {
       "museum_id": "canada-zz-qc-mccord-museum-of-canadian-history-montreal",
@@ -5965,86 +3119,7 @@
       "content_generated_at": "2026-01-25T04:07:18Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(514) 861-6701",
-      "website_google": "https://www.musee-mccord-stewart.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 3137
+      "phone": "(514) 861-6701"
     },
     {
       "museum_id": "canada-zz-qc-montreal-museum-of-fine-arts",
@@ -6116,85 +3191,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(514) 285-2000",
-      "website_google": "https://www.mbam.qc.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2100"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 9:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 16932,
       "art_from_paintings": {
         "impressionist_strength": 2,
         "modern_contemporary_strength": 2,
@@ -6270,86 +3266,7 @@
       "content_generated_at": "2026-01-25T04:07:33Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(450) 432-7171",
-      "website_google": "http://www.maclau.ca/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 87
+      "phone": "(450) 432-7171"
     },
     {
       "museum_id": "canada-zz-qc-mus-e-de-la-civilisation",
@@ -6420,86 +3337,7 @@
       "content_generated_at": "2026-01-25T04:07:40Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(418) 643-2158",
-      "website_google": "https://mcq.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 8583
+      "phone": "(418) 643-2158"
     },
     {
       "museum_id": "canada-zz-sk-remai-modern-saskatoon",
@@ -6570,76 +3408,7 @@
       "content_generated_at": "2026-01-25T04:07:47Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(306) 975-7610",
-      "website_google": "https://remaimodern.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2100"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2100"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 9:00 PM",
-          "Friday: 10:00 AM – 9:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 1314
+      "phone": "(306) 975-7610"
     },
     {
       "museum_id": "el-salvador-zz-san-salvador-museo-de-arte-de-el-salvador",
@@ -6711,66 +3480,7 @@
       "content_generated_at": "2026-01-25T04:07:56Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "2243 6099",
-      "website_google": "http://www.museomarte.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2860
+      "phone": "2243 6099"
     },
     {
       "museum_id": "mexico-zz-ac-museo-de-arte-contempor-neo-de-monterrey-nuevo-leon",
@@ -6841,86 +3551,7 @@
       "content_generated_at": "2026-01-25T04:08:03Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "81 8262 4500",
-      "website_google": "https://www.marco.org.mx/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 6:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 10526
+      "phone": "81 8262 4500"
     },
     {
       "museum_id": "panama-zz-unknown-mac-panam",
@@ -6992,86 +3623,7 @@
       "content_generated_at": "2026-01-25T04:08:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "262-8012",
-      "website_google": "https://macpanama.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 373
+      "phone": "262-8012"
     },
     {
       "museum_id": "canada-zz-quebec-musee-national-des-beaux-arts-du-quebec",

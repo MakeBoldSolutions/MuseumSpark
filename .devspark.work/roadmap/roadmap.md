@@ -22,7 +22,7 @@ and rubrics by users at `489493e`.
 | Visited museums | Verified in code and on the live site | `site/src/trips/visits.ts` and ApiSpark. In the browser, or in the account of someone who is signed in. Checked on the live site without an account. Accounts were tested in Chrome with two browsers against a local ApiSpark, not yet signed in on the live site or on a phone |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
-| Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
+| Opening hours | Partial | 737 of 1,499 museums have a link. Google's weekly hours were removed, because its terms do not allow keeping them. OpenStreetMap has hours for 498 museums, collected but not used yet |
 | Rubrics | Partial | `data/rubrics/`, and `site/src/components/Rubrics.tsx`. Each of the eight scores has one, with one source for the prompt, the users' instructions and the site. Users score one rubric at a time, and can make new ones with a form. Everyone finds museums by these scores in "All museums". No user has made one yet, and no model scores them |
 | Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from users' CSV files (none yet), then from language models. Museum pages say which. Suggestions for 204 more art museums wait for the owner's decision |
 
@@ -91,7 +91,7 @@ Risks this path must avoid:
 - **Can someone new plan a trip without help?** Watch a few people use the four steps before adding more to them.
 - **Do people start with a city or with a museum?** Both start a trip, and both lead to museums nearby.
 - **Are five fixed categories enough?** Ask after ps-002, before considering custom ones.
-- **Can the stored opening hours be used?** Check their source, age and terms before ps-006.
+- **Are free opening hours good enough?** OpenStreetMap has them for a third of the museums, and most do not say when they were checked. ps-006 shows whether that helps.
 - **Do users have scores worth using?** A file from one or two users answers this, before anything is built on the server.
 - **Can a small model of our own help with scores?** Yes, it can suggest them: with small questions it passed 7 of 7 scores on museums it had not
   seen. No, it cannot find wrong ones: it caught 62% and needed 70%, with too many false alarms. See [what we learned](../research/local-model-scoring/README.md).
@@ -104,7 +104,7 @@ The site has no usage tracking, so these answers come from asking people.
 
 **Near term**:
 
-1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Blocked until the source of opening hours is checked;
+1. [ps-006: Does this day work?](specs/ps-006-does-this-day-work.md). Ready to start, with hours from OpenStreetMap;
    the medium-term items do not wait for it.
 
 **Complete**
@@ -178,6 +178,8 @@ None.
   Basis: owner. The next decision replaces this one.
 - **2026-12-31**: Each rubric is the set of rules for a single score. A museum is scored on one rubric at a time, and users manage the rubrics.
   Visitors use the scores in Explore, as they do today. Basis: owner.
+- **2027-01-02**: Google's opening hours, ratings and business status are removed, and opening hours come from OpenStreetMap. Google's addresses,
+  positions and phone numbers are still used and need a free replacement. Basis: Google's terms, and the owner's approval.
 
 ## Evidence Reviewed
 

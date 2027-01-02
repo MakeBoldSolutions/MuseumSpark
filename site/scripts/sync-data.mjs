@@ -24,9 +24,12 @@ const listFields = [
   'postal_code', 'latitude', 'longitude', 'phone', 'status',
 ]
 
-// Kept in the repo's data/ but never published: reviewers' personal data and Google content we may not
-// republish, plus notes written for maintainers.
-const privateFields = ['google_reviews', 'google_reviews_count', 'google_rating', 'row_notes_internal']
+// Never published: notes written for maintainers, and Google content that its terms do not allow us to keep or
+// republish. The records no longer have the Google fields; they stay listed so they can never be published again.
+const privateFields = [
+  'google_reviews', 'google_reviews_count', 'google_rating', 'opening_hours_structured', 'open_now', 'business_status',
+  'website_google', 'row_notes_internal',
+]
 
 // Artist lists that a language model wrote without a source. data/art/holdings.json has the real ones.
 const inventedFields = ['signature_artists']

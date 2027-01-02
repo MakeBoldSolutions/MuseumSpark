@@ -62,75 +62,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(406) 755-5268",
-      "website_google": "http://glacierartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 120,
       "is_scoreable": true,
       "content_summary": "In downtown Kalispell, the Hockaday Museum of Art is a must for travelers who want to understand the creative spirit of Montana and the greater Rocky Mountain West. Compact and approachable, it excels at showcasing regional artists through rotating exhibitions, with particular strength in imagery shaped by big skies, wildlife, and frontier histories. Expect an intimate visit where you can linger over contemporary and historical works, then step back onto Main Street feeling newly attuned to the landscape around Glacier country.",
       "content_description": "**Hockaday Museum of Art** offers a concentrated, art-lover-friendly lens on the culture of northwest Montana—ideal between exploring Glacier National Park and Kalispell’s historic downtown. As a **locally rooted art museum with strong regional holdings**, Hockaday shines through thoughtfully curated, regularly changing exhibitions that spotlight Montana and Rocky Mountain West artists. You’ll encounter paintings, prints, photography, and craft traditions that translate the area’s dramatic terrain into art—ranging from luminous landscape interpretations to figurative work, wildlife studies, and contemporary responses to place. The museum’s scale encourages close looking: it’s the kind of venue where you can actually read wall texts, study technique, and recognize how a single valley, river, or mountain profile becomes a recurring visual motif.\n\nThe building itself contributes to the experience: set amid Kalispell’s early-20th-century streetscape, the museum’s **gallery rooms** feel intimate rather than monumental—well suited to rotating shows and community-driven programming. Expect a visitor experience focused on discovery: you might arrive for a seasonal exhibition and leave with a deeper understanding of regional aesthetics—how *plein-air* sensibilities, modern realism, and contemporary approaches intersect in a place defined by light, weather, and scale.\n\nFor art travelers, Hockaday is especially rewarding as a “context museum”—a stop that enriches everything you’ll see outside. Pair your visit with a downtown walk, then revisit the surrounding landscape with fresh eyes, noticing color temperature, atmospheric depth, and the expressive shorthand artists use to capture Montana’s vastness.",
@@ -223,36 +154,7 @@
       "content_generated_at": "2026-01-25T02:38:16Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 2,
-      "website_google": "https://www.lewistownartcenter.net/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 29
+      "collection_based_strength": 2
     },
     {
       "museum_id": "usa-mt-unknown-missoula-art-museum",
@@ -313,75 +215,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(406) 728-0447",
-      "website_google": "http://www.missoulaartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 285,
       "is_scoreable": true,
       "content_summary": "Missoula Art Museum offers an intimate, locally rooted way to experience contemporary art in western Montana. It’s especially rewarding for visitors curious about the visual cultures of the region and the broader American West, with a strong emphasis on contemporary Native art and rotating exhibitions that keep the galleries feeling fresh. The museum’s human scale invites slow looking, and its downtown location makes it easy to pair with Missoula’s cafés, bookstores, and riverfront walks.",
       "content_description": "In the heart of downtown, **Missoula Art Museum** is a gratifying stop for art lovers who enjoy museums where you can *actually* spend time with the work—close enough to catch surface details, materials, and process. While its reputation is regional and the collection is modest, the museum’s programming is the draw: rotating exhibitions foreground **contemporary art of the American West**, with particular attention to **contemporary Native art** and artists connected to Montana and the northern Rockies. Expect thoughtful thematic shows, new commissions, and a mix of media—painting, photography, works on paper, and installation—presented in a way that rewards repeat visits.\n\nArchitecturally, the experience is shaped by the museum’s setting in a repurposed Carnegie library building—an inviting piece of early 20th‑century civic architecture that gives the galleries a sense of place and continuity. The contrast between **historic masonry, high windows, and reading‑room proportions** and the museum’s contemporary exhibitions creates a pleasing tension: old civic grandeur framing new ideas.\n\nFor visitors, the pleasure is in the pace. This is a museum where you can arrive without a checklist, spend an hour or two with what’s on view, and leave feeling connected to Missoula’s creative community. Pair your visit with a downtown stroll and you’ll get an appealing snapshot of how art, landscape, and regional identity intersect in Montana today.",
@@ -472,86 +305,7 @@
       ],
       "content_generated_at": "2026-01-25T02:38:33Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.fortmissoulamuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 588
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-mt-billings-yellowstone-art-museum",
@@ -632,66 +386,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "http://www.artmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 393
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-mt-great-falls-c-m-russell-museum",
@@ -764,76 +459,7 @@
       ],
       "content_generated_at": "2026-01-25T02:38:51Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://cmrussell.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 813
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-mt-helena-holter-museum-of-art",
@@ -906,76 +532,7 @@
       "content_generated_at": "2026-01-25T02:39:00Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 3,
-      "website_google": "http://www.holtermuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1730"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1730"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1730"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1730"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:30 PM",
-          "Wednesday: 10:00 AM – 8:00 PM",
-          "Thursday: 10:00 AM – 5:30 PM",
-          "Friday: 10:00 AM – 5:30 PM",
-          "Saturday: 10:00 AM – 5:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 193
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-mt-bozeman-bozeman-art-museum",

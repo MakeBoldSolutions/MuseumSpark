@@ -61,10 +61,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database CSV: physical address from IRS 990",
       "city_tier": 3,
       "phone": "(888) 661-6465",
-      "website_google": "https://burlesquehall.com/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.7,
-      "google_reviews_count": 286,
       "is_scoreable": false,
       "content_summary": "The **Burlesque Hall of Fame** in Las Vegas is a tribute to the colorful and captivating world of burlesque, offering a unique blend of history, performance art, and cultural significance. With a rich collection of memorabilia, engaging exhibits, and an atmosphere suffused with glamour and nostalgia, this museum is a must-visit for anyone fascinated by the evolution of entertainment and the art of the tease.",
       "content_description": "**The Burlesque Hall of Fame** is unlike any other museum, celebrating the vibrant history of burlesque from its roots to modern interpretations. Nestled in the entertainment capital of the world, this museum houses an extensive collection of artifacts, costumes, and photographs that tell the story of this provocative art form. From the dazzling costumes of legendary performers to video archives documenting iconic acts, visitors are transported into a world where glamour, comedy, and dance come together in an unforgettable blend of excitement and artistry. The exhibits not only showcase the performers but also explore the cultural landscape that made burlesque a pivotal part of America's entertainment history.  With the walls adorned with memorabilia from some of the biggest names in the industry, each piece tells a story, making it a treasure trove for enthusiasts and newcomers alike.  **The Hall of Fame** also hosts annual events, including the renowned *Miss Exotic World Pageant*, where the charming spirit of burlesque is alive and celebrated.  The architecture of the museum bears a distinctive vintage aesthetic, inviting visitors to step back in time as they explore the lively history within its walls.  Visitors can immerse themselves in the art of tease, getting a unique insight into not just burlesque as a performative genre, but how it intersects with broader themes of *feminism*, *sexuality*, and *artistic expression* in society.  Whether you’re a fan of the risqué or simply curious about this lively chapter in American history, the **Burlesque Hall of Fame** offers a captivating experience that is not to be missed.",
@@ -150,96 +146,7 @@
       ],
       "content_generated_at": "2026-01-25T02:54:12Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.neonmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "2300"
-            },
-            "open": {
-              "day": 0,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "2300"
-            },
-            "open": {
-              "day": 1,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2300"
-            },
-            "open": {
-              "day": 2,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2300"
-            },
-            "open": {
-              "day": 3,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2300"
-            },
-            "open": {
-              "day": 4,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2300"
-            },
-            "open": {
-              "day": 5,
-              "time": "1500"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "2300"
-            },
-            "open": {
-              "day": 6,
-              "time": "1500"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 3:00 – 11:00 PM",
-          "Tuesday: 3:00 – 11:00 PM",
-          "Wednesday: 3:00 – 11:00 PM",
-          "Thursday: 3:00 – 11:00 PM",
-          "Friday: 3:00 – 11:00 PM",
-          "Saturday: 3:00 – 11:00 PM",
-          "Sunday: 3:00 – 11:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.4,
-      "google_reviews_count": 13010
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-nv-reno-nevada-museum-of-art",
@@ -320,86 +227,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 3,
       "effective_pas": 3,
-      "outcome_tier": "Regionally Important",
-      "website_google": "https://www.nevadaart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 6:00 PM",
-          "Wednesday: 10:00 AM – 6:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1509
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-nv-reno-sierra-arts-gallery",
@@ -470,76 +298,7 @@
       "content_generated_at": "2026-01-25T02:54:30Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(775) 329-2787",
-      "website_google": "http://www.sierraarts.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 42
+      "phone": "(775) 329-2787"
     },
     {
       "museum_id": "usa-nv-sparks-sparks-heritage-museum",

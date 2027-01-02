@@ -73,56 +73,7 @@
       ],
       "content_generated_at": "2026-01-25T03:48:33Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.amff.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 69
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-american-precision-museum",
@@ -192,76 +143,7 @@
       ],
       "content_generated_at": "2026-01-25T03:48:40Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.americanprecision.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1600"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:00 PM",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 329
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-bennington-museum",
@@ -333,11 +215,7 @@
       ],
       "content_generated_at": "2026-01-25T03:48:46Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.benningtonmuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 512
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-brattleboro-museum-and-art-center",
@@ -399,75 +277,6 @@
       "city_tier": 3,
       "phone": "(802) 257-0124",
       "is_scoreable": true,
-      "website_google": "http://www.brattleboromuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 177,
       "content_summary": "Set in the heart of downtown Brattleboro, the Brattleboro Museum & Art Center (BMAC) is a lively regional destination for contemporary art with a distinctly Vermont sensibility. Expect thoughtfully curated, frequently changing exhibitions—often spotlighting New England–based artists alongside nationally recognized voices—presented in an approachable, visitor-friendly setting. It’s the kind of museum where you can see something unexpected, talk to a staff member who knows the work well, and leave with fresh ideas. Perfect for art lovers who enjoy discovery and a strong sense of place.",
       "content_description": "**Brattleboro Museum & Art Center (BMAC)** is a regional powerhouse for contemporary art—small enough to feel intimate, yet ambitious in its programming. Rather than relying on a static “permanent collection” experience, BMAC shines through **rotating exhibitions** that bring fresh perspectives to painting, photography, sculpture, installation, and craft-informed practices. For travelers, that means each visit feels like a new chapter: you’re not just checking off famous names—you’re encountering living artists and current conversations in art, often with a strong connection to Vermont and the broader New England creative scene.\n\nThe museum’s downtown setting is part of its appeal: BMAC is woven into Brattleboro’s walkable arts district, making it ideal for pairing with nearby galleries, bookshops, and cafés. Inside, the presentation emphasizes **close looking**—clean sightlines, focused lighting, and enough breathing room to spend time with individual works. Exhibitions frequently foreground *contemporary* approaches that blur categories—where *materiality*, process, and social themes matter as much as image.\n\nFor art enthusiasts, the visitor experience is notably engaged and human-scaled. You’ll typically find clear interpretive texts, a calendar that encourages repeat visits, and programming that can include talks or events tied to exhibitions. Come ready to slow down, follow your curiosity, and enjoy a museum that feels both locally rooted and outward-looking—an excellent stop for anyone building a Vermont itinerary around art.",
       "content_highlights": [
@@ -537,75 +346,6 @@
       "city_tier": 3,
       "is_scoreable": false,
       "phone": "(802) 656-0750",
-      "website_google": "https://www.uvm.edu/fleming",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 7:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 12:00 – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 124,
       "content_summary": "The **Fleming Museum of Art** at the University of Vermont is a hidden gem in Burlington, blending a remarkable art collection with an intimate setting. Visitors can explore a diverse range of artworks from different civilizations, making it a unique destination for art lovers and casual visitors alike.",
       "content_description": "**Fleming Museum of Art** is a cultural oasis nestled within the vibrant campus of the University of Vermont in Burlington. Established in 1931, this museum houses an impressive collection of over 25,000 works of art, spanning various periods and cultures, including American, Asian, African, and European art. What sets the **Fleming Museum** apart is not only its extraordinary array of pieces but also its commitment to providing an engaging and accessible experience for all visitors, from students and faculty to tourists and families. The museum's intimate setting allows for a thoughtful and personal interaction with art that larger venues often lack. \n\nThe architecture of the **Fleming Museum** itself is a blend of modern and traditional styles, featuring striking spaces that enhance the visitor experience. The galleries are thoughtfully arranged, allowing visitors to discover thematic exhibitions that rotate regularly, showcasing both contemporary works and historical artifacts. The museum often hosts engaging programs, including artist talks, workshops, and community events, ensuring that there is always something new to experience. The deep-rooted connection to the university also means there are frequent collaborations with academic departments, making the museum a hub of cultural exchange. Whether you are a seasoned art aficionado or a first-time visitor, the **Fleming Museum of Art** invites you to immerse yourself in the remarkable world of art and culture amidst the picturesque backdrop of Burlington. \n\nA visit to the museum promises an enriching experience that transcends geographical boundaries, allowing you to explore the ways art reflects and shapes human experience across generations and cultures. Don't miss this vibrant spot that beautifully illustrates the power of creativity and community engagement.",
       "content_highlights": [
@@ -677,65 +417,6 @@
       "city_tier": 3,
       "is_scoreable": false,
       "phone": "(802) 388-2117",
-      "website_google": "https://henrysheldonmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 36,
       "content_summary": "The **Henry Sheldon Museum of Vermont History** is a hidden gem where visitors can explore the rich tapestry of Vermont's past. With a diverse collection of artifacts, documents, and historical narratives, this museum invites you to discover the stories that shaped the Green Mountain State. It's a must-visit for history buffs and culture enthusiasts alike.",
       "content_description": "**Henry Sheldon Museum of Vermont History** offers a unique glimpse into the vibrant history of Vermont, showcasing the evolution of its culture and society through engaging exhibits. Nestled in the picturesque town of Middlebury, this museum is not just a repository of artifacts; it serves as a storytelling hub where every display is a chapter in Vermont’s narrative. From early Native American history to the dynamics of modern-day life, visitors can explore a myriad of themes encompassing agriculture, industry, art, and community engagement. The museum features *historical documents*, *vintage photographs*, and *handcrafted items* that reflect the ingenuity and resilient spirit of the Vermonters throughout the ages.  Following your exploration through the various exhibitions, take a moment to appreciate the museum's architecture, which harmoniously blends with the historic character of Middlebury, enhancing your visit with an aesthetic experience as delightful as the collections themselves.  As you walk through the spaces, you’ll find immersive programs and seasonal events that further enrich your understanding of the heritage and traditions of Vermont, making each visit distinctly memorable. The *dedication* and *passion* of the staff will surely add to your experience as they are eager to share intriguing stories and insights about the state's history.  Visiting the **Henry Sheldon Museum** isn't just about seeing; it’s about experiencing and connecting with Vermont's past in a lively, respectful, and thoughtful manner.  This intent to connect makes it a standout destination for anyone looking to delve deeper into the heritage of one of America's most iconic states.",
       "content_highlights": [
@@ -821,86 +502,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "collection_based_strength": 2,
-      "phone": "(802) 443-5007",
-      "website_google": "http://museum.middlebury.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 67
+      "phone": "(802) 443-5007"
     },
     {
       "museum_id": "usa-vt-unknown-old-stone-house-museum",
@@ -970,76 +572,7 @@
       ],
       "content_generated_at": "2026-01-25T03:49:33Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://oldstonehousemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 146
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-shelburne-museum",
@@ -1109,11 +642,7 @@
       ],
       "content_generated_at": "2026-01-25T03:49:39Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.shelburnemuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 2104
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-vermont-center-for-photography",
@@ -1185,76 +714,7 @@
       ],
       "content_generated_at": "2026-01-25T03:49:44Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.vcphoto.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 49
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-vermont-granite-museum",
@@ -1326,11 +786,7 @@
       ],
       "content_generated_at": "2026-01-25T03:49:51Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.vtgranitemuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.6,
-      "google_reviews_count": 154
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-vt-unknown-vermont-historical-society",
@@ -1391,65 +847,6 @@
       "city_tier": 3,
       "phone": "(802) 479-8500",
       "is_scoreable": false,
-      "website_google": "http://www.vermonthistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:00 AM – 4:00 PM",
-          "Wednesday: 9:00 AM – 4:00 PM",
-          "Thursday: 9:00 AM – 4:00 PM",
-          "Friday: 9:00 AM – 4:00 PM",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 40,
       "content_summary": "The Vermont Historical Society in Barre is a treasure trove of the Green Mountain State's rich heritage. Visitors can explore a diverse array of exhibits that capture the spirit of Vermont, from its early settlement days to modern advancements. A visit here promises both education and inspiration, making it a must-see for history enthusiasts and curious travelers alike.",
       "content_description": "**The Vermont Historical Society** is not just a museum; it is a vibrant hub of history, culture, and community. Nestled in Barre, this historic preservation center invites visitors to delve deep into Vermont's unique past through a multitude of engaging exhibits and collections. Discover the stories of early settlers, the impact of industry on the state, and the development of its rich artistic traditions. The museum offers a wealth of artifacts that paint a vivid picture of Vermont's evolution from a frontier territory to a modern leader in sustainability and innovation. Here, history truly comes alive!  Join guided tours that highlight specific eras or immerse yourself in hands-on activities designed for visitors of all ages.  Whether you’re examining intricate local craftsmanship or engaging with knowledgeable staff who are passionate about their state's heritage, every corner of **the Vermont Historical Society** encourages exploration and curiosity.  Typically featuring temporary and rotating exhibits, each visit can unveil new perspectives of the state's history, ensuring that even frequent visitors can find something fresh and inspiring.  Supporting local artists and providing educational programs, this museum is a vital part of the community fabric.  Come and experience firsthand the allure that keeps both locals and tourists returning!  ",
       "content_highlights": [
@@ -1522,10 +919,6 @@
       "city_tier": 3,
       "phone": "(802) 457-1822",
       "is_scoreable": false,
-      "website_google": "https://www.woodstockhistorycenter.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.3,
-      "google_reviews_count": 16,
       "content_summary": "The **Woodstock History Center** invites visitors to journey through time, showcasing the rich heritage and unique character of Woodstock, Vermont. With its meticulously preserved artifacts and engaging exhibitions, this historic preservation destination is a gem for history enthusiasts and curious travelers alike.",
       "content_description": "**Woodstock History Center** stands as a vital hub for understanding the vibrant past of this picturesque Vermont town. Located in the heart of Woodstock, the center offers a deep dive into local history through various exhibits that celebrate the area's architectural beauty and cultural significance. Visitors are welcomed by a charming, historic building, which itself is a testament to the town's architectural heritage, blending rustic charm with historical integrity. Here, history is not just preserved; it's brought to life through engaging storytelling and interactive displays.   \n\nThe museum's extensive collections encompass a wide array of artifacts, including period clothing, photographs, and furniture that reflect the daily lives of Woodstock's residents throughout the years. Highlights include the region's historic documents and photographs that tell tales of the town's development, such as the rise of the local woolen mills and the evolution of its tourism sector. Furthermore, the **Woodstock History Center** creates a welcoming environment with knowledgeable staff who are eager to share insights and anecdotes, making every visit a memorable learning experience. Whether you're a history buff or simply seeking a cozy retreat into the past, this center promises a fascinating exploration of Woodstock’s rich legacy.",
       "content_highlights": [
@@ -1609,76 +1002,7 @@
       "content_generated_at": "2026-01-25T03:50:10Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(802) 362-1788",
-      "website_google": "https://hildene.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1630"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 4:30 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: 10:00 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1349
+      "phone": "(802) 362-1788"
     },
     {
       "museum_id": "usa-vt-manchester-southern-vermont-arts-center",
@@ -1759,85 +1083,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "https://www.svac.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 176,
       "primary_art_focus": "Modern/Contemporary"
     }
   ],

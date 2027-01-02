@@ -61,75 +61,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(206) 842-2773",
-      "website_google": "http://www.bainbridgehistorymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 269,
       "is_scoreable": false,
       "content_summary": "The Bainbridge Island Historical Museum offers a captivating journey through the rich heritage of Bainbridge Island and the Puget Sound region. With its diverse collections and immersive exhibits, this museum invites visitors to explore the unique stories that shaped the local community and the vibrant culture of Washington State.",
       "content_description": "Architecturally, the **Bainbridge Island Historical Museum** stands out with its charming, historic building that reflects the island's character. The museum is designed to create an inviting and intimate atmosphere, encouraging exploration and discovery. Features such as restored vintage maritime tools, local art, and evocative photography deepen the visitor experience, affording an understanding of the cultural heritage unique to this region. Every exhibition is expertly curated to engage visitors of all ages, making it a perfect destination for families, history buffs, and casual visitors alike. With its cozy yet informative ambiance, the Bainbridge Island Historical Museum provides a valuable opportunity to delve into the stories of resilience, community, and heritage that define the spirit of this enchanting island. So, whether you're a local or just passing through, your visit promises an enriching experience that connects you to the past while fostering a greater appreciation for the present.",
@@ -214,96 +145,7 @@
       "content_generated_at": "2026-01-25T03:50:41Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 3,
-      "website_google": "http://www.biartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 926
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-wa-unknown-bellevue-art-museum",
@@ -376,11 +218,7 @@
       ],
       "content_generated_at": "2026-01-25T03:50:52Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "https://www.bellevuearts.org/",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.1,
-      "google_reviews_count": 599
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-cascadia-art-museum",
@@ -451,76 +289,7 @@
       "content_generated_at": "2026-01-25T03:50:59Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(425) 336-4809",
-      "website_google": "https://www.cascadiaartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 228
+      "phone": "(425) 336-4809"
     },
     {
       "museum_id": "usa-wa-unknown-children-s-museum-of-tacoma",
@@ -592,86 +361,7 @@
       ],
       "content_generated_at": "2026-01-25T03:51:06Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://greentrike.org/childrens-museum-of-tacoma",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2014
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-confluence-gallery-and-art-center",
@@ -728,75 +418,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(509) 997-2787",
-      "website_google": "https://confluencegallery.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 38,
       "is_scoreable": false,
       "content_summary": "The **Confluence Gallery and Art Center** in Twisp is a vibrant hub of creativity that celebrates local culture and contemporary art. Its unique blend of exhibitions, workshops, and community engagement makes it a must-visit for art lovers and travelers seeking authentic experiences in the Pacific Northwest.",
       "content_description": "**Confluence Gallery and Art Center** stands as a beacon of artistic expression and community connection in the heart of Twisp, Washington. This charming gallery showcases a rotating selection of works by local and regional artists, reflecting the rich cultural tapestry of the Methow Valley. Visitors can expect to encounter a range of artistic mediums, from *contemporary paintings* to *sculptures*, each telling a story that resonates with the surrounding landscape and its people. The emphasis on local talent fosters a sense of community and draws in those eager to discover fresh creativity, often through interactive exhibits that invite participation.  \n\nBeyond its fascinating exhibitions, **Confluence Gallery and Art Center** also plays a critical role in education, hosting workshops that provide hands-on learning experiences for artists of all ages. Whether you’re interested in *ceramics*, *textiles*, or *photography*, there’s something for everyone looking to expand their artistic skills in a supportive environment. The gallery's rustic architecture, which incorporates natural materials and elements of the local landscape, enhances the overall experience, immersing you in the beauty of the region. A visit to this unique space not only supports the arts but also cultivates appreciation for contemporary art practices and the vibrant community that surrounds them.",
@@ -868,9 +489,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(360) 678-3396",
-      "business_status": "OPERATIONAL",
-      "google_rating": 3,
-      "google_reviews_count": 1,
       "is_scoreable": true,
       "content_summary": "In the historic seaport village of Coupeville, the Coupeville Arts Center offers an intimate, locally grounded museum experience where Whidbey Island’s creative spirit takes center stage. Expect thoughtfully curated exhibitions that spotlight Pacific Northwest makers—painters, photographers, ceramicists, and fiber artists—often inspired by the region’s shifting light, shorelines, and maritime heritage. It’s a rewarding stop for art lovers who enjoy discovering new voices, meeting artists in a community setting, and pairing gallery time with a walk through one of Washington’s most picturesque small towns.",
       "content_description": "Set within the charming waterfront town of Coupeville, the **Coupeville Arts Center** is best approached as a concentrated dose of Whidbey Island’s artistic life—less a blockbuster destination than a place to **see what the Pacific Northwest is making right now**. Exhibitions typically emphasize regional work across painting, photography, ceramics, and mixed media, with a recurring fascination for the island’s coastal atmosphere: tidal flats, weather fronts, and the nuanced greys and blues that have long fed local *landscape* traditions. For travelers who like to trace a place through its makers, it’s a satisfying, human-scale encounter with contemporary practice and craft.\n\nArchitecturally and experientially, the appeal is its **small-town, walkable setting**—an art stop that fits seamlessly into a day of exploring Coupeville’s historic streets and waterfront views. Inside, you’ll find gallery spaces that encourage close looking: brushwork, glazing, and print textures read beautifully at this scale, and the rotation of shows keeps repeat visits fresh. Rather than overwhelming you with encyclopedic breadth, the Center rewards attention with **strong local voices**, seasonal exhibitions, and the chance to connect the art on the walls to the landscape outside.\n\nPlan to linger: this is the kind of museum where conversation—about process, materials, and regional identity—feels natural, and where art viewing pairs effortlessly with a slow travel rhythm: gallery time, then a stroll along the harbor, and back again for another pass through the work.",
@@ -955,76 +573,7 @@
       ],
       "content_generated_at": "2026-01-25T03:51:31Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.cowlitzcountyhistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 116
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-foss-waterway-seaport",
@@ -1096,66 +645,7 @@
       ],
       "content_generated_at": "2026-01-25T03:51:40Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.fosswaterwayseaport.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 621
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-gallery-one-visual-arts-center",
@@ -1214,85 +704,6 @@
       "notes": null,
       "city_tier": 1,
       "phone": "(509) 925-2670",
-      "website_google": "http://www.gallery-one.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 5:00 PM",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 93,
       "is_scoreable": false,
       "content_summary": "Discover the unique charm of **Gallery One Visual Arts Center** in Ellensburg, where creativity meets community. This vibrant hub showcases local artists and offers a hands-on experience in the world of visual arts, making it a must-visit for anyone seeking inspiration and culture.",
       "content_description": "**Gallery One Visual Arts Center** is a haven for art enthusiasts and curious travelers alike. Nestled in the heart of Ellensburg, this center stands out not only for its engaging collection of artwork but also for its commitment to fostering local talent. The gallery is more than just an exhibit space; it serves as a community hub where artists and visitors come together to appreciate and create art in a welcoming environment. From contemporary pieces to traditional works, the center displays an eclectic mix that reflects both local culture and international influences. Visitors can immerse themselves in a variety of exhibitions featuring *painting*, *sculpture*, and *mixed media* crafted by talented regional artists, making each visit a fresh experience. \n\nThe architectural design of **Gallery One** enhances the art-viewing experience with its open spaces and inviting atmosphere. Natural light floods through large windows, enhancing the vibrant colors of the artworks on display. Throughout the year, the center hosts diverse programs, including workshops, classes, and artist talks, encouraging interaction and fostering creativity among visitors of all ages. Whether you're an art novice or a seasoned connoisseur, the gallery offers a unique opportunity to engage with art on a personal level, making it a true treasure in Ellensburg's cultural landscape.",
@@ -1365,65 +776,6 @@
       "notes": "CSV: museum type 'HISTORY MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(206) 402-4029",
-      "website_google": "https://highlinemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 1:00 – 5:00 PM",
-          "Friday: 1:00 – 5:00 PM",
-          "Saturday: 1:00 – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.8,
-      "google_reviews_count": 37,
       "is_scoreable": false,
       "content_summary": "The **Highline Heritage Museum** in Burien offers a captivating journey through the rich history and culture of the region, showcasing unique artifacts, stories, and exhibits that connect the past with the present. It's a hidden gem for history buffs and curious travelers alike, eager to uncover the narratives that shaped this vibrant community.",
       "content_description": "**Highline Heritage Museum** stands as a testament to the vibrant history and diverse culture of Burien and the surrounding areas. Nestled in the heart of the city, this history museum invites visitors to explore a rich tapestry of local stories, from the indigenous peoples who first inhabited the region to the more recent developments that shaped its identity. The museum not only serves as an educational resource but also as a cultural hub where the past and present intertwine. Step inside to discover rotating exhibits filled with *artifacts*, *photographs*, and *documents* that bring to life the fascinating tales of the area's settlers, industries, and significant events. The engaging displays encourage personal connections as visitors can see how the community has evolved over the decades.  As you wander through the museum, you'll notice the thoughtfully designed spaces that enhance your exploration. The architecture reflects a blend of modern and traditional styles, creating an inviting atmosphere that's perfect for curious minds of all ages.  No visit is complete without participating in hands-on activities or community events often hosted in this welcoming environment. Attend lectures, workshops, and storytelling sessions that deepen your understanding of the area’s history while also fostering a sense of connection with fellow visitors.  Whether you're a local resident or a traveling history enthusiast, the **Highline Heritage Museum** promises a memorable and enriching experience.  Discover the stories that shaped this unique region and leave with a greater appreciation for its heritage.",
@@ -1507,36 +859,7 @@
       "content_generated_at": "2026-01-25T03:52:02Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(206) 582-3000",
-      "website_google": "http://www.holocaustcenterseattle.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 58
+      "phone": "(206) 582-3000"
     },
     {
       "museum_id": "usa-wa-unknown-jansen-art-center",
@@ -1607,76 +930,7 @@
       "content_generated_at": "2026-01-25T03:52:11Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(360) 354-3600",
-      "website_google": "http://www.jansenartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 5:00 PM",
-          "Wednesday: 9:30 AM – 5:00 PM",
-          "Thursday: 9:30 AM – 5:00 PM",
-          "Friday: 9:30 AM – 5:00 PM",
-          "Saturday: 9:30 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 120
+      "phone": "(360) 354-3600"
     },
     {
       "museum_id": "usa-wa-unknown-jefferson-museum-of-art-history",
@@ -1736,10 +990,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(360) 385-1003",
-      "website_google": "http://www.jchsmuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.7,
-      "google_reviews_count": 44,
       "is_scoreable": false,
       "content_summary": "Discover the charm of the **Jefferson Museum of Art & History** in Port Townsend, where history and creativity come alive. Nestled in a beautifully restored historic building, the museum offers a treasure trove of local art, fascinating historical artifacts, and immersive exhibits that tell the unique stories of the region. A visit here is not just an education—it's an experience steeped in the culture of the Pacific Northwest.",
       "content_description": "**Jefferson Museum of Art & History** showcases the rich tapestry of Port Townsend’s artistic and historical legacy. Housed in a stunning 1890s building, the museum itself is a work of *Victorian architecture*, both inviting and intriguing. As you step inside, the atmosphere evokes a sense of time travel, transporting visitors back to an era where art and history were intertwined in the community's daily life. Through carefully curated exhibits, the museum shines a spotlight on local artists and historical narratives that shaped the town's identity, from maritime adventures to the influence of early settlers. \n\nWithin its galleries, visitors will encounter an engaging blend of art forms and historical memorabilia. The museum's collection includes *fine art*, period photographs, and artifacts that collectively narrate the stories of Port Townsend's vibrant cultural heritage. Interactive displays and educational programs invite visitors to delve deeper into the artistic processes and historical contexts, making each visit not only visually stimulating but also intellectually enriching. Furthermore, the museum often hosts workshops, presentations, and cultural events that further immerse guests in the local art scene. Whether it’s your first visit or a return trip, the **Jefferson Museum of Art & History** promises new discoveries and inspiration for all who walk through its doors.",
@@ -1809,55 +1059,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(253) 841-8748",
-      "website_google": "https://karctr.puyallupsd.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 1:00 – 4:00 PM",
-          "Wednesday: 1:00 – 4:00 PM",
-          "Thursday: 1:00 – 4:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.6,
-      "google_reviews_count": 84,
       "is_scoreable": false,
       "content_summary": "Nestled in the heart of Puyallup, the **Karshner Museum and Center for Culture & Arts** is a hidden gem that captivates visitors with its rich cultural offerings and engaging exhibits. With a focus on local history and arts, this museum provides an immersive experience that showcases the unique heritage of the region. A visit here will leave you inspired and enlightened about the vibrant culture that thrives in Puyallup.",
       "content_description": "**Karshner Museum and Center for Culture & Arts** stands out as a vibrant hub for local culture and creativity, inviting visitors to explore its diverse collections. This charming museum is renowned for its dedication to showcasing the significance of local heritage through a variety of exhibits that cater to art aficionados, history buffs, and curious minds alike. From fascinating artifacts that tell the story of Puyallup's past to captivating art displays, there's something for everyone to enjoy. The museum often features rotating exhibits that celebrate both regional artists and the broader scope of American art, making each visit a unique experience.  \n\nThe architecture of the **Karshner Museum** itself adds to the allure, with its inviting layout that encourages visitor engagement. As you stroll through the galleries, you'll find yourself immersed in a world where history and art intersect, providing an enriching backdrop for exploration and learning. The museum also emphasizes educational programming, offering workshops and events that enhance the visitor experience and foster a deeper appreciation for the arts and culture. Whether you're admiring historical textile collections or participating in hands-on activities, every aspect of your visit is designed to inspire and educate, making the **Karshner Museum and Center for Culture & Arts** a must-see destination in Puyallup.",
@@ -1929,85 +1130,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(360) 479-6226",
-      "website_google": "https://kitsapmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 94,
       "is_scoreable": false,
       "content_summary": "Explore the rich tapestry of Kitsap County's history at the **Kitsap History Museum** in Bremerton. This charming museum provides a unique glimpse into local heritage, showcasing everything from indigenous cultures to the naval history that shapes the area today. A visit here is a must for history enthusiasts and families alike.",
       "content_description": "**Kitsap History Museum** invites you to journey through time and discover the stories that define Bremerton and its surrounding communities. Located in a beautiful historic building, the museum offers a welcoming atmosphere that highlights the area's diverse narratives. Gaze upon exhibits that meld historical artifacts with engaging storytelling, illuminating the lives of the people who have shaped Kitsap County. From the early Klickitat tribes to the evolution of naval shipbuilding, each display provides insight that is both educational and engaging. Visitors will be captivated by the unique blend of local narratives and broader historical events that are integral to understanding the region's identity. \n\nAs you wander through the museum, don’t miss the interactive exhibits designed to inspire curiosity in visitors of all ages. Families will appreciate the hands-on activities that encourage a deeper connection with history. The layout allows for an immersive experience, where you can meander through time and uncover stories that resonate. Engaging programs and occasional special exhibitions further enhance the visitor experience, making each trip to the **Kitsap History Museum** a new adventure. Whether you’re a history buff or just looking for a fun and informative outing, this museum is a gem worth exploring during your travels to Bremerton.",
@@ -2091,86 +1213,7 @@
       "content_generated_at": "2026-01-25T03:52:42Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(206) 789-5707",
-      "website_google": "http://www.nordicmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2234
+      "phone": "(206) 789-5707"
     },
     {
       "museum_id": "usa-wa-unknown-pacific-bonsai-museum",
@@ -2242,86 +1285,7 @@
       "content_generated_at": "2026-01-25T03:52:52Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(253) 353-7345",
-      "website_google": "http://www.pacificbonsaimuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 1786
+      "phone": "(253) 353-7345"
     },
     {
       "museum_id": "usa-wa-unknown-pacific-northwest-quilt-fiber-arts-museum",
@@ -2393,76 +1357,7 @@
       "content_generated_at": "2026-01-25T03:52:58Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(360) 466-4288",
-      "website_google": "http://www.qfamuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: 11:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 212
+      "phone": "(360) 466-4288"
     },
     {
       "museum_id": "usa-wa-unknown-port-angeles-fine-arts-center",
@@ -2521,65 +1416,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(360) 457-3532",
-      "website_google": "http://www.pafac.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 278,
       "is_scoreable": true,
       "content_summary": "The Port Angeles Fine Arts Center is a rewarding stop for art lovers exploring Washington’s Olympic Peninsula—part gallery, part cultural hub, and part garden experience. Expect rotating exhibitions that spotlight contemporary regional voices alongside broader Northwest creative currents, often with an emphasis on craft, material experimentation, and place-based ideas. The setting encourages slow looking: you can pair a focused gallery visit with time outdoors, making it an especially satisfying museum break between waterfront walks and park adventures.",
       "content_description": "**Port Angeles Fine Arts Center** offers a thoughtfully scaled museum experience that feels rooted in the Olympic Peninsula while staying engaged with wider contemporary conversations. As a local arts institution, its strength is **fresh, rotating exhibitions**—you’re likely to encounter work by Pacific Northwest artists across painting, printmaking, photography, and mixed media, where *materiality* and *sense of place* often take center stage. Rather than a single permanent-display “greatest hits” model, the center rewards repeat visits: shows change, themes shift, and the galleries tend to highlight living artists and current ideas.\n\nArchitecturally, the appeal is in the **human-scale galleries** and the way the site typically integrates art viewing with a calmer, campus-like atmosphere. The experience suits visitors who enjoy seeing how art operates in a community—through exhibitions, programs, and an emphasis on accessibility—without the fatigue factor of a mega-museum. Expect an unhurried pace: time to read labels, look closely at technique, and connect what you’re seeing to the landscapes and cultural histories of the North Coast.\n\nFor travelers, this is an ideal “art interlude” on a Peninsula itinerary: combine an exhibition with time outdoors, then continue on to the waterfront or nearby nature destinations. If you’re passionate about contemporary practice, regional creativity, and the pleasure of discovering new names, **Port Angeles Fine Arts Center** is a memorable, locally grounded visit.",
@@ -2664,76 +1500,7 @@
       "content_generated_at": "2026-01-18T05:09:29Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(509) 943-4100",
-      "website_google": "http://www.visitthereach.us/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 496
+      "phone": "(509) 943-4100"
     },
     {
       "museum_id": "usa-wa-unknown-san-juan-islands-museum-of-art-ima",
@@ -2806,66 +1573,7 @@
       ],
       "content_generated_at": "2026-01-25T03:53:51Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.sjima.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 107
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-tacoma-art-museum",
@@ -2938,76 +1646,7 @@
       ],
       "content_generated_at": "2026-01-25T03:54:00Z",
       "content_model": "gpt-5.2",
-      "content_source": "openai",
-      "website_google": "http://www.tacomaartmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1460
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-vashon-maury-island-heritage-association",
@@ -3067,75 +1706,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(206) 463-7808",
-      "website_google": "https://vashonheritagemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 1:00 – 4:00 PM",
-          "Thursday: 1:00 – 4:00 PM",
-          "Friday: 1:00 – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 1:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 49,
       "is_scoreable": false,
       "content_summary": "The Vashon Maury Island Heritage Association reveals the captivating history and culture of Vashon and Maury Islands. This charming museum offers immersive exhibits and engaging community stories that celebrate island life, making it a must-visit destination for history buffs and curious travelers alike.",
       "content_description": "**Vashon Maury Island Heritage Association** is a hidden gem along the picturesque shores of Vashon Island. Nestled in a community that thrives on its rich maritime heritage and unique cultural identity, this museum serves as a portal into the diverse narratives that have shaped the islands over the centuries. The local artifacts and photographs thoughtfully curated throughout the exhibits draw you into the lives of the island's early inhabitants, artists, and families, each telling stories that resonate with the spirit of the island today. Visitors can expect a warm welcome from knowledgeable staff who are eager to share their passion for local history. This enriching experience unfolds in a cozy setting where every corner invites exploration and inquiry.        With collections ranging from *artifacts of the Puyallup Tribe* to displays on the island's agricultural heritage, the museum captures the essence of Vashon and Maury Islands while weaving a broader tapestry of regional influence.       The building itself, characterized by its charming local architecture, is reminiscent of the island's historic structures, providing not just a venue but a cultural landmark for reflection and engagement. Wander through rooms filled with photographs, tools, and stories that bring the island's past to life, and take part in special events that further connect the island's community to its heritage. **Vashon Maury Island Heritage Association** isn’t just a museum; it's a heartfelt community endeavor that invites visitors to experience the pulse of island life and history firsthand.",
@@ -3220,76 +1790,7 @@
       ],
       "content_generated_at": "2026-01-25T03:54:15Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.wenatcheevalleymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 165
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-unknown-yakima-valley-museum-historical-society",
@@ -3361,76 +1862,7 @@
       ],
       "content_generated_at": "2026-01-25T03:54:21Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.yvmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 393
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-bellingham-whatcom-museum",
@@ -3501,76 +1933,7 @@
       ],
       "content_generated_at": "2026-01-25T03:54:28Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.whatcommuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 5:00 PM",
-          "Thursday: 12:00 – 5:00 PM",
-          "Friday: 12:00 – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 330
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-everett-schack-art-center",
@@ -3645,86 +2008,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "collection_based_strength": 2,
-      "phone": "(425) 259-5050",
-      "website_google": "http://www.schack.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 330
+      "phone": "(425) 259-5050"
     },
     {
       "museum_id": "usa-wa-gig-harbor-harbor-history-museum",
@@ -3797,66 +2081,7 @@
       ],
       "content_generated_at": "2026-01-25T03:54:47Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.harborhistorymuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 254
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-goldendale-maryhill-museum-of-art",
@@ -3930,96 +2155,7 @@
       "content_generated_at": "2026-01-25T03:54:57Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "collection_based_strength": 3,
-      "website_google": "https://www.maryhillmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1119
+      "collection_based_strength": 3
     },
     {
       "museum_id": "usa-wa-ilwaco-columbia-pacific-heritage-museum",
@@ -4091,66 +2227,7 @@
       "content_generated_at": "2026-01-25T03:55:04Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(360) 642-3446",
-      "website_google": "https://columbiapacificheritagemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 151
+      "phone": "(360) 642-3446"
     },
     {
       "museum_id": "usa-wa-la-conner-museum-of-northwest-art",
@@ -4231,95 +2308,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Consider",
-      "website_google": "https://www.monamuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 12:00 – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 205,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -4391,11 +2379,7 @@
       "content_generated_at": "2026-01-25T03:55:20Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(360) 876-3693",
-      "website_google": "https://www.sidneymuseumandarts.com/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.5,
-      "google_reviews_count": 47
+      "phone": "(360) 876-3693"
     },
     {
       "museum_id": "usa-wa-seattle-arboretum-foundation",
@@ -4467,86 +2451,7 @@
       "content_generated_at": "2026-01-25T03:55:28Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(206) 325-4510",
-      "website_google": "http://www.arboretumfoundation.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 4:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 139
+      "phone": "(206) 325-4510"
     },
     {
       "museum_id": "usa-wa-seattle-burke-museum-of-natural-history-and-culture",
@@ -4619,86 +2524,7 @@
       ],
       "content_generated_at": "2026-01-25T03:55:36Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.burkemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 1092
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-seattle-frye-art-museum",
@@ -4778,76 +2604,7 @@
       "primary_art_focus": "Modern/Contemporary",
       "collection_based_pas": 4,
       "effective_pas": 4,
-      "outcome_tier": "Regionally Important",
-      "website_google": "https://fryemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1787
+      "outcome_tier": "Regionally Important"
     },
     {
       "museum_id": "usa-wa-seattle-henry-art-gallery",
@@ -4923,66 +2680,7 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "collection_based_strength": 2,
-      "primary_art_focus": "Modern/Contemporary",
-      "website_google": "http://www.henryart.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 7:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 431
+      "primary_art_focus": "Modern/Contemporary"
     },
     {
       "museum_id": "usa-wa-seattle-museum-of-history-and-industry-mohai",
@@ -5052,96 +2750,7 @@
       ],
       "content_generated_at": "2026-01-25T03:56:05Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://mohai.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1905
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-seattle-northwest-african-american-museum",
@@ -5214,66 +2823,7 @@
       ],
       "content_generated_at": "2026-01-25T03:56:11Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.naamnw.org",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 565
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-seattle-wing-luke-museum-of-the-asian-pacific-american",
@@ -5344,76 +2894,7 @@
       "content_generated_at": "2026-01-25T03:56:18Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(206) 623-5124",
-      "website_google": "http://www.wingluke.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 774
+      "phone": "(206) 623-5124"
     },
     {
       "museum_id": "usa-wa-spokane-northwest-museum-of-arts-and-culture",
@@ -5493,85 +2974,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Regionally Important",
-      "website_google": "http://www.northwestmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 1797,
       "primary_art_focus": "Impressionist"
     },
     {
@@ -5644,96 +3046,7 @@
       ],
       "content_generated_at": "2026-01-25T03:56:37Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.columbiagorgemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 462
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-tacoma-lemay-america-s-car-museum",
@@ -5804,76 +3117,7 @@
       ],
       "content_generated_at": "2026-01-25T03:56:42Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "http://www.americascarmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 4459
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-tacoma-museum-of-glass",
@@ -5953,75 +3197,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://www.museumofglass.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 4277,
       "primary_art_focus": "Modern/Contemporary"
     },
     {
@@ -6095,76 +3270,7 @@
       "content_generated_at": "2026-01-25T03:57:00Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "phone": "(360) 993-5679",
-      "website_google": "http://www.cchmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1600"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 11:00 AM – 4:00 PM",
-          "Wednesday: 11:00 AM – 4:00 PM",
-          "Thursday: 11:00 AM – 4:00 PM",
-          "Friday: 11:00 AM – 4:00 PM",
-          "Saturday: 11:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 157
+      "phone": "(360) 993-5679"
     },
     {
       "museum_id": "usa-wa-walla-walla-kirkman-house-museum",
@@ -6236,46 +3342,7 @@
       ],
       "content_generated_at": "2026-01-25T03:57:07Z",
       "content_model": "gpt-4o-mini",
-      "content_source": "openai",
-      "website_google": "https://www.kirkmanhousemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1400"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1400"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: Closed",
-          "Friday: Closed",
-          "Saturday: 10:00 AM – 2:00 PM",
-          "Sunday: 10:00 AM – 2:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 69
+      "content_source": "openai"
     },
     {
       "museum_id": "usa-wa-seattle-seattle-art-museum",

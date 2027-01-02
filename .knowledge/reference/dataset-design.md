@@ -53,7 +53,10 @@ MuseumSpark enriches each seed row into a complete museum record using:
 
 MuseumSpark enriches each seed row into a complete museum record using:
 
-- **Open data sources** (prioritized, free): Official museum websites, Wikipedia, Google Places, etc.
+- **Open data sources** (prioritized, free): Official museum websites, Wikidata, Wikipedia, OpenStreetMap, etc.
+- **Google Places is not an open source.** Its terms allow keeping the place ID, but not opening hours, ratings, reviews or
+  business status. Records must not have them, and a test checks this. Addresses, positions and phone numbers from Google are
+  still in use and need a free replacement: see `reports/locations/README.md`.
 - **LLM-assisted normalization**: Structured extraction, classification, and enrichment
 - **Computed fields**: `nearby_museum_count`, `primary_art`, `priority_score`, `outcome_tier` (derived)
 

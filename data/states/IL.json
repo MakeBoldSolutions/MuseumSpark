@@ -75,75 +75,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(312) 374-8790",
-      "website_google": "http://www.americanwritersmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 846,
       "planner_priority_score": 19,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Cultural Site",
@@ -236,85 +167,6 @@
       "collection_based_pas": 5,
       "effective_pas": 5,
       "outcome_tier": "Must-See",
-      "website_google": "https://www.artic.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 11:00 AM – 5:00 PM",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 5:00 PM",
-          "Thursday: 11:00 AM – 8:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 37467,
       "primary_art_focus": "Impressionist",
       "planner_priority_score": 1,
       "planner_outcome_tier": "Must-See",
@@ -407,85 +259,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(312) 642-4600",
-      "website_google": "https://www.chicagohistory.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "0930"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "0930"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 9:30 AM – 4:30 PM",
-          "Wednesday: 9:30 AM – 4:30 PM",
-          "Thursday: 9:30 AM – 4:30 PM",
-          "Friday: 9:30 AM – 4:30 PM",
-          "Saturday: 9:30 AM – 4:30 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 2685,
       "planner_priority_score": 10,
       "planner_outcome_tier": "Regionally Important",
       "planner_historical_context": 4,
@@ -557,85 +330,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'GENERAL MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 2,
       "phone": "(773) 947-0600",
-      "website_google": "http://www.dusablemuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 2073,
       "is_scoreable": false,
       "content_summary": "The **DuSable Museum of African American History** is a must-visit destination in Chicago, celebrating the rich cultural heritage and contributions of African Americans. With its diverse collections and engaging exhibits, this museum not only educates but also inspires visitors to reflect on the past and envision a more inclusive future.",
       "content_description": "**DuSable Museum of African American History** stands as a beacon of African American culture, history, and achievement in Chicago. Established in 1961, it is the first museum dedicated to the history and culture of African Americans, named in honor of Jean Baptiste Point du Sable, the city's first permanent non-Indigenous settler. The museum's mission is to provide an educational space that stimulates the discovery and celebration of African American history through various artistic and historical lenses. Guests will embark on a captivating journey that spans centuries, from the era of African heritage to contemporary diasporic experiences. Notably, the museum features a remarkable collection of over 15,000 artifacts, documents, and photographs that speak to the resilience and creativity of a community that has significantly shaped American history.   \n\nArchitecturally interesting, **DuSable Museum** is not only a hub of learning but also a stunning structure. Its design encourages creativity and community engagement, with thoughtfully curated spaces that invite reflection and dialogue. Visitors can engage with dynamic exhibits ranging from the legacy of the Underground Railroad to the cultural impact of the Harlem Renaissance. Each exhibit serves as a reminder of the past while fostering discussions about contemporary issues. Throughout the year, the museum also hosts various programs, including film series, lectures, and performances that enhance the visitor experience. A visit to **DuSable Museum** is both an exploration and a celebration—an unmissable opportunity to deepen one's understanding of the diverse tapestry that is American history.",
@@ -724,10 +418,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'ART MUSEUM' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(630) 834-0202",
-      "website_google": "https://elmhurstartmuseum.org/?utm_source=mutualart&utm_medium=referral",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.5,
-      "google_reviews_count": 320,
       "is_scoreable": true,
       "content_summary": "Elmhurst Art Museum is a smart, satisfying stop for art lovers who enjoy contemporary exhibitions in an intimate setting—and who appreciate architecture as much as objects. Best known for its relationship to the landmark McCormick House, this local museum pairs rotating shows with a strong sense of place, making visits feel focused and human-scaled. Expect thoughtfully curated galleries, occasional design-forward programming, and the pleasure of seeing art in conversation with one of Illinois’ most important mid-century modern homes.",
       "content_description": "**Elmhurst Art Museum** offers a rewarding, gallery-to-gallery experience for travelers who like their museum visits **curated, current, and close-up**. Rather than a vast encyclopedic collection, the museum emphasizes **rotating exhibitions**—often spotlighting contemporary and regional voices—so repeat visits can feel genuinely fresh. Inside, you’ll find a calm rhythm of rooms designed for looking: enough space to take in ambitious installations, yet intimate enough to linger with drawings, photographs, and materially rich works that reward close attention.\n\nA major draw is the museum’s architectural presence, especially the **McCormick House**, a celebrated work of mid-century design by **Ludwig Mies van der Rohe**. For fans of *Modernism* and *minimalist* spatial thinking, it’s a rare chance to experience Mies’ ideas at a domestic scale—clean lines, disciplined geometry, and an emphasis on proportion and light. Even if you come primarily for art, the house reframes your visit: exhibitions feel sharpened by the building’s clarity and restraint.\n\nVisitor-wise, this is an easy museum to love: **manageable in an hour or two**, welcoming for repeat pop-ins, and well suited to pairing with a day in Elmhurst. Come with a designer’s eye—note how architecture, daylight, and installation choices shape what you see—and you’ll leave feeling you’ve encountered both art and the ideas that present it.",
@@ -832,95 +522,6 @@
       "content_generated_at": "2026-01-25T01:59:25Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "http://www.evanstonartcenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 1,
-              "time": "1800"
-            },
-            "open": {
-              "day": 1,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1800"
-            },
-            "open": {
-              "day": 2,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 9:00 AM – 6:00 PM",
-          "Tuesday: 9:00 AM – 6:00 PM",
-          "Wednesday: 9:00 AM – 6:00 PM",
-          "Thursday: 9:00 AM – 6:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 4:00 PM",
-          "Sunday: 9:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 186,
       "planner_priority_score": 21,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 1,
@@ -1011,75 +612,6 @@
       "content_generated_at": "2026-01-25T01:59:36Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "http://www.freeportartmuseum.com",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 88,
       "planner_priority_score": 18,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 2,
@@ -1169,10 +701,6 @@
       "content_generated_at": "2026-01-25T01:59:45Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "http://www.ilholocaustmuseum.org/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.8,
-      "google_reviews_count": 1397,
       "planner_priority_score": 8,
       "planner_outcome_tier": "High Priority",
       "planner_historical_context": 4,
@@ -1257,55 +785,6 @@
       "content_generated_at": "2026-01-25T01:59:52Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "http://www.jacobyartscenter.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 12:00 – 6:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 152,
       "planner_priority_score": 21,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 1,
@@ -1389,65 +868,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(773) 761-9200",
-      "website_google": "http://www.leatherarchives.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1900"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1900"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 11:00 AM – 7:00 PM",
-          "Friday: 11:00 AM – 7:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 332,
       "planner_priority_score": 15,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Cultural Site",
@@ -1521,55 +941,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(224) 634-7722",
-      "website_google": "http://perfumepassage.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.9,
-      "google_reviews_count": 10,
       "is_scoreable": false,
       "content_summary": "The **Perfume Passage Foundation** is a fragrant oasis for enthusiasts and curious minds alike. This unique museum immerses visitors in the captivating world of scent, offering a rare exploration of the history, artistry, and science behind perfumes. A visit promises an enchanting experience that engages the senses and invites guests to discover the stories behind beloved fragrances.",
       "content_description": "**Perfume Passage Foundation** invites you on a sensory journey through the elusive and enchanting world of fragrance. Nestled in the charming town of Barrington, this one-of-a-kind museum celebrates the rich history of perfume-making, from ancient recipes to modern masterpieces. Here, visitors can indulge in the artistry of scent creation, discovering how raw materials are transformed into captivating perfumes that tell a story or evoke a memory. Each exhibit provides insights into the cultural significance of fragrances across different eras and civilizations, making it a fascinating stop for anyone who appreciates beauty, history, or the fine arts. \n\n As you wander through the carefully curated displays, expect to encounter beautiful glass bottles, intricate distillation apparatus, and interactive demonstrations that reveal the alchemy of scent. The ambience of the **Perfume Passage Foundation** is designed to immerse you fully—think of soft light filtering through delicate frosted glass, accompanied by wisps of aromatic fragrances that float through the air. A knowledgeable staff member may even offer personalized scent consultations, helping you identify your scent profile—a truly engaging experience that makes this museum more than just a passive visit. Come and discover how scents can evoke emotions, transport memories, and even influence moods, all within the walls of this uniquely dedicated space.",
@@ -1657,35 +1028,6 @@
       "notes": "CSV: phone from IRS 990 database CSV: museum type 'HISTORIC PRESERVATION' CSV: coordinates from IRS 990 database",
       "city_tier": 3,
       "phone": "(708) 725-2095",
-      "website_google": "https://pleasanthomeop.com/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: Closed",
-          "Thursday: 12:00 – 3:00 PM",
-          "Friday: Closed",
-          "Saturday: Closed",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.7,
-      "google_reviews_count": 148,
       "is_scoreable": false,
       "content_summary": "Discover an architectural gem steeped in history at Pleasant Home, a stunning example of the Prairie School movement. This historic preservation site invites visitors to explore its rich heritage, unique design features, and beautiful natural surroundings, making it a must-visit for architecture enthusiasts and history buffs alike.",
       "content_description": "**Pleasant Home** is not just a house; it’s a testament to the genius of architect *George W. Maher* and the Prairie School movement that flourished in the early 20th century. Located in the heart of Oak Park, this historic home showcases exquisite craftsmanship, innovative design, and a harmonious blend with nature. The lush garden surrounding the home adds to its serene atmosphere, inviting guests to experience a slice of history amid well-preserved natural beauty. Upon entering, visitors are greeted by breathtaking woodwork, *art glass* windows, and *custom stone elements*, each telling stories of craftsmanship and elegance from a bygone era. The architecture is not just about aesthetics but embodies a lifestyle that integrates function and art seamlessly. Visitors will have the opportunity to take guided tours, providing insights into the architectural details and the stories behind the people who called Pleasant Home their residence. The museum also hosts various events and workshops, making it an evolving part of the community, reinforcing its status as a key cultural landmark. Whether you are an avid architecture lover or simply seeking an enriching experience, **Pleasant Home** offers an unforgettable glimpse into the artistic legacy of the Prairie School style and the historic significance of Oak Park. Step back in time and let this unique museum capture your imagination while you explore its beauty and history.",
@@ -1772,75 +1114,6 @@
       "notes": null,
       "city_tier": 3,
       "phone": "(773) 702-8670",
-      "website_google": "http://www.renaissancesociety.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 6:00 PM",
-          "Thursday: 12:00 – 6:00 PM",
-          "Friday: 12:00 – 6:00 PM",
-          "Saturday: 10:00 AM – 6:00 PM",
-          "Sunday: 10:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.1,
-      "google_reviews_count": 53,
       "is_scoreable": false,
       "content_summary": "The Renaissance Society at the University of Chicago is a unique gem in the world of contemporary art, offering visitors an intimate gallery experience with a rotating selection of innovative exhibitions. Known for its commitment to showcasing new and challenging works, this museum serves as a platform for emerging artists and bold ideas, making it a must-visit destination for art enthusiasts.",
       "content_description": "**The Renaissance Society** is not just another contemporary art museum; it stands as a beacon of innovation and artistic experimentation in Chicago. Established in 1915, this non-collecting institution has carved out a remarkable niche by focusing on temporary exhibitions that feature the works of emerging artists, alongside renowned figures in the art world. The society's mission is to present the *cutting edge* of contemporary art, and this commitment ensures that every visit offers something new and thought-provoking. Visitors can expect to engage with art that challenges norms and sparks conversation, making each exhibit a unique experience.  \n\nThe museum is housed within the stunning architecture of the University of Chicago, which creates a beautiful backdrop for its dynamic exhibitions. With its spacious galleries and accessible layout, the **Renaissance Society** fosters an inviting environment where guests can immerse themselves in artistry and reflect on contemporary issues. Additionally, the museum hosts various public programs, including artist talks and panel discussions, allowing visitors to engage directly with the creators and the ideas behind their works. Whether you are a seasoned art lover or just curious to explore the shape of modern creativity, the **Renaissance Society** promises a vibrant encounter with the art of our time.",
@@ -1943,75 +1216,6 @@
       "content_source": "openai",
       "eca_score": 2,
       "collection_based_strength": 2,
-      "website_google": "https://www.edwardsplace.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1500"
-            },
-            "open": {
-              "day": 2,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1500"
-            },
-            "open": {
-              "day": 3,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1500"
-            },
-            "open": {
-              "day": 4,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1500"
-            },
-            "open": {
-              "day": 5,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1300"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 1:00 – 3:00 PM",
-          "Wednesday: 1:00 – 3:00 PM",
-          "Thursday: 1:00 – 3:00 PM",
-          "Friday: 1:00 – 3:00 PM",
-          "Saturday: 1:00 – 3:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 86,
       "planner_priority_score": 20,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 2,
@@ -2104,85 +1308,6 @@
       "content_model": "gpt-5.2",
       "content_source": "openai",
       "collection_based_strength": 3,
-      "website_google": "https://www.mcac.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": false,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1900"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1300"
-            },
-            "open": {
-              "day": 6,
-              "time": "0900"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 7:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 9:00 AM – 1:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": false,
-      "google_rating": 4.9,
-      "google_reviews_count": 18,
       "planner_priority_score": 21,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 1,
@@ -2271,75 +1396,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(217) 244-0745",
-      "website_google": "https://kam.illinois.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 318,
       "planner_priority_score": 11,
       "planner_outcome_tier": "Regionally Important",
       "planner_historical_context": 3,
@@ -2438,75 +1494,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Detour",
-      "website_google": "https://www.art.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1800"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1800"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1800"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1800"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1800"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 6:00 PM",
-          "Thursday: 11:00 AM – 6:00 PM",
-          "Friday: 11:00 AM – 6:00 PM",
-          "Saturday: 11:00 AM – 6:00 PM",
-          "Sunday: 11:00 AM – 6:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 213,
       "primary_art_focus": "Modern/Contemporary",
       "planner_priority_score": 13,
       "planner_outcome_tier": "Detour",
@@ -2601,10 +1588,6 @@
       "collection_based_pas": 2,
       "effective_pas": 2,
       "outcome_tier": "Consider",
-      "website_google": "http://www.luc.edu/luma/",
-      "business_status": "CLOSED_TEMPORARILY",
-      "google_rating": 4.4,
-      "google_reviews_count": 119,
       "primary_art_focus": "Impressionist",
       "planner_priority_score": 17,
       "planner_outcome_tier": "Consider",
@@ -2703,85 +1686,6 @@
       "collection_based_pas": 4,
       "effective_pas": 4,
       "outcome_tier": "High Priority",
-      "website_google": "https://mcachicago.org/#gbp",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "2100"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 9:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 10:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.4,
-      "google_reviews_count": 6489,
       "planner_priority_score": 7,
       "planner_outcome_tier": "High Priority",
       "planner_historical_context": 3,
@@ -2869,85 +1773,6 @@
       "content_generated_at": "2026-01-25T02:01:36Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://isac.uchicago.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1600"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1600"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1600"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:00 PM",
-          "Wednesday: 10:00 AM – 4:00 PM",
-          "Thursday: 10:00 AM – 4:00 PM",
-          "Friday: 10:00 AM – 8:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 10:00 AM – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.9,
-      "google_reviews_count": 458,
       "planner_priority_score": 5,
       "planner_outcome_tier": "Must-See",
       "planner_historical_context": 5,
@@ -3035,75 +1860,6 @@
       "content_generated_at": "2026-01-25T02:01:45Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "http://www.driehausmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1900"
-            },
-            "open": {
-              "day": 3,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1100"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1100"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 11:00 AM – 7:00 PM",
-          "Thursday: 11:00 AM – 5:00 PM",
-          "Friday: 11:00 AM – 5:00 PM",
-          "Saturday: 11:00 AM – 5:00 PM",
-          "Sunday: 11:00 AM – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 1206,
       "planner_priority_score": 11,
       "planner_outcome_tier": "Regionally Important",
       "planner_historical_context": 3,
@@ -3195,85 +1951,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Detour",
-      "website_google": "http://mocp.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 8:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.3,
-      "google_reviews_count": 540,
       "planner_priority_score": 13,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Art Site",
@@ -3360,75 +2037,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(847) 491-4000",
-      "website_google": "http://www.blockmuseum.northwestern.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "2000"
-            },
-            "open": {
-              "day": 3,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "2000"
-            },
-            "open": {
-              "day": 4,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "2000"
-            },
-            "open": {
-              "day": 5,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1200"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: Closed",
-          "Wednesday: 12:00 – 8:00 PM",
-          "Thursday: 12:00 – 8:00 PM",
-          "Friday: 12:00 – 8:00 PM",
-          "Saturday: 12:00 – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.7,
-      "google_reviews_count": 205,
       "planner_priority_score": 11,
       "planner_outcome_tier": "Regionally Important",
       "planner_historical_context": 3,
@@ -3519,85 +2127,6 @@
       "content_generated_at": "2026-01-25T02:02:11Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "website_google": "https://gichigamiin-museum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 1,
-              "time": "1700"
-            },
-            "open": {
-              "day": 1,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1500"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: 10:00 AM – 5:00 PM",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 3:00 PM",
-          "Sunday: Closed"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 203,
       "planner_priority_score": 12,
       "planner_outcome_tier": "Detour",
       "planner_consider_label": "Specialized Cultural Site",
@@ -3683,85 +2212,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(309) 686-7000",
-      "website_google": "http://www.peoriariverfrontmuseum.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 12:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 1980,
       "planner_priority_score": 17,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Generalized Collection Museum",
@@ -3850,85 +2300,6 @@
       "content_generated_at": "2026-01-25T02:02:29Z",
       "content_model": "gpt-5.2",
       "content_source": "openai",
-      "website_google": "https://cedarhurst.org/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1700"
-            },
-            "open": {
-              "day": 0,
-              "time": "1300"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1700"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 5:00 PM",
-          "Wednesday: 10:00 AM – 5:00 PM",
-          "Thursday: 10:00 AM – 5:00 PM",
-          "Friday: 10:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 5:00 PM",
-          "Sunday: 1:00 – 5:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.8,
-      "google_reviews_count": 495,
       "planner_priority_score": 20,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 2,
@@ -4017,9 +2388,6 @@
       "content_generated_at": "2026-01-25T02:02:36Z",
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
-      "business_status": "CLOSED_PERMANENTLY",
-      "google_rating": 4.5,
-      "google_reviews_count": 52,
       "planner_priority_score": 20,
       "planner_outcome_tier": "Background",
       "planner_historical_context": 2,
@@ -4112,85 +2480,6 @@
       "collection_based_pas": 3,
       "effective_pas": 3,
       "outcome_tier": "Regionally Important",
-      "website_google": "https://smartmuseum.uchicago.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1630"
-            },
-            "open": {
-              "day": 0,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1630"
-            },
-            "open": {
-              "day": 2,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1630"
-            },
-            "open": {
-              "day": 3,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1630"
-            },
-            "open": {
-              "day": 4,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1630"
-            },
-            "open": {
-              "day": 5,
-              "time": "1000"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1630"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 10:00 AM – 4:30 PM",
-          "Wednesday: 10:00 AM – 4:30 PM",
-          "Thursday: 10:00 AM – 4:30 PM",
-          "Friday: 10:00 AM – 4:30 PM",
-          "Saturday: 10:00 AM – 4:30 PM",
-          "Sunday: 10:00 AM – 4:30 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.5,
-      "google_reviews_count": 440,
       "primary_art_focus": "Modern/Contemporary",
       "planner_priority_score": 11,
       "planner_outcome_tier": "Regionally Important",
@@ -4278,85 +2567,6 @@
       "content_model": "gpt-4o-mini",
       "content_source": "openai",
       "phone": "(217) 333-2360",
-      "website_google": "https://www.spurlock.illinois.edu/",
-      "business_status": "OPERATIONAL",
-      "opening_hours_structured": {
-        "open_now": true,
-        "periods": [
-          {
-            "close": {
-              "day": 0,
-              "time": "1600"
-            },
-            "open": {
-              "day": 0,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 2,
-              "time": "1700"
-            },
-            "open": {
-              "day": 2,
-              "time": "1200"
-            }
-          },
-          {
-            "close": {
-              "day": 3,
-              "time": "1700"
-            },
-            "open": {
-              "day": 3,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 4,
-              "time": "1700"
-            },
-            "open": {
-              "day": 4,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 5,
-              "time": "1700"
-            },
-            "open": {
-              "day": 5,
-              "time": "0900"
-            }
-          },
-          {
-            "close": {
-              "day": 6,
-              "time": "1600"
-            },
-            "open": {
-              "day": 6,
-              "time": "1000"
-            }
-          }
-        ],
-        "weekday_text": [
-          "Monday: Closed",
-          "Tuesday: 12:00 – 5:00 PM",
-          "Wednesday: 9:00 AM – 5:00 PM",
-          "Thursday: 9:00 AM – 5:00 PM",
-          "Friday: 9:00 AM – 5:00 PM",
-          "Saturday: 10:00 AM – 4:00 PM",
-          "Sunday: 12:00 – 4:00 PM"
-        ]
-      },
-      "open_now": true,
-      "google_rating": 4.6,
-      "google_reviews_count": 360,
       "planner_priority_score": 11,
       "planner_outcome_tier": "Regionally Important",
       "planner_historical_context": 3,
@@ -4442,10 +2652,6 @@
       "content_generated_at": "2026-12-28T00:00:00Z",
       "content_model": null,
       "content_source": "manual",
-      "website_google": "http://luc.edu/cuneo/",
-      "business_status": "OPERATIONAL",
-      "google_rating": 4.6,
-      "google_reviews_count": 138,
       "planner_priority_score": 18,
       "planner_outcome_tier": "Consider",
       "planner_consider_label": "Locally Historic",

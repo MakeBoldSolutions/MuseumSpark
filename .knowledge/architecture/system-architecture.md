@@ -137,6 +137,6 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 
 **Anything placed under `data/` is published** unless `sync-data.mjs` excludes it. It skips names equal to
 `cache` or `archive`, names starting with `m_`, names containing `.backup`, and the raw
-program lists (`rosters.json`, `fixed-rosters.csv`). It also removes Google
-reviews, ratings and maintainers' notes, and stops the build if any remain. Keep unpublished inputs out of
+program lists (`rosters.json`, `fixed-rosters.csv`). It also removes
+maintainers' notes and any Google hours, ratings or reviews, and stops the build if any remain. Keep unpublished inputs out of
 `data/`; the product owner's spreadsheets live in `scripts/sources/` for this reason.

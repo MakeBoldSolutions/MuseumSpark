@@ -50,3 +50,48 @@ def test_a_renamed_museum_keeps_its_former_name():
     """Search, the Walker roster and the planner spreadsheet can all still have it."""
     buffalo = next(m for m in MUSEUMS if m["museum_id"] == "usa-ny-buffalo-albright-knox-art-gallery")
     assert buffalo["museum_name"] == "Buffalo AKG Art Museum" and "Albright-Knox Art Gallery" in buffalo["alternate_names"]
+
+
+# Google's terms allow keeping the place ID, but not these.
+GOOGLE_FIELDS = {
+    "google_reviews", "google_reviews_count", "google_rating", "opening_hours_structured", "open_now",
+    "business_status", "website_google",
+}
+
+
+def test_no_record_keeps_google_hours_or_ratings():
+    assert [m["museum_id"] for m in MUSEUMS if GOOGLE_FIELDS & m.keys()] == []
+    # Google writes the week as seven lines: "Monday: 10:00 AM - 5:00 PM", with narrow spaces.
+    assert [m["museum_id"] for m in MUSEUMS if "\u202f" in (m.get("open_hour_notes") or "")] == []
+
+
+def test_the_identity_phase_does_not_ask_google_for_them(monkeypatch, tmp_path):
+    path = PROJECT_ROOT / "scripts" / "phases" / "phase0_identity.py"
+    spec = importlib.util.spec_from_file_location("phase0_identity", path)
+    phase = importlib.util.module_from_spec(spec)
+    sys.modules["phase0_identity"] = phase  # its dataclass looks itself up
+    spec.loader.exec_module(phase)
+    asked = []
+
+    class Client:
+        def __init__(self, key):
+            pass
+
+        def places(self, query):
+            return {"results": [{"place_id": "p1", "geometry": {"location": {"lat": 1.0, "lng": 2.0}}}]}
+
+        def place(self, place_id, fields):
+            asked.extend(fields)
+            return {"result": {
+                "address_components": [{"types": ["locality"], "long_name": "Hartford"}],
+                "formatted_address": "1 Main St", "formatted_phone_number": "555-0100", "website": "https://example.org",
+                "business_status": "OPERATIONAL", "opening_hours": {"open_now": True}, "rating": 4.5, "user_ratings_total": 9,
+            }}
+
+    monkeypatch.setattr(phase, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(phase, "HAS_GOOGLE_MAPS", True)
+    monkeypatch.setattr(phase, "googlemaps", type("Maps", (), {"Client": Client}), raising=False)
+    patch = phase.resolve_identity_google_places("Museum", "CT", api_key="none").to_patch()
+
+    assert set(asked) == {"address_component", "formatted_address", "geometry", "formatted_phone_number"}
+    assert set(patch) == {"city", "street_address", "latitude", "longitude", "place_id", "phone"}
