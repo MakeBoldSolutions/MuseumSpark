@@ -1,4 +1,5 @@
 import { createContext, useContext } from 'react'
+import type { Account, AccountState } from './account'
 import type { Notes } from './notes'
 import type { Saved } from './trips'
 
@@ -29,6 +30,21 @@ export type TripState = Stored<Saved> & {
   setNotice: (notice: TripNotice | null) => void
 }
 
+/** Trips, notes and cards in this browser that are not in the account. */
+export type Leftover = { trips: number; notes: number; cards: number; /** The member was not asked about all of them yet. */ ask: boolean }
+
+export type PlanState = {
+  /** Where the trips and notes on the page come from. "copy" can only be read. */
+  place: 'browser' | 'copy' | 'account'
+  account: Account
+  state: AccountState
+  leftover: Leftover | null
+  /** Moves them to the account. */
+  take: () => Promise<void>
+  leave: () => void
+}
+
+export const PlanContext = createContext<PlanState | null>(null)
 export const TripContext = createContext<TripState | null>(null)
 export const NoteContext = createContext<Stored<Notes> | null>(null)
 
@@ -36,6 +52,12 @@ export function useTrips(): TripState {
   const trips = useContext(TripContext)
   if (!trips) throw new Error('useTrips needs a TripProvider')
   return trips
+}
+
+export function usePlan(): PlanState {
+  const plan = useContext(PlanContext)
+  if (!plan) throw new Error('usePlan needs a TripProvider')
+  return plan
 }
 
 export function useNotes(): Stored<Notes> {

@@ -38,6 +38,17 @@ const DONE = {
   refusals: { blocked: 'Your browser does not let this site keep what is done.', unreadable: '' },
 }
 
+/** Forgets what is done in these trips. */
+export function forgetToday(trips: string[]) {
+  try {
+    const { date, stops } = DONE.read(localStorage.getItem(DONE.key))
+    const rest = stops.filter((stop) => !trips.includes(stop.split('/')[0]))
+    if (rest.length < stops.length) localStorage.setItem(DONE.key, JSON.stringify({ date, stops: rest }))
+  } catch {
+    // The browser keeps nothing.
+  }
+}
+
 /** The museums of a trip that are done today, and a way to change that. */
 export function useDone(trip: Trip, today: string) {
   const { setNotice } = useTrips()

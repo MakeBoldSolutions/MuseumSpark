@@ -1,5 +1,5 @@
 /**
- * Notes on museums. A note belongs to its museum, so every trip with the museum shows it. Notes are kept in this browser only.
+ * Notes on museums. A note belongs to its museum, so every trip with the museum shows it. Notes are kept in this browser, or in the account of a member.
  * They have their own place there, apart from the trips, so no trip or link can hold them.
  */
 import { NO_FAVORITES, readFavorites, type BrowserFavorites } from '../members/browserFavorites'

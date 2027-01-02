@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react'
 import type { Stored } from '../trips/context'
-import type { Favorite, FavoriteArtwork, Member } from './api'
+import type { Favorite, FavoriteArtwork, Member, Plan } from './api'
 import type { BrowserFavorites } from './browserFavorites'
 
 /**
@@ -18,6 +18,8 @@ export type MemberState = {
   favorites: Favorite[]
   /** Saved artworks, from the same place. Null when the server cannot give them: then they cannot be saved or asked about either. */
   artworks: FavoriteArtwork[] | null
+  /** Trips and notes of the account when the member signed in. "missing": this server does not keep them. */
+  plan: Plan | 'missing' | 'unreachable' | null
   notice: string | null
   setNotice: (notice: string | null) => void
   signIn: (email: string, password: string) => Promise<void>

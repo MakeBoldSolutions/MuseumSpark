@@ -2,24 +2,23 @@ import { useRef, type ChangeEvent } from 'react'
 import { download } from '../lib/download'
 import { addFavorites, countOf, favoriteCount, type BrowserFavorites } from '../members/browserFavorites'
 import { useMembers } from '../members/context'
-import { useNotes, useTrips } from './context'
+import { useNotes, usePlan, useTrips } from './context'
 import { noteCount, readBackup, restore, writeBackup, type Notes } from './notes'
-import { addTrip, type Trip } from './trips'
+import { addTrip, tripCount, type Trip } from './trips'
 
 const MAX_FILE = 20_000_000
 const button = 'rounded-md border border-line bg-panel px-4 py-2 text-sm font-medium text-ink hover:bg-soft'
 
-const tripCount = (count: number) => `${count} ${count === 1 ? 'trip' : 'trips'}`
-
 const save = (notes: Notes, favorites: BrowserFavorites, trips: Trip[]) =>
   download(`museumspark-backup-${new Date().toLocaleDateString('sv')}.json`, 'application/json', writeBackup(notes, favorites, trips))
 
-/** One file with the trips, notes and favorites of this browser. Favorites of an account are not in it. */
+/** One file with the trips and notes on the page, of this browser or of the account, and the favorites in this browser. Favorites of an account are not in it. */
 export default function Backup() {
   const notes = useNotes()
   const { browser } = useMembers()
   const trips = useTrips()
   const { setNotice } = trips
+  const { place } = usePlan()
   const file = useRef<HTMLInputElement>(null)
 
   const open = async ({ target }: ChangeEvent<HTMLInputElement>) => {
@@ -59,7 +58,7 @@ export default function Backup() {
   const whole = !notes.problem && !browser.problem && !trips.problem
   return (
     <div className="space-y-3">
-      <p className="max-w-3xl text-sm text-muted">A backup is one file with the trips, museum notes and favorites in this browser. Restoring adds what is missing and replaces nothing.</p>
+      <p className="max-w-3xl text-sm text-muted">A backup is one file with the trips{place === 'browser' ? ', museum notes and favorites in this browser' : ' and museum notes of your account. The favorites of your account are not in it'}. Restoring adds what is missing and replaces nothing.</p>
       <div className="flex flex-wrap gap-3">
         {some && whole && <button type="button" onClick={() => save(notes.saved, browser.saved, trips.saved.trips)} className={button}>Download a backup</button>}
         <button type="button" onClick={() => file.current?.click()} className={button}>Restore a backup</button>

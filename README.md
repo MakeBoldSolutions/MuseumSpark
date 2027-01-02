@@ -23,7 +23,7 @@ Rather than a simple directory, MuseumSpark provides:
 - **Priority Scoring**: Rank museums by artistic strength (Impressionist, Modern/Contemporary and Historical Art Traditions collections), historical context, and reputation
 - **Smart Travel Planning**: City tier classification, visit duration estimates, and nearby museum clustering
 - **Reciprocal Memberships**: See which of five programs (NARM, ROAM, Mod/Co, MARP, AMRN) each museum is in, checked weekly
-- **Trips**: Pick cities, pick museums near them, arrange your days, see where your membership card is good, get directions and take the plan along as a link. No account needed
+- **Trips**: Pick cities, pick museums near them, arrange your days, see where your membership card is good, get directions and take the plan along as a link. No account needed; with one, trips and notes are on all your devices
 - **Notes on museums**: Write what to see, what to do and where to park once, and every trip with that museum shows it. Private, in your browser, with a backup file
 - **Data Enrichment**: Multi-source pipeline combining Wikidata, Wikipedia, museum websites, and structured data extraction
 - **Personalized Experience**: Save museums and artworks for later, in your browser. The few people with an account see them on any device
@@ -64,7 +64,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 |---|---|
 | Now | Fill gaps in hours and descriptions, score more art museums, add the places in membership programs that have no page |
 | Next | Scores from the few people with an account, and help with filling a trip |
-| Later | Trips and notes in an account, visited museums, a review of the descriptions by people who know art, museums along a route, search by meaning |
+| Later | Visited museums, a review of the descriptions by people who know art, museums along a route, search by meaning |
 
 [Progress and plans](https://museum.makeboldspark.com/roadmap) has current numbers. Changes in each version are in the [changelog](CHANGELOG.md).
 
@@ -92,7 +92,7 @@ Google Places, Wikidata, Wikipedia, museum websites and IRS records come first; 
 - **Walker Art Center** - Reciprocal membership roster
 
 ### Backend (Phase 4)
-- **[ApiSpark](https://github.com/MakeBoldSolutions/MakeBoldSpark.com)** - The shared Make Bold Spark back end holds accounts and favorites. Browsing does not use it
+- **[ApiSpark](https://github.com/MakeBoldSolutions/MakeBoldSpark.com)** - The shared Make Bold Spark back end holds accounts with their favorites, trips and notes. Browsing does not use it
 
 ### Deployment
 - **Phase 1**: GitHub Pages (static hosting)

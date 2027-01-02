@@ -67,7 +67,17 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - `/rank` lets visitors weigh what matters to them. `site/scripts/ranking-signals.mjs` turns records and paintings into levels from 0 to 5
   (`data/index/ranking.json`, made on every build), and `site/src/lib/ranking.ts` ranks in the browser. **To add a slider, add a signal
   to `ranking-signals.mjs`**; the page reads the list. A signal known for fewer than 100 museums stays hidden until the data is there.
-- `/trips` keeps trips in the browser's storage (`site/src/trips/`), without an account. Every change starts from what is stored at that
+- `TripProvider` gives every page the trips and notes: those of the account for a member who is signed in, otherwise those in the browser. Pages use
+  `useTrips` and `useNotes` and do not know which. The two are only mixed when the member agrees (`move.ts`), and each part leaves the browser only after the
+  account has it.
+- `account.ts` holds the account's trips and notes. **A change is a function.** It shows at once, is sent, and is made again when the server answers 409 with a
+  newer version. When both changed the same text, the member chooses. What could not be saved stays on the page.
+  - A copy for reading without a signal has its own place in the browser, and nothing can be changed in it. Signing out deletes it, with drafts and what was
+    done today. Something new that holds data of an account must be deleted there too (`Account.close`).
+  - The server checks the same limits as `trips.ts` and `notes.ts`. Change both. A trip also names its format: a site that does not know it shows a message
+    and leaves the trip alone. **Raise `FORMAT` on both sides when an older site would lose something.**
+  - Without these routes on the server, or when it is down and there is no copy, the trips in the browser work as they do without an account.
+- `/trips` keeps trips in the browser's storage (`site/src/trips/`) for someone without an account. Every change starts from what is stored at that
   moment, because another tab may have changed it. Stored trips that cannot be read are never overwritten.
 - A trip has a town for the night after each day, and the next day starts there. A blank night is spent where the night before was; the
   last one is where the trip ends. Visitors choose cities and nights; `trips.ts` makes the days from them and moves museums with their city. **When the stored format of trips changes, raise its version in `trips.ts` and keep reading the older
@@ -104,7 +114,7 @@ Python scripts in `scripts/phases/` fill in and score the state files, one phase
 - Favorites of someone who is not signed in stay in the browser (`site/src/members/browserFavorites.ts`). `MemberProvider` gives pages
   one list: the account's when signed in, otherwise the browser's. **The two are only mixed when the member agrees**, because several
   people can use one browser. After sign-in the member is asked once.
-- The backup file (`site/src/trips/Backup.tsx`) has the trips, the notes with what is done, and the browser's
+- The backup file (`site/src/trips/Backup.tsx`) has the trips and the notes with what is done, of the account or of the browser, and the browser's
   favorites. Files from before it had all of them still work. Restoring never replaces anything.
 - `useStored.ts` keeps trips, notes and these favorites: use it for anything else that stays in the browser.
 - The mood sliders and "More like this" come from `data/moods/moods.json`. A person runs `scripts/builders/build-moods.py` after descriptions

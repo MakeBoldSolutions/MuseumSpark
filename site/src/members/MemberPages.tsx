@@ -139,7 +139,7 @@ export function AccountPage() {
 
       <section className="mx-auto max-w-lg rounded-lg border border-danger/30 bg-panel p-6 shadow-sm md:p-8">
         <h2 className="mb-2 text-lg font-semibold text-ink">Delete account</h2>
-        <p className="mb-4 text-sm text-muted">This deletes your account and all your favorites. It cannot be undone.</p>
+        <p className="mb-4 text-sm text-muted">This deletes your account with all your favorites, trips and notes. It cannot be undone.</p>
         <MemberForm
           submit="Delete my account"
           danger

@@ -2,8 +2,9 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { download } from '../lib/download'
 import { useSavedSite } from '../offline/offline'
+import { useMembers } from '../members/context'
 import Cards from './Cards'
-import { useNotes, useTrips } from './context'
+import { useNotes, usePlan, useTrips } from './context'
 import { doneIn, KINDS, type Kind } from './notes'
 import { Checklist } from './NoteParts'
 import StepMuseums from './StepMuseums'
@@ -27,12 +28,16 @@ type StepId = (typeof STEPS)[number]['id']
 export default function TripPage() {
   const { tripId } = useParams()
   const { saved } = useTrips()
+  const { place } = usePlan()
+  const { status } = useMembers()
   const trip = saved.trips.find(({ id }) => id === tripId)
+  if (!trip && status === 'checking') return <p role="status" className="text-muted">Loading…</p>
   if (!trip) {
     return (
       <div className="space-y-3 rounded-lg border border-line bg-panel p-6 text-ink">
-        <h1 className="text-2xl font-bold">This trip is not in this browser</h1>
-        <p>A trip stays in the browser where it was made. To open it somewhere else, use “Copy link” on the trip’s page there.</p>
+        <h1 className="text-2xl font-bold">This trip is not in {place === 'browser' ? 'this browser' : 'your account'}</h1>
+        <p>{place === 'browser' ? 'A trip stays in the browser where it was made. To open it somewhere else, use “Copy link” on the trip’s page there.'
+          : 'It was deleted, or it is in a browser where it was made without signing in.'}</p>
         <p><Link to="/trips" className="text-brand hover:underline">Your trips</Link></p>
       </div>
     )
@@ -46,6 +51,7 @@ const firstStep = (trip: Trip): StepId => (trip.stops.length ? 'days' : staysOf(
 /** A trip in four steps. The visitor can go to any of them at any time. */
 function Plan({ trip }: { trip: Trip }) {
   const { saved, update, setNotice } = useTrips()
+  const { place, state: { busy, unsaved } } = usePlan()
   const { facts, failed, from } = useMuseumFacts()
   const savedSite = useSavedSite(true)
   const { saved: notes, problem: notesProblem } = useNotes()
@@ -177,7 +183,7 @@ function Plan({ trip }: { trip: Trip }) {
         </p>
       )}
       <div className="flex flex-wrap items-center gap-4 border-t border-line pt-4 text-sm print:hidden">
-        <p className="mr-auto text-muted">Saved as you go, in this browser only. Directions open Google Maps, which then sees the two places.{savedSite && ' This trip also opens without a signal. Some browsers delete what a site keeps after a week without a visit, so open it again shortly before you leave.'}</p>
+        <p className="mr-auto text-muted">{place === 'browser' ? 'Saved as you go, in this browser only.' : place === 'copy' ? 'Kept in your account.' : busy ? (unsaved ? 'Not saved yet.' : 'Saving…') : 'Saved in your account.'} Directions open Google Maps, which then sees the two places.{savedSite && ` This trip also opens without a signal${place === 'browser' ? '' : ', but then you cannot change it'}. Some browsers delete what a site keeps after a week without a visit, so open it again shortly before you leave.`}</p>
         {!onRoad && <button type="button" onClick={remove} className="font-medium text-danger hover:underline">Delete trip</button>}
       </div>
     </div>

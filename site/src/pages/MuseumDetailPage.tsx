@@ -5,6 +5,7 @@ import MuseumArtists from '../components/MuseumArtists'
 import MuseumPrograms from '../components/MuseumPrograms'
 import FavoriteButton from '../members/FavoriteButton'
 import AddToTrip from '../trips/AddToTrip'
+import { usePlan } from '../trips/context'
 import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
@@ -161,6 +162,7 @@ function ExternalStepLink({ label, url, primary = false }: { label: string; url?
 }
 
 export default function MuseumDetailPage() {
+  const { place } = usePlan()
   const { museumId } = useParams()
   const id = museumId ? decodeURIComponent(museumId) : ''
   const [loading, setLoading] = useState(true)
@@ -323,7 +325,7 @@ export default function MuseumDetailPage() {
           )}
 
           <Section title="My Notes">
-            <p className="mb-3 text-sm text-muted">Private, and in every trip with this museum. Kept in this browser only.</p>
+            <p className="mb-3 text-sm text-muted">Private, and in every trip with this museum. {place === 'browser' ? 'Kept in this browser only.' : 'Kept in your account.'}</p>
             <MuseumNotes key={museum.museum_id} museum={museum} />
           </Section>
 

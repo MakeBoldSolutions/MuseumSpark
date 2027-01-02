@@ -4,6 +4,7 @@
 
 ### Added
 
+- Trips and notes in your account. Someone who signs in sees the same trips, notes and membership cards on every device, and is asked first whether to move the ones in this browser. Changes from two devices are combined; when both changed the same text, you choose. Without a signal they can be read, not changed. Signing out removes them from the browser. Without an account everything works as before.
 - During a trip, the phone opens on today: the stops in order, what comes next, and tomorrow's first stop. You can mark stops as done for the day, and call a museum from the plan.
 - Trips, with their addresses and notes, open without a signal once you have opened one in that browser. The page says when it cannot reach the site and how old the museum details are.
 - A calendar file of a trip, with an all-day entry for each day. Your notes are not in it.
