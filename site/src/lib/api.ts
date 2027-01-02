@@ -1,6 +1,6 @@
 import { readArtists, readPlaces, type Artist, type ArtistHoldings, type ArtistRow, type Place, type PlacesFile } from "./search";
 import type { RankingFile } from "./ranking";
-import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile, Rubric } from "./types";
+import type { AllMuseumsIndex, DirectoryEntry, Museum, MuseumList, ProgramsFile, CoverageFile, Rubric, ScoresFile } from "./types";
 
 function assetUrl(pathname: string): string {
   const base = (import.meta.env.BASE_URL || "/").replace(/\/?$/, "/");
@@ -51,6 +51,11 @@ export function loadHoldings(artistId: string): Promise<ArtistHoldings> {
 /** The rules for each score. Made by scripts/sync-data.mjs from data/rubrics/. */
 export function loadRubrics(): Promise<Rubric[]> {
   return fetchJson<Rubric[]>("data/rubrics/all.json");
+}
+
+/** The scores that a visitor can choose in the list of all museums. Made by scripts/scores.mjs. */
+export function loadScores(): Promise<ScoresFile> {
+  return fetchJson<ScoresFile>("data/index/scores.json");
 }
 
 /** What the ranking page can weigh, and the levels of each museum. */

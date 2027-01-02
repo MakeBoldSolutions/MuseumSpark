@@ -361,16 +361,48 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["by", "on", "reason", "source", "scores"],
+            "required": ["by", "on", "reason", "source", "rules", "scores"],
             "properties": {
               "by": { "type": "string", "pattern": "^user-[1-9][0-9]*$", "description": "A label, never a name" },
               "on": { "type": "string", "format": "date" },
               "reason": { "type": "string", "minLength": 1 },
               "source": { "type": "string", "minLength": 1, "description": "How the user knows" },
+              "rules": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}(\\.[1-9][0-9]*)?$", "description": "The version of the rubric" },
               "scores": { "$ref": "#/$defs/given_scores" }
             }
           },
           "description": "Everything that users gave, also what does not count. Phase 1.95 writes it from scripts/sources/user-scores/"
+        },
+        "extra_scores": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": { "pattern": "^extra_[a-z][a-z0-9]*(_[a-z0-9]+)*$", "maxLength": 40 },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["given"],
+            "properties": {
+              "score": { "type": "integer", "minimum": 0, "maximum": 5, "description": "The score that counts. Left out when users disagree" },
+              "given": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["by", "on", "reason", "source", "rules", "score"],
+                  "properties": {
+                    "by": { "type": "string", "pattern": "^user-[1-9][0-9]*$", "description": "A label, never a name" },
+                    "on": { "type": "string", "format": "date" },
+                    "reason": { "type": "string", "minLength": 1 },
+                    "source": { "type": "string", "minLength": 1, "description": "How the user knows" },
+                    "rules": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}(\\.[1-9][0-9]*)?$", "description": "The version of the rubric" },
+                    "score": { "type": "integer", "minimum": 0, "maximum": 5 }
+                  }
+                }
+              }
+            }
+          },
+          "description": "Scores on rubrics that users made, by the ID of the rubric in data/rubrics/users/. The priority formula does not use them. Phase 1.95 writes it from scripts/sources/user-scores/"
         },
         "suggested_scores": {
           "type": "object",

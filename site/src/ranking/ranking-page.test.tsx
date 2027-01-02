@@ -75,3 +75,23 @@ test('the own location ranks, and is never in an address, a request or storage',
   await userEvent.click(screen.getByRole('button', { name: 'Save' }))
   expect([...requests, address(), JSON.stringify(localStorage)].join()).not.toMatch(/41\.5|80\.0/)
 })
+
+test('scores by users are a closed group, and more than five show on request', async () => {
+  const ranking = files['index/ranking.json'] as { signals: unknown[]; museums: Record<string, Record<string, number[]>> }
+  const extra = [1, 2, 3, 4, 5, 6, 7].map((n) => ({ id: `extra_s${n}`, group: 'users', label: `Score ${n}`, hint: 'Rules by user-1', known: 100, facts: 0, typical: [1, 4] }))
+  files['index/ranking.json'] = { signals: [...ranking.signals, ...extra], museums: { ...ranking.museums, c: { extra_s7: [5] } } }
+  try {
+    start('/rank?w.extra_s7=3&w.extra_gone=3')
+    const slider = await screen.findByRole('slider', { name: 'Score 7' })
+    expect(names()[0]).toBe('Big Museum')
+    expect(slider.closest('details')!.open).toBe(true)
+    expect(screen.queryByRole('slider', { name: 'Score 6' })).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: 'Show 1 more' }))
+    expect(screen.getByRole('slider', { name: 'Score 6' })).toBeTruthy()
+    cleanup()
+    start()
+    expect((await screen.findByText('Scores by users')).closest('details')!.open).toBe(false)
+  } finally {
+    files['index/ranking.json'] = ranking
+  }
+})

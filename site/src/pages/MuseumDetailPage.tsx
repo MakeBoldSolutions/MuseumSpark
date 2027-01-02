@@ -10,8 +10,8 @@ import { usePlan } from '../trips/context'
 import { MuseumNotes } from '../trips/NoteParts'
 import { loadMuseum } from '../lib/api'
 import { isFullRecord } from '../lib/fullness'
-import { levelOf, rubricPath, scoreOf, strengthOf, type Score, type Source } from '../lib/scoreSources'
-import type { Museum } from '../lib/types'
+import { levelOf, rubricPath, rulesBy, scoreOf, strengthOf, type Score, type Source } from '../lib/scoreSources'
+import type { Museum, ScoreByUsers } from '../lib/types'
 import { ART_INSTITUTE } from '../artic/api'
 
 const SOURCES: Record<Source, string> = {
@@ -113,25 +113,36 @@ function ScoreName({ id, label }: { id: string; label: string }) {
   return <Link to={rubricPath(id)} title={`How ${label} is scored`} className="font-medium text-ink underline decoration-line underline-offset-4 hover:text-brand">{label}</Link>
 }
 
-/** A score with the words for its level, and who gave it. */
-function ScoreBar({ id, label, score, words = STRENGTH_MAP }: { id: string; label: string; score: Score<number> | null; words?: Record<number, string> }) {
-  if (!score) return null
-  const { value, by } = score
+function ScoreLine({ id, label, value, word }: { id: string; label: string; value: number; word: string }) {
   return (
-    <div className="mb-4">
+    <>
       <div className="mb-1 flex justify-between gap-3 text-sm">
         <ScoreName id={id} label={label} />
-        <span className="text-right text-muted">{words[value]} <span className="whitespace-nowrap">({value} of 5)</span></span>
+        <span className="text-right text-muted">{word} <span className="whitespace-nowrap">({value} of 5)</span></span>
       </div>
       <div className="h-2 w-full overflow-hidden rounded-full bg-soft">
         <div className={`h-full ${value >= 4 ? 'bg-success' : value >= 3 ? 'bg-brand' : 'bg-line'}`} style={{ width: `${value * 20}%` }} />
       </div>
-      <p className="mt-1 text-xs text-muted">{SOURCES[by]}</p>
+    </>
+  )
+}
+
+/** A score with the words for its level, and who gave it. `older`: the scores by a user from before the rules changed. */
+function ScoreBar({ id, label, score, words = STRENGTH_MAP, older }: { id: string; label: string; score: Score<number> | null; words?: Record<number, string>; older?: string[] }) {
+  if (!score) return null
+  return (
+    <div className="mb-4">
+      <ScoreLine id={id} label={label} value={score.value} word={words[score.value]} />
+      <GivenBy id={id} by={score.by} older={older} />
     </div>
   )
 }
 
-function ScoreLevel({ id, label, score }: { id: string; label: string; score: Score<string> | null }) {
+function GivenBy({ id, by, older }: { id: string; by: Source; older?: string[] }) {
+  return <p className="mt-1 text-xs text-muted">{SOURCES[by]}{by === 'user' && older?.includes(id) && ` · ${OLDER}`}</p>
+}
+
+function ScoreLevel({ id, label, score, older }: { id: string; label: string; score: Score<string> | null; older?: string[] }) {
   if (!score) return null
   return (
     <div className="mb-4">
@@ -139,8 +150,32 @@ function ScoreLevel({ id, label, score }: { id: string; label: string; score: Sc
         <ScoreName id={id} label={label} />
         <span className="text-right text-muted">{score.value}</span>
       </div>
-      <p className="mt-1 text-xs text-muted">{SOURCES[score.by]}</p>
+      <GivenBy id={id} by={score.by} older={older} />
     </div>
+  )
+}
+
+const OLDER = 'Scored with older rules'
+
+/** The scores on rubrics that users made. One without a score is named too: not scored is not a 0. */
+function ScoresByUsers({ scores }: { scores: ScoreByUsers[] }) {
+  const scored = scores.filter(({ score }) => score != null)
+  const disagree = scores.filter((score) => score.disagree)
+  const open = scores.filter(({ score, disagree }) => score == null && !disagree)
+  const names = (list: ScoreByUsers[]) => list.map(({ id, name }, index) => <span key={id}>{index > 0 && ', '}<ScoreName id={id} label={name} /></span>)
+  return (
+    <Section title="Scores by users">
+      <div className="space-y-4 wrap-anywhere text-sm">
+        {scored.map(({ id, name, made_by, score, step, older }) => (
+          <div key={id}>
+            <ScoreLine id={id} label={name} value={score!} word={step!} />
+            <p className="mt-1 text-xs text-muted">{SOURCES.user} · {rulesBy(made_by)}{older && ` · ${OLDER}`}</p>
+          </div>
+        ))}
+        {disagree.length > 0 && <p className="text-muted">Users disagree, so there is no score yet: {names(disagree)}</p>}
+        {open.length > 0 && <p className="text-muted">Not scored: {names(open)}</p>}
+      </div>
+    </Section>
   )
 }
 
@@ -394,18 +429,18 @@ export default function MuseumDetailPage() {
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
                    <h3 className="mb-3 text-sm font-semibold text-ink">Collection Strengths (0-5)</h3>
-                   <ScoreBar id="impressionist_strength" label="Impressionist" score={strengthOf(museum, 'impressionist_strength')} />
-                   <ScoreBar id="modern_contemporary_strength" label="Modern & Contemporary" score={strengthOf(museum, 'modern_contemporary_strength')} />
-                   <ScoreBar id="hat_strength" label="Historical Art" score={strengthOf(museum, 'hat_strength')} />
+                   <ScoreBar id="impressionist_strength" label="Impressionist" score={strengthOf(museum, 'impressionist_strength')} older={museum.older_rules} />
+                   <ScoreBar id="modern_contemporary_strength" label="Modern & Contemporary" score={strengthOf(museum, 'modern_contemporary_strength')} older={museum.older_rules} />
+                   <ScoreBar id="hat_strength" label="Historical Art" score={strengthOf(museum, 'hat_strength')} older={museum.older_rules} />
                    <ScoreBar id="collection_based_strength" label="Collection-Based Strength" score={museum.collection_based_strength == null ? null : { value: museum.collection_based_strength, by: 'ai' }} />
-                   <ScoreLevel id="collection_level" label="Collection Level" score={collection} />
+                   <ScoreLevel id="collection_level" label="Collection Level" score={collection} older={museum.older_rules} />
                    {museum.art_from_paintings && <p className="text-xs text-muted">Known paintings can raise a score by AI. We do not know of every painting.</p>}
                 </div>
                 <div>
                   <h3 className="mb-3 text-sm font-semibold text-ink">Context & Authority</h3>
-                  <ScoreBar id="historical_context_score" label="Historical Context" score={scoreOf(museum, 'historical_context_score')} words={CONTEXT_MAP} />
-                  <ScoreBar id="eca_score" label="Exhibitions & Curatorial (ECA)" score={exhibitions} words={ECA_MAP} />
-                  <ScoreLevel id="reputation_level" label="Reputation" score={reputation} />
+                  <ScoreBar id="historical_context_score" label="Historical Context" score={scoreOf(museum, 'historical_context_score')} words={CONTEXT_MAP} older={museum.older_rules} />
+                  <ScoreBar id="eca_score" label="Exhibitions & Curatorial (ECA)" score={exhibitions} words={ECA_MAP} older={museum.older_rules} />
+                  <ScoreLevel id="reputation_level" label="Reputation" score={reputation} older={museum.older_rules} />
                   
                   {museum.primary_art && (
                     <div className="mt-4">
@@ -436,6 +471,8 @@ export default function MuseumDetailPage() {
               </div>
             </Section>
           )}
+
+          {museum.scores_by_users && <ScoresByUsers scores={museum.scores_by_users} />}
 
           {museum.art && (
             <Section title="Artists in the Collection">

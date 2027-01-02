@@ -1,6 +1,7 @@
 import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises'
 import { alikeTo, currentMoods } from './moods.mjs'
 import { buildRanking } from './ranking-signals.mjs'
+import { buildScores, scoresByUsers, signalsByUsers } from './scores.mjs'
 import { existsSync } from 'node:fs'
 import path from 'node:path'
 import url from 'node:url'
@@ -141,7 +142,7 @@ const readMoods = async (museums) => currentMoods(JSON.parse(await readFile(path
 async function writeRanking() {
   const museumsDir = path.join(destDataDir, 'museums')
   const museums = await Promise.all((await readdir(museumsDir)).map(async (name) => JSON.parse(await readFile(path.join(museumsDir, name), 'utf8'))))
-  const ranking = buildRanking(museums, JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8')), await readMoods(museums))
+  const ranking = buildRanking(museums, JSON.parse(await readFile(path.join(destDataDir, 'art', 'holdings.json'), 'utf8')), await readMoods(museums), signalsByUsers(await readRubrics()))
   await writeFile(path.join(destDataDir, 'index', 'ranking.json'), JSON.stringify(ranking))
   console.log(`[OK] Ranking -> ${Object.keys(ranking.museums).length} museums; ${ranking.signals.map(({ id, known, facts, typical }) => `${id} ${known} (${facts} facts, typical ${typical})`).join(', ')}`)
 }
@@ -227,13 +228,14 @@ async function writeMuseumFiles() {
   const states = await Promise.all(stateFiles.map(async (name) => JSON.parse(await readFile(path.join(statesDir, name), 'utf8')).museums ?? []))
   const records = new Map(states.flat().map((museum) => [museum.museum_id, museum]))
   const moods = await readMoods(states.flat())
+  const rubrics = await readRubrics()
   for (const museums of states) {
     for (const museum of museums) {
       const id = museum.museum_id
       if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Museum ID cannot be used as a file name: ${id}`)
       if (written.has(id)) throw new Error(`Museum ID used twice: ${id}`)
       written.add(id)
-      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify({ ...museum, art: art.get(id), membership: memberships.ofMuseum(id), alike: alikeTo(id, moods, records) }))
+      await writeFile(path.join(museumsDir, `${id}.json`), JSON.stringify({ ...museum, art: art.get(id), membership: memberships.ofMuseum(id), alike: alikeTo(id, moods, records), ...scoresByUsers(museum, rubrics) }))
     }
   }
   const unknown = [...art.keys()].filter((id) => !written.has(id))
@@ -248,12 +250,30 @@ async function writeMuseumFiles() {
   console.log(`[OK] Museum files -> ${written.size}, ${art.size} with art facts, ${moods.size} with a mood`)
 }
 
+// Every rubric in use: those of the owner in their order, and then those by users by name. The folder of the users can be missing.
+async function readRubrics() {
+  const read = async (directory) => {
+    const files = existsSync(directory) ? (await readdir(directory)).filter((name) => name.endsWith('.json')) : []
+    return Promise.all(files.map(async (name) => JSON.parse(await readFile(path.join(directory, name), 'utf8'))))
+  }
+  const directory = path.join(srcDataDir, 'rubrics')
+  const rubrics = await read(directory)
+  if (!rubrics.length) throw new Error('No rubrics in data/rubrics/')
+  const byUsers = (await read(path.join(directory, 'users'))).filter(({ retired }) => !retired)
+  return [...rubrics.sort((a, b) => a.order - b.order), ...byUsers.sort((a, b) => a.name.localeCompare(b.name))]
+}
+
+async function writeScores() {
+  const museumsDir = path.join(destDataDir, 'museums')
+  const museums = await Promise.all((await readdir(museumsDir)).map(async (name) => JSON.parse(await readFile(path.join(museumsDir, name), 'utf8'))))
+  const scores = buildScores(museums, await readRubrics())
+  await writeFile(path.join(destDataDir, 'index', 'scores.json'), JSON.stringify(scores))
+  console.log(`[OK] Scores -> ${scores.scores.map(({ id, known }) => `${id} ${known}`).join(', ')}`)
+}
+
 // The rules for each score in one file, with the names of the museums that are examples.
 async function writeRubrics() {
-  const directory = path.join(destDataDir, 'rubrics')
-  const files = (await readdir(directory)).filter((name) => name.endsWith('.json'))
-  const rubrics = await Promise.all(files.map(async (name) => JSON.parse(await readFile(path.join(directory, name), 'utf8'))))
-  if (!rubrics.length) throw new Error('No rubrics in data/rubrics/')
+  const rubrics = await readRubrics()
   const { museums } = JSON.parse(await readFile(path.join(destDataDir, 'index', 'all-museums.json'), 'utf8'))
   const records = new Map(museums.map((museum) => [museum.museum_id, museum]))
   const withExample = ({ example, ...step }) => {
@@ -261,7 +281,7 @@ async function writeRubrics() {
     if (example && !museum) throw new Error(`A rubric has an unknown museum as an example: ${example}`)
     return { ...step, ...(museum && { example: { id: example, name: museum.museum_name, city: museum.city } }) }
   }
-  await writeFile(path.join(directory, 'all.json'), JSON.stringify(rubrics.sort((a, b) => a.order - b.order).map((rubric) => ({ ...rubric, steps: rubric.steps.map(withExample) }))))
+  await writeFile(path.join(destDataDir, 'rubrics', 'all.json'), JSON.stringify(rubrics.map((rubric) => ({ ...rubric, steps: rubric.steps.map(withExample) }))))
   console.log(`[OK] Rubrics -> ${rubrics.length}`)
 }
 
@@ -297,6 +317,7 @@ async function main() {
   await writePrograms()
   await writeCoverage()
   await writeRanking()
+  await writeScores()
   await writeRubrics()
 
   console.log(`[OK] Synced data -> ${path.relative(repoRoot, destDataDir)}`)

@@ -169,7 +169,8 @@ These fields are primarily used for visual art museums; non-art museums have the
 | `scored_by` | `assistant` \| `manual` \| `hybrid` \| null | How the score was produced. | `hybrid` |
 | `score_notes` | string \| null | Notes about scoring decisions. |  |
 | `user_scores` | object | Scores by users that may count. They come after the `planner_` fields and before the fields above. | See [scores from users](../operations/user-scores.md) |
-| `user_scores_given` | array | Everything that users gave: `by` (a label such as `user-1`), `on`, `reason`, `source`, `scores`. | Written by phase 1.95 |
+| `user_scores_given` | array | Everything that users gave: `by` (a label such as `user-1`), `on`, `reason`, `source`, `rules` (the version of the rubric), `scores`. | Written by phase 1.95 |
+| `extra_scores` | object | Scores on rubrics that users made, by ID such as `extra_gardens`: `score`, left out when users disagree, and `given`. The priority formula does not use them. | Written by phase 1.95 |
 | `suggested_scores` | object | Suggestions of a small model that the owner accepted: `by_ai` counts after every other score, `by_owner` right after the `planner_` fields. Also `model`, `rules` and `on`. | Written by phase 1.96. See [score suggestions](../operations/score-suggestions.md) |
 | `score_last_verified` | date (YYYY-MM-DD) \| null | Date score inputs/outputs last verified. |  |
 

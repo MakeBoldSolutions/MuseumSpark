@@ -1,7 +1,7 @@
 {
   "generated": {
     "by": "build-knowledge-index",
-    "at": "2027-01-02T04:13:07Z"
+    "at": "2027-01-02T13:42:04Z"
   },
   "roots": [
     {
@@ -255,16 +255,18 @@
       "form": "flat-document",
       "role": "operations-runbook",
       "path": ".knowledge/operations/user-scores.md",
-      "title": "Scores from Users (Phase 1.95)",
+      "title": "Scores and Rubrics from Users (Phases 1.94 and 1.95)",
       "appliesTo": [
+        "scripts/phases/phase1_94_user_rubrics.py",
         "scripts/phases/phase1_95_user_scores.py",
         "scripts/phases/rubrics.py",
         "data/rubrics/**",
         "scripts/sources/user-scores/**"
       ],
       "headings": [
-        "Scores from Users",
+        "Scores and Rubrics from Users",
         "Rubrics",
+        "Rubrics that users make",
         "Steps",
         "When users disagree",
         "Taking scores back",

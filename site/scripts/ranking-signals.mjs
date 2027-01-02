@@ -147,12 +147,13 @@ function spread(known, share) {
  * The file for the ranking page. A museum's entry is [level] for a score, and [level, number] for a fact: a number of
  * paintings, or the percentage of them at the high end of a spectrum.
  * "typical" is the level that stands in for what is not known: a low one, and for a spectrum also one for the other end.
+ * "more" are signals that are not in the list above: the rubrics by users.
  */
-export function buildRanking(museums, art, moods = new Map()) {
+export function buildRanking(museums, art, moods = new Map(), more = []) {
   const owned = readPaintings(art)
   const levels = {}
   const used = []
-  for (const { id, group, label, hint, ends, score, paintings, steps, share, mood } of signals) {
+  for (const { id, group, label, hint, ends, score, paintings, steps, share, mood } of [...signals, ...more]) {
     let known = new Map()
     for (const museum of museums) {
       const counts = owned.get(museum.museum_id)

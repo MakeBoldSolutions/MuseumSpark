@@ -21,7 +21,9 @@ import { readSavedRanking, writeSavedRanking } from './savedRanking'
 
 const PER_PAGE = 25
 const MAX_PAINTERS = 5
-const GROUPS: [Signal['group'], string][] = [['art', 'The art you love'], ['taste', 'Your taste'], ['place', 'The kind of place'], ['mood', 'The mood']]
+const GROUPS: [Signal['group'], string][] = [['art', 'The art you love'], ['taste', 'Your taste'], ['place', 'The kind of place'], ['mood', 'The mood'], ['users', 'Scores by users']]
+/** Many rubrics by users would hide the rest. The others show on request. */
+const FIRST_BY_USERS = 5
 const number = (value: number) => value.toLocaleString('en-US')
 
 /**
@@ -38,6 +40,7 @@ export default function RankingPage() {
   const [failed, setFailed] = useState(false)
   const [saved, setSaved] = useState(readSavedRanking)
   const [message, setMessage] = useState('')
+  const [allByUsers, setAllByUsers] = useState(false)
   const [shown, setShown] = useState({ key: '', count: PER_PAGE })
 
   useEffect(() => {
@@ -130,7 +133,8 @@ export default function RankingPage() {
           <form onSubmit={(event) => event.preventDefault()} aria-label="What matters to you" className="space-y-4 rounded-lg border border-line bg-panel p-5 shadow-sm">
             <h2 className="text-lg font-semibold text-ink">What matters to you</h2>
             {GROUPS.map(([group, title], index) => {
-              const signals = file.signals.filter((signal) => signal.group === group)
+              const all = file.signals.filter((signal) => signal.group === group)
+              const signals = group === 'users' && !allByUsers ? all.filter(({ id }, place) => place < FIRST_BY_USERS || rules.weights[id]) : all
               return signals.length > 0 && (
                 <Group key={group} title={title} open={index < 2 || signals.some(({ id }) => rules.weights[id])}>
                   {group === 'mood' && <p className="text-xs text-muted">A computer’s guess from our descriptions, most of them written by AI. These are not facts.</p>}
@@ -138,6 +142,7 @@ export default function RankingPage() {
                     <PreferenceSlider key={id} label={label} ends={ends} value={rules.weights[id] ?? 0} onChange={(value) => setWeight(id, value)}
                       hint={`${hint}. Known for ${number(known)} museums`} />
                   ))}
+                  {signals.length < all.length && <TextButton onClick={() => setAllByUsers(true)}>Show {all.length - signals.length} more</TextButton>}
                 </Group>
               )
             })}
