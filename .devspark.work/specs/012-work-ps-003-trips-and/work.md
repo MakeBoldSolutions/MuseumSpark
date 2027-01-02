@@ -1,6 +1,6 @@
 # Trips and notes in an account
 
-**Status**: In Progress
+**Status**: Complete
 
 ## Intended outcome
 
@@ -139,8 +139,7 @@ Not tested: a real phone, and the site with an account on the live server.
 
 ## Next useful action
 
-1. Merge the MuseumSpark part and check the live site
-2. Sign in on a computer and a phone, move the trips and see them on both
+The site part is merged (`59feb8c`) and live. Still worth doing by the owner: sign in on a computer and a phone, move the trips and see them on both.
 
 ## Spec disposition
 

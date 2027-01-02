@@ -1,11 +1,11 @@
 ---
 id: ps-003
 title: Trips and notes in an account
-status: proposed
+status: complete
 order: 60
 depends_on: [ps-001, ps-002, ps-005]
 blockers: []
-delivery: []
+delivery: ["Commit bd02bfb on 012-work-ps-003-trips-and"]
 ---
 
 # ps-003: Trips and notes in an account
