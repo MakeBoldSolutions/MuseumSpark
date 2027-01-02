@@ -1,4 +1,6 @@
-// Accounts and favorites live in ApiSpark. Its contract is .knowledge/system/contracts/museumspark-members.yaml there.
+import type { Kind, Note } from '../trips/notes'
+
+// Accounts, favorites, trips and notes live in ApiSpark. Its contract is .knowledge/system/contracts/museumspark-members.yaml there.
 const SERVER = import.meta.env.VITE_API_BASE_URL ?? 'https://makeboldspark.com'
 const ROOT = '/api/members/museumspark'
 
@@ -9,6 +11,16 @@ export type Favorite = { museum_id: string; museum_name: string; listed: boolean
 
 /** An artwork of the Art Institute of Chicago, with its title and artist when it was saved. */
 export type FavoriteArtwork = { artwork_id: number; title: string; artist: string | null; saved_at: string }
+
+/** A trip in an account. `format` says how to read it. */
+export type PlanTrip = {
+  id: string; version: number; format: number; name: string; start_date: string | null; start_town: string; days: { night_town: string }[]; note: string
+  stops: { type: string; museum_id: string; museum_name: string; day: number; minutes: number | null }[]; done: string[]; updated_at: string
+}
+export type PlanNote = { id: string; version: number; museum_id: string; museum_name: string; kind: Kind; text: string }
+export type Plan = { trips: PlanTrip[]; notes: PlanNote[]; cards: string[] }
+/** `saved` is false when the version was old. `now` is how it is in the account. */
+export type PlanAnswer<T> = { saved: boolean; now: T }
 
 export type ChatMessage = { role: 'user' | 'assistant'; content: string }
 
@@ -24,7 +36,7 @@ export class MemberError extends Error {
   }
 }
 
-async function send(path: string, method = 'GET', body?: object): Promise<Response> {
+async function send(path: string, method = 'GET', body?: object, also?: number): Promise<Response> {
   let response: Response
   try {
     response = await fetch(`${SERVER}${ROOT}${path}`, {
@@ -36,7 +48,7 @@ async function send(path: string, method = 'GET', body?: object): Promise<Respon
   } catch {
     throw new MemberError(0, 'Accounts cannot be reached right now. Please try again later.')
   }
-  if (response.ok) return response
+  if (response.ok || response.status === also) return response
   const refusal = (await response.json().catch(() => null)) as { message?: unknown } | null
   const fallback = response.status === 401 ? 'Please sign in again.' : 'Something went wrong. Please try again.'
   throw new MemberError(response.status, typeof refusal?.message === 'string' ? refusal.message : fallback)
@@ -44,6 +56,12 @@ async function send(path: string, method = 'GET', body?: object): Promise<Respon
 
 async function read<T>(path: string, method?: string, body?: object): Promise<T> {
   return (await (await send(path, method, body)).json()) as T
+}
+
+/** Saves a new version of something. The answer 409 has the newest one. */
+async function saveVersion<T>(path: string, body: object): Promise<PlanAnswer<T>> {
+  const response = await send(path, 'PUT', body, 409)
+  return { saved: response.ok, now: (await response.json()) as T }
 }
 
 const favorite = (museumId: string) => `/favorites/${encodeURIComponent(museumId)}`
@@ -59,6 +77,13 @@ export const memberApi = {
   favorites: () => read<Favorite[]>('/favorites'),
   addFavorite: (museumId: string) => send(favorite(museumId), 'PUT'),
   removeFavorite: (museumId: string) => send(favorite(museumId), 'DELETE'),
+  plan: () => read<Plan>('/plan'),
+  saveTrip: (id: string, trip: object) => saveVersion<PlanTrip>(`/plan/trips/${id}`, trip),
+  removeTrip: (id: string) => send(`/plan/trips/${id}`, 'DELETE'),
+  addNotes: (notes: Note[]) => read<PlanNote[]>('/plan/notes', 'POST', { notes }),
+  saveNote: (id: string, note: object) => saveVersion<PlanNote>(`/plan/notes/${id}`, note),
+  removeNote: (id: string) => send(`/plan/notes/${id}`, 'DELETE'),
+  saveCards: (cards: string[]) => send('/plan/cards', 'PUT', { cards }),
   artworks: () => read<FavoriteArtwork[]>('/art/favorites'),
   addArtwork: (id: number) => send(`/art/favorites/${id}`, 'PUT'),
   removeArtwork: (id: number) => send(`/art/favorites/${id}`, 'DELETE'),

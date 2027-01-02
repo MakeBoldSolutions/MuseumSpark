@@ -1,5 +1,5 @@
 /**
- * Trips: museums in order, by day. A trip is kept in this browser only. A link can hold a copy of it, after the "#", which
+ * Trips: museums in order, by day. A trip is kept in this browser, or in the account of a member. A link can hold a copy of it, after the "#", which
  * browsers never send.
  */
 import type { MuseumListItem } from '../lib/types'
@@ -362,6 +362,7 @@ export function route(trip: Trip): string {
   return daysOf(trip).flatMap(({ from, to }) => [from, to]).filter((town, index, all) => town && town !== all[index - 1]).join(' to ')
 }
 
+export const tripCount = (count: number) => `${count} ${count === 1 ? 'trip' : 'trips'}`
 export const museumCount = (count: number) => `${count} ${count === 1 ? 'museum' : 'museums'}`
 
 export function summary({ start, days, stops }: Trip): string {

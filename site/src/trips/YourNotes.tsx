@@ -3,7 +3,7 @@ import { MuseumNotes } from './NoteParts'
 import { noteCount } from './notes'
 import { museumCount } from './trips'
 
-/** All notes in this browser, those on museums the site no longer has among them. */
+/** All notes of the account or in this browser, those on museums the site no longer has among them. */
 export default function YourNotes() {
   const { saved, problem, startOver } = useNotes()
   const museums = [...new Map(saved.notes.map(({ museum_id, museum_name }) => [museum_id, { museum_id, museum_name }])).values()]

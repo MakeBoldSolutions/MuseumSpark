@@ -13,6 +13,15 @@ export function readDraft(id: string): Draft | null {
   }
 }
 
+/** Removes every draft of this tab. */
+export function forgetDrafts() {
+  try {
+    for (const key of Object.keys(sessionStorage)) if (key.startsWith(keyOf(''))) sessionStorage.removeItem(key)
+  } catch {
+    // The browser keeps nothing.
+  }
+}
+
 /** An empty draft is removed. */
 export function keepDraft(id: string, draft: Draft | null) {
   try {

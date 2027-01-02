@@ -24,6 +24,7 @@ import { CollectionPage, PicksPage } from './artic/CollectionPages'
 import ArtworkPage from './artic/ArtworkPage'
 import TripProvider from './trips/TripProvider'
 import OfflineSign from './offline/OfflineSign'
+import PlanSign, { PlanBar } from './trips/PlanSign'
 import TripNotice from './trips/TripNotice'
 import TripsPage from './trips/TripsPage'
 import NewTripPage from './trips/NewTripPage'
@@ -35,6 +36,7 @@ function Notice() {
   const { notice, setNotice } = useMembers()
   return (
     <div role="status" className="sticky bottom-0 z-40 print:hidden">
+      <PlanBar />
       <TripNotice />
       {notice && (
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-t-lg border border-line bg-panel px-4 py-3 text-sm text-ink shadow-lg">
@@ -63,6 +65,7 @@ function Site() {
       <Navigation />
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 md:py-10">
         <OfflineSign />
+        <PlanSign />
         <OfferFavorites />
         <Routes>
           <Route path="/" element={<HomePage />} />

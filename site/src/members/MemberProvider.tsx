@@ -34,6 +34,7 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
   const [member, setMember] = useState<Member | null>(null)
   const [favorites, setFavorites] = useState<Favorite[]>([])
   const [artworks, setArtworks] = useState<FavoriteArtwork[] | null>(null)
+  const [plan, setPlan] = useState<MemberState['plan']>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [left, setLeft] = useState(false)
   const say = useCallback((notice: { text: string } | null) => setNotice(notice?.text ?? null), [])
@@ -47,21 +48,24 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
     setMember(null)
     setFavorites([])
     setArtworks(null)
+    setPlan(null)
     setStatus('signed-out')
   }, [])
 
   const reload = useCallback(async () => {
     const current = ++session.current
     try {
-      const [nextMember, nextFavorites, nextArtworks] = await Promise.all([
+      const [nextMember, nextFavorites, nextArtworks, nextPlan] = await Promise.all([
         memberApi.currentMember(), memberApi.favorites(),
         // Without artworks the rest of the account still works.
         memberApi.artworks().catch(() => null),
+        memberApi.plan().catch((error: unknown) => (error instanceof MemberError && (error.status === 404 || error.status === 503) ? 'missing' as const : 'unreachable' as const)),
       ])
       if (current !== session.current) return
       setMember(nextMember)
       setFavorites(nextFavorites)
       setArtworks(nextArtworks)
+      setPlan(nextPlan)
       setStatus('signed-in')
     } catch (error) {
       if (current !== session.current) return
@@ -143,7 +147,7 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
   }, [offer, update, forget, reload])
 
   const value = useMemo<MemberState>(() => ({
-    open, status, member, notice, left, setNotice, forget, reload, browser, offer, takeFavorites,
+    open, status, member, plan, notice, left, setNotice, forget, reload, browser, offer, takeFavorites,
     favorites: signedOut ? here.museums.map((museum) => ({ ...museum, listed: true })) : favorites,
     artworks: signedOut ? here.artworks : artworks,
     leaveFavorites: () => { update((now) => ({ ...now, stay: true })) },
@@ -187,7 +191,7 @@ export default function MemberProvider({ children, open = ACCOUNTS_OPEN }: { chi
         { artwork_id: artwork.id, title: artwork.title, artist: artwork.artist_title, saved_at: new Date().toISOString() },
         () => (saved ? memberApi.addArtwork(artwork.id) : memberApi.removeArtwork(artwork.id)))
     },
-  }), [open, status, member, favorites, artworks, notice, left, forget, reload, save, signedOut, here, update, browser, offer, takeFavorites])
+  }), [open, status, member, plan, favorites, artworks, notice, left, forget, reload, save, signedOut, here, update, browser, offer, takeFavorites])
 
   return <MemberContext.Provider value={value}>{children}</MemberContext.Provider>
 }
