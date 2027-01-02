@@ -1,6 +1,6 @@
 # Visited museums
 
-**Status**: In Review
+**Status**: Complete
 
 ## Intended outcome
 
@@ -117,7 +117,7 @@ None. Four questions have a default, and work can start with them:
 
 ## Implementation status
 
-Built in both repositories on 2027-01-01, with the four defaults. Not committed, not merged, not installed.
+Built in both repositories on 2027-01-01, with the four defaults. Live since 2027-01-02: ApiSpark `049fdac`, MuseumSpark `147e388`.
 
 - ApiSpark: 375 API tests and 441 Portal tests pass. The site has tests for each criterion that a browser test can show.
 - Two Chrome profiles against a local ApiSpark, one 360 px wide: marking with the keyboard, a future date, moving, "Done" and taking it back, a day that is over,
@@ -127,9 +127,20 @@ Built in both repositories on 2027-01-01, with the four defaults. Not committed,
   now asks about that stop as soon as the account can be changed.
 - An existing database with a member, trip, note and favorite was upgraded. Every row was unchanged.
 - On a page that was loaded with a signal and then loses it, "Done" keeps the visit on the page as "not saved", with a button to save it again.
+- Live server, 2027-01-02: the new routes answer 401 without a session, and an unknown route answers 404.
+- Live site, 2027-01-02, in Chrome at 360 px without an account: marking, a date after a reload, a future date, hiding in Explore and Find art, and removing the
+  mark. No request went to ApiSpark. Not tested: signed in on the live site, and a real phone.
 
 ## Next useful action
 
-1. Commit and merge ApiSpark, and install it on the server
-2. Check that the new routes answer 401 without a session
-3. Commit and merge MuseumSpark, and check the live site
+None for this work. Still worth doing by the owner: sign in on a computer and a phone, mark a visit and see it on both.
+
+## Spec disposition
+
+ps: none
+closes_ps: no
+
+| Leftover | Disposition |
+|---|---|
+| Signed-in test on the live site, and on a real phone | tracked in this file under Next useful action, `stage: post-deploy` |
+| A change to a trip is refused while the account is still loading | dropped: it says so, and it was like that before this work. Look again if people run into it |

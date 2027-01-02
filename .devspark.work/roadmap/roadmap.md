@@ -7,7 +7,7 @@
 ## Current Reality
 
 Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked at `842451b`, rubrics at `8bc8f41`, offline use at `d4d0cef`,
-and trips in accounts at `bd02bfb`.
+trips in accounts at `bd02bfb`, and visited museums at `147e388`.
 
 | Capability | State | Evidence |
 |---|---|---|
@@ -18,7 +18,7 @@ and trips in accounts at `bd02bfb`.
 | Private notes on museums, used in every trip | Verified in code and on the live site | `site/src/trips/notes.ts`. In the browser, or in the account of someone who is signed in |
 | Favorites without an account, and one backup file for trips, notes and favorites | Verified in code | `site/src/members/browserFavorites.ts`, `site/src/trips/Backup.tsx` |
 | Trips and notes in accounts | Verified in code, and installed on the live site | `site/src/trips/account.ts` and ApiSpark. Tested in Chrome with two browsers against a local ApiSpark, not yet signed in on the live site or on a phone |
-| Visited museums | Missing | ApiSpark's members spec describes visits. Not started |
+| Visited museums | Verified in code and on the live site | `site/src/trips/visits.ts` and ApiSpark. In the browser, or in the account of someone who is signed in. Checked on the live site without an account. Accounts were tested in Chrome with two browsers against a local ApiSpark, not yet signed in on the live site or on a phone |
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
@@ -30,11 +30,10 @@ and trips in accounts at `bd02bfb`.
 | Area | Classification | Gap | Increment |
 |---|---|---|---|
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
-| Remembering visits | Add | Nothing records where someone has been | Medium term |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
 | Knowing how a score is made | Improve | Each score has a rubric that everyone can read. Users cannot add one yet: a new score needs a developer | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
-| Finding, ranking, memberships, planning a trip, using it on the road and on every device, museum notes, saving for later | Keep | | |
+| Finding, ranking, memberships, planning a trip, using it on the road and on every device, museum notes, remembering visits, saving for later | Keep | | |
 
 ## Strategy
 
@@ -119,10 +118,10 @@ The site has no usage tracking, so these answers come from asking people.
 - [ps-004: Fill the trip](specs/complete/ps-004-fill-the-trip.md)
 - [ps-007: Today screen and offline use](specs/complete/ps-007-today-and-offline.md)
 - [ps-003: Trips and notes in an account](specs/complete/ps-003-trips-and-notes-in-account.md)
+- [Visited museums](../specs/013-work-visited-museums/work.md). It went straight to a work file, so it has no ps number
 
 **Medium term**
 
-- Visited museums: mark a stop as visited, and hide visited museums when choosing.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
@@ -184,3 +183,4 @@ None.
 - `842451b` (2026-12-31), for score suggestions only
 - `4c72b7f` (2026-12-31), for choosing and ordering museums in a trip only
 - `bd02bfb` (2027-01-01), for trips and notes in accounts only
+- `147e388` (2027-01-02), for visited museums only
