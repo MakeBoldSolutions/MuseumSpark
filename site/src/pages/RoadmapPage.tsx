@@ -49,11 +49,9 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Your trip on the road">A screen for today, and a plan that opens without a signal.</Item>
+            <Item title="Visited museums">Mark where you have been.</Item>
           </Column>
           <Column title="Later">
-            <Item title="Trips in an account">The same trips and notes on every device, for the few people with an account.</Item>
-            <Item title="Visited museums">Mark where you have been.</Item>
             <Item title="Check the descriptions">Have people who know art review them.</Item>
             <Item title="Museums along a route">And plans for a day, if people need them.</Item>
             <Item title="Search by meaning">Questions such as “a quiet house with gardens”. This is still an idea.</Item>
@@ -68,6 +66,8 @@ export default function RoadmapPage() {
           <Done to="/trips" title="Trips">Museums by day, from city to city, with directions and a link to take along</Done>
           <Done to="/trips" title="Help with filling a trip">The best art near each city first, or your own ranking, and a shorter order for a day</Done>
           <Done to="/trips" title="Your notes on museums">Written once, private, and in every trip with that museum</Done>
+          <Done to="/trips" title="Your trip on the road">A screen for today, and a plan that opens without a signal</Done>
+          <Done to="/trips" title="Trips in an account">The same trips and notes on every device, for the few people with an account</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>
