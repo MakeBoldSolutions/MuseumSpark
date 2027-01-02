@@ -48,3 +48,17 @@ test('says when the rules cannot be loaded, and keeps the rest of the page', asy
   expect(await screen.findByText(/The rubrics could not be loaded/)).toBeTruthy()
   expect(screen.getByRole('heading', { name: /Priority Score Formula/ })).toBeTruthy()
 })
+
+test('rubrics by users have their own heading, and what they wrote is text', async () => {
+  const own: Rubric = { id: 'extra_gardens', name: '$& gardens', version: '2027-01-02.2', made_by: 'user-1', in_priority_score: false, about: ['<img src=x> and extra_gardens'], steps: [{ value: 5, name: 'Best', text: 'Many' }] }
+  rubrics.push(own)
+  start('/roadmap/scoring#extra_gardens')
+  const heading = await screen.findByRole('heading', { name: 'Rubrics by users' })
+  rubrics.pop()
+  const shown = document.getElementById('extra_gardens') as HTMLDetailsElement
+  expect(shown.open).toBe(true)
+  expect(heading.compareDocumentPosition(shown) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+  expect(shown.textContent).toContain('<img src=x> and “$& gardens”')
+  expect(shown.textContent).toContain('Rules by user-1, from 2027-01-02.')
+  expect(shown.querySelector('img')).toBeNull()
+})

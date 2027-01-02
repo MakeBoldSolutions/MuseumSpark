@@ -58,7 +58,7 @@ export default function ScoringMethodologyPage() {
         <h2 className="mb-4 text-2xl font-bold text-ink">The Rubrics</h2>
         <p className="mb-6 text-muted">
           Each score has a rubric: what it measures and what each step means. The owner of this site, users and AI all follow the same ones.
-          The examples are museums that the owner scored.
+          The examples in the first eight are museums that the owner scored.
         </p>
         <Rubrics />
       </div>

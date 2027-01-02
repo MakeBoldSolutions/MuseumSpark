@@ -49,7 +49,7 @@ export default function RoadmapPage() {
             </Item>
           </Column>
           <Column title="Next">
-            <Item title="Your own rubrics">People with an account add a score of their own, and everyone can find museums by it.</Item>
+            <Item title="AI for the scores of users">It may help to score museums on a new rubric, once it passes a test against scores by a person.</Item>
           </Column>
           <Column title="Later">
             <Item title="Check the descriptions">Have people who know art review them.</Item>
@@ -70,6 +70,8 @@ export default function RoadmapPage() {
           <Done to="/trips" title="Trips in an account">The same trips, notes and visits on every device, for the few people with an account</Done>
           <Done to="/visited" title="Visited museums">Mark where you have been, and leave those museums out of lists</Done>
           <Done to="/browse" title="Browse all museums">Filter by state, type and membership</Done>
+          <Done to="/browse" title="Find museums by a score">Choose one and the least you want, and share the link</Done>
+          <Done to="/roadmap/scoring" title="Rubrics">The rules for every score. People with an account can add a score of their own</Done>
           <Done to="/memberships" title="Membership guide">Five programs, what you get and the limits</Done>
           <Done to="/memberships/directory" title="Full directory">Every place in a membership program</Done>
           <Done to="/favorites" title="Favorites">Save museums and artworks for later, without an account</Done>

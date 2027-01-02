@@ -10,7 +10,7 @@ import type { MuseumListItem } from './types'
 
 export type Signal = {
   id: string
-  group: 'art' | 'taste' | 'place' | 'mood'
+  group: 'art' | 'taste' | 'place' | 'mood' | 'users'
   label: string
   hint: string
   /** The names of both ends, when neither is better. The slider then goes both ways. */

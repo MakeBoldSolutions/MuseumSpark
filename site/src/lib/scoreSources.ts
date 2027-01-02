@@ -60,5 +60,8 @@ export function strengthOf(museum: Partial<Museum>, name: 'impressionist_strengt
   return { value: proven, by: 'paintings' }
 }
 
+/** Who wrote the rules of a rubric that is not one of the first eight. */
+export const rulesBy = (maker: string) => `Rules by ${maker === 'owner' ? 'the owner of this site' : maker}`
+
 /** Where a page can link to for the rules of one score. */
 export const rubricPath = (id: string) => `/roadmap/scoring#${id}`

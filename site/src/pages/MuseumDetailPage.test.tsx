@@ -43,3 +43,22 @@ test('says who gave each score, never which user', async () => {
   expect(screen.getByRole('link', { name: 'Historical Art' }).getAttribute('href')).toBe('/roadmap/scoring#hat_strength')
   expect(document.body.textContent).not.toContain('user-1')
 })
+
+test('shows scores on rubrics by users, and says what is not scored or older', async () => {
+  const museum = {
+    museum_id: 'usa-oh-x', museum_name: 'Glass House', city: 'Toledo', state_province: 'OH', primary_domain: 'Art', user_scores: { hat_strength: 4, eca_score: 2 }, older_rules: ['hat_strength'],
+    scores_by_users: [
+      { id: 'extra_gardens', name: 'Gardens', made_by: 'user-1', score: 0, step: 'None', older: true }, { id: 'extra_cafe', name: 'Café', made_by: 'owner' },
+      { id: 'extra_shop', name: 'Shop', made_by: 'user-2', disagree: true },
+    ],
+  }
+  vi.stubGlobal('fetch', async () => new Response(JSON.stringify(museum)))
+  render(<MemoryRouter initialEntries={['/museums/usa-oh-x']}><App accounts={false} /></MemoryRouter>)
+  const line = async (label: string) => (await screen.findByText(label)).closest('p, .mb-4, .space-y-4 > div')!.textContent
+  expect(await line('Gardens')).toBe('GardensNone (0 of 5)Scored by a user · Rules by user-1 · Scored with older rules')
+  expect(await line('Café')).toBe('Not scored: Café')
+  expect(await line('Shop')).toBe('Users disagree, so there is no score yet: Shop')
+  expect(screen.getByRole('link', { name: 'Gardens' }).getAttribute('href')).toBe('/roadmap/scoring#extra_gardens')
+  expect(await line('Historical Art')).toBe('Historical ArtMajor Scholarly (4 of 5)Scored by a user · Scored with older rules')
+  expect(await line('Exhibitions & Curatorial (ECA)')).toBe('Exhibitions & Curatorial (ECA)Competent (2 of 5)Scored by a user')
+})

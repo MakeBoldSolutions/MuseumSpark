@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { loadMuseumList } from '../lib/api'
+import { loadMuseumList, loadScores } from '../lib/api'
 import { inProgram, PROGRAM_OPTIONS } from '../lib/programs'
-import type { MuseumListItem } from '../lib/types'
+import { rubricPath, rulesBy } from '../lib/scoreSources'
+import type { MuseumListItem, ScoresFile } from '../lib/types'
 import ProgramBadges from '../components/ProgramBadges'
 import { useMembers } from '../members/context'
 import FavoriteButton from '../members/FavoriteButton'
@@ -10,7 +11,7 @@ import AddToTrip from '../trips/AddToTrip'
 import { useHideVisited } from '../trips/hideVisited'
 import { HideVisited, VisitButton, VisitedText } from '../trips/VisitParts'
 
-type SortKey = 'state_province' | 'city' | 'museum_name' | 'museum_type' | 'time_needed' | 'reputation' | 'collection_based_strength' | 'overall_quality_score' | 'priority_score' | 'nearby_museum_count' | 'eca_score'
+type SortKey = 'state_province' | 'city' | 'museum_name' | 'museum_type' | 'time_needed' | 'reputation' | 'collection_based_strength' | 'overall_quality_score' | 'priority_score' | 'nearby_museum_count' | 'eca_score' | 'chosen_score'
 
 const REPUTATION_MAP: Record<number, string> = {
   0: 'International',
@@ -39,6 +40,10 @@ const ECA_MAP: Record<number, string> = {
   0: 'None',
 }
 
+/** "4 · Major Scholarly". A level is its own name, without a number. */
+const isLevel = (id: string) => id === 'reputation_level' || id === 'collection_level'
+const showStep = ({ id, steps }: ScoresFile['scores'][number], number: number) => (isLevel(id) ? steps[number] : `${number} · ${steps[number]}`)
+
 export default function BrowsePage() {
   const { open } = useMembers()
   const [loading, setLoading] = useState(true)
@@ -50,13 +55,32 @@ export default function BrowsePage() {
   const [domainFilter, setDomainFilter] = useState<string>('')
   const [params, setParams] = useSearchParams()
   const programFilter = params.get('program') ?? ''   // In the address, so that other pages can link to it
-  const setProgramFilter = (program: string) => setParams(program ? { program } : {}, { replace: true })
+  const setAddress = (changes: Record<string, string>) => setParams((before) => {
+    const next = new URLSearchParams(before)
+    for (const [name, value] of Object.entries(changes)) if (value) next.set(name, value); else next.delete(name)
+    return next
+  }, { replace: true })
+  const setProgramFilter = (program: string) => setAddress({ program })
+  const [scores, setScores] = useState<ScoresFile | null>(null)
+  const [noScores, setNoScores] = useState(false)
+  // A score that does not exist, or not any more, is as if none was chosen
+  const score = scores?.scores.find(({ id }) => id === params.get('score'))
+  const leastText = params.get('least') ?? ''
+  const least = score && /^\d$/.test(leastText) && Number(leastText) < score.steps.length ? Number(leastText) : null
+  const scoreOf = useCallback((museum: MuseumListItem) => (score ? scores?.museums[museum.museum_id]?.[score.id] ?? null : null), [score, scores])
   const [showScoredOnly, setShowScoredOnly] = useState(false)
-  const [sortKey, setSortKey] = useState<SortKey>('overall_quality_score')
+  const [sortChoice, setSortKey] = useState<SortKey>(params.has('score') ? 'chosen_score' : 'overall_quality_score')
+  const sortKey = sortChoice === 'chosen_score' && !score ? 'overall_quality_score' : sortChoice
   const [sortDesc, setSortDesc] = useState(true)
   const [page, setPage] = useState(1)
   const pageSize = 100
+  const chooseScore = (id: string) => {
+    setAddress({ score: id, least: '' })
+    setSortKey(id ? 'chosen_score' : 'overall_quality_score')
+    setSortDesc(true)
+  }
 
+  useEffect(() => { loadScores().then(setScores).catch(() => setNoScores(true)) }, [])
   useEffect(() => {
     let cancelled = false
     loadMuseumList()
@@ -115,10 +139,13 @@ export default function BrowsePage() {
       // Scoring filters
       if (showScoredOnly && (!m.is_scoreable || (!m.impressionist_strength && !m.modern_contemporary_strength))) continue
 
+      // Not scored is not a 0, so it is never enough
+      if (least != null && (scoreOf(m) ?? -1) < least) continue
+
       out.push(m)
     }
     return out
-  }, [museums, q, stateFilter, domainFilter, programFilter, showScoredOnly])
+  }, [museums, q, stateFilter, domainFilter, programFilter, showScoredOnly, least, scoreOf])
 
   const filtered = useMemo(() => (hide ? matching.filter(({ museum_id }) => !visited.has(museum_id)) : matching), [matching, hide, visited])
 
@@ -127,7 +154,12 @@ export default function BrowsePage() {
     arr.sort((a, b) => {
       let comparison = 0
 
-      if (sortKey === 'museum_name') {
+      if (sortKey === 'chosen_score') {
+        const [first, second] = [scoreOf(a), scoreOf(b)]
+        // Without a score comes last, in both directions
+        if ((first == null) !== (second == null)) return first == null ? 1 : -1
+        comparison = (first ?? 0) - (second ?? 0)
+      } else if (sortKey === 'museum_name') {
         comparison = String(a.museum_name || '').localeCompare(String(b.museum_name || ''))
       } else if (sortKey === 'state_province') {
         comparison = String(a.state_province || '').localeCompare(String(b.state_province || ''))
@@ -158,7 +190,7 @@ export default function BrowsePage() {
       return comparison
     })
     return arr
-  }, [filtered, sortKey, sortDesc])
+  }, [filtered, sortKey, sortDesc, scoreOf])
 
   const totalPages = Math.max(1, Math.ceil(sorted.length / pageSize))
   const paged = useMemo(() => {
@@ -169,7 +201,7 @@ export default function BrowsePage() {
   // Reset to page 1 when filters change - this is intentional UX behavior
   useEffect(() => {
     setPage(1) // eslint-disable-line react-hooks/set-state-in-effect
-  }, [q, stateFilter, domainFilter, programFilter, showScoredOnly, hide])
+  }, [q, stateFilter, domainFilter, programFilter, showScoredOnly, hide, score?.id, least])
 
   const handleDownloadCSV = () => {
     // Define the columns we want to export
@@ -346,6 +378,39 @@ export default function BrowsePage() {
             </label>
           </div>
         </div>
+
+        {noScores && <p role="status" className="mt-4 text-sm text-muted">The scores could not be loaded. Reload the page to find museums by a score.</p>}
+        {scores && (
+          <div className="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4 border-t border-line pt-4 md:grid-cols-2">
+            <div>
+              <label htmlFor="score-choice" className="block text-sm font-medium text-ink mb-2">Find by a score</label>
+              <select id="score-choice" value={score?.id ?? ''} onChange={(e) => chooseScore(e.target.value)}
+                className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20">
+                <option value="">No score</option>
+                <optgroup label="Our scores">{scores.scores.filter(({ made_by }) => !made_by).map(({ id, name }) => <option key={id} value={id}>{name}</option>)}</optgroup>
+                {scores.scores.some(({ made_by }) => made_by) && (
+                  <optgroup label="Scores by users">{scores.scores.filter(({ made_by }) => made_by).map(({ id, name }) => <option key={id} value={id}>{name}</option>)}</optgroup>
+                )}
+              </select>
+            </div>
+            {score && (
+              <div>
+                <label htmlFor="least-score" className="block text-sm font-medium text-ink mb-2">At least</label>
+                <select id="least-score" value={least ?? ''} onChange={(e) => setAddress({ least: e.target.value })}
+                  className="w-full rounded-md border border-line px-4 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20">
+                  <option value="">Any, also not scored</option>
+                  {score.steps.map((_, number) => <option key={number} value={number}>{showStep(score, number)}</option>)}
+                </select>
+              </div>
+            )}
+            {score && (
+              <p className="wrap-anywhere text-sm text-muted md:col-span-2">
+                {score.known.toLocaleString()} {score.known === 1 ? 'museum has' : 'museums have'} this score.{score.made_by && ` ${rulesBy(score.made_by)}.`}{' '}
+                <Link to={rubricPath(score.id)} className="text-brand hover:underline">What the steps mean</Link>
+              </p>
+            )}
+          </div>
+        )}
       </div>
 
       {/* Results Summary */}
@@ -396,6 +461,7 @@ export default function BrowsePage() {
               <SortableHeader label="State" sortKey="state_province" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="City" sortKey="city" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="Museum Name" sortKey="museum_name" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
+              {score && <SortableHeader label={score.name} sortKey="chosen_score" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />}
               <SortableHeader label="Type" sortKey="museum_type" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="Time Needed" sortKey="time_needed" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
               <SortableHeader label="Reputation" sortKey="reputation" currentSort={sortKey} desc={sortDesc} onSort={setSortKey} onToggleDesc={() => setSortDesc(!sortDesc)} />
@@ -428,6 +494,7 @@ export default function BrowsePage() {
                   <span className="block"><VisitedText id={museum.museum_id} /></span>
                   <ProgramBadges programs={museum.programs} />
                 </td>
+                {score && <td className="px-4 py-3 text-ink">{scoreOf(museum) == null ? <span className="text-muted">Not scored</span> : showStep(score, scoreOf(museum)!)}</td>}
                 <td className="px-4 py-3 text-muted">{museum.museum_type || '—'}</td>
                 <td className="px-4 py-3 text-muted">{museum.time_needed || '—'}</td>
                 <td className="px-4 py-3 text-muted">
@@ -494,22 +561,20 @@ function SortableHeader({
 }) {
   const isActive = currentSort === sortKey
   return (
-    <th 
-      className="px-4 py-3 text-left font-semibold text-ink cursor-pointer hover:bg-soft select-none"
-      onClick={() => {
-        if (isActive) {
-          onToggleDesc()
-        } else {
-          onSort(sortKey)
-        }
-      }}
-    >
-      <div className="flex items-center gap-1">
+    <th aria-sort={isActive ? (desc ? 'descending' : 'ascending') : undefined} className="p-0 text-left font-semibold text-ink">
+      <button type="button" className="flex w-full items-center gap-1 px-4 py-3 text-left hover:bg-soft"
+        onClick={() => {
+          if (isActive) {
+            onToggleDesc()
+          } else {
+            onSort(sortKey)
+          }
+        }}>
         {label}
         {isActive && (
-          <span className="text-brand">{desc ? '↓' : '↑'}</span>
+          <span aria-hidden="true" className="text-brand">{desc ? '↓' : '↑'}</span>
         )}
-      </div>
+      </button>
     </th>
   )
 }

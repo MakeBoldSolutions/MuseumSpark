@@ -4,6 +4,8 @@
 
 ### Added
 
+- Rubrics by users. A user writes the rules for a score of their own in a form, and `scripts/phases/phase1_94_user_rubrics.py` checks and saves it. Museums are scored on it with the same files as before. The score shows on museum pages and in "All museums", and as a slider in "My ranking" once 100 museums have it. It never changes the priority score. Each score by a user keeps the version of its rules, and the page says when the rules have changed since.
+- "All museums" can show, sort and filter by a score: one of ours or one by a user. The choice is in the address, so it can be shared. Museums without that score say "Not scored".
 - Visited museums. Mark where you have been, with a date if you want, on a museum's page, in lists and after a day of a trip. "Done" during a trip marks the museum too. Lists say "Visited", and "Hide visited" leaves those museums out. One page shows all visits. They stay in the browser without an account, and in the account of someone who signs in. They are in the backup file and never in the link of a trip.
 - Trips and notes in your account. Someone who signs in sees the same trips, notes and membership cards on every device, and is asked first whether to move the ones in this browser. Changes from two devices are combined; when both changed the same text, you choose. Without a signal they can be read, not changed. Signing out removes them from the browser. Without an account everything works as before.
 - During a trip, the phone opens on today: the stops in order, what comes next, and tomorrow's first stop. You can mark stops as done for the day, and call a museum from the plan.

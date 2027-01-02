@@ -96,7 +96,7 @@ def test_a_row_that_did_not_change_keeps_its_date():
 
 
 def fields_for(**scores):
-    return {"user_scores": scores, "user_scores_given": [{"by": "user-1", "on": "2027-01-02", "reason": "r", "source": "s", "scores": scores}]}
+    return {"user_scores": scores, "user_scores_given": [{"by": "user-1", "on": "2027-01-02", "reason": "r", "source": "s", "rules": "2026-12-31", "scores": scores}]}
 
 
 def test_a_user_comes_after_the_owner_and_before_a_language_model():
@@ -204,7 +204,7 @@ def test_the_saved_files_are_valid_and_match_the_records():
     choices, wrong = phase.read_choices()
     assert errors + wrong == []
     fields, _ = phase.combine(users, choices)
-    stored = {m["museum_id"]: {k: m[k] for k in ("user_scores", "user_scores_given") if k in m} for m in records if "user_scores_given" in m or "user_scores" in m}
+    stored = {m["museum_id"]: {k: m[k] for k in phase.FIELDS if k in m} for m in records if any(k in m for k in phase.FIELDS)}
     assert stored == fields
 
 

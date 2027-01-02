@@ -145,6 +145,11 @@ export type Museum = {
   /** Everything that users gave: who (a label), when, why and how they know. */
   user_scores_given?: { by: string; on: string; reason: string; source: string; scores: UserScores }[];
 
+  /** Every rubric by a user, with the score of this museum when there is one. Made by scripts/scores.mjs for art museums. */
+  scores_by_users?: ScoreByUsers[];
+  /** Scores by users that count and were given before the rules changed. */
+  older_rules?: string[];
+
   /** Suggestions of a small model that the owner accepted, and scores that the owner put in their place. Phase 1.96 writes it. */
   suggested_scores?: { model: string; rules: string; on: string; by_ai?: UserScores; by_owner?: UserScores };
 
@@ -265,12 +270,22 @@ export type StateFile = {
   museums: Museum[];
 };
 
+export type ScoreByUsers = { id: string; name: string; made_by: string; score?: number; step?: string; older?: boolean; /** Users gave different scores, so none counts. */ disagree?: boolean };
+
+/** data/index/scores.json. The number of a step is 0 for the lowest. A museum without a score is not in it. */
+export type ScoresFile = {
+  scores: { id: string; name: string; made_by?: string; steps: string[]; known: number }[];
+  museums: Record<string, Record<string, number>>;
+};
+
 /** The rules for one score. Its ID is the name of the field. */
 export type Rubric = {
   id: string;
   name: string;
   full_name?: string;
   version: string;
+  /** "owner" or a label such as "user-1". Only for a rubric that is not one of the first eight. */
+  made_by?: string;
   in_priority_score: boolean;
   about: string[];
   /** The highest first. A level is its own name. */
