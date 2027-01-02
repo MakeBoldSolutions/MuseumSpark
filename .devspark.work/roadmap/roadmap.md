@@ -7,7 +7,8 @@
 ## Current Reality
 
 Checked in code and data on 2026-12-31, at `b154566`. Score suggestions checked at `842451b`, rubrics at `8bc8f41`, offline use at `d4d0cef`,
-trips in accounts at `bd02bfb`, and visited museums at `147e388`.
+trips in accounts at `bd02bfb`, visited museums at `147e388`,
+and rubrics by users at `489493e`.
 
 | Capability | State | Evidence |
 |---|---|---|
@@ -22,7 +23,7 @@ trips in accounts at `bd02bfb`, and visited museums at `147e388`.
 | Positions | Verified | 1,493 of 1,499 museums. Half have at least 5 others within 25 miles |
 | Visit length | Not usable | 1,255 of the 1,262 values are "Half day" |
 | Opening hours | Partial | 737 of 1,499 museums have a link. 1,091 have weekly hours in the data, without a date and from a source still to check |
-| Rubrics | Partial | `data/rubrics/`, and `site/src/components/Rubrics.tsx`. Each of the eight scores has one, with one source for the prompt, the users' instructions and the site. Users score one rubric at a time. A new rubric needs a developer |
+| Rubrics | Partial | `data/rubrics/`, and `site/src/components/Rubrics.tsx`. Each of the eight scores has one, with one source for the prompt, the users' instructions and the site. Users score one rubric at a time, and can make new ones with a form. Everyone finds museums by these scores in "All museums". No user has made one yet, and no model scores them |
 | Scores | Partial | 355 of 625 art museums have one. 131 of those have no value for historical art, which the formula leaves out. Values come from the owner's spreadsheet first, then from users' CSV files (none yet), then from language models. Museum pages say which. Suggestions for 204 more art museums wait for the owner's decision |
 
 ## Vision Delta
@@ -31,7 +32,7 @@ trips in accounts at `bd02bfb`, and visited museums at `147e388`.
 |---|---|---|---|
 | Knowing whether a day works | Add | A trip accepts a museum on a day it is closed, and more stops than fit | [ps-006](specs/ps-006-does-this-day-work.md) |
 | Trust in scores | Improve | Many art museums have no score, or one with gaps. Users can give one with a CSV file, but nobody has yet. The owner can accept suggestions for 204 museums, and has not decided yet | Medium term |
-| Knowing how a score is made | Improve | Each score has a rubric that everyone can read. Users cannot add one yet: a new score needs a developer | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
+| Knowing how a score is made | Improve | Each score has a rubric that everyone can read, and users can add one with a file. AI cannot score a new one yet, and nothing happens on the site itself | [ps-013](specs/ps-013-scoring-rubric.md), then [ps-014](specs/ps-014-manage-rubrics-on-the-site.md) |
 | Visit length | Investigate | The stored values do not tell museums apart | Medium term |
 | Finding, ranking, memberships, planning a trip, using it on the road and on every device, museum notes, remembering visits, saving for later | Keep | | |
 
@@ -125,8 +126,9 @@ The site has no usage tracking, so these answers come from asking people.
 - Scores: complete the values that are still missing after ps-009, and score more art museums. This does not depend on trips and
   can run beside them.
 - [ps-011: Upload scores on the site](specs/ps-011-upload-scores.md), if the first files from users prove useful. It needs ApiSpark.
-- [ps-013: Rubrics, one set of rules for each score](specs/ps-013-scoring-rubric.md). The first part is done: today's
-  scores have a rubric, and users score one at a time. Next: new rubrics by users, and their scores in Explore.
+- [ps-013: Rubrics, one set of rules for each score](specs/ps-013-scoring-rubric.md). Two parts are done: every
+  score has a rubric, and users make new ones that everyone can use in Explore. Left: a model that scores a new rubric. It waits for the first
+  rubric by a user, with about 40 scores by a person for the test.
 - [ps-014: Manage rubrics on the site](specs/ps-014-manage-rubrics-on-the-site.md), if users make rubrics with files first. It needs ApiSpark.
 - A form to score one museum on its page, if users ask for it after ps-009.
 - Visit lengths that tell a small museum from a large one.
@@ -184,3 +186,4 @@ None.
 - `4c72b7f` (2026-12-31), for choosing and ordering museums in a trip only
 - `bd02bfb` (2027-01-01), for trips and notes in accounts only
 - `147e388` (2027-01-02), for visited museums only
+- `489493e` (2027-01-02), for rubrics by users only

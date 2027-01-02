@@ -106,7 +106,7 @@ None. Five questions have a default, and work can start with them:
 
 ## Implementation status
 
-Built on 2027-01-02, with the five defaults. Not committed and not merged.
+Built on 2027-01-02, with the five defaults. Commit 489493e.
 
 - `phase1_94_user_rubrics.py` makes, checks, changes, retires and deletes rubrics. `phase1_95_user_scores.py` takes scores on them. `site/scripts/scores.mjs` tells the site what exists.
 - Checks: 329 Python tests, 243 site tests, lint, types, build and data validation pass.
@@ -121,7 +121,7 @@ Built on 2027-01-02, with the five defaults. Not committed and not merged.
 
 ## Next useful action
 
-Commit and merge, and record this part in the roadmap. ps-013 stays open for a model that scores a new rubric.
+None for this part. ps-013 stays open for a model that scores a new rubric, once a user has made one.
 
 ## Spec disposition
 

@@ -5,7 +5,7 @@ status: active
 order: 90
 depends_on: [ps-012]
 blockers: []
-delivery: ["First part: commit 8bc8f41 on 009-work-ps-013-rubrics"]
+delivery: ["First part: commit 8bc8f41 on 009-work-ps-013-rubrics", "Second part: commit 489493e on 014-work-ps-013-user-rubrics"]
 ---
 
 # ps-013: Rubrics, one set of rules for each score
@@ -20,14 +20,15 @@ change and retire rubrics, and everyone can read the rules behind each score.
 - Parts 1 and 2 are built, and so is part 3 for users' CSV files (commit 8bc8f41). Eight scores have a rubric in `data/rubrics/`. The eighth, "strength of the
   whole collection", is not in the priority formula, and users do not score it.
 - The prompt for the main language model, the users' instructions and the methodology page come from these files. Museum pages link to them.
-- Still open: new rubrics without a developer, their scores in Explore, a model run for one rubric, and the rubric version on each score.
-- The list of scores is still written into the scripts, so a new score needs a developer.
+- Parts 4 and 5 are built too (commit 489493e). A user writes a rubric in a form, and a script checks it. Its scores are on museum pages, in "All museums",
+  and in "My ranking" from 100 museums on. Each score by a user keeps the version of its rules. No user has made a rubric yet.
+- Still open: a model that scores one new rubric, and the rubric version on scores by the main language model.
 - The main language model still scores a museum on all scores at once.
 - The small model uses all 25 of its answers for every score, so its questions stay one shared set and are not in the rubric files. A new rubric
   needs questions and a test of its own.
 - "Rank museums your way" makes a slider from every score in `site/scripts/ranking-signals.mjs`. A score known for fewer than 100 museums stays
   hidden.
-- "All museums" sorts by priority score, name, reputation and collection size only.
+- "All museums" can sort and filter by each of the first seven scores, and by those of users.
 
 ## Scope and Independence
 
@@ -60,9 +61,11 @@ visitors without an account make.
 - Decided: users are the people with an account. Visitors without one read the rubrics and move the sliders. Basis: the vision.
 - Decided: scores from a rubric are used in Explore, as today's scores are. Basis: owner, 2026-12-31.
 - Decided: the priority formula stays the owner's and uses the same seven scores. Basis: the vision.
-- Open: does everyone see the scores of a rubric that a user made? Recommended: yes, as a score and slider of its own, with a label that says who
-  made the rules: the owner or "user-1".
-- Open: may a user change one of the first seven rubrics? They feed the priority score. Recommended: users suggest, and the owner decides.
+- Decided: everyone sees the scores of a rubric that a user made, once the owner has saved it, with a label that says who made the rules. Basis:
+  default of the second part, 2027-01-02.
+- Decided: users do not change the first seven rubrics, because those feed the priority score. They suggest, and the owner decides. A user's own
+  rubric is changed by that user or the owner. Basis: default of the second part, 2027-01-02.
+- Decided: new rubrics are for art museums. Basis: the vision.
 - Open: may the small model score a new rubric? It must first pass a test against scores by a person, and a new rubric has none. Recommended:
   the person who makes the rubric scores about 40 museums, and the model takes the test on those.
 
