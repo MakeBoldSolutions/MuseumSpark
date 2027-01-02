@@ -77,7 +77,7 @@ Canonical reference: `data/schema/museum.schema.json` defines the authoritative 
 | `museum_id` | string | Stable identifier (slug-based). | `usa-ak-anchorage-anchorage-museum` |
 | `museum_name` | string | Official museum name. | `Anchorage Museum` |
 | `alternate_names` | string[] \| null | Common abbreviations or prior names. | `["Anchorage Museum at Rasmuson Center"]` |
-| `website` | string (URL) | Museum website URL. | `https://www.anchoragemuseum.org/` |
+| `website` | string (URL) \| null | Museum website URL. Only a closed museum may have none. | `https://www.anchoragemuseum.org/` |
 | `status` | `active` \| `closed` \| `seasonal` \| `unknown` \| null | Operating status. | `active` |
 | `last_updated` | date (YYYY-MM-DD) \| null | Date this museum record was last updated (record-level). | `2026-01-15` |
 

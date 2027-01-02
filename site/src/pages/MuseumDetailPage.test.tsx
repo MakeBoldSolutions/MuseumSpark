@@ -62,3 +62,22 @@ test('shows scores on rubrics by users, and says what is not scored or older', a
   expect(await line('Historical Art')).toBe('Historical ArtMajor Scholarly (4 of 5)Scored by a user · Scored with older rules')
   expect(await line('Exhibitions & Curatorial (ECA)')).toBe('Exhibitions & Curatorial (ECA)Competent (2 of 5)Scored by a user')
 })
+
+test('says at the top that a museum is closed, and why, but not our own working notes', async () => {
+  const open = async (more: object) => {
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ museum_id: 'usa-oh-x', museum_name: 'Glass House', city: 'Toledo', state_province: 'OH', ...more })))
+    render(<MemoryRouter initialEntries={['/museums/usa-oh-x']}><App accounts={false} /></MemoryRouter>)
+    await screen.findByRole('heading', { name: 'Glass House' })
+  }
+  await open({ status: 'closed', notes: 'Closed for good in 2020.', website: null })
+  expect(screen.getByText('This museum is closed.').parentElement!.textContent).toBe('This museum is closed. Closed for good in 2020.')
+  expect(screen.getAllByText(/Closed for good/)).toHaveLength(1)
+  expect(screen.queryByText('Official Website')).toBeNull()
+  cleanup()
+  await open({ status: 'closed', notes: 'CSV: phone from IRS' })
+  expect(screen.getByText('This museum is closed.').parentElement!.textContent).toBe('This museum is closed.')
+  cleanup()
+  await open({ status: 'active', notes: 'Free on Sundays.' })
+  expect(screen.queryByText('This museum is closed.')).toBeNull()
+  expect(screen.getByText('Free on Sundays.')).toBeTruthy()
+})

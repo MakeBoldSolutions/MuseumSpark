@@ -299,6 +299,11 @@ export default function MuseumDetailPage() {
             {museum.alternate_names && museum.alternate_names.length > 0 && (
               <p className="text-sm text-muted">Also known as: {museum.alternate_names.join(', ')}</p>
             )}
+            {museum.status === 'closed' && (
+              <p className="mt-2 rounded-md bg-warning-tint p-3 text-sm text-warning">
+                <strong>This museum is closed.</strong>{museum.notes && !museum.notes.startsWith('CSV:') && ` ${museum.notes}`}
+              </p>
+            )}
             
             <div className="mt-2 flex flex-wrap gap-2">
               <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ${isFull ? 'bg-success-tint text-success' : 'bg-warning-tint text-warning'}`}>
@@ -409,7 +414,7 @@ export default function MuseumDetailPage() {
           {/* Fallback: Old Notes Field */}
           {!hasContent && (
             <Section title="Overview">
-              {museum.notes ? (
+              {museum.notes && museum.status !== 'closed' ? (
                 <p className="whitespace-pre-wrap text-ink leading-relaxed">{museum.notes}</p>
               ) : (
                 <p className="italic text-muted">No description available.</p>
@@ -662,7 +667,7 @@ export default function MuseumDetailPage() {
              } />
              <Field label="Data Sources" value={
                museum.data_sources?.map((s, i) => (
-                 <div key={i} className="truncate text-xs">{s}</div>
+                 <div key={i} className="wrap-anywhere text-xs">{s}</div>
                ))
              } />
              {museum.updated_at && <Field label="Last Updated" value={museum.updated_at} />}

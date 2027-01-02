@@ -97,8 +97,8 @@
           "description": "Common abbreviations or prior names"
         },
         "website": {
-          "type": "string",
-          "description": "Museum website URL",
+          "type": ["string", "null"],
+          "description": "Museum website URL. Only a closed museum may have none",
           "format": "uri",
           "pattern": "^https?://"
         },

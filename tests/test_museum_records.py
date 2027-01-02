@@ -11,6 +11,10 @@ from helpers import PROJECT_ROOT, STATES_DIR
 MUSEUMS = [m for path in sorted(STATES_DIR.glob("*.json")) for m in json.loads(path.read_text(encoding="utf-8"))["museums"]]
 
 
+def test_only_a_closed_museum_may_have_no_website():
+    assert [m["museum_id"] for m in MUSEUMS if not m.get("website") and m.get("status") != "closed"] == []
+
+
 def test_no_two_museums_are_the_same_place():
     """Either one museum is listed twice, or one of them has another museum's address."""
     places = defaultdict(list)
@@ -43,7 +47,7 @@ def test_roster_rows_with_a_former_name_do_not_add_the_museum_again():
 
 def test_websites_are_the_museums_own():
     """The Walker roster page has some links that its own address was put in front of."""
-    assert [m["museum_id"] for m in MUSEUMS if "walkerart.org/" in m["website"].rstrip("/") and "walker-art-center" not in m["museum_id"]] == []
+    assert [m["museum_id"] for m in MUSEUMS if "walkerart.org/" in (m.get("website") or "") and "walker-art-center" not in m["museum_id"]] == []
 
 
 def test_a_renamed_museum_keeps_its_former_name():
